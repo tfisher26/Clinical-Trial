@@ -404967,3 +404967,572 @@ Exclusion Criteria:
 CALLOUT_HEADING:
 CALLOUT_TEXT:
 
+## NCT06711614
+FIRE-Diet: Food as an Intervention to Reduce the Effects of Woodsmoke Exposure on Respiratory Health
+Keyword hit(s): washout
+
+Inclusion criteria:
+"""
+* Healthy, and specifically with no respiratory disease
+* Either (1) not be taking specific dietary supplements; (2) be willing to discontinue these supplements for the duration of the study and complete an appropriate washout period, based on the supplement's half-life, before study enrollment; or (3) be taking a dietary supplement recommended by national or public health guidelines that will be maintained at a consistent dose throughout the study.
+* Must currently consume, on average, less than 2 servings of fish per week and fewer than 5 servings of fruits and vegetables per day based on screening questionnaires.
+* Must have a null GSTM1 genotype determined at screening.
+* Must be able to provide a sufficient sputum sample during the screening visit.
+"""
+Exclusion criteria:
+"""
+* Pregnant or planning to become pregnant during the study period.
+* Health conditions that would pose an unacceptable risk of dietary change, or conditions that are uncontrolled based on principal investigator's judgement.
+* Actively attempting to lose weight.
+* Frequent wood smoke exposure (e.g. at home or employment).
+* Unable to store provided meals and food safely.
+* Food allergies/intolerance or food aversion preventing adherence to the intervention diet, or unwillingness/medically unable to adjust diet in line with the intervention.
+* Relocation during the study period to an area which will prevent food delivery.
+* History of smoking tobacco, marijuana, or and other substance or vaping within the past 6 months, or having smoked the equivalent of 0.5 pack-years ever.
+* Body mass index (BMI) \<18.5, as determined during the in-person screening visit.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06836726
+Phase II Clinical Trial to Test Efficacy of Targeting Hypoxia Combined With ARSI After First-line ARSI Therapy for Castrate Resistant Prostate Cancer
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. At least 18 years of age;
+2. Ability to understand the purposes and risks of the trial and has signed a written ICF approved by the investigator's REB;
+3. CRPC stage M1 based on conventional imaging (CT and/or bone scan) or PSMA PET;
+4. Progression (i.e., PSA rise of 25% or more, and absolute increase of 2 ng/mL or more from the nadir) to first-line ARSIs (Abi or Enza or Daro or Apa monotherapy) and subsequent docetaxel or deemed ineligible for it;
+5. Ongoing castration therapy (e.g., surgical or medical with LHRH agonists/antagonist), with baseline testosterone level \<50ng/dL;
+6. Eastern Cooperative Oncology Group (ECOG) Performance status 0-2;
+7. In subjects with known significant pulmonary disease (severe chronic obstructive or other pulmonary disease with hypoxemia), measure oxygen saturation using pulse oximeter after a 2-minute walk. Subjects must have oxygen saturation ≥90% to be eligible for the trial.
+"""
+Exclusion criteria:
+"""
+* 1\. ANC \<1,000/mm3, and/or hemoglobin \<9.0 g/dL, and/or platelet count \<100,000/mm3; independent of transfusion and/or growth factors 2. Liver dysfunction: total bilirubin, serum glutamic oxaloacetic transaminase (SGOT; aspartate aminotransferase \[AST\]) and/or serum glutamic-pyruvic transaminase (SGPT; alanine aminotransferase \[ALT\]) \>1.5 × upper normal limit (UNL); 3. Inadequate renal function: creatinine \>1.5 × UNL, or eGFR \<40 mL/min; 4. Any Grade 3 or greater toxicity experienced during treatment with prior ARSI; 5. Severe, active co-morbidity defined as follows:
+
+  1. Myocardial infarction within 6 months prior to date of enrollment.
+  2. Current severe or unstable angina.
+  3. New York Heart Association Functional Classification III/IV. (Note: Patients with known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, should have a clinical risk assessment of cardiac function using the New York Heart Association Functional Classification.)
+  4. Severe chronic obstructive or other pulmonary disease with hypoxemia at rest (requires supplementary oxygen, symptoms due to hypoxemia).
+  5. History of any condition that in the opinion of the investigator, would preclude participation in this study.
+
+     6\. Known liver metastases based on conventional imaging (i.e., abdominal CT and/or MR).
+
+     7\. Known brain, leptomeningeal or epidural metastases (unless treated, well controlled, and not requiring steroidal therapy for at least 3 months).
+
+     8\. Major surgery (other than diagnostic surgery), open biopsy, or significant traumatic injury, ≤28 days prior to the date of signing informed consent. Subject must have completely recovered from surgery.
+
+     9\. Active, uncontrolled bacterial, viral, or fungal infections, requiring systemic therapy.
+
+     10\. Treatment of PCa with radiation therapy or surgery ≤28 days prior to the Cycle 1 Day 1.
+
+     11\. Prior therapy with a hypoxic cytotoxin. 12. HIV-infected patients with detectable viral load and/or on effective anti-retroviral therapy (ART) with undetectable viral load for less than 6 months. Note: HIV testing is not required for eligibility for this protocol. Drug-drug interactions with ART occur via many mechanisms, with cytochrome P450 CYP3A4-mediated interactions being the most common. Patients who are using concurrent strong or moderate CYP3A4 inhibitors (e.g., ritonavir, cobicistat) or strong or moderate CYP3A4 inducers must be switched to an alternate effective ART regimen ≥4 weeks before study enrollment or should be excluded from the study if their regimen cannot be altered.
+
+     13\. Active infection with hepatitis B or hepatitis C (i.e., detectable viral load) with or without active treatment in patients with previously known infection. Note: Only Hepatitis B testing is required for eligibility for this protocol as per standard practice prior to systemic therapy.
+
+     14\. Subjects who have exhibited allergic reactions to a structural compound similar to evofosfamide or the drug product excipients.
+
+     15\. Subjects who are taking medications that prolong QT interval and have a risk of Torsades de Pointes (see Appendix A).
+
+     16\. Subjects with a QTc interval calculated according to Fridericia formula (QTC = QT / RR1/3) of \>450 msec based on screening electrocardiogram (ECG).
+
+     17\. Subjects with a history of long QT syndrome. 18. Subjects taking a medication that is a moderate or strong inhibitor or inducer of CYP3A4within 14 days or 5 half-lives (whichever is longer) prior to signing of ICF. (see Appendix B).
+
+     19\. Subjects taking a medication that is a sensitive substrate or substrates with a narrow therapeutic index of CYP3A4, CYP2D6, or CYP2C9 (see Appendix C).
+
+     20\. Any other significant concomitant disease or condition that could interfere with the conduct of the study, or that would, in the opinion of the investigator, pose an unacceptable risk to the subject in this trial.
+
+     21\. Unwillingness or inability to comply with the study protocol for any reason.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06868238
+Evaluation of Novel Iron-based Lymphatic Mapping Agent, Magtrace, for Delayed Sentinel Lymph Node Biopsy (SLNB) in Ductal Carcinoma In-Situ (DCIS)
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Adults ≥ 18 years of age.
+* Patients with a core needle biopsy diagnosis consistent with ductal carcinoma in-situ (DCIS), Stage 0 breast cancer, who are planning to undergo a mastectomy.
+
+  o The mastectomy can be with or without reconstruction and with or without contralateral prophylactic mastectomy.
+* Patients with a negative pre-operative axillary ultrasound.
+* For subjects of childbearing potential, a pregnancy test that has resulted as negative is required preoperatively.
+* Written informed consent obtained from the subject and the subject agrees to comply with all the study-related procedures.
+"""
+Exclusion criteria:
+"""
+* Patients with contralateral invasive breast cancer requiring traditional sentinel lymph node biopsy at time of index operation or additional chemotherapy that may have been omitted for DCIS.
+* Any history of receiving chemotherapy
+* Prior ipsilateral breast cancer with treatment that included radiation, lumpectomy, chemotherapy, or sentinel lymph node biopsy.
+* Ipsilateral prior axillary sentinel lymph node biopsy for other malignancy (i.e., melanoma).
+* Patients with a history of upper extremity blood clot, lymphangitis/cellulitis, lymphedema, or those who use a pacemaker device
+* Patients with an allergy to iron, dextran, or any other ingredient in Magtrace.
+* Patients with an abnormal pre-operative axillary ultrasound.
+* Subjects who are confirmed to be pregnant.
+* History of any other disease, metabolic dysfunction, clinical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition that contraindicates the use of protocol therapy or that might affect the interpretation of the results of the study or that puts the subject at high risk for treatment complications, in the opinion of the treating physician.
+* Prisoners or subjects who are involuntarily incarcerated, or subjects who are compulsorily detained for treatment of either a psychiatric or physical illness.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07337343
+Co-Development and Validation of Colonic Symptom Pictograms for Young People
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+Children and Young people are aged between 8-17 years,
+
+* have lower gut or constipation symptoms,
+* can communicate in English or be supported to participate by a caregiver, whānau, or other responsible person. Phase Four will include international invitations to participants with lower gut or constipation symptoms. Healthy volunteers will not be recruited.
+"""
+Exclusion criteria:
+"""
+* Children and Young people with developmental or cognitive disorder that precludes their ability to understand the study,
+* Children and Young people who do not have access to a digital device with internet connectivity,
+* unable to read English,
+* parent does not consent
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07340619
+UNLOCK - EPIBREAST, a Phase II Study of Prifetrastat (PF-07248144), a KAT6 Inhibitor, Plus Fulvestrant for Advanced HR+/HER2- Breast Cancer, With Biomarkers Analyses
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+In order to participate in the trial, all patients must meet all the following criteria:
+
+1. Patient must have signed the written informed consent prior to any study specific screening procedures.
+
+   Note : When the patient is physically unable to give her/his written consent, a trusted person of their choice, independent from the investigator or the sponsor, can confirm in writing the patient's consent.
+2. Adult participants age ≥18 years.
+3. Histological or cytological diagnosis of advanced or metastatic ER+HER2- breast cancer.
+4. Participants must have progressive disease after at least 1 prior line of a CDK4/6 inhibitor and at least 1 prior line of endocrine therapy received in metastatic setting. Participants must not have received more than 3 prior lines of systemic therapies including up to 2 lines of cytotoxic chemotherapy for visceral disease in advanced or metastatic setting. Note that prior treatment with fulvestrant is permitted.
+5. Participants must have documentation of ER-positive tumor (≥10% positive stained cells) based on most recent tumor biopsy utilizing an assay consistent with local standards.
+6. Participants must have documentation of HER2-negative tumor: HER2-negative tumor is determined as immunohistochemistry score 0/1+ or HER2 2+ and negative by in situ hybridization (FISH/CISH/SISH/DISH) defined as a HER2/CEP17 ratio \<2 or for single probe assessment a HER2 copy number \<4.
+7. Female participants with premenopausal status (see section 5.8.4) must be willing to undergo medically induced menopause by treatment with approved LHRH agonist such as goserelin, leuprolide or equivalent agents to induce chemical menopause.
+8. Participants must have at least 1 measurable lesion as defined by RECIST version 1.1 that has not been previously irradiated.
+9. Participants must present with a metastatic site easily accessible to a biopsy procedure and be a non-bone and non-irradiated site.
+10. ECOG Performance Status PS 0 or 1.
+11. Expected survival of more than 3 months.
+12. Adequate bone marrow function, including:
+
+    1. ANC ≥1,500/mm3 or ≥1.5 x 109/L;
+    2. Platelets ≥100,000/mm3 or ≥100 x 109/L;
+    3. Hemoglobin ≥9 g/dL.
+13. Adequate renal function, including serum creatinine ≤1.5 x ULN or estimated creatinine clearance GFR ≥50 mL/min as calculated using the method standard for the institution. In equivocal cases, a 24-hour urine collection test can be used to estimate creatinine clearance more accurately.
+14. Adequate liver function, including:
+
+    1. Total serum bilirubin ≤1.5 x ULN unless the participant has documented Gilbert syndrome;
+    2. AST and ALT ≤2.5 x ULN; AST and ALT ≤5.0 x ULN if there is liver involvement.
+15. Adequate blood clotting function: International Normalized Ratio (INR)/Prothrombin Time (PT) and either partial thromboplastin Time (PTT) or activated Partial Thromboplastin Time (aPTT) ≤1.5 x ULN.
+16. Resolved acute effects of any prior therapy to baseline severity or CTCAE Grade ≤1 except for AEs not constituting a safety risk by investigator judgment.
+17. Participants must consent to the use of their archived and/or collected tumor specimen, as well as blood samples, as detailed in the protocol, for future scientific research which includes, but is not limited to DNA, RNA, and protein-based biomarker detection.
+18. Women of childbearing potential must have a negative serum pregnancy test (with a sensitivity of at least 25 mIU/mL) result within 3 days of enrolment.
+19. Men or women of childbearing potential must agree to the use of effective contraceptive for the study duration and for at least 28 days after the last dose of study treatment for women, and at least 93 days for men.
+20. Participants who are willing and able to comply with all scheduled visits, treatment plan, laboratory tests, lifestyle considerations, and other study procedures.
+21. . Patients must be affiliated to a Social Security System (or equivalent).
+22. Patients must be willing and able to comply with the protocol for the duration of the study including scheduled visits, treatment plan, laboratory tests and other study procedures.
+"""
+Exclusion criteria:
+"""
+Patients are not eligible to participate if they meet any of the following criteria:
+
+1. Participants with known symptomatic brain metastases requiring steroids. Participants with previously diagnosed brain metastases are eligible if they have completed their treatment and have recovered from the acute effects of radiation therapy or surgery prior to randomization, have discontinued corticosteroid treatment for these metastases for at least 3 weeks and are neurologically stable for 2 months (requires MRI confirmation).
+2. Participants with advanced/metastatic, symptomatic, visceral spread, that are at risk of life-threatening complications in the short term (including participants with massive uncontrolled effusions \[pleural, pericardial, peritoneal\], pulmonary lymphangitis, and over 50% liver involvement). Note: Participants with indwelling catheter for drainage, or requirement for drainage no more frequently than once a month will be allowed.
+3. Participants with any other active malignancy within 3 years prior to enrollment, except for adequately treated basal cell or squamous cell skin cancer, or carcinoma in situ. Other indolent cancers that do not interfere with assessment of primary cancer under study may be allowed with prior sponsor approval.
+4. Major surgery within 3 weeks prior to randomization.
+5. Radiation therapy within 3 weeks prior to randomization.
+6. Systemic anti-cancer therapy within 3 weeks prior to randomization. If the last immediate anti-cancer treatment contained an antibody-based agent(s) (approved or investigational), then an interval of 28 days or 5 half-lives (whichever is shorter) of the agent(s) prior to receive the study intervention treatment is required.
+7. Prior irradiation to \>25% of the bone marrow.
+8. Participants with active, uncontrolled bacterial, fungal, or viral infection, including (but not limited to) HBV, HCV, known HIV or AIDS related illness. HIV seropositive subjects who are healthy and low risk for AIDS-related outcomes could be considered eligible.
+
+   Eligibility criteria for HIV-positive subjects should be evaluated and discussed with sponsor's medical monitor and will be based on current and past CD4 and T-cell counts, history (if any) of AIDS-defining conditions (eg, opportunistic infections), and status of HIV treatment. Also, the potential for drug-drug interactions will be taken into consideration. In equivocal cases, with positive serology, those participants with a negative viral load are potentially eligible provided the other entry criteria are met.
+9. Unmanageable ascites (limited medical treatment to control ascites is permitted, but all participants with ascites require review by sponsor's medical monitor).
+10. Baseline 12 -lead ECG that demonstrates clinically relevant abnormalities that may affect participant safety or interpretation of study results (eg, baseline QTc interval \>470 msec, complete LBBB, signs of an acute myocardial infarction, ST changes suggestive of active myocardial ischemia, second- or third- degree AV block, or serious bradyarrhythmias or tachyarrhythmias). If the baseline uncorrected QT interval is \>470 msec, this interval should be rate corrected using the Fridericia method and the resulting QTcF- should be used for decision making and reporting. If QTcF exceeds 470 msec, or QRS exceeds 120 msec, the ECG should be repeated 2 more times and the average of the 3 QTcF or QRS values should be used to determine the participant's eligibility. Computer -interpreted ECGs should be overread by a physician experienced in reading ECGs before excluding participants. Cases must be discussed in detail with sponsor's medical monitor to judge eligibility.
+11. Any of the following in the previous 6 months: myocardial infarction, long QT syndrome, Torsade de Pointes, clinically important atrial or ventricular arrhythmias (including sustained ventricular tachyarrhythmia and ventricular fibrillation), serious conduction system abnormalities (eg, bifascicular block \[defined as right bundle branch and left anterior or posterior hemiblock\], 3rd degree AV block), unstable angina, coronary/peripheral artery bypass graft, symptomatic CHF, New York Heart Association class III or IV, cerebrovascular accident, transient ischemic attack, symptomatic pulmonary embolism, and/or other clinical significant episode of thrombo embolic disease and ongoing cardiac dysrhythmias of NCI CTCAE ≥Grade 2. For Grade 2 atrial fibrillation, may be considered eligible with sponsor approval (e.g if improved to Grade 1 with non-urgent medical intervention or chronic Grade 2 atrial fibrillation with good rate control with non-urgent medical intervention). If a participant has a cardiac rhythm device/pacemaker placed and QTcF \>470 msec, the participant can be considered eligible. Participants with cardiac rhythm device/pacemaker must be discussed in detail with sponsor's medical monitor to judge eligibility.
+12. Therapeutic anticoagulation.
+13. Hypertension that cannot be controlled by optimal medical therapy (eg, ≥160/100 mmHg).
+14. Participation in other studies involving investigational drug(s) within 3 weeks prior to study entry. Participation in observational or in long term follow-up of other studies is allowed if no procedures which may interfere with the interpretation of study results will be performed.
+15. Known or suspected hypersensitivity or severe allergy to active ingredient/excipients of study drug(s) such as lactose.
+16. Prior treatment with prifetrastat. Note that prior treatment with fulvestrant is permitted.
+17. Active inflammatory GI disease, refractory and unresolved chronic diarrhea or previous gastric resection, lap band surgery or other GI conditions and surgeries that may significantly alter the absorption of prifetrastat. Gastroesophageal reflux disease under treatment is allowed.
+18. Current use or anticipated need for food or drugs that are known moderate or strong CYP3A4/5 inhibitors, including their administration within 10 days or 5 half-lives of the CYP3A4/5 inhibitor, whichever is longer prior to first dose of study intervention (see Appendix 8 for a list of exemplary strong/moderate CYP3A4/5 inhibitors).
+19. Current use or anticipated need for food or drugs that are known strong CYP3A4/5 inducers, including their administration within 10 days or 5 half-lives of the CYP3A4/5 inducer, whichever is longer prior to the first dose of study intervention (see Appendix 8 for a list of exemplary strong/moderate CYP3A4/5 inducers).
+20. Current use or anticipated need for food or drugs that are known moderate/strong CYP2C9 inhibitors, including their administration within \[10 days or 5 half-lives of the CYP2C9 inhibitor, whichever is longer\] prior to first dose of investigational product (amiodarone, fluconazole, miconazole, oxandrolone) (see Appendix 8 for a list of exemplary strong/moderate CYP2C9 inhibitors).
+21. Current use or anticipated need for drugs that are known moderate/strong CYP2C9 inducers, including their administration within \[10 days or 5 half-lives of the CYP2C9 inducer, whichever is longer\] prior to the first dose of investigational product (carbamazepine, rifampin) (see Appendix 8 for a list of exemplary strong/moderate CY2C9 inducers).
+22. Patient is currently pregnant, breastfeeding, or planning to become pregnant.
+23. Other medical or psychiatric condition including recent (within the past year) or active suicidal ideation/behavior or laboratory abnormality that may increase the risk of study participation or, in the investigator's judgment, make the participant inappropriate for the study.
+24. Patient unwilling or unable to comply with the medical follow-up required by the trial because of geographic, familial, social, or psychological reasons.
+25. Person deprived of their liberty or under protective custody or guardianship.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07492043
+Breast Tumour Size Measurement by Field Cycling Imaging
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Females ≥ 18 years old.
+* Subjects diagnosed with DCIS on initial biopsy.
+* Lesion size \>1 cm on imaging.
+* Subjects undergoing surgery as part of their treatment.
+* Able to fit comfortably in the scanners.
+* Able to understand written and spoken English.
+"""
+Exclusion criteria:
+"""
+* Subjects undergoing chemotherapy or hormonal therapy.
+* Individuals unable to give informed consent.
+* Contra-indications to MRI scanning such as implantable cardiac devices.
+* Known allergy to contrast agent.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07569081
+A Randomized Phase 2/3, Double-blind, Placebo Controlled Adaptive Study Evaluating the Efficacy and Safety of Momelotinib in Participants With VEXAS Syndrome
+Keyword hit(s): washout
+
+Inclusion criteria:
+"""
+* Age greater than equal to (\>=)18 years OR of legal age of consent in the jurisdiction in which the study is taking place, at the time of signing the Informed Consent Form.
+* Confirmed diagnosis of clinical VEXAS defined by:
+
+  1. Documented evidence of a canonical, pathogenic Ubiquitin-like modifier activating enzyme 1 (UBA1) mutation
+  2. Inflammatory manifestations: current or documented past involvement within 6 months of at least one organ system
+* Receiving glucocorticoid (GC) treatment (prednisone/prednisolone) for \>=4 consecutive weeks for \>=10 days prior to randomization.
+* A female participant is eligible to participate if she is not pregnant or breastfeeding and one of the following conditions applies:
+
+  1. Is a Participant of non-childbearing potential (PONCBP) OR
+  2. Is a Participant of childbearing potential (POCBP) and using a contraceptive method that is highly effective
+* Is capable of giving signed informed consent including compliance with the requirements and restrictions
+* Eastern Cooperative Oncology Group Performance Status (ECOG PS) of 0 to 2 at the time of screening.
+* Has adequate organ function
+"""
+Exclusion criteria:
+"""
+* More than 1 prior admission to an intensive care unit due to a VEXAS flare within the 6 months prior to randomization.
+* History of severe corticosteroid toxicity: uncontrolled concomitant cardiovascular, nervous system, pulmonary (including obstructive pulmonary disease), renal, hepatic, endocrine (including uncontrolled diabetes mellitus), psychiatric, osteoporosis/osteomalacia, glaucoma, corneal ulcers/injuries, nausea or vomiting or gastrointestinal disease.
+* High risk/very high risk Myelodysplastic syndrome (MDS), according to the Revised International Prognostic Scoring System (IPSS-R) with overall risk score \>3.5.
+* Peripheral blood blast counts \>=10%.
+* Multiple myeloma (all stages) and other active plasma cell dyscrasias requiring treatment.
+* Malignancy (except disease under study including Lower-risk myelodysplastic syndrome \[LR-MDS\]) that has progressed or required active treatment within the past (24 months) except for basal cell or squamous cell carcinomas of the skin or in-situ carcinomas).
+* Uncontrolled intercurrent illness within 12 weeks prior to initiation of momelotinib.
+* Ongoing adverse reaction(s) from prior therapy that have not recovered to Grade \<=1 per NCI CTCAE v6.0 or to the Baseline status preceding prior therapy
+* Psychiatric illness, social situation, or any other condition that would limit informed consent and/or compliance with trial requirements or may interfere with the interpretation of study results, as judged by Investigator or Sponsor.
+* Has any clinically significant gastrointestinal conditions or abnormalities that may alter absorption or swallowing
+* Known contraindication or hypersensitivity to momelotinib and its metabolites, or any of their excipients.
+* Presence of peripheral neuropathy \>=Grade 2 per NCI CTCAE v6.0.
+* Known history of disseminated mycobacterial infection.
+* Positive status for human immunodeficiency virus (HIV).
+* Positive QuantiFERON (or other interferon gamma release assay) during Screening.
+* Unable to receive any Pneumocystis jiroveci pneumonia (PJP) medical prophylaxis
+* Known clinically significant anemia due to iron, vitamin B12 or folate deficiencies, or autoimmune or hereditary hemolytic anemia, gastrointestinal bleeding, or thalassemia.
+* More than 1 prior line of VEXAS directed therapy before or after VEXAS diagnosis or other medical condition.
+* Use of the following treatments within the noted time periods referenced from date of randomization:
+
+  1. VEXAS-directed therapies (washout period) up to 5 half-lives or up 14 days if half-life is \<3 days
+  2. Other non-GC anti-inflammatory therapies: for non-biologics): 14 days or five half-lives, whichever is longer; for biologics): 28 days or two half-lives whichever is longer.
+  3. Hematologic support therapy (e.g., Erythropoiesis-stimulating agents \[ESAs\], danazol, luspatercept, Granulocyte-Colony Stimulating Factor \[G-CSF\]): 4 weeks
+  4. Cell-depleting therapies such as anti-CD20 (rituximab): 12 months
+  5. Investigational agent from a class not otherwise specified: 5 half-lives or 60 days, whichever is longer
+* GC use for conditions other than VEXAS, which would interfere with adherence to the fixed GC taper regimen and/or to assessment of efficacy.
+* Chronic use of systemic corticosteroids for \>4 years or inability to withdraw corticosteroid treatment
+* Planned allogeneic Hematopoietic stem cell transplantation (HSCT) for MDS or VEXAS, within 1 year.
+* Any major surgery within 28 days prior to randomization.
+* Prior allogeneic/autologous stem cell transplant or solid organ transplant (other than corneal).
+* Presence of peripheral neuropathy \>=Grade 2 per NCI CTCAE v6.0.
+* Hepatitis B or C active infection, unless protocol defined criteria are met.
+* Any of the following conditions within 6 months prior to randomization:
+
+  1. Unstable angina pectoris
+  2. Symptomatic congestive heart failure
+  3. Uncontrolled cardiac arrhythmia
+  4. QTc \>450 millisecond (msec) or QTc \>480 msec for participants with bundle branch block.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07643584
+DEMAND - A Phase II Trial of De-Escalation of Axillary Management in Advanced Nodal Disease
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Ability of participant to understand this study, and participant willingness to sign a written informed consent. NOTE Remote consenting allowed per IRB policy and approval.
+2. Stated willingness to comply with all study procedures and lifestyle considerations and availability for the duration of the study
+3. Males and/or females age ≥ 18 to 80 years
+4. Clinical stage T1-3 N2-3 M0 breast cancer at diagnosis (prior to the start of neoadjuvant chemotherapy).
+5. All patients must have had an axillary ultrasound with FNA or core needle biopsy of axillary lymph nodes documenting axillary metastasis at the time of diagnosis, prior to or at most 14 days after starting neoadjuvant chemotherapy.
+6. Patients must have had estrogen receptor, progesterone receptor and HER2 status (by IHC and/or ISH) evaluated on diagnostic core biopsy prior to start of neoadjuvant chemotherapy. Note: If HER2 status has not been clearly determined (i.e. equivocal/indeterminate), then patients should not be enrolled (see exclusion criteria).
+7. Patients must have completed planned chemotherapy (neoadjuvant chemotherapy \[NAC\]) prior to surgery. Sandwich chemotherapy is not allowed (i.e. chemotherapy planned to be given after surgery). Adjuvant systemic therapy based on final surgical pathology is allowed and at the discretion of the treating medical oncologist. Note: Delays/dose modifications due to toxicities/adverse events are allowed per the treating medical oncologist.
+8. Patients with HER-2 positive tumors must have received neoadjuvant trastuzumab, or trastuzumab + pertuzumab, or other approved anti-HER-2 therapy (either with all or with a portion of the neoadjuvant chemotherapy regimen). Therapy must be FDA-approved targeted anti-HER2 therapy, but additional therapies are allowed as are non-trastuzumab regimens if administered in the context of an IRB-approved clinical trial.
+9. Benign breast disease, LCIS or DCIS of contralateral breast is allowed
+10. All patients must have a clinically negative axilla (no bulky adenopathy) on physical examination documented at the completion of neoadjuvant chemotherapy. Note: A partial or complete imaging response that includes all lymph nodes measuring ≤ 1cm clinically is required for eligibility.
+11. ECOG (Zubrod) Performance Status 0-1 (Appendix A)
+12. Breast surgery (lumpectomy or mastectomy) and sentinel lymph node surgery must be completed within 56 days of the completion of the last dose of neoadjuvant chemotherapy. Negative margin (by either breast conservation or mastectomy) on final pathology where negative margin is defined as no tumor on ink.
+13. Females of childbearing potential must have a negative serum pregnancy test performed - according to institutional standard of care prior to surgery.
+14. Females of child-bearing potential and males with partners of child-bearing potential must agree not to donate sperm, to practice sexual abstinence or to use the forms of contraception listed in Child-Bearing Potential/Pregnancy section for the duration of study participation and, following the last administration of therapy , for as long as directed per standard or care chemotherapy (investigational regimen allowed) and radiation therapy, whichever is longer. Note: Peri-menopausal women must be amenorrheic for ≥ 12 months to be considered not of childbearing potential.
+
+Definition of medically fit for surgery:
+
+* ECOG status of 0-1
+* NOTE - participants are eligible for surgery if they have nicotine in the blood or high A1c. These values will be monitored per SOC.
+"""
+Exclusion criteria:
+"""
+).
+7. Patients must have completed planned chemotherapy (neoadjuvant chemotherapy \[NAC\]) prior to surgery. Sandwich chemotherapy is not allowed (i.e. chemotherapy planned to be given after surgery). Adjuvant systemic therapy based on final surgical pathology is allowed and at the discretion of the treating medical oncologist. Note: Delays/dose modifications due to toxicities/adverse events are allowed per the treating medical oncologist.
+8. Patients with HER-2 positive tumors must have received neoadjuvant trastuzumab, or trastuzumab + pertuzumab, or other approved anti-HER-2 therapy (either with all or with a portion of the neoadjuvant chemotherapy regimen). Therapy must be FDA-approved targeted anti-HER2 therapy, but additional therapies are allowed as are non-trastuzumab regimens if administered in the context of an IRB-approved clinical trial.
+9. Benign breast disease, LCIS or DCIS of contralateral breast is allowed
+10. All patients must have a clinically negative axilla (no bulky adenopathy) on physical examination documented at the completion of neoadjuvant chemotherapy. Note: A partial or complete imaging response that includes all lymph nodes measuring ≤ 1cm clinically is required for eligibility.
+11. ECOG (Zubrod) Performance Status 0-1 (Appendix A)
+12. Breast surgery (lumpectomy or mastectomy) and sentinel lymph node surgery must be completed within 56 days of the completion of the last dose of neoadjuvant chemotherapy. Negative margin (by either breast conservation or mastectomy) on final pathology where negative margin is defined as no tumor on ink.
+13. Females of childbearing potential must have a negative serum pregnancy test performed - according to institutional standard of care prior to surgery.
+14. Females of child-bearing potential and males with partners of child-bearing potential must agree not to donate sperm, to practice sexual abstinence or to use the forms of contraception listed in Child-Bearing Potential/Pregnancy section for the duration of study participation and, following the last administration of therapy , for as long as directed per standard or care chemotherapy (investigational regimen allowed) and radiation therapy, whichever is longer. Note: Peri-menopausal women must be amenorrheic for ≥ 12 months to be considered not of childbearing potential.
+
+Definition of medically fit for surgery:
+
+* ECOG status of 0-1
+* NOTE - participants are eligible for surgery if they have nicotine in the blood or high A1c. These values will be monitored per SOC.
+
+Exclusion Criteria:
+
+1. Diagnosed with a psychiatric illness or is in a social situation that would limit compliance with study requirements and / or giving informed consent.
+2. Medical condition such as uncontrolled infection (including HIV), uncontrolled diabetes mellitus or cardiac disease which, in the opinion of the treating physician, would make this study unreasonably hazardous for the patient.
+3. Inflammatory breast cancer.
+4. Any other malignancy within 5 years of enrollment with the exception of basal cell or squamous cell carcinoma of the skin treated with local resection only or carcinoma in situ of the cervix.
+5. HER2 status has not been clearly determined (i.e. equivocal/indeterminate)
+6. Patient has had neoadjuvant endocrine therapy \> than 8 weeks prior to the start of neoadjuvant chemotherapy.
+7. Neoadjuvant radiation therapy.
+8. SLN surgery/excisional biopsy for pathological confirmation of axillary status prior to or during neoadjuvant chemotherapy.
+9. Prior history of ipsilateral breast cancer (invasive disease or DCIS). NOTE LCIS and benign breast disease is allowed.
+10. Prior ipsilateral axillary surgery, such as excisional biopsy of lymph node(s) or treatment of hidradenitis.
+11. History of prior or concurrent contralateral invasive breast cancer. .
+12. Patient pregnant or nursing.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07796997
+GI-06: The Impact of Perioperative Hydrocortisone on Patients Undergoing Partial Pancreatectomy
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Age ≥ 18 years of age at time of consent
+* Eastern Cooperative Oncology Group (ECOG) 0-2
+* Histologically confirmed pancreatic adenocarcinoma, ampullary adenocarcinoma, duodenal cancer, or distal cholangiocarcinoma, documented by biopsy. Patients with suspected distal cholangiocarcinoma who are unable to achieve histologic confirmation prior to surgery will also be included.
+* Planned to undergo pancreatic resection (distal pancreatectomy or pancreaticoduodenectomy), with curative or therapeutic intent, as determined by the treating surgical team.
+* Deemed appropriate for surgery based on the treating surgeon's comprehensive preoperative clinical assessment, including review of standard of care laboratory studies.
+* Able to provide written informed consent and Health Insurance Portability and Accountability Act (HIPAA) for release of personal health information, via an approved University of Illinois at Chicago Institutional Review Board informed consent form (UIC-IRB ICF) HIPAA authorization. If a subject is unable to consent, a legally authorized representative (LAR) may provide consent on their behalf.
+* Women of child-bearing potential (WOCBP) must not be pregnant or breastfeeding. A negative serum or urine pregnancy test is required per institutional practice guidelines.
+* As determined by the enrolling physician or protocol designee, able to participate in the protocol-required study procedures and follow-up assessments, including the 30-day postoperative assessment and long-term follow-up.
+"""
+Exclusion criteria:
+"""
+* Prior pancreatic surgery.
+* Chronic systemic corticosteroids are used within 30 days prior to surgery (excluding topical, inhaled, or physiologic replacement doses).
+* Known hypersensitivity or contraindication to corticosteroids.
+* Active uncontrolled infection at the time of enrollment (registration).
+* Uncontrolled diabetes mellitus or a history of steroid-induced hyperglycemia requires hospitalization.
+* Known adrenal insufficiency requiring chronic steroid replacement.
+* Pregnant or nursing
+* Any prior or concurrent malignancy whose natural history or treatment has the potential to interfere with the safety or efficacy assessment of this investigational regimen, as determined by the treating medical oncologist.
+* Other major comorbidity, as determined by the study Principal Investigator
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07900789
+A Randomized, Controlled, Open-Label, Multicenter Phase III Clinical Study of HRS-4642 in Combination With Other Antitumor Agents Versus Standard Therapy in the Perioperative Treatment of Pancreatic Cancer
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Able to provide informed consent, with a signed and dated IRB/EC-approved informed consent form (ICF), and willing and able to comply with the scheduled visits, treatment plan, examinations, and other protocol-required procedures.
+2. Aged between 18 and 75 years (inclusive) at the time of ICF signing; of either gender.
+3. Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 or 1.
+4. Expected survival of at least 6 months.
+5. Histologically or cytologically confirmed pancreatic cancer originating from the pancreatic ductal epithelium.
+6. High-risk resectable pancreatic cancer (HR-RPC) or borderline resectable pancreatic cancer (BRPC).
+7. At least one measurable lesion per Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1.
+8. Adequate major organ function meeting the protocol-specified criteria.-
+"""
+Exclusion criteria:
+"""
+1. Prior systemic therapy for pancreatic cancer, including neoadjuvant chemotherapy or radiotherapy.
+2. Distant metastatic lesions confirmed by imaging.
+3. Has not recovered from the toxicity and/or complications of prior interventions to NCI-CTCAE Grade ≤ 1 or the level specified in the inclusion/exclusion criteria.
+4. Currently has active autoimmune disease or a history of autoimmune disease with potential recurrence.
+5. Received systemic immunosuppressive therapy within 14 days prior to randomization.
+6. Known or suspected interstitial lung disease; or presence within 6 months prior to randomization of moderate-to-severe pulmonary diseases that may interfere with the detection or management of drug-related pulmonary toxicity or significantly impair respiratory function.
+7. Symptomatic moderate or severe ascites; uncontrolled or moderate-to-large pleural effusion or pericardial effusion.
+8. Gastrointestinal obstruction within 6 months prior to initiation of study treatment, or current signs and symptoms of gastrointestinal obstruction.
+9. Clinically significant bleeding episodes or a clear bleeding tendency within 6 months prior to randomization.
+10. Uncontrolled or severe cardiovascular/cerebrovascular disease, or arterial/venous thromboembolic events within 6 months prior to randomization; or arrhythmia, deep vein thrombosis, etc. requiring clinical intervention.
+11. Carotid ultrasound demonstrating ≥ 50% stenosis, or carotid plaques with ≥ 2 high-risk features.
+12. Diagnosis of any other malignancy within 5 years prior to randomization.
+13. Serious infection within 28 days prior to the first dose; or active infection requiring therapeutic intravenous antibiotics within 2 weeks prior to initiation of study treatment.
+14. Clinically significant acute or chronic pancreatitis.
+15. Active hepatitis B or active hepatitis C.
+16. Active pulmonary tuberculosis infection within 1 year prior to enrollment.
+17. History of immunodeficiency or organ transplantation.
+18. Active autoimmune disease requiring systemic treatment within 2 years prior to randomization.
+19. Administration of a live attenuated vaccine within 28 days prior to randomization, or anticipated need for live attenuated vaccination during study treatment.
+20. Participation in any other clinical drug trial within 4 weeks or 5 half-lives (whichever is longer) of the last study drug administration prior to randomization.
+21. Major surgery (other than diagnostic procedure or biopsy) within 28 days prior to randomization; invasive minor surgery within 7 days prior to the first dose; or presence of a non-healing wound.
+22. Known hypersensitivity to any component of HRS-4642; or known severe hypersensitivity to any of the combination antitumor agents (including SHR-1316, gemcitabine, and nab-paclitaxel).
+23. Uncontrolled psychiatric illness, or known alcoholism, drug abuse, substance dependence, criminal detention, or other conditions that may interfere with completion of study procedures.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07917754
+A Phase 2/3 Multi-arm, Open-label Study of MK-1045 in Combination With Zilovertamab Vedotin in Participants With Relapsed/Refractory Diffuse Large B-cell Lymphoma
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Has histologically confirmed diagnosis of Diffuse Large B-Cell Lymphoma, not otherwise specified (DLBCL-NOS), by prior biopsy.
+* Part 1 participants: Has relapsed or refractory DLBCL after at least 2 prior systemic DLBCL therapies; Part 2 participants: Has relapsed or refractory DLBCL after at least 1 prior systemic DLBCL therapy.
+* Is ineligible for or progressed after autologous stem cell transplant (ASCT) or chimeric antigen receptor T-cell (CAR-T) therapy.
+* Has locally confirmed cluster of differentiation 19 (CD19) expression in tumor tissue obtained after disease progression on CD19-targeting therapy, if had disease progression after CD19-targeting therapy.
+* Has radiographically measurable DLBCL per Lugano response criteria.
+* Has provided an archival tumor tissue sample or newly obtained core or excisional biopsy of a tumor lesion not previously irradiated.
+* If human immunodeficiency virus (HIV)-infected, has well-controlled HIV on antiretroviral therapy.
+* If hepatitis B surface antigen (HBsAg)-positive, has undetectable hepatitis B virus (HBV) viral load and received and will continue to receive HBV antiviral therapy.
+* If has a history of hepatitis C virus (HCV) infection, has undetectable HCV viral load.
+"""
+Exclusion criteria:
+"""
+* Has a diagnosis of primary mediastinal B-cell lymphoma.
+* Has received a solid organ transplant.
+* Has a known or suspected history of hemophagocytic lymphohistiocytosis (HLH).
+* Has a rare type of DLBCL.
+* Is HIV-infected with a history of Kaposi's sarcoma and/or Multicentric Castleman's Disease.
+* Has a history of serious cardiovascular or cerebrovascular diseases.
+* Has a demyelinating form of Charcot-Marie-Tooth disease.
+* Has ongoing corticosteroid therapy (in dosing exceeding 30 mg daily of prednisone equivalent).
+* Has a known additional malignancy that is progressing or required active treatment in the past 3 years.
+* Has a history or presence of clinically relevant central nervous system (CNS) diseases.
+* Has known active CNS lymphoma or involvement of CNS with DLBCL.
+* Has an active autoimmune disease that required systemic treatment in the past 2 years. Replacement therapy (eg, thyroxine, insulin, or physiologic corticosteroid) is allowed.
+* Has an active infection requiring systemic therapy.
+* Has prior allogeneic stem cell transplantation and has acute graph versus host disease (GVHD), ongoing chronic GVHD, or requires systemic immunosuppression for treatment/prophylaxis of GVHD.
+* Has not adequately recovered from surgery or has ongoing surgical complications.
+* Has been found to be primary refractory to monomethyl auristatin E (MMAE)-containing agents
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07926334
+Open-label, Multicenter, First-in-human Trial to Explore Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of BI 4015092 as Monotherapy and as Combination Therapy in Patients With Advanced or Metastatic Solid Tumors With KRAS G12D Mutation
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Age ≥18 years of age, or over the legal age of consent as required by local legislation.
+2. Signed and dated written informed consent in accordance with International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) Good Clinical Practice (GCP) and local legislation prior to any trial-specific procedures, sampling, or analyses.
+3. Patients with histologically or cytologically confirmed diagnosis of locally advanced or metastatic solid tumors with the Kirsten rat sarcoma virus (KRAS) G12D mutation detected by a local test.
+
+   1. Dose escalation monotherapy: Patients with advanced (metastatic or unresectable) KRAS G12D mutant solid tumor who have received and failed standard of care therapies or are intolerant to, or ineligible for, approved therapies.
+   2. Dose escalation combination therapy: Patients with histologically or cytologically confirmed advanced (metastatic or unresectable) KRAS G12D mutant colorectal cancer (CRC), who have received and failed standard of care therapy or are intolerant to, or ineligible for, approved therapies.
+   3. Monotherapy Expansion: Pancreatic ductal adenocarcinoma (PDAC) cohort: Patients with histologically or cytologically confirmed advanced (metastatic or unresectable) KRAS G12D mutant PDAC who have received and progressed or experienced disease recurrence on or after at least one prior line of standard of care chemotherapy for advanced/metastatic disease. Prior neoadjuvant or adjuvant systemic therapy may be considered a prior line for eligibility only if the patient progressed during or within 6 months of completing the therapy. CRC Cohort: Patients with histologically or cytologically confirmed advanced (metastatic or unresectable) KRAS G12D mutant CRC, who have received and progressed or experienced disease recurrence on or after at least one prior line of standard of care chemotherapy for metastatic disease including a fluoropyrimidine-, oxaliplatin-, and/or irinotecan-based chemotherapy, unless the patient refused or was ineligible for such therapy.
+   4. Combination dose optimization: Patients with histologically or cytologically confirmed advanced (metastatic or unresectable) KRAS G12D mutant CRC, who have received and progressed or experienced disease recurrence on or after at least one prior line of standard of care chemotherapy for metastatic disease including a fluoropyrimidine-, oxaliplatin-, and/or irinotecan-based chemotherapy, unless the patient refused or was ineligible for such therapy.
+4. Participants must be willing to undergo a tumor biopsy at screening/baseline, if medically feasible, unless archival tissue was collected within 3 months before trial entry and the patient has not received treatment since the most recent biopsy. Archival tissue is acceptable if biopsy is not medically feasible. In backfill cohorts in the monotherapy dose escalation part, on-treatment biopsies are mandatory and end-of-treatment biopsies are optional; in all other parts of the trial, on-treatment and end-of-treatment biopsies are optional.
+5. Further inclusion criteria apply.
+"""
+Exclusion criteria:
+"""
+1. Previous anticancer chemotherapy or targeted therapy within 3 weeks or immunotherapy within 4 weeks of the first administration of trial medicine.
+2. Patients who had previous treatment with KRAS G12D inhibitor or (K)RAS/Epidermal Growth Factor Receptor (EGFR) targeting agents.
+3. Known history of hypersensitivity to any of the excipients of BI 4015092 tablets and/or cetuximab.
+4. History or presence of cardiovascular abnormalities such as uncontrolled hypertension (defined as: Blood pressure (BP) measured in a rested and relaxed condition, where systolic BP ≥140 mmHg, or diastolic BP ≥90 mmHg, with or without medication), congestive heart failure New York Heart Association (NYHA) classification of ≥III or IV, unstable angina or uncontrolled arrhythmia which are considered as clinically relevant by the investigator. History of myocardial infarction, stroke or pulmonary embolism within 6 months prior to randomization.
+5. Further exclusion criteria apply.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07964086
+Development and Prospective Validation of Prediction Models for Pathological Invasiveness and Prognosis in Head and Neck Tumors Using Multimodal Imaging and Clinical Features
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Age older than 18 years.
+* Histopathologically confirmed primary solid malignancy of the head and neck, with treatment received or planned at Union Hospital, Tongji Medical College, Huazhong University of Science and Technology.
+* Complete pretreatment CT and/or MRI data obtained at the study hospital.
+* For the retrospective cohort: treatment at the study hospital between January 1, 2020, and December 31, 2024.
+* For the prospective cohort: newly diagnosed patients who provide written informed consent before enrollment.
+
+Patients with suspected malignancy may undergo screening and informed consent while awaiting routine biopsy or surgical pathology. Patients whose pathology does not confirm an eligible primary solid malignancy will be considered screen failures.
+"""
+Exclusion criteria:
+"""
+* Poor image quality.
+* Loss to follow-up. This exclusion does not apply to loss to follow-up occurring after prospective enrollment; such losses will be documented and addressed in the analyses.
+* Another malignant tumor outside the head and neck.
+* Incomplete medical records.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07964827
+Resistance Exercise for Lifestyle Improvement in Females With Hypothyroidism (RELIEF-H)
+Keyword hit(s): twice weekly
+
+Inclusion criteria:
+"""
+\-
+
+Inclusion Criteria:
+
+* Female, age 18 to 65 years
+* Clinically diagnosed hypothyroidism
+* Currently taking levothyroxine replacement therapy
+* Self-reported chronic fatigue
+* No contraindications to regular resistance training, confirmed by medical history and healthcare provider clearance
+* Willing and able to complete virtual exercise sessions twice weekly and light-to-moderate resistance training
+* Reliable internet access and a device that supports Zoom video sessions (tablet, smartphone, or computer)
+* Fluent in English and able to read study materials
+* Able to provide informed consent
+"""
+Exclusion criteria:
+"""
+* Current pregnancy or planning to become pregnant during the study period
+* Diagnosed severe psychiatric disorder (e.g., bipolar disorder, psychosis, schizophrenia) or current suicidal ideation requiring crisis intervention
+* History of seizure disorder, uncontrolled hypertension, or cardiovascular disease that would preclude exercise
+* Any condition that, in the judgment of the investigators, would make participation unsafe or compromise study integrity (e.g., inability to adhere to the study schedule)
+* Inability to provide informed consent
+
+Exclusion Criteria:
+
+\-
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+

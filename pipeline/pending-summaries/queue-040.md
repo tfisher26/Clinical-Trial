@@ -2605,19 +2605,6 @@ Link: https://clinicaltrials.gov/study/NCT04785976
 SUMMARY:
 
 
-## NCT07004140
-Proving Utility of a New Field-cycling MRI Prototype in Acute Stroke Patients
-
-Intervention: : 3T MRI research scan — Baseline MRI scan
-: Field-Cycling Imaging research scan — Baseline FCI scan
-: Follow up 3T MRI research scan — Day 30 3T MRI scan
-: Follow up Field-Cycling Imaging research scan — Day 30 FCI scan
-: Blood samples for clotting experiments in vitro — Thrombi from whole blood from ischaemic stroke patients will be formed and examined using bench top nuclear magnetic resonance (NMR) assays. At baseline and 30 days after stroke onset.
-Link: https://clinicaltrials.gov/study/NCT07004140
-
-SUMMARY:
-
-
 ## NCT06815289
 MR-informed Stereotactic Radiotherapy for Treatment of Ultracentral Lung Tumours Utilising a Dedicated MR-simulator for Daily Adaptation Followed by CBCT-guided Treatment Delivery
 

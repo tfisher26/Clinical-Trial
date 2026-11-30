@@ -591,14 +591,6 @@ Link: https://clinicaltrials.gov/study/NCT07485361
 
 SUMMARY:
 
-## NCT07485790
-The Effects of Yoga on Stress, Sexual Life Quality, and Sleep Habits in Pregnant Women: A Randomized Controlled Study
-
-Intervention: : Yoga — Prenatal yoga training is designed taking into account the physiological and psychological changes of pregnancy. The training includes low-risk and pregnancy-appropriate yoga practices that prioritize the safety of pregnant women.
-Link: https://clinicaltrials.gov/study/NCT07485790
-
-SUMMARY:
-
 ## NCT07485829
 Zimmer Biomet Patient Outcomes and Experience After Chest Wall Repair With RibFix Titan™
 

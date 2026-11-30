@@ -2756,15 +2756,6 @@ Link: https://clinicaltrials.gov/study/NCT07589218
 SUMMARY:
 
 
-## NCT05228691
-Long COVID: Evaluation of Physical and Functional Status
-
-Intervention: : Evaluation and Education — A functional physical evaluation will be carried out and they will be informed about the characteristics of their symptoms. After the evaluation, they will be taught a guideline of exercises and recommendations.
-Link: https://clinicaltrials.gov/study/NCT05228691
-
-SUMMARY:
-
-
 ## NCT06692218
 Leadless Pacemaker Implantation Positions and Its Relationship with Procedure Efficacy and Complication
 

@@ -5646,15 +5646,6 @@ Link: https://clinicaltrials.gov/study/NCT06575322
 
 SUMMARY: People with head and neck cancer often have pain, anxiety and depression. This study looks at how chemotherapy with carboplatin and paclitaxel plus a PD-1 immunotherapy before surgery affects these symptoms.
 
-## NCT06575400
-A Phase 1, Randomised, Single-blind, Placebo-controlled Trial to Assess Safety, Tolerability, and Pharmacokinetics of Single and Multiple Rising Subcutaneous Doses of BI 3804379 in Healthy Male and Female Participants and in Stable Patients With Advanced Fibrosis Due to MASH
-
-Intervention: : BI 3804379 — BI 3804379
-: Placebo matching BI 3804379 — Placebo matching BI 3804379
-Link: https://clinicaltrials.gov/study/NCT06575400
-
-SUMMARY:
-
 ## NCT06575712
 Coping Skills Training for Symptom Management and Daily Steps (Step Up)
 

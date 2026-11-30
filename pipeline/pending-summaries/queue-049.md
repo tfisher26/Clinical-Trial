@@ -6905,17 +6905,6 @@ Link: https://clinicaltrials.gov/study/NCT07325526
 
 SUMMARY:
 
-## NCT07325539
-Low-dose Radiotherapy (LDRT) Combined With Toripalimab and GP Chemotherapy for Recurrent/Metastatic Nasopharyngeal Carcinoma (LIGHT): A Multicentre, Open-Label, Single-Arm Phase II Clinical Study
-
-Intervention: : Gemcitabine(GEM) — Gemcitabine 1000mg/m2, d1 \& 8 of every cycle, every 3 weeks for 4-6 cycles
-: Cisplatin — Cisplatin 80mg/m2, d1 of every cycle, every 3 weeks for 4-6 cycles
-: Toripalimab — Toripalimab 240 mg, d1of every cycle, every 3 weeks for 4-6 cycles. Toripalimab maintenance, 240 mg, d1of every cycle, every 3 weeks until disease progression or unacceptable toxicity.
-: LDRT — Irradiation of the primary lesion and regional metastatic lymph nodes, 0.5 Gy per fraction for 4 fractions, d0-3, every 3 weeks for 4-6 cycles
-Link: https://clinicaltrials.gov/study/NCT07325539
-
-SUMMARY:
-
 ## NCT07325708
 Clinical Evaluation of System for Bionic Arm Gesture Control (CYBORG)
 
@@ -9520,15 +9509,6 @@ Comparative Analysis of Standard Surgical Techniques vs. "Y Incision" Technique 
 Intervention: : Y incision Technique (YIT) — A "Y"-shaped incision is made from the aortotomy, extending through the left coronary-noncoronary commissure into the aortomitral curtain. Thereafter, a Hemashield patch is sewn to the aortomitral curtain and the undermined aortic annulus, creating a larger space, and the bioprosthetic valve is placed and secured. Finally, the modified aortotomy is closed using the roof technique for better hemostasis and to enlarge the sinotubular junction and proximal ascending aorta. This technique allows the implantation of a valve up to five sizes larger than the native annulus.
 : Standard surgical enlargement techniques — Traditional approaches include aortic root enlargement procedures such as the Nicks, Manougian, and Konno techniques; these procedures aim to widen the annulus and accommodate a larger prosthetic valve, thereby reducing the risk of PPM.
 Link: https://clinicaltrials.gov/study/NCT07368322
-
-SUMMARY:
-
-## NCT07368556
-The Effect of a Nursing Care Program Based on Human Caring Theory on Self-Esteem, Coping, and Self-Compassion in Adolescents With Self-Harm
-
-Intervention: : Group receiving Nursing Care Program based on Human Caring Theory — Adolescents who can be included in the study are determined by interviewing the group of physicians working at the Child and Adolescent Mental Health and Diseases Outpatient Clinic of Antalya City Hospital. Providing verbal information about the research to adolescents and parents/guardians, obtaining written consent from adolescents and parents/guardians who agree to participate in the research, administering the measurement tools,implementing the Human Caring Theory-Based Nursing Care Program for a total of six weeks, once a week, re-administering the measurement tools, conducting a follow-up measurement after six weeks,terminating the interview.
-: Group receiving routine treatment and follow-up at the polyclinic. — Adolescents who can be included in the study are determined by interviewing the group of physicians working at the Child and Adolescent Mental Health and Diseases Outpatient Clinic of Antalya City Hospital. Providing verbal information about the research to adolescents and parents/guardians, obtaining written consent from adolescents and parents/guardians who agree to participate in the research, administering the measurement tools, application of measurement tools after six weeks, follow-up measurement after six weeks, terminating the interview.
-Link: https://clinicaltrials.gov/study/NCT07368556
 
 SUMMARY:
 

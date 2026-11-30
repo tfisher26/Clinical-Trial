@@ -2254,15 +2254,6 @@ Link: https://clinicaltrials.gov/study/NCT07112287
 SUMMARY:
 
 
-## NCT07278765
-Optimizing Engagement With Digital Mental Health Services Among Sexual And Gender Minority Consumers
-
-Intervention: : HAPA Engagement Strategies — Participants will be delivered HAPA-based engagement strategies directly on the MHA website, including on the Results page and targeted Next Steps resource page. The engagement strategies target HAPA behavioral determinants: outcome expectancy, self-efficacy, perceived risk, and barriers and resources. On the Results page, these engagement strategies will be displayed as inline messages designed to quickly reinforce a HAPA behavioral determinant before users choose their Next Steps. On the Next Steps resource page, these HAPA-based engagement strategies will be displayed as inline cards embedded directly within the page layout.
-Link: https://clinicaltrials.gov/study/NCT07278765
-
-SUMMARY:
-
-
 ## NCT06645405
 Segmentation and Modeling for Accurate Reconstruction of CT Angiography of Intracranial Large Vessel Occlusion with Artificial Intelligence: a Stepped-wedge, Cluster-randomized Controlled Trial
 
@@ -3542,15 +3533,6 @@ Safety of Mulberry Leaf Extract Capsule on Blood Glucose Control in Healthy Volu
 Intervention: : Mulberry Leaf Extract — They took the Mulberry leaf extract capsule (DNJ 12mg) 3 times/day for 8 weeks.
 : Placebo — They took the sample 3 times/day for 8 weeks.
 Link: https://clinicaltrials.gov/study/NCT07532135
-
-SUMMARY:
-
-
-## NCT05975775
-Study of Postoperative Complications After Laparoscopic Outpatient Radical Prostatectomy in Patients With Localized Prostate Cancer
-
-Intervention: : Laparoscopic radical prostatectomy — Prostate cancer may require laparoscopic radical prostatectomy, a surgical procedure performed under general anaesthetic.
-Link: https://clinicaltrials.gov/study/NCT05975775
 
 SUMMARY:
 

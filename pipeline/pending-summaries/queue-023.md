@@ -1363,16 +1363,6 @@ Link: https://clinicaltrials.gov/study/NCT05002556
 SUMMARY:
 
 
-## NCT07497217
-Validity of a Screening Test Compared to Other Measures in Senior Runners With Achilles Tendinopathy After a Physiotherapy Protocol
-
-Intervention: : Alfredson Exercise Program + Health Education + Analytical Stretching — Compared with the other intervention in this study, this approach adds analytical stretching and self-stretching of the gastrocnemius and soleus muscles, following the Kaltenborn-Evjenth method, in patients with Achilles tendinopathy
-: Alfredson Exercise Program + Health Education — Compared with the other intervention in this study, this approach does not include analytical stretching and self-stretching of the gastrocnemius and soleus muscles based on the Kaltenborn-Evjenth method in patients with Achilles tendinopathy
-Link: https://clinicaltrials.gov/study/NCT07497217
-
-SUMMARY:
-
-
 ## NCT07640646
 Cardiac Surgery, the Incidence and Impact of Chronic postOperative Pain: a Survey
 

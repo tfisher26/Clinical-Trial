@@ -10895,16 +10895,6 @@ Link: https://clinicaltrials.gov/study/NCT06338631
 
 SUMMARY:
 
-## NCT06338683
-Survival With the Addition of Olanzapine to Anticancer Therapy in Patients With Locally Advanced, Unresectable or Metastatic Gastric, Esophageal, Hepatopancreaticobiliary and Lung Cancer: a Randomized Clinical Trial
-
-Intervention: : Olanzapine 2.5 MG — Oral olanzapine 2.5 mg once daily at bedtime until disease progression
-: Standard anti-tumor treatment — Clinicians choose the appropriate standard antitumor drug therapy based on the patient's specific situation
-: Nutritional advice — All patients enrolled in the study were required to undergo a nutritional assessment and were provided with nutritional advice based on their condition
-Link: https://clinicaltrials.gov/study/NCT06338683
-
-SUMMARY: People with advanced digestive and lung cancers often lose appetite and weight, which can shorten survival. This study adds a low dose of olanzapine, a medicine that boosts appetite and eases nausea, to cancer treatment to see whether it helps people live longer.
-
 ## NCT06338696
 Thailand Transthyretin Amyloid Cardiomyopathy Registry
 
@@ -12638,14 +12628,6 @@ Link: https://clinicaltrials.gov/study/NCT06374342
 
 SUMMARY:
 
-## NCT06374355
-Outcome of the Semibranch in Pararenal and Thoracoabdominal Aortic Pathologies. A Retrospective, Multicentre Registry
-
-Intervention: : Semibranch CMD branched aortic stentgraft — bEVAR with a custom made abdominal aortic multibranch, which incorporates the semibranch design
-Link: https://clinicaltrials.gov/study/NCT06374355
-
-SUMMARY:
-
 ## NCT06374875
 A Prospective Multicenter International Randomized Controlled Trial Comparing Surgical and Medical Therapies in the Treatment of Advanced Metabolic Dysfunction Associated Steatohepatitis
 
@@ -13971,14 +13953,6 @@ Intervention: : ctDNA MRD test — Blood and tissue samples will be collected fo
 Link: https://clinicaltrials.gov/study/NCT06401421
 
 SUMMARY:
-
-## NCT06401772
-The Effectiveness and Safety of Body Posture to Improve Intracranial Pressure in Preventing Postoperative Recurrence for Chronic Subdural Hematoma (BP-CSDH) -A Multicenter Randomized Controlled Clinical Trial
-
-Intervention: : Intracranial Hypotension Targeted(IHT) Body Posture — IHT therapy requires CSDH patients to raise their lower limbs 30° higher over the horizontal level of their head.For patients with unilateral CSDH, the head should be tilted towards the hematoma affected side and opposite side lying should be avoided as much as possible. For patients with bilateral CSDH, there is no need for the head lateralization.To avoid food reflux and aspiration pneumonia, IHT therapy was strictly prohibited within 2 hours after each meal
-Link: https://clinicaltrials.gov/study/NCT06401772
-
-SUMMARY: Chronic subdural hematoma is a collection of old blood on the brain surface that often comes back after surgery. This study tests a specific body posture after surgery that adjusts pressure inside the skull to see whether it prevents recurrence.
 
 ## NCT06402318
 A Prospective, Non-interventional, Observational Clinical Validation Study to Analytically Validate the A&M Breathalyzer PROTECT Kiosk Breath Capture System.

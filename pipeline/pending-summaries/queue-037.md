@@ -3417,16 +3417,6 @@ Link: https://clinicaltrials.gov/study/NCT06129838
 SUMMARY:
 
 
-## NCT06069362
-Prediction of Response to Manual Physiotherapy Using Somatosensory Profiles in Patients With Cervicobrachial Pain
-
-Intervention: : Manual physiotherapy and neurodynamic exercises — * Cervical passive mobilisation techniques and techniques of the anatomical structures surrounding the nerve. These techniques aim to open the nerve root foramen. They are gentle traction techniques and contralateral lateral glide mobilisation techniques. Interface techniques for scalenes will also be included.
-* Home exercises for cervical mobility and neurodynamic sliders of the upper extremity: Patients will be taught progressive upper extremity neurodynamic sliders, starting with gentle movement and progressing to exercises involving more movement based on the patient's irritability.
-Link: https://clinicaltrials.gov/study/NCT06069362
-
-SUMMARY:
-
-
 ## NCT06066372
 Application of Machine Learning Models to Reduce Need for Diagnostic EUS or MRCP in Patients With Intermediate Likelihood of Choledocholithiasis- A Prospective, Open Label, Diagnostic Study
 

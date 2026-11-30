@@ -4262,66 +4262,6 @@ Link: https://clinicaltrials.gov/study/NCT05675969
 
 SUMMARY:
 
-## NCT05676255
-The SUPORT Project: Leveraging Social Connection by Including Informal Caregivers in an Internet Video Conference-based Compassion Meditation Intervention to Reduce Psychological Distress in Breast Cancer Survivors
-
-Intervention: : Cognitively-Based Compassion Training for Survivors — CBCT-S is a secular adaptation of techniques derived from traditional Tibetan Buddhist methods for cultivating compassion known as lo-jong. CBCT-S will be administered to breast cancer survivors and will not including supportive partners.
-
-Module 1 (Week 1): Overview and Connecting to A Moment of Nurturance
-
-Module 2 (Week 2) Developing Stable and Clear Attention
-
-Module 3 (Week 3): Enhancing Self Awareness
-
-Module 4 (Week 4): Cultivating Self compassion Part 1: Accepting our Suffering
-
-Module 5 (Week 5): Self Compassion Part 2: Finding Meaning in Suffering.
-
-Module 6(Week 6): Expanding our Circle of Concern
-
-Module 7 (Week 7): Deepening Gratitude and Tenderness
-
-Module 8 (Week 8): Harnessing the Power of Compassion
-: Cognitively-Based Compassion Training for Dyads — CBCT-D is a secular adaptation of techniques derived from traditional Tibetan Buddhist methods for cultivating compassion known as lo-jong. CBCT-D will be administered to breast cancer survivors and supportive partners together.
-
-Module 1 (Week 1): Overview and Connecting to A Moment of Nurturance
-
-Module 2 (Week 2) Developing Stable and Clear Attention
-
-Module 3 (Week 3): Enhancing Self Awareness
-
-Module 4 (Week 4): Cultivating Self compassion Part 1: Accepting our Suffering
-
-Module 5 (Week 5): Self Compassion Part 2: Finding Meaning in Suffering.
-
-Module 6(Week 6): Expanding our Circle of Concern
-
-Module 7 (Week 7): Deepening Gratitude and Tenderness
-
-Module 8 (Week 8): Harnessing the Power of Compassion
-: Health Education — HE focuses on topics relevant to health and cancer, but is also intended for individuals who are not cancer survivors themselves.
-
-HE will be administered to both breast cancer survivors and supportive partners together.
-
-Module I (Week 1): Cancer Advocacy.
-
-Module II (Week 2): Health Through the Lifespan.
-
-Module III (Week 3): Nutrition.
-
-Module III (Week 4): Nutrition.
-
-Module IV (Week 5): Physical Activity.
-
-Module V (Week 6): Sleep.
-
-Module VI (Week 7): Stress.
-
-Module VII (Week 8): Mental Health and Social Support.
-Link: https://clinicaltrials.gov/study/NCT05676255
-
-SUMMARY: Caregivers can be an important support for people in distress. This study tests SUPORT, a video conference compassion meditation program that includes informal caregivers.
-
 ## NCT05676580
 Risk Factors and Progression of Keratoconus
 
@@ -4836,20 +4776,6 @@ Link: https://clinicaltrials.gov/study/NCT05695222
 
 SUMMARY:
 
-## NCT05695508
-A Phase 2 Study to Evaluate Safety and Efficacy of Teclistamab-, Talquetamab-, and JNJ-79635322-based Combination Regimens in Participants With Newly Diagnosed Transplant Eligible Multiple Myeloma
-
-Intervention: : Teclistamab (Tec) — Subcutaneous administration of Teclistamab
-: Daratumumab — Subcutaneous administration of Daratumumab
-: Dexamethasone — administered i.v. or orally
-: Lenalidomide — Administration oral
-: Bortezomib — Subcutaneous administration
-: Talquetamab — Subcutaneous administration of Daratumumab
-: JNJ-79635322 — Subcutaneous administration
-Link: https://clinicaltrials.gov/study/NCT05695508
-
-SUMMARY: Newly diagnosed multiple myeloma in people eligible for a transplant is treated with drug combinations. This study tests regimens built around the bispecific antibodies teclistamab, talquetamab and JNJ-79635322.
-
 ## NCT05695638
 Proseq Cancer: A Prospective Study of Comprehensive Genomic Profiling in Patients With Incurable Cancer in Search for Targeted Treatment
 
@@ -5003,15 +4929,6 @@ Intervention: : 1:1 Randomization to receive milrinone — Randomized to receive
 Link: https://clinicaltrials.gov/study/NCT05700617
 
 SUMMARY:
-
-## NCT05700721
-Phase II Trial of the PARP Inhibitor Niraparib and PD-1 Inhibitor Dostarlimab in Patients With Advanced Cancers With Active Progressing Brain Metastases (STARLET)
-
-Intervention: : Niraparib — Given by PO
-: Dostarlimab — Given by IV (vein)
-Link: https://clinicaltrials.gov/study/NCT05700721
-
-SUMMARY: Advanced cancers that have spread to the brain and are growing are hard to treat. This study tests niraparib, a PARP inhibitor, combined with dostarlimab, a PD-1 inhibitor.
 
 ## NCT05700760
 The ROSE Scale-up Study: Informing a Decision About ROSE as Universal Postpartum Depression Prevention
@@ -10844,15 +10761,6 @@ IONA Longitudinal Cohort Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05892952
-
-SUMMARY:
-
-## NCT05893121
-Evaluating the Contribution of a Cardiac Coherence Session to Reducing Patients' Anxiety During a Medical Magnetic Resonance Imaging Examination
-
-Intervention: : Cardiac coherence session — A cardiac coherence session consists of an exercise of six breaths per minute during five minutes.
-: Information note about MRI — explanatory note about MRI examination
-Link: https://clinicaltrials.gov/study/NCT05893121
 
 SUMMARY:
 

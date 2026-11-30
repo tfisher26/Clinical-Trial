@@ -3793,16 +3793,6 @@ Link: https://clinicaltrials.gov/study/NCT07079657
 SUMMARY:
 
 
-## NCT06657872
-Local Anesthesia With Schelin Catheter in Rezum Treatment: a Randomized Controlled Trial
-
-Intervention: : water vapor therapy under general anesthesia — Water vapor procedure will be performe under conscious intravenous sedation with anesthesia team
-: water vapor therapy under local anesthesia — Water vapor procedure will be performe under local anethesia administrated with Schelin® catheter via the trans-urethral route : injection of 20cc of lidocaine 2% intra-prostatically via the schelin catheter at 4 injection points (3cc at 1h, 3cc at 11h, 7cc at 4h, and 7cc at 8h).
-Link: https://clinicaltrials.gov/study/NCT06657872
-
-SUMMARY:
-
-
 ## NCT06619288
 Good-first: a Multicohort Study of B/F/TAF As First-line ART in a Public Hospital in Eastern China
 

@@ -516,17 +516,6 @@ Link: https://clinicaltrials.gov/study/NCT07743021
 SUMMARY:
 
 
-## NCT06844604
-Life Cylce Assessment (LCA) for Different Minimal Invasive Surgical Techniques: A Comparison of Robotic vs . Laparoscopic vs Open Colorectal Operation and Identification of Most Effective Carbon Foot Print Reduction Targets.
-
-Intervention: : robotic colorectal procedures — any colorectal procedure planed robot-assisted
-: laparoscopic colorectal procedures — any colorectal procedure planed laparoscopically
-: open colorectal procedures — any colorectal procedure planed open
-Link: https://clinicaltrials.gov/study/NCT06844604
-
-SUMMARY:
-
-
 ## NCT07441083
 Efficacy and Safety of Shatavari (Asparagus Racemosus) Root Extract in Women's Sexual Wellness: A Prospective, Randomized, Double-Blind, Two-Arm, Parallel, Placebo-Controlled Study
 

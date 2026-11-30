@@ -1029,15 +1029,6 @@ Link: https://clinicaltrials.gov/study/NCT07012928
 
 SUMMARY:
 
-## NCT07013097
-A Single-center, Randomized, Double-blind, Placebo-controlled, Dose Escalation Phase I Clinical Study to Evaluate the Safety, Tolerability and Pharmacokinetics of PG-033 by Single Dose Administration and Food Effect in Healthy Volunteers
-
-Intervention: : PG-033 — Oral tablets (2mg， 10mg)
-: PG-033 placebo comparator — Oral tablets (2 mg, 10 mg) (matching corresponding study medication)
-Link: https://clinicaltrials.gov/study/NCT07013097
-
-SUMMARY:
-
 ## NCT07013175
 WIse CHoices in the Intensive Care Unit, a Cluster Randomized Registry Based Clinical Trial
 

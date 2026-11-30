@@ -4931,14 +4931,6 @@ Link: https://clinicaltrials.gov/study/NCT06825650
 
 SUMMARY:
 
-## NCT06825702
-A Phase 2, Open-label, Multiple Dose Study of the Safety, Tolerability and Efficacy of Intravitreal KIO-104 in Patients With Macular Edema (KLARITY-1)
-
-Intervention: : KIO-104 — KIO-104 is an ophthalmic formulation for IVT injection of the active pharmaceutical ingredient (API) KIO-100, a novel, non-steroidal, small molecule inhibitor of dihydroorotate dehydrogenase (DHODH).
-Link: https://clinicaltrials.gov/study/NCT06825702
-
-SUMMARY:
-
 ## NCT06825715
 Multilevel Veteran-centric Intervention to Improve Precision Oncology
 

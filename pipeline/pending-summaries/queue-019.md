@@ -700,15 +700,6 @@ Link: https://clinicaltrials.gov/study/NCT06527157
 SUMMARY:
 
 
-## NCT06517342
-E-lombaqual: Motivations, Obstacles and Opportunities for Using a Health Application to Encourage Physical Activity in People With Chronic Low Back Pain
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06517342
-
-SUMMARY:
-
-
 ## NCT06598982
 Investigation of Respiratory Muscle Sarcopenia in Patients With Systemic Sclerosis
 

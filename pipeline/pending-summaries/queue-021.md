@@ -912,15 +912,6 @@ Link: https://clinicaltrials.gov/study/NCT07482579
 SUMMARY:
 
 
-## NCT07161531
-Evaluating Test-Retest Reliability of Surface Electromyography (sEMG) in Measuring Fatigue in Adolescents Through Prolonged Activity
-
-Intervention: : Surface Electromyography — The primary lower limb muscles to be monitored include the gluteus medius, rectus femoris, vastus lateralis (quadriceps ), biceps femoris (hamstrings), tibialis anterior, and gastrocnemius medialis (calves). This setup fully utilizes a 16-channel sEMG system by monitoring each muscle group bilaterally to capture comprehensive data on muscle activity and fatigue.
-Link: https://clinicaltrials.gov/study/NCT07161531
-
-SUMMARY:
-
-
 ## NCT07313332
 Exploring Resistance Exercise Training Plus High-Intensity Interval Training (ReHIIT) as Cancer Prehabilitation: A Healthy Control Group Pilot Study
 

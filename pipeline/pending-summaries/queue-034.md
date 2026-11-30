@@ -2826,17 +2826,6 @@ Link: https://clinicaltrials.gov/study/NCT07267221
 SUMMARY:
 
 
-## NCT07257913
-Impact of Dairy Integration Into Canadian Food Guide on Gut Health
-
-Intervention: : Milk — Consumption of 1 cup milk 3 times per day during 9 days alongside CFG diet
-: Fermented milk — Consumption of fermented milk 3 times per day during 9 days alongside CFG diet
-: Soy beverage — Consumption of a soy beverage 3 times per day during 9 days alongside CFG diet
-Link: https://clinicaltrials.gov/study/NCT07257913
-
-SUMMARY:
-
-
 ## NCT07608003
 Application of MRI-Based Artificial Intelligence Models for Preoperative Molecular Subtyping and Prognostic Assessment of Midline Gliomas: A Multicenter Prospective Clinical Study
 

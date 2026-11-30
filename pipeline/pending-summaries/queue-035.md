@@ -5111,17 +5111,6 @@ Link: https://clinicaltrials.gov/study/NCT06226909
 SUMMARY:
 
 
-## NCT06989398
-Cluster RCT of the WHO's Advancing Supervisor Capabilities for Mental Health at Work (ASCEND) in Dutch Small and Medium-sized Enterprises (SMEs)
-
-Intervention: : Advancing Supervisors' Capacity for Mental Health at Work (ASCEND) — The intervention will consist of a training that incorporates evidence-based content and interactive exercises. Advancing Supervisors' Capacity for Mental Health at Work (ASCEND) covers five core topics designed to equip supervisors with the knowledge and practical skills needed to effectively support the mental health of their employees. The full training is delivered over approximately 8 hours in an in-person group setting. Trainings are facilitated by a trained professional.
-
-To support learning, participants will also receive a Manager Reference Booklet during the training. This booklet consolidates key information from the ASCEND training, serving both as a learning aid during the sessions and a practical, quick-reference tool afterward. It includes summaries of key concepts, tips, and exercises, along with space for participants to record notes. Participants receive a certificate for their participation in the training.
-Link: https://clinicaltrials.gov/study/NCT06989398
-
-SUMMARY:
-
-
 ## NCT06865963
 Vestibulodynia At High Resolution: Omics Approach to Improve Diagnosis
 

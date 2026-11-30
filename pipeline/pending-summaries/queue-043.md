@@ -96,15 +96,6 @@ Link: https://clinicaltrials.gov/study/NCT06826365
 
 SUMMARY:
 
-## NCT06575400
-A Phase 1, Randomised, Single-blind, Placebo-controlled Trial to Assess Safety, Tolerability, and Pharmacokinetics of Single and Multiple Rising Subcutaneous Doses of BI 3804379 in Healthy Male and Female Participants and in Stable Patients With Advanced Fibrosis Due to MASH
-
-Intervention: : BI 3804379 — BI 3804379
-: Placebo matching BI 3804379 — Placebo matching BI 3804379
-Link: https://clinicaltrials.gov/study/NCT06575400
-
-SUMMARY:
-
 ## NCT07425275
 The Impact of Integrated Oral Care Intervention Provided by Endocrinologists on Oral Health and Well-being in Diabetes Patients
 
@@ -431,15 +422,6 @@ Intervention: : GC012F injection — Each subject will receive GC012F injection 
 Link: https://clinicaltrials.gov/study/NCT05858684
 
 SUMMARY: Lupus is an autoimmune disease where the immune system attacks the body's own tissues, and some cases do not respond to standard treatment. This study tests a single infusion of CAR-T cells engineered to target two markers, CD19 and BCMA.
-
-## NCT04555785
-Enhancement of the Haemostatic Effect of Platelets in the Presence of High Normal Concentrations of Von Willebrand Factor
-
-Intervention: : Wilate — Wilate ® will be given with platelets in cases of severe bleeding. Wilate ® is a 1:1 balanced mixture of von Willebrand Factor (2'000 IU) and Coagulation factor VIII (2'000 IU) and as such has anti-haemorrhagic potential. It is extracted from plasma, freeze-dried and virus-inactivated.
-: Placebo — Empty placebo will be given with platelets in cases of severe bleeding.
-Link: https://clinicaltrials.gov/study/NCT04555785
-
-SUMMARY: Severe bleeding can be hard to stop even with platelet transfusions. This study tests giving Wilate, a plasma derived mix of the clotting proteins von Willebrand factor and factor VIII, together with platelets during severe bleeding.
 
 ## NCT04847284
 Intraoperative Radiotherapy in Patients With Brain Metastases
@@ -1549,46 +1531,12 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04550377
-Cannabidiol for Treating PTSD Symptoms and Neurocognitive Impairment in PTSD and PTSD Comorbid With TBI: A Placebo-controlled RCT With Neural-circuit Centered Precision Medicine Prediction of Response.
-
-Intervention: : Cannabidiol — The drug product to be used in this study is an oral formulation of CBD
-: Placebo — non-active medication
-Link: https://clinicaltrials.gov/study/NCT04550377
-
-SUMMARY: PTSD can cause distressing symptoms and problems with thinking, especially when combined with a traumatic brain injury. This study tests cannabidiol (CBD) against a placebo for people with PTSD, with or without TBI.
-
 ## NCT04551378
 Impacts of Coronavirus Disease 2019 (COVID-19) Pandemic on Adolescent and Young Adult (AYA) Cancer Patients and Survivors
 
 Intervention: : Quality-of-Life Assessment — Ancillary studies
 : Survey Administration — Complete survey
 Link: https://clinicaltrials.gov/study/NCT04551378
-
-SUMMARY:
-
-## NCT04552275
-Circulating Biomarkers of Hypo-Attenuated Leaflet Thickening After Transcatheter Aortic Valve Replacement
-
-Intervention: : Proteomics Analysis — Determine a panel of circulating proteins that discriminates between patients with and without Hypo-Attenuated Leaflet Thickening (HALT)
-Link: https://clinicaltrials.gov/study/NCT04552275
-
-SUMMARY:
-
-## NCT04555785
-Enhancement of the Haemostatic Effect of Platelets in the Presence of High Normal Concentrations of Von Willebrand Factor
-
-Intervention: : Wilate — Wilate ® will be given with platelets in cases of severe bleeding. Wilate ® is a 1:1 balanced mixture of von Willebrand Factor (2'000 IU) and Coagulation factor VIII (2'000 IU) and as such has anti-haemorrhagic potential. It is extracted from plasma, freeze-dried and virus-inactivated.
-: Placebo — Empty placebo will be given with platelets in cases of severe bleeding.
-Link: https://clinicaltrials.gov/study/NCT04555785
-
-SUMMARY: Severe bleeding can be hard to stop even with platelet transfusions. This study tests giving Wilate, a plasma derived mix of the clotting proteins von Willebrand factor and factor VIII, together with platelets during severe bleeding.
-
-## NCT04556019
-Results of the Surgical Treatment of Patients From Hepatobiliopancreatic Surgical Unit at the Complejo Hospitalario de Navarra
-
-Intervention: : Hepatobiliopancreatic surgery — Different surgical techniques tailored to each patient´s pathology
-Link: https://clinicaltrials.gov/study/NCT04556019
 
 SUMMARY:
 
