@@ -6288,24 +6288,6 @@ Link: https://clinicaltrials.gov/study/NCT07317011
 
 SUMMARY:
 
-## NCT07317206
-Effects of Single Dose of Ayahuasca or Esketamine on Posttraumatic Stress Disorder: a Randomized, Double-blinded Study
-
-Intervention: : Ayahuasca — oral ayahuasca
-: Esketamine — oral esketamine
-Link: https://clinicaltrials.gov/study/NCT07317206
-
-SUMMARY:
-
-## NCT07317219
-Effects of a Single Dose of Ayahuasca or Esketamine on Body Image Perception in Women: a Randomized, Double-blind Study
-
-Intervention: : Ayahuasca — oral ayahuasca
-: Esketamine — oral esketamine
-Link: https://clinicaltrials.gov/study/NCT07317219
-
-SUMMARY:
-
 ## NCT07317245
 HUmanitas PROtontherapy (HU-PRO)
 

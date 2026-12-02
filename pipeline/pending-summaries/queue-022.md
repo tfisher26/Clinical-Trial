@@ -298,15 +298,6 @@ Link: https://clinicaltrials.gov/study/NCT07570459
 SUMMARY:
 
 
-## NCT05150249
-Prospective Observational Study Based on a Cohort of Geriatric Patients With Hip Fracture Treated in the Centers Belonging to the GIOG Group
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05150249
-
-SUMMARY:
-
-
 ## NCT07356557
 Evaluation of Therapeutic Adherence Among Patients Followed in the Department of Hereditary Metabolic Diseases at Necker Hospital
 

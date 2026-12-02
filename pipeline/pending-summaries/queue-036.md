@@ -5299,15 +5299,6 @@ Link: https://clinicaltrials.gov/study/NCT07051902
 SUMMARY:
 
 
-## NCT07286227
-Assessment of Left Ventricular Function Before Decannulation in Cardiopulmonary Bypass Surgeries: Comparison of the Cardiac Surgeon's Visual Estimation and Transesophageal Echocardiography
-
-Intervention: : Intraoperative Left Ventricular Function Assessment — Left ventricular function will be assessed during the decannulation phase of cardiopulmonary bypass using two diagnostic methods: (1) visual estimation of ventricular contractility by the cardiac surgeon (eyeballing) and (2) objective measurement using intraoperative transesophageal echocardiography (TEE). No experimental procedure, medication, or additional intervention will be applied. Both assessments are part of standard intraoperative monitoring in cardiac surgery. Data from both methods will be collected simultaneously to compare accuracy, agreement, and diagnostic performance.
-Link: https://clinicaltrials.gov/study/NCT07286227
-
-SUMMARY:
-
-
 ## NCT07087405
 Stretch Mark Treatment Using Subcutaneous Skin Abrasion
 

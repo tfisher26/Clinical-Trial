@@ -3642,15 +3642,6 @@ Link: https://clinicaltrials.gov/study/NCT06377449
 SUMMARY:
 
 
-## NCT07660679
-The Effect of Preoperative Carotid Intima-Media Thickness on Intraoperative Hemodynamic Profile in Liver Transplant Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07660679
-
-SUMMARY:
-
-
 ## NCT07105449
 THC Titration of High-Potency Cannabis Concentrates: A Randomized Cross-Over Trial
 
@@ -4525,15 +4516,6 @@ Profiling and Targeting Epigenetic Marks to Improve Diagnosis and Therapeutic Ap
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06706973
-
-SUMMARY:
-
-
-## NCT06425367
-Impact of Performing a Rapid Antibiotic Susceptibility Test (MHR-SIR) on Antibiotic Therapy Adaptation in Adult Patients with Enterobacterales Bacteremia, Controlled, Randomized Cluster and Cross-over Study
-
-Intervention: : Antibiotic susceptibility testing — antibiotic susceptibility testing is performed on MHR-SIR or MH medium depending on randomization
-Link: https://clinicaltrials.gov/study/NCT06425367
 
 SUMMARY:
 

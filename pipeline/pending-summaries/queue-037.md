@@ -1454,17 +1454,6 @@ Link: https://clinicaltrials.gov/study/NCT07344480
 SUMMARY:
 
 
-## NCT07484425
-Effects of Low, Moderate and High Drop Height Plyometric Training on Lower Limb Explosive Strength, Anaerobic Power and Change of Direction Performance in Competitive Soccer Players: A Randomized Controlled Trial
-
-Intervention: : Experimental Group 1 — Participants will perform supervised plyometric exercises including drop jumps, bounding drills, and box jumps using a 30 cm platform
-: Experimental Group 2 — Participants will perform supervised plyometric exercises including drop jumps, bounding drills, and box jumps using a 45 cm platform
-: Experimental Group 3 — Participants will perform supervised plyometric exercises including drop jumps, bounding drills, and box jumps using a 60 cm platform
-Link: https://clinicaltrials.gov/study/NCT07484425
-
-SUMMARY:
-
-
 ## NCT06837194
 The Efficacy of WMT Combined With Nutritional Support in the Treatment of Malnutrition Complicated by Gastroptosis: A Real-World Study
 

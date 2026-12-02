@@ -331,16 +331,6 @@ Link: https://clinicaltrials.gov/study/NCT07126912
 SUMMARY:
 
 
-## NCT06589128
-Efficacy of Investigator Product for the Amelioration of Digital Eye Strain in Children: a Randomized, Double-blind, Placebo-controlled Human Clinical Trial
-
-Intervention: : Astaxanthin Oral Capsule — Once daily supplementation of oral astaxanthin capsule for 24 weeks
-: Placebo — Once daily supplementation of olive oil capsule for 24 weeks
-Link: https://clinicaltrials.gov/study/NCT06589128
-
-SUMMARY:
-
-
 ## NCT05743257
 The UrbASanté Study
 

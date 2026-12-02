@@ -714,15 +714,6 @@ Link: https://clinicaltrials.gov/study/NCT07584434
 SUMMARY:
 
 
-## NCT05603520
-Phenotyping Heterogeneity and Regionality of the Aorta
-
-Intervention: : Collection of Clinical Data — prospectively and systematically collection of clinical research data from apparently healthy volunteers and patients with aortic stenosis and aneurysms
-Link: https://clinicaltrials.gov/study/NCT05603520
-
-SUMMARY:
-
-
 ## NCT06615960
 The Safety and Effectiveness of PANAF- Premium TM Snake Venom Antiserum-Pan Africa Administered As a Standard Treatment for Cases of Snakebites- a Phase IV Open Label Trial
 
@@ -3896,15 +3887,6 @@ Link: https://clinicaltrials.gov/study/NCT05965453
 SUMMARY:
 
 
-## NCT06298448
-Impact of Mepolizumab Treatment on the Nasal Microbiome and Local and Systemic Immune Response in Eosinophilic Granulomatosis With Polyangitis (eGPA)
-
-Intervention: : laboratory experiments before and after mepolizumab treatment — Patients that start with mepolizumab treatment on the basis of the clinical disease course will be measured prior and after start of mepolizumab to evaluate the effects this medication has on various immunological parameters and microbiome
-Link: https://clinicaltrials.gov/study/NCT06298448
-
-SUMMARY:
-
-
 ## NCT06669819
 Can Dietary Supplements be Linked to a Vegan Diet and Health Risk Modulation During Vegan Pregnancy, Infancy and Early Childhood
 
@@ -5504,15 +5486,6 @@ Prevalence of Sarcopenia and Chemobrain in Post-cancer Patients
 Intervention: : Study of the adverse effects of long-term oncological treatments — Cognitive and muscular evaluation of patients who have received oncological treatments, away from the latest treatments to assess their impacts
 : Study of the long-term side effects of oncological treatments on the anxiety-depressive and cognitive state of patients — Cognitive and anxiety-depressive evaluation of patients who have received oncological treatments, away from the latest treatments to assess their impacts
 Link: https://clinicaltrials.gov/study/NCT05800535
-
-SUMMARY:
-
-
-## NCT06846775
-A Case-control Study of the Clinical Utility of DNA Methylation Testing in Patient-collected Vaginal and Urine Samples: A Novel, Patient-friendly and Simple Diagnostic Solution to Detect Endometrial Cancer.
-
-Intervention: : DNA-methylation testing in patient-collected urine and vaginal samples — DNA-methylation testing of methylation markers CDO1, GHSR and ZIC1 for patient-collected vaginal samples and GHSR, CDH13 and SST for patient-collected urine samples.
-Link: https://clinicaltrials.gov/study/NCT06846775
 
 SUMMARY:
 

@@ -754,19 +754,6 @@ Link: https://clinicaltrials.gov/study/NCT07488091
 
 SUMMARY:
 
-## NCT07488104
-Plantar Pressure and Acceptance of the LEEF-shoe in Individuals With Diabetes-related Neuropathy
-
-Intervention: : LEEF-shoe — The LEEF-shoe is a variant of a standard-OS and therefore follows identical classification. The LEEF-shoe is classified as custom-made medical devices under EU Medical Device Regulation (MDR), as they are prescribed in writing, designed with specific characteristics, and intended for the exclusive use of an individual patient. Consequently, they are exempt from CE-marking requirements. The processes at STEPP BV for these custom-made medical devices are ISO 13485 certified. This certification is also required for the production of medical devices. These processes are governed by Standard Operating Procedures (SOP), which describe how the process is to be carried out.
-
-The LEEF-shoe utilizes a rocker algorithm (simple search) to optimize the shape. Both ways of producing OS (Standard-OS \& LEEF-shoe) fit in the SOPs of STEPP BV, following ISO 13485.
-
-Standard-OS shoes typically consist of a supplement onto which the outsole is attached. The upper encloses the supplement. The suppleme
-: standard orthopaedic shoe — The standard orthopaedic shoe, which is the care as usual solution in the Netherland. ISO 13485 certified and optimized individually.
-Link: https://clinicaltrials.gov/study/NCT07488104
-
-SUMMARY:
-
 ## NCT07488325
 Multimodal Assessment of Malignancy in Atypia of Undetermined Significance in Thyroid Nodules Using Ultrasound and Cytology Whole-Slide Images
 
@@ -2170,15 +2157,6 @@ Adaptation and Implementation of Flourish Within Schools: Strengthening Suicide 
 
 Intervention: : Flourish — Flourish is a text messaging and web-based program that aims to improve coping following cyberbullying and reduce suicide risk among youth.
 Link: https://clinicaltrials.gov/study/NCT07506525
-
-SUMMARY:
-
-## NCT07506785
-Effect of a Home-Based Exercise Program After Cervical Interlaminar Epidural Steroid Injection on Clinical Outcomes in Patients With Chronic Cervical Radiculopathy: A Randomized Controlled Trial
-
-Intervention: : Cervical Interlaminar Epidural Steroid Injection — Fluoroscopy-guided cervical interlaminar epidural steroid injection performed at the C7-T1 interlaminar space using a paramedian approach. Epidural placement is confirmed with contrast medium under fluoroscopic visualization. A total of 8 mg dexamethasone is injected into the epidural space to reduce inflammation and nerve root irritation associated with cervical radiculopathy.
-: Home-Based Exercise Program — Participants perform a standardized home-based neck exercise program initiated after cervical epidural steroid injection and continued for 8 weeks. The program includes cervical mobility exercises, isometric strengthening exercises, deep cervical muscle activation, and stretching exercises targeting the upper trapezius and levator scapulae muscles. Exercises are performed five days per week for approximately 15-20 minutes per session. Participants receive initial supervised instruction and a printed exercise brochure to facilitate correct performance and adherence.
-Link: https://clinicaltrials.gov/study/NCT07506785
 
 SUMMARY:
 

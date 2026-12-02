@@ -4054,15 +4054,6 @@ Link: https://clinicaltrials.gov/study/NCT06544083
 
 SUMMARY:
 
-## NCT06544187
-Can Imaging be an Alternative to Exercise Testing as a Predictor of Surgical Fitness?
-
-Intervention: : MRS scan — Magnetic Resonance Spectroscopy scan on the thigh
-: CPET — Cardiopulmonary Exercise Test
-Link: https://clinicaltrials.gov/study/NCT06544187
-
-SUMMARY:
-
 ## NCT06544291
 Combination of THC and CBD as Novel Treatment for Co-Occurring Opioid Use Disorder and Chronic Pain
 
@@ -6860,15 +6851,6 @@ Intervention: : lymphocyte-sparing radiotherapy — the radiotherapy regimen is 
 Link: https://clinicaltrials.gov/study/NCT06596954
 
 SUMMARY: Radiation for esophageal cancer can lower immune cell counts, which may weaken the body's ability to fight cancer. This study compares radiation planned to spare immune cells with standard radiation in people receiving treatment before surgery.
-
-## NCT06597019
-Two Part (Double-blind Inclisiran Versus Placebo [Year 1] Followed by Open-label Inclisiran [Year 2]) Randomized Multicenter Study to Evaluate Safety, Tolerability and Efficacy of Inclisiran in Children (6 to Less Than 12 Years) With Heterozygous Familial Hypercholesterolemia and Elevated LDL- Cholesterol
-
-Intervention: : Inclisiran — Inclisiran (inclisiran sodium 300 mg subcutaneous (s.c.) for participants with body weight ≥23 kg and inclisiran sodium 180 mg s.c. for participants with body weight \<23 kg. The dose level is based on the participant's body weight on Day 1 (for Part 1) and Day 360 (for Part 2), respectively.
-: Placebo — Sterile normal saline (0.9% sodium chloride in water for subcutaneous injection)
-Link: https://clinicaltrials.gov/study/NCT06597019
-
-SUMMARY: Familial hypercholesterolemia is an inherited condition that causes very high LDL cholesterol from childhood. This study tests inclisiran, a twice yearly injection that lowers LDL cholesterol, against a placebo in children aged 6 to 11.
 
 ## NCT06597149
 Effect of Transcutaneous Auricular Vagus Nerve Stimulation (taVNS) on Plasma Insulin Levels
@@ -13426,14 +13408,6 @@ Ultrasound of the Anterior Neck Tissues, as a New Tool in the Evaluation of Diff
 
 Intervention: : point of care ultrasound — Point of care ultrasound for upper airway evaluation.
 Link: https://clinicaltrials.gov/study/NCT06701253
-
-SUMMARY:
-
-## NCT06701409
-Epidemiology and Risk Factors for Injuries in Beach Tennis Players: a Prospective Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06701409
 
 SUMMARY:
 

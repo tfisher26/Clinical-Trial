@@ -405536,3 +405536,522 @@ Exclusion Criteria:
 CALLOUT_HEADING:
 CALLOUT_TEXT:
 
+## NCT04161417
+Precision-Panc Master Protocol: Personalising Treatment For Pancreatic Cancer
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Adult patients (age \>16 years).
+* Either:
+
+  * Presence of a hypodense pancreatic mass highly suspicious of primary pancreatic cancer with or without distant metastasis as assessed by a Pancreatic Multi-Disciplinary Team (MDT).
+
+Or
+
+o Histologically or cytologically confirmed pancreatic ductal adenocarcinoma and its variants.
+
+* Patient is willing and able to undergo additional tumour biopsy (from the primary or a metastatic site) aimed at obtaining sufficient tissue for molecular profiling if this is required.
+* Patient is deemed suitable to receive chemotherapy and/or radiotherapy, and/or surgery pending stage of disease at presentation.
+* Patient is deemed potentially eligible for a currently open PRIMUS study
+* Patient has signed informed consent for screening research tumour biopsy (Consent 1).
+* Patient has signed informed consent for Precision-Panc Master Protocol molecular profiling (Consent 2).
+"""
+Exclusion criteria:
+"""
+
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT05797454
+Efficacy and Accuracy of Combined Localization Versus Single Localization in Non-palpable Breast Cancer: a Prospective Randomized Control Trial.
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. female patients, age≥18 year
+2. A score of ≥ 2 on the Eastern Cooperative Oncology Group scale
+3. Patients pathologically diagnosed with untreated breast cancer by core-needle biopsy, with histologically confirmed non-palpable in situ cancer, including pleomorphic lobular carcinoma in situ or invasive non-palpable breast cancer that required localization
+4. Patients are willing to undergo breast conserving surgery and have no contraindications to breast conserving surgery.
+"""
+Exclusion criteria:
+"""
+1. Inflammatory breast cancer or Paget's disease
+2. Breast deformities and other conditions that impact breast conservation success rate
+3. Patients with contraindications to breast-conserving surgery, as well as those with systemic diseases, mental disorders, or other subjective reasons that may affect their ability to participate in the trial. Patients with severe bleeding disorders or coagulation disorders were also excluded
+4. Pregnancy or lactation
+5. Patients with hookwire, radioactive 125I seed or other localization techniques in the breast cancer lesions before enrollment
+6. Patients with stage IV diseases or unresectable lesions in either breast
+7. Patients combined with other diseases that may affect survival
+8. Patients with multicentric breast cancer lesions or lesions \> 5 cm in diameter on imaging examinations
+9. Patients who have previously undergone radical mastectomy for ipsilateral breast cancer or chest wall radiotherapy
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06482307
+Molecular Imaging of DNA Damage Response by [18F]-Olaparib PET
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Patients \>18y, with biopsy-proven HPV-negative HNSCC, or patients \>40y with HPV-positive HNSCC and high-risk features (i.e. \> 10 smoke packs/year AND ≥N2b)
+2. Treatment with chemoradiotherapy using platinum-based chemotherapy is anticipated
+3. Recent archival tumour tissue (\<8 weeks prior to inclusion) should be available with suffi-cient residual material for determination of tumour PARP1 levels
+4. Presence of a tumour lesion ≥10 mm in diameter
+5. ECOG performance status 0-2
+6. Negative pregnancy test in women with childbearing potential
+7. Life expectancy \>3 months
+8. Signed written informed consent and able to comply with the protocol
+9. For stage II only: re-biopsy should be deemed feasible by the investigators (assessed by head-and-neck surgeon)
+"""
+Exclusion criteria:
+"""
+1. Recent treatment with PARP inhibitors or other investigational therapies \<30 days.
+2. Presence of significant co-morbidities that make participation in the study undesirable according to the treating physician.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06911944
+A Randomized, Double-Blind, Placebo-Controlled, Phase 4 Dose-Escalation Study Evaluating the Safety, Tolerability, and Efficacy of Donanemab in Adults With Down Syndrome
+Keyword hit(s): study partner
+
+Inclusion criteria:
+"""
+1. Documentation of the participant's informed consent to study procedures
+2. Ages 35-50 years (inclusive).
+3. Plasma Phosphorylated tau (pTau) 217 levels at screening consistent with amyloid PET eligibility.
+4. Diagnosis of Down syndrome (including trisomy 21, mosaic trisomy 21, Robertsonian translocation trisomy 21, or partial trisomy 21) as confirmed by medical record review or Karyotype genetic testing.
+5. Intelligence quotient (IQ) equal to or greater than 40 based on Kaufman Brief Intelligence Test, Second Edition.
+6. Participants must be in good general health as evidenced by medical history with no diagnosis of dementia.
+7. Elevated brain amyloid (\>18 centiloids) at screening.
+8. Stable dose of permitted medications as described protocol for 4 weeks prior to screening.
+9. In the opinion of the site PI, has a study partner able and willing to provide accurate information (including clinical symptoms and medical history) about the participant and participate in study visits and informant-based assessments (usually requires at least 5 hours of contact per week) for the duration of the study.
+10. As assessed by the site PI, participant is likely to be able to comply with the protocol for the duration of the study, and has adequate vision, hearing (hearing aid permitted), and literacy sufficient for compliance with required testing procedures.
+11. Must complete all screening evaluations as outlined in protocol
+"""
+Exclusion criteria:
+"""
+1. Females who are lactating or pregnant (as confirmed by a urine pregnancy test) during screening, or plan to become pregnant during the study.
+2. Females of childbearing potential or males with a female partner of childbearing potential who did not use a highly effective method of contraception within 28 days of screening alongside with a suitable barrier method (e.g., male condom) and/or are not willing to use both methods for the duration of their participation in the study and for 3 months after the last dose of study drug.
+3. Weight less than 40kg at screening.
+4. Lack of good venous access such that intravenous (IV) drug delivery or multiple blood draws would be precluded.
+5. Suspected or known allergic reactions, adverse reactions, or hypersensitivity to humanized monoclonal antibodies or any components of the study treatments (donanemab or placebo).
+6. Previous treatment with donanemab unless there is firm evidence that the participant received placebo only.
+7. Prior or current treatment with a prohibited medication as described in protocol.
+8. Enrollment in another investigational study, or intake of investigational drug, within 30 days prior to screening or five half-lives of the investigational drug, whichever is longer.
+9. MRI scan at screening showing a single area of cerebral vasogenic edema, superficial siderosis, or evidence of a prior macro-hemorrhage, or showing more than one (1) cerebral microhemorrhage (regardless of their anatomical location with a diagnostic characterization as "definite"), evidence of space occupying lesions, more than two (2) lacunar infarcts, or one (1) infarct larger than 1cm in diameter, severe white matter disease, and structural evidence of alternative pathology not consistent with AD and considered to be at the origin of participant's symptoms.
+
+   NOTE: Small incidental meningiomas and arachnoid cysts (\<1cm in diameter) may be permitted with Medical Monitor review and approval.
+10. Contraindication(s) to MRI studies, including metal (ferromagnetic) implants, a cardiac pacemaker or other devices that are not compatible with MRI, and/or severe claustrophobia.
+11. Contraindications to amyloid positron emission tomography (PET) imaging and/or use of florbetapir.
+12. Any unstable and/or clinically significant medical condition likely to hamper the evaluation of safety and/or efficacy of study drug (e.g., moderate and/or severe untreated obstructive sleep apnea, clinically significant reduction in serum B12 or folate levels, clinically significant abnormalities of thyroid function, stroke, or other cerebrovascular conditions), as per the site PI's judgement.
+13. History of severe allergic reaction (e.g., anaphylaxis) including, but not limited to: severe allergic reaction to previous vaccines, foods, and/or medications.
+14. Hospitalization within 30 days prior to screening or baseline.
+15. Clinically significant infections or major surgical operation within 3 months prior to screening.
+16. History of chronic or recurrent infections judged to be clinically significant by the site PI and which would potentially hamper the evaluation of efficacy and safety assessments.
+17. Myocardial infarction within one (1) year prior to baseline, unstable angina pectoris, or significant coronary artery disease.
+18. History of cancer within the past five (5) years other than treated squamous cell carcinoma, basal cell carcinoma and melanoma in-situ, in-situ prostate cancer, or in-situ breast cancer, which have been fully removed and are considered cured.
+19. History or presence of immunological or inflammatory conditions, including neurological disorders, judged to be clinically significant by the site PI.
+20. History of meningitis or meningoencephalitis.
+21. History of moderate or severe traumatic brain injury.
+22. History or presence of uncontrolled seizures. If history of seizures, they must be well controlled with no occurrence of seizures in the 2 years prior to study screening. The use of antiepileptic medications is permitted.
+23. Concomitant or past history of psychiatric or neurologic disorder (e.g., head injury with loss of consciousness, symptomatic stroke, Parkinson's disease, severe carotid occlusive disease, transient ischemic attacks, hemorrhagic and/or non-hemorrhagic stroke) other than those considered to be related to AD.
+24. Diagnostic and Statistical Manual of Mental Disorders, 5th edition (DSM-5) criteria for drug or alcohol abuse or dependence currently met within the past 5 years.
+25. Significant risk of suicide defined, using the Columbia-Suicide Severity Rating Scale (C-SSRS) (Child Version), as the participant answering "yes" to suicidal ideation questions 4 or 5 or answering "yes" to suicidal behavior within the past 12 months.
+26. Clinically significant abnormal vital signs including sustained sitting blood pressure \>160/90 millimeters of mercury (mmHg).
+27. Participants with diabetes mellitus with hemoglobin A1c (HbA1c) levels of ≥8.0%.
+28. In the opinion of the site PI, clinically significant deviations from normal values for hematologic parameters, liver function tests, and other biochemical measures.
+29. Participants with a known history of human immunodeficiency virus (HIV-1 and 2).
+30. Participants with known history of acute/chronic hepatitis B or C.
+31. Clinically significant arrhythmias or other clinically significant abnormalities on electrocardiogram (ECG) at screening (minor abnormalities documented as clinically insignificant by the site PI are allowed).
+32. Residing in a continuous care nursing facility.
+33. For participants undergoing Lumbar Puncture (LP) as part of the optional longitudinal cerebrospinal fluid (CSF) biomarker sub-study, any contraindication to LP including, but not limited to: inability to tolerate an appropriately flexed position for the time necessary to perform an LP; international normalized ratio (INR) \>1.4 or other metrics indicating coagulopathy; platelet count of \<120,000/microliter(μL); infection at the desired lumbar puncture site; taking anti-coagulant medication within 90 days of LP (Note: low dose (up to 81 milligram (mg)) aspirin is permitted); degenerative arthritis of the lumbar spine; suspected or known non-communicating hydrocephalus or intracranial mass, or elevated intracranial pressure from any cause; prior history of spinal mass or trauma.
+34. Participants unwilling to learn their APOE genotype and/or amyloid PET scan results
+35. Participants who are apolipoprotein E ε4 (APOE ε4) homozygotes.
+36. Participants who receive anti-coagulants or thrombolytics within 30 days prior to baseline. Any use of anticoagulants or thrombolytics during the study will lead to discontinuation of the study drug.
+37. Participants with clotting disorders.
+38. Any condition, which in the opinion of the site PI, Coordinating Center, regulatory sponsor, or Project Lead/Protocol PI, makes the participant unsuitable for inclusion.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07225725
+Community Health Support for Emergency Department-Presenting Head and Neck Cancer Patients: A Pilot to Improve Access to Timely Care
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* Age 18 years or older
+* Presentation to a participating emergency department (Methodist University Hospital or Regional One Health) with new or suspected head and neck cancer (oral cavity, oropharynx, hypopharynx, larynx, nasopharynx, sinonasal, salivary gland, cutaneous, thyroid, or unknown primary)
+* Resides within the local service area where follow-up at a UTHSC-affiliated clinic is feasible
+* Reachable for follow-up by telephone (participant or caregiver) or through in-person contact at a UTHSC-affiliated head and neck clinic
+* Able to communicate in English or Spanish (interpreter available as needed)
+
+Exclusion Criteria
+
+* Prior diagnosis of head and neck cancer treated within the past 5 years (a new, unrelated primary remains eligible)
+* Currently enrolled in hospice care
+* Incarcerated or in police custody
+* Student, resident, fellow, or employee of the University of Tennessee
+* Unable to communicate in English or Spanish with no interpreter available to assist with consent
+"""
+Exclusion criteria:
+"""
+* Prior diagnosis of head and neck cancer treated within the past 5 years (a new, unrelated primary remains eligible)
+* Currently enrolled in hospice care
+* Incarcerated or in police custody
+* Student, resident, fellow, or employee of the University of Tennessee
+* Unable to communicate in English or Spanish with no interpreter available to assist with consent
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07353151
+Artificial Intelligence-based, Virtual Reality Application to Provide Data- Driven, Patient-centred Treatment for People With Eating Disorders
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+* Adults ≥18 years.
+* Anorexia nervosa receiving or awaiting treatment as usual (TAU) within South London and Maudsley NHS Foundation Trust (inpatient, day service, or outpatient).
+* Medically stable and clinically suitable to take part in brief VR sessions alongside TAU (as judged by the treating team).
+* Able to give informed consent.
+"""
+Exclusion criteria:
+"""
+* Current or recent (within 12 months) serious self-harm with suicidal intent, or behaviour that posed a risk to life (e.g., overdose, deep cutting, swallowing sharp objects), or self-harm likely to cause lasting impairment.
+* Active suicidality or high risk of suicide.
+* Untreated or unstable epilepsy.
+* Psychotic disorder.
+* Outpatient participants with BMI \< 10.
+* Current participation in another research study or clinical trial.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07685977
+Advanced Robotic Techniques and Rapid Onsite Evaluation for Minimally Invasive Diagnosis and Next-Generation Sequencing: the ARTEMIS Trial.
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* ≥ 18 years of age at time of bronchoscopy
+* Undergoing robotic assisted bronchoscopy to biopsy a pulmonary lesion
+"""
+Exclusion criteria:
+"""
+* Declines to participate or inability to provide informed consent.
+* Clinician determination that the use of ROSE is required or contraindicated for the optimal care of an individual patient
+* Patient enrolled in another trial that requires ROSE for PPL biopsy
+* Patient previously consented for this trial
+* Pregnant or incarcerated patients
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07747493
+The Role of 68Ga-PSMA-11 PSMA PET/MRI in Selecting Patients With Prostate Cancer for Focal Therapy: A Pilot Study
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Ability to provide written informed consent.
+* Age 18 years or older.
+* Clinically significant prostate cancer (csPCa) with clinical stage ≤ T2c and planned radical prostatectomy.
+* Serum prostate-specific antigen (PSA) ≤ 20 ng/mL.
+* Clinically significant prostate cancer within an MRI-visible lesion, defined as - International Society of Urological Pathology (ISUP) Grade Group 2 or 3 (Gleason score 3+4 or 4+3) in any biopsy core.
+"""
+Exclusion criteria:
+"""
+* Inability to lie still for the PET/MRI examination.
+* Known contraindication or hypersensitivity to gallium Ga 68 gozetotide (68Ga-PSMA-11) or to the MRI gadolinium contrast agent, including any component of the formulation.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07770815
+A Phase 3, Open-label, Single-arm, Repeat-dose Trial to Evaluate the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Sibeprenlimab Administered Subcutaneously in Children and Adolescents With Immunoglobulin A Nephropathy
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Source-verified, biopsy-confirmed IgA nephropathy (IgAN).
+2. Receiving a stable and maximally tolerated dose of authorized angiotensin converting enzyme inhibitors (ACEIs) and/or angiotensin receptor blockers (ARBs) for at least 12 weeks.
+3. Participants receiving a stable dose of sodium-glucose cotransporter-2 inhibitor (SGLT2i) therapy for IgAN, if available, in addition to ACEIs and/or ARBs, must have initiated SGLT2i treatment for at least 12 weeks.
+4. Participants must have a urine protein/creatinine ratio (uPCR) ≥ 0.75 grams per gram (g/g), as measured from the geometric mean of 3 first void spot urine samples (collected within the screening window prior to Dose 1).
+5. Estimated glomerular filtration rate (eGFR) ≥ 30 milliliters per minute per 1.73 square meters (mL/min/1.73 m\^2).
+6. No evidence of coexisting chronic kidney disease other than IgAN.
+7. Serum immunoglobulin G (IgG) ≥ 600 mg/dL at screening.
+8. Kidney biopsy findings not demonstrating additional pathological features inconsistent with IgAN.
+"""
+Exclusion criteria:
+"""
+
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07909291
+A Three-Arm, Randomized, Placebo-Controlled, Double-Blind Phase 2 Study to Evaluate the Safety and Efficacy of Two Dosage Regimens of a Novel Hydrocortisone Acetate Suppository Formulation Administered With a Proprietary Suppository Applicator in Subjects With Hemorrhoidal Disease
+Keyword hit(s): washout
+
+Inclusion criteria:
+"""
+* Adult males or nonpregnant, nonlactating females aged 18 years or older.
+* Willing to abstain from other treatments for hemorrhoidal disease throughout the study, including nonprescription medications, prescription medications, and procedures. Stable-dose fiber supplements are permitted.
+* Females of childbearing potential must meet the protocol-defined contraception requirements. The protocol defines childbearing potential as having a uterus and at least one ovary and not being postmenopausal. Postmenopause is defined as 12 months of spontaneous amenorrhea, or 6 months of spontaneous amenorrhea with serum FSH greater than 40 mIU/mL. The protocol lists the following acceptable methods or conditions: surgical sterility by bilateral oophorectomy, with or without hysterectomy, at least 6 weeks before screening; an intrauterine device in place at least 1 month before screening; barrier contraception (condom or diaphragm) with spermicide, or male-partner condom use, for at least 1 month before Day 1 and continuing throughout the study and for at least 3 days after the last dose; hormonal contraception for at least 6 weeks before Day 1 and continuing throughout the study and for at least 3 days after the last dose; or continuous abstinence from penile-vaginal intercourse for at least 1 month before Day 1 and throughout the study and for 3 days after the last dose.
+* External anal skin tags are permitted. These are healed, asymptomatic tissue remnants from previously bulging internal hemorrhoids and do not preclude concomitant active hemorrhoids.
+* Grade 2-3 internal hemorrhoids assessed by the Investigator using digital rectal examination and anoscopy at Day 1. Externally prolapsing internal hemorrhoids that can be manually reduced during digital rectal examination are permitted.
+* At Day 1, at least two hemorrhoid-related rectal or anal symptoms of pain, burning, itching, bleeding, anal leakage, or discomfort rated "Moderate" or "Somewhat" or higher on HDSIM questions 1-8.
+"""
+Exclusion criteria:
+"""
+* External hemorrhoids, described in the protocol as external to the dentate line, or Grade 4 internal hemorrhoids that cannot be manually reduced during digital rectal examination.
+* Current anal fissures.
+* Any hemorrhoidal procedure, such as anorectal surgery, hemorrhoidal ligation, or hemorrhoidectomy.
+* Diagnosis of inflammatory bowel disease.
+* Systolic blood pressure of 140 mmHg or higher or diastolic blood pressure of 90 mmHg or higher. Participants receiving treatment for hypertension may participate if both readings are below these thresholds.
+* Diagnosed fecal incontinence within the preceding 6 months. Fecal incontinence is distinguished from hemorrhoid-related anal leakage.
+* Grade 3 or Grade 4 laboratory abnormalities according to the FDA's 2007 toxicity grading guidance for preventive vaccine trials; clinically significant Grade 1 or Grade 2 laboratory abnormalities as determined by the Investigator; or an ACTH stimulation test result outside the normal range as determined by the Supervising Endocrinologist. Examples of clinically significant conditions include uncontrolled type 1 or type 2 diabetes, uncontrolled abnormal thyroid function, impaired liver function, sclerosing cholangitis, cirrhosis or hepatic impairment, significant renal disease, thrombocytopenia, neutropenia, or active systemic infection.
+* A positive serology test result at screening.
+* Vaccination within 2 weeks before signing informed consent or during the study, and/or surgical or other procedures that increase exposure to pathogens.
+* Systemic symptoms, melena, or a clinical presentation suggesting underlying pathology requiring diagnostic evaluation rather than symptomatic hemorrhoid treatment.
+* Any active infection.
+* Steroid therapy within 28 days before screening or required during the study.
+* History of fissure, fistula-in-ano, abscess, arteriovenous malformations, proctalgia fugax, rectal cancer, or another pathological condition of the anus or rectum other than symptomatic internal hemorrhoids.
+* Past or current pelvic radiation.
+* Known hypersensitivity or allergy to hydrocortisone acetate, hydrocortisone, or any suppository component.
+* Participation in another investigational clinical study within 30 days before screening or during this study.
+* Previous randomization in this study. A participant may be rescreened once with Medical Monitor approval.
+* Any clinically significant finding or comorbid condition, including drug or alcohol abuse, that would jeopardize participant health or safety, as determined by the Investigator.
+* Use of prohibited medications without completing the protocol-required washout period.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07914231
+A Parallel-group, Phase 2, Randomized, Double-blind, Placebo-controlled, 4-arm, 12-week Trial to Investigate the Efficacy, Safety, and Tolerability of COL-5671-PRO Oral Capsules in Adult Participants With Moderate-to-Severe Plaque Psoriasis
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Participant must be able and willing to comply with the clinical trial protocol requirements and must sign and date the informed consent form(s) as approved by the IEC/IRB prior to any screening evaluation and, if applicable, prior to participating in the optional skin biopsy subtrial.
+2. Diagnosed with plaque psoriasis, with stable psoriatic arthritis or without psoriatic arthritis, ≥6 months prior to screening.
+3. Participant has had stable plaque psoriasis ≥3 months before screening
+4. Screening and baseline PASI score ≥12 (moderate to severe) with affected BSA ≥10% and sPGA score ≥3.
+5. Candidate for phototherapy or systemic treatment for plaque psoriasis.
+6. Participant must have a Body Mass Index of ≥18 and ≤39 kg/m\^2.
+7. Participant must be able and willing to comply with restrictions on prior and concomitant medication.
+8. Participant must be able and willing to adhere to the lifestyle restrictions as described in the protocol.
+9. Participant with plaque psoriasis, that according to the investigator's judgement is not adequately controlled with his/her current therapy.
+10. Participant must be otherwise stable on the basis of medical history, physical examination, vital signs, and 12-lead Electrocardiogram (ECG) performed at screening.
+"""
+Exclusion criteria:
+"""
+1. Candidate has non-plaque form of psoriasis (e.g. erythrodermic, guttate, or pustular psoriasis).
+2. Candidate has current drug-induced psoriasis (e.g. a new onset of psoriasis or an exacerbation of psoriasis from beta blockers, calcium channel blockers, or lithium).
+3. Participant has a positive result for hepatitis B virus (HBV) (positive for hepatitis B surface antigen \[HBsAg\] or detectable hepatitis B virus core antibody (HBcAb\]; participants having a negative HBsAg and a positive HBcAb result may enroll if they have a positive hepatitis B virus surface antibody \[HBsAb\] demonstrating natural immunity), or for hepatitis C virus (HCV) (positive for HCV antibody \[Ab\] and positive confirmatory polymerase chain reaction test for HCV; however, a participant with documented proof of cure from HCV may be enrolled).
+4. Participant has a history of human immunodeficiency virus (HIV) Ab positivity, or tests positive for HIV at screening.
+5. Participant has a history of or current immunosuppressive condition.
+6. Participant meets 1 of the following tuberculosis (TB) criteria at screening:
+
+   1. A history of active or currently active TB (regardless of treatment).
+   2. A positive QuantiFERON®-TB Gold Plus In-tube test at screening unless the investigator assesses this is due to a documented history of adequately treated latent TB infection (LTBI).
+7. Participant has evidence of skin conditions other than psoriasis (e.g. eczema) at the time of screening or baseline visit that would interfere with the evaluation of psoriasis, per investigator judgement.
+8. Participant has a history or presence of clinically significant abnormalities detected on 12-lead ECG at screening or either rhythm or conduction, e.g. known long QT syndrome, or a QT interval corrected for heart rate using Fridericia's formula (QTcF) \>450 ms for male participants or \>470 ms for female participants detected on the 12-lead ECG.
+9. Participant has a history of malignancy within the past 5 years prior to screening with the exception of excised and curatively treated non-metastatic basal cell carcinoma or squamous cell carcinoma of the skin or in situ uterine cervical carcinoma which is considered cured with minimal risk of recurrence.
+10. Participant had a major surgery within 8 weeks prior to the first dose or has a major surgery planned during the trial.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07929441
+Ultrasound-Guided Retro Superior Costotransverse Ligament Space Block Versus Rhomboid Intercostal Block for Postoperative Analgesia After Modified Radical Mastectomy: A Randomized, Blinded Superiority Trial
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Female patients aged 18 to 70 years
+* American Society of Anesthesiologists (ASA) physical status I or II
+* Scheduled for elective unilateral modified radical mastectomy under general anesthesia
+* Able to provide written informed consent and to cooperate with pre-induction sedation and sensory assessment
+"""
+Exclusion criteria:
+"""
+* Known allergy to local anesthetics, dexmedetomidine, morphine, paracetamol, or non-steroidal anti-inflammatory drugs (NSAIDs)
+* Coagulopathy or any other contraindication to regional anesthesia
+* Infection at the block injection site
+* Body mass index (BMI) greater than 40 kg/m²
+* Significant cardiac, hepatic, or renal impairment (eGFR \< 60 mL/min/1.73 m²)
+* Chronic opioid use (daily opioid intake for 4 weeks or more before surgery)
+* Pre-existing chest wall neuropathy or chronic pain syndrome
+* Psychiatric or cognitive disorder preventing pain reporting or cooperation with sedation
+* Pregnancy
+* Bilateral breast surgery or immediate breast reconstruction
+* Previous ipsilateral breast or chest wall surgery (other than diagnostic biopsy)
+* Thoracic spine deformity or previous thoracic spine surgery
+* Contraindication to NSAIDs (e.g., active peptic ulcer disease)
+* Hemodynamic instability or baseline bradycardia (heart rate \< 50 bpm) precluding dexmedetomidine use
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07965880
+A Randomized, Double-blind, Placebo-controlled Phase Ia/Ib Study to Evaluate the Safety, Tolerability, and Pharmacokinetic Characteristics of BPR-30160639 in Healthy Chinese Participants and in HBeAg-negative Chronic Hepatitis B Participants With Virological Suppression on Nucleos(t)Ide Analogue Therapy
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+Phase 1a(Healthy Participant):
+
+1. Healthy male or female aged 18-50 years (inclusive of boundary values).
+2. Male trial participants must weigh ≥50.0 kg, and female trial participants must weigh ≥45.0 kg, with a body mass index (BMI) between 19.0 and 28.0 kg/m² (inclusive of boundary values).
+
+Phase 1b(Patient with CHB):
+
+1. Male or female patients aged 18-65 years (inclusive of boundary values).
+2. Serum hepatitis B e antigen (HBeAg) negative at screening.
+3. At screening, HBV DNA test result is below the lower limit of quantification (LLOQ) or HBV DNA is not detected.
+
+4.100 IU/mL \< serum HBsAg level \< 3000 IU/mL at screening.
+"""
+Exclusion criteria:
+"""
+(Healthy Participant):
+
+1. Known allergy to small interfering RNA (siRNA) or N-acetylgalactosamine (GalNAc); history of specific allergies (e.g., asthma), or allergic constitution (e.g., allergy to two or more drugs, foods, and pollen)..
+2. Individuals who, based on medical interview or physical examination, are found to have cardiovascular, respiratory, endocrine, renal, hepatic, gastrointestinal, dermatological, immunological, hematological, neurological, psychiatric, or other systemic diseases, or clinically significant symptoms/signs, or who self-report the above diseases.
+3. Hospitalization for any reason within 3 months before screening (Patient with CHB):
+
+1.Significant liver fibrosis or cirrhosis (liver biopsy pathology within the past 6 months showing advanced liver fibrosis or cirrhosis, i.e., fibrosis stage ≥ F3, and/or liver stiffness measurement \[LSM\] \> 9 kPa at screening, or imaging suggesting cirrhosis).
+
+2.Previous or current clinical diagnosis of decompensated cirrhosis at screening, including but not limited to cirrhotic ascites, hepatic encephalopathy, esophagogastric variceal bleeding, etc.
+
+3.Concurrent other clinically significant chronic liver diseases besides chronic HBV infection, including but not limited to alcoholic liver disease, moderate or greater fatty liver disease, autoimmune liver disease, inherited metabolic liver disease, etc.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07967206
+Virtual Reality for Neuropathic Pain in People With Spinal Cord Injury: A Protocol for a Randomized Control Trial.
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+Adults aged 18 to 80 years. Diagnosis of spinal cord injury. Spinal cord injury duration greater than 12 months. Presence of neuropathic pain. Stable pain medication during the month before enrollment. Ability to understand the study procedures and complete the study questionnaires.
+
+Ability to use the virtual reality device independently or with assistance from a primary caregiver, when necessary.
+
+Provision of written informed consent.
+"""
+Exclusion criteria:
+"""
+Psychiatric disorders that prevent the participant from correctly understanding, identifying, or reporting the symptoms assessed in the study questionnaires.
+
+Brain injury or cognitive impairment that prevents reliable completion of the study assessments.
+
+Any clinical or functional condition that prevents safe use of the virtual reality device.
+
+Inability to complete the intervention or scheduled assessments.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07967297
+Phase 1, Multi-center, Open-label Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of Single-dose Delafloxacin Administered to Pediatric Participant With Suspected or Confirmed Bacterial Infections
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+* Male or female, aged 2 months to \<12 years;
+* Suspected or confirmed infection with organism(s) against which delafloxacin is expected to be active, for which the participant is in stable condition, has IV access, and receiving standard inpatient antibiotic therapy for a known or suspected bacterial infection, or receiving perioperative prophylactic antibiotics;
+* Written informed consent from parent or legal guardian, and participant assent, where appropriate, before initiation of any trial-related procedures;
+* Males or females of reproductive potential must be willing to practice sexual abstinence from the time of screening until a minimum of 30 days after the end of trial treatment.
+"""
+Exclusion criteria:
+"""
+* Confirmed or suspected bacterial meningitis;
+* Known active pulmonary tuberculosis;
+* Septic shock or acute hemodynamic instability;
+* Hepatic dysfunction, evidenced by alanine aminotransferase (ALT) or aspartate aminotransferase (AST) \>3 times upper limit of normal (ULN) or direct bilirubin \>2 times ULN (If direct bilirubin values are not available in a timeframe consistent with enrollment requirements, total bilirubin must be \<2 times ULN);
+* Participants with severe renal impairment as an estimated glomerular filtration rate (eGFR) \< 30 ml/min/1.73m\^2 when using the revised Schwartz formula. For participants under 1 year of age, severe renal impairment is defined as serum creatinine ≥ 2 times the 97.5th percentile creatinine for age, converted to mg/dL, OR requirement for dialysis. If you have a participant under 1 year of age with renal impairment, please consult with the Sponsor Medical Monitor before enrollment;
+* Co-administration with any solution containing multivalent cations, e.g., magnesium, through the same intravenous line as trial drug;
+* Received any investigational drug studied under an Investigational New Drug application in the US or under a Clinical Trial Application in the relevant country outside of the US where the participant is being enrolled, taken within 4 weeks before administration of the first dose of trial drug;
+* Received a systemic fluoroquinolone antibiotic within 7 days of screening or received a topical fluoroquinolone within 24 hours of screening, or who are anticipated to require therapy with a fluoroquinolone within 48 hours after administration of trial drug;
+* Medical history of significant hypersensitivity or allergic reaction to antibiotics of the quinolone class or trial drug excipients;
+* Ongoing treatment for seizure or history of seizure;
+* History of peripheral neuropathy;
+* History of tendon damage/disorder due to quinolone therapy;
+* Known history of myasthenia gravis;
+* History of post-antibiotic colitis within the last 3 months;
+* Female participants of childbearing potential who are lactating or who have a positive pregnancy test result at screening.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07967986
+Pharmacokinetics-Optimized Fractionated High-Dose Vitamin C to Sensitize Second-Line Targeted-Immunotherapy in Advanced Hepatocellular Carcinoma: A Multicenter, Randomized, Open-Label, Clinical Trial
+Keyword hit(s): washout, biopsy
+
+Inclusion criteria:
+"""
+* Age 18 to 75 years, male or female
+* Histologically or cytologically confirmed hepatocellular carcinoma (HCC); or clinically diagnosed HCC per the 2026 Chinese Guidelines for Diagnosis and Treatment of Primary Liver Cancer, defined as underlying chronic hepatitis B/C or cirrhosis with typical "fast-in and fast-out" enhancement on contrast-enhanced CT/MRI (arterial phase hyperenhancement and portal venous or delayed phase washout)
+* BCLC stage B or C, judged unsuitable for curative resection or local therapy
+* Radiologically documented progression on or intolerance to first-line systemic therapy, including but not limited to targeted-immunotherapy, targeted monotherapy, or immunotherapy monotherapy
+* Child-Pugh class A or B (score ≤7), without history of hepatic encephalopathy
+* ECOG performance status 0 or 1
+* Expected survival ≥12 weeks
+* At least one measurable lesion per RECIST 1.1 (longest diameter ≥10 mm for non-nodal lesions; short axis ≥15 mm for lymph nodes), not previously treated with local therapy or confirmed progression after local therapy
+* Adequate hematologic function: absolute neutrophil count ≥1.5×10⁹/L, platelet count ≥75×10⁹/L without transfusion, hemoglobin ≥90 g/L
+* Adequate hepatic function: total bilirubin ≤2.0×ULN, AST and ALT ≤5.0×ULN, alkaline phosphatase ≤5.0×ULN, albumin ≥28 g/L, prothrombin time ≤1.5×ULN or INR ≤1.7
+* Adequate renal function: serum creatinine ≤1.5×ULN or calculated creatinine clearance ≥50 mL/min; urine protein \<2+ (if ≥2+, 24-hour urine protein must be \<1.0 g)
+* For HBsAg-positive patients: HBV DNA \<2000 IU/mL and receiving effective antiviral therapy (entecavir, tenofovir, or tenofovir alafenamide) throughout the study
+* For HCV RNA-positive patients: completed antiviral therapy before enrollment or judged stable by the investigator
+* Negative pregnancy test for women of childbearing potential; agreement to use effective contraception during the study and for 6 months after the last dose for both female and male participants
+* Written informed consent
+"""
+Exclusion criteria:
+"""
+* Known fibrolamellar HCC, sarcomatoid HCC, cholangiocarcinoma, or mixed hepatocellular-cholangiocarcinoma
+* Atypical imaging not meeting clinical diagnostic criteria and refusal of biopsy
+* Glucose-6-phosphate dehydrogenase (G6PD) deficiency
+* History of vitamin C hypersensitivity
+* Severe renal impairment (creatinine clearance \<50 mL/min) or chronic kidney disease stage 4 or higher (eGFR \<30 mL/min)
+* Active nephrolithiasis or history of hyperoxaluria, including prior oxalate stone or primary hyperoxaluria
+* Active cardiac disease or heart failure (NYHA class ≥III), or acute coronary syndrome, myocardial infarction, unstable angina, or cerebrovascular event within 6 months
+* Moderate-to-large ascites or pleural effusion requiring repeated drainage
+* Severe anemia (hemoglobin \<80 g/L)
+* Uncorrected severe electrolyte disturbance (potassium \<3.0 mmol/L, sodium \<125 mmol/L, or hypercalcemia)
+* Iron overload or hemochromatosis
+* Active, known, or suspected autoimmune disease requiring systemic immunosuppressive therapy; patients with type 1 diabetes or hypothyroidism on hormone replacement alone are permitted
+* Prior allogeneic organ transplantation or hematopoietic stem cell transplantation
+* Pregnancy or breastfeeding
+* Major surgery or investigational therapy within 4 weeks before enrollment; prior local therapy is permitted if at least one measurable lesion has not been treated locally
+* History of other malignancy within 5 years, except cured basal cell carcinoma, cervical carcinoma in situ, or papillary thyroid carcinoma
+* Uncontrolled severe infection or HIV infection
+* History of drug or alcohol abuse that may affect compliance or study assessment
+* Any other condition that, in the investigator's judgment, makes the participant unsuitable for the study
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+

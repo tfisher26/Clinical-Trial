@@ -14232,15 +14232,6 @@ Link: https://clinicaltrials.gov/study/NCT07201311
 
 SUMMARY:
 
-## NCT07201376
-Tissue Oxygen Imager
-
-Intervention: : Ameluz 10% Topical Gel — One-time topical application of 10% Ameluz gel for up to 1 hour
-: Protoporphyrin IX — Tissue oxygen imaging using protoporphyrin IX (PIX), a non-significant risk device.
-Link: https://clinicaltrials.gov/study/NCT07201376
-
-SUMMARY:
-
 ## NCT07201480
 Death Anxiety: Implications for Depression and Anxiety - An Experimental Study
 

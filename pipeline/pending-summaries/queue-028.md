@@ -448,18 +448,6 @@ Link: https://clinicaltrials.gov/study/NCT06430697
 SUMMARY:
 
 
-## NCT06587113
-Contributions of Attentional and Inhibitory Functioning to Saccadic Decisions
-
-Intervention: : Contour Search Task — In this task, participants sit in front of a computer screen with their head in a chinrest to control for distance from the monitor and eye-tracking equipment. For the visual search task, participants will search for a visual target among distractors and make a response regarding its orientation. The target is defined by a contour formed through oriented Gabor patches.
-: Stop signal Task — In this task, participants sit in front of a computer screen with their head in a chinrest to control for distance from the monitor and eye-tracking equipment. For the stop-signal task, participants will make an eye movement to a target that appears on the screen, except on trials where a visual signal appears indicating they should cancel this behavior.
-: Useful field of View — In this task, participants sit in front of a computer screen with their head in a chinrest to control for distance from the monitor and eye-tracking equipment. In the useful field of view task, participants will report the location of a briefly-presented and masked target, while also responding to the identify of a central target in some blocks.
-: Attentional capture search task — In this task, participants sit in front of a computer screen with their head in a chinrest to control for distance from the monitor and eye-tracking equipment. For this visual search task, participants will search for a visual target among distractors and make a response regarding its orientation. The target is defined as a unique shape, and is sometimes shown with a salient distractor.
-Link: https://clinicaltrials.gov/study/NCT06587113
-
-SUMMARY:
-
-
 ## NCT07359703
 A Prospective Study to Evaluate the Outcome of the Aurora Test Used With Blastocyst Transfer in an ICSI Cycle
 

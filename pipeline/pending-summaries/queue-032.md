@@ -190,15 +190,6 @@ Link: https://clinicaltrials.gov/study/NCT04560517
 SUMMARY:
 
 
-## NCT06844318
-Impact of Inflamatory Bowel Disease Activity on Frailty in Patients Over 60 Years
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06844318
-
-SUMMARY:
-
-
 ## NCT07814235
 Human Sperm Cryopreservation as an Alternative to the Decline of Sperm Quality With Aging
 
@@ -5849,15 +5840,6 @@ The Right Call: Implementing a Sepsis Diagnostic Safety Toolkit in a Pediatric T
 
 Intervention: : Pediatric Sepsis Diagnostic Toolkit — The toolkit consists of the following items: 1) a recommendation to request and report vital signs in all pediatric hospital/ED transfers, 2) dissemination of evidence based pediatric sepsis diagnostic criteria to accepting and referring providers and transfer nurses, and 3) accepting physician education in conversational strategies to promote improved diagnostic accuracy during pediatric transfer conversations.
 Link: https://clinicaltrials.gov/study/NCT07051668
-
-SUMMARY:
-
-
-## NCT07547683
-Usability of the Regen Gait Therapy Robot in Healthy Adults
-
-Intervention: : Regen Rehabilitation Assistive Device — Regen is a robotic gait therapy device that learns therapist-guided movement trajectories and autonomously reproduces them.
-Link: https://clinicaltrials.gov/study/NCT07547683
 
 SUMMARY:
 

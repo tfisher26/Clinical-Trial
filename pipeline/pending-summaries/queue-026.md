@@ -94,15 +94,6 @@ Link: https://clinicaltrials.gov/study/NCT06910891
 SUMMARY:
 
 
-## NCT06913166
-A Modified Pilot Randomised Controlled Trial (RCT) on the Effectiveness of an Online Quiz Game to Promote Tobacco-Related Knowledge, Attitudes, and Behaviours Among Primary School Students
-
-Intervention: : Online quiz competition — Students in the intervention and control arm will participate in an online quiz game on tobacco or diet related topics respectively. Each day, students could answer a maximum of 10 questions randomly selected from the respective pool of questions by the platform. The students logged onto the online platform and played the quiz competition on weekdays for 5 days.
-Link: https://clinicaltrials.gov/study/NCT06913166
-
-SUMMARY:
-
-
 ## NCT07229911
 A Phase 1, Randomized, Placebo-Controlled, Double-Blind, Sponsor-Open Study Evaluating the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of TAK-781 in Healthy Participants and a Single-Arm, Open-Label Evaluation in Participants With Non-Cirrhotic Primary Sclerosing Cholangitis
 

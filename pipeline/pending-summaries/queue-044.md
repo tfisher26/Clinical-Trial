@@ -2425,15 +2425,6 @@ Link: https://clinicaltrials.gov/study/NCT05604131
 
 SUMMARY:
 
-## NCT05605639
-Phrenic Afferences In Organic and Metabolic Illness: Central Sensitization
-
-Intervention: : Bupivacaine — The experimental intervention will consist of ultrasound-guided anesthetic blockade of the phrenic nerve at the laterocervical supraclavicular level with 1 ml of lidocaine without vasoconstrictor 2% to infiltrate the skin and 3ml of bupivacaine without vasoconstrictor 0.25% for neural blockade, making the local anesthetic surround the nerve between the anterior scalene muscle and the sternocleidomastoid muscle.
-: Placebo (physiological saline serum infiltration) — The placebo intervention will be similar in relation to 2% lidocaine without vasoconstrictor for the skin, but an ultrasound-guided puncture will be performed at the level of the subcutaneous cellular tissue by injecting 3 ml of physiological saline.
-Link: https://clinicaltrials.gov/study/NCT05605639
-
-SUMMARY:
-
 ## NCT05606068
 A Novel Limb Cryocompression System for Prevention of Chemotherapy Induced Peripheral Neuropathy - Expansion Study
 
@@ -15920,38 +15911,6 @@ Intervention: : treatment with or without colistin — For patients in this trea
 Link: https://clinicaltrials.gov/study/NCT06051513
 
 SUMMARY: Infections with carbapenem resistant Enterobacteriaceae are hard to treat. This study tests colistimethate sodium injection.
-
-## NCT06052332
-Efficacy and Safety of Conventional Neoadjuvant Therapy Versus Total Neoadjuvant Therapy in Older Patients With Locally Advanced Rectal Cancer: a Multicentre, Open-label, Randomised Pragmatic Clinical Trial
-
-Intervention: : Short course radiotherapy — Patients will receive 5 daily fractions of radiotherapy. Each fraction will consist of 5 Gy for a total dose of 25 Gy.
-: Adjuvant chemotherapy (optional) — The choice of the adjuvant chemotherapy is to the investigator's discretion.
-: Total mesorectal excision — Surgery must be performed according to the principles of total mesorectal excision. A "watch \& wait" approach is allowed for those subjects who have clinical complete response according to the local assessment.
-: Total neoadjuvant therapy — The choice of the TNT is left to the investigator's discretion.
-
-If RAPIDO:
-
-* SCRT (5 fractions of 5 Gy), followed by
-* Up to 18 weeks of oxaliplatin based chemotherapy (mFOLFOX6 or CAPOX)
-
-If RAPIDO light:
-
-* SCRT (5 fractions of 5 Gy), followed by
-* Up to 12 weeks of oxaliplatin based chemotherapy (mFOLFOX6 or CAPOX)
-
-If OPRA with induction chemotherapy:
-
-* Up to 16 weeks of oxaliplatin-based chemotherapy (mFOLFOX6 or CAPOX), followed by
-* CRT (25-28 fractions of 1.8-2.0 Gy each +/- a boost to the primary tumour and involved lymph nodes, for a total of 50-56 Gy of radiation combined with either continuous infusion ﬂuorouracil or capecitabine)
-
-If OPRA with consolidation chemotherapy:
-
-* CRT (25-28 fractions of 1.8-2.0 Gy each +/- a boost to the primary tumour and involved lymph nodes, for a total of 50-56 Gy of radiation combined with either continuous infusion ﬂuorouracil or capecitabine) followed by
-* Up to 16 weeks of oxaliplatin-based chemotherapy (mFOLFOX6 or CAPOX)
-: Long course chemoradiotherapy — Patients will receive 25-28 fractions of 1.8-2.0 Gy each +/- a boost to the primary tumour and involved lymph nodes, for a total of 50-56 Gy of radiation combined with either continuous infusion fluorouracil or capecitabine
-Link: https://clinicaltrials.gov/study/NCT06052332
-
-SUMMARY: Older patients with locally advanced rectal cancer are treated before surgery. This study compares conventional neoadjuvant therapy with total neoadjuvant therapy.
 
 ## NCT06052384
 Optimisation du Parcours de Soins Des Patients Atteints de Douleurs Chroniques : étude randomisée évaluant l'intérêt de l'intégration Des spécialistes du Sommeil

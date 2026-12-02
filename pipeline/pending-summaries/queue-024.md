@@ -875,18 +875,6 @@ Link: https://clinicaltrials.gov/study/NCT06104280
 SUMMARY:
 
 
-## NCT05713734
-Bleeding of Unknown Cause, Insight Into a Multifactorial Bleeding Disorder: a Swiss Case-control Study
-
-Intervention: : Thrombin generation — Measurement of thrombin generation by ST Genesia
-: Fibrinolysis — Measurement of fibrinolysis by Lysis Timer
-: Fibrin clot structure — Measurement of fibrin polymerisation and permeability
-: Coated platelets — Measurement of coated platelets by flow cytometry
-Link: https://clinicaltrials.gov/study/NCT05713734
-
-SUMMARY:
-
-
 ## NCT07042347
 RCT of a Measurement Feedback App to Improve Data Quality, Supervision & Outcomes in Behavioral Health
 

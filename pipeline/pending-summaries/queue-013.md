@@ -413,15 +413,6 @@ Link: https://clinicaltrials.gov/study/NCT06603064
 SUMMARY:
 
 
-## NCT05856136
-Investigation of the Effects of Opioid Exposure on the Ability of the Diaphragm Muscle to Generate Higher Force Behaviors
-
-Intervention: : Fentanyl Injection — Three different fentanyl doses (used for sedation) will be evaluated on their effects on shear wave elastography (SWE) and breathing
-Link: https://clinicaltrials.gov/study/NCT05856136
-
-SUMMARY:
-
-
 ## NCT04880226
 Evaluation of Non Significant Risk Operation Magnetic Resonance Imaging for MR Guided Ablation Using the Philips MRI
 

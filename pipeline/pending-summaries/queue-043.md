@@ -1531,15 +1531,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04551378
-Impacts of Coronavirus Disease 2019 (COVID-19) Pandemic on Adolescent and Young Adult (AYA) Cancer Patients and Survivors
-
-Intervention: : Quality-of-Life Assessment — Ancillary studies
-: Survey Administration — Complete survey
-Link: https://clinicaltrials.gov/study/NCT04551378
-
-SUMMARY:
-
 ## NCT04557293
 Effort-based Decision-making as a Possible Predictor of Poor Adherence to CPAP Treatment in Obstructive Sleep Apnea
 
