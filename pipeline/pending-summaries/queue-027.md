@@ -11,18 +11,6 @@ Link: https://clinicaltrials.gov/study/NCT05666921
 SUMMARY:
 
 
-## NCT06591429
-Investigation of Smoldering Inflammation in Multiple Sclerosis
-
-Intervention: : Radiotracer [11C]-CS1P1 — Radiotracer used in PET/CT scans of the head and neck Dose range: 12-17 mCi
-: Radiotracer [11C]-DPA-713 — Radiotracer used in PET/CT scans of the head and neck Dose range:15-20 mCi
-: anti-CD20 MS treatment — MS treatment taken indepenently after initial testing
-: Radiotracer [12F]-FDG — used in PET/CT scans of the head and neck Dose: 5-7 mCi
-Link: https://clinicaltrials.gov/study/NCT06591429
-
-SUMMARY:
-
-
 ## NCT07509775
 Integrated Traditional Chinese and Western Medicine for Ankylosing Spondylitis: A Cohort Study Protocol Focusing on Spondyloarthritis Research Consortium of Canada (SPARCC) Scoring System
 

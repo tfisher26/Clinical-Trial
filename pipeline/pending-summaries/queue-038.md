@@ -242,22 +242,6 @@ Link: https://clinicaltrials.gov/study/NCT06694363
 SUMMARY:
 
 
-## NCT06323460
-A Pilot Study of Adaptive De-Intensified Radiotherapy Using Circulating Tumor DNA in HPV- Associated Oropharyngeal Cancer
-
-Intervention: : Biospecimen Collection — Undergo blood sample collection
-: Carboplatin — Given IV
-: Cisplatin — Given IV
-: Computed Tomography — Undergo PET/CT
-: External Beam Radiation Therapy — Undergo external beam radiotherapy
-: Paclitaxel — Given IV
-: Positron Emission Tomography — Undergo PET/CT
-: Questionnaire Administration — Ancillary studies
-Link: https://clinicaltrials.gov/study/NCT06323460
-
-SUMMARY:
-
-
 ## NCT05486637
 Perception and Production of Emotional Prosody With Cochlear Implants
 

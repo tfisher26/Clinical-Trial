@@ -1939,16 +1939,6 @@ Link: https://clinicaltrials.gov/study/NCT06833502
 SUMMARY:
 
 
-## NCT07306026
-Evaluation of Toothbrush Bristles in Reduction of Plaque, Inflammation, Bleeding, and Abrasion: A Comparative Study of Tapered vs. End-Rounded Bristles
-
-Intervention: : Toothbrush with tapered bristles — Toothbrush with tapered bristles
-: Toothbrush with end-rounded bristles — Toothbrush with end-rounded bristles
-Link: https://clinicaltrials.gov/study/NCT07306026
-
-SUMMARY:
-
-
 ## NCT05296941
 Screening for Oral Cancer for Early Detection of Premalignant Disorders
 
@@ -2322,15 +2312,6 @@ Canadian Spontaneous Coronary Artery Dissection (SCAD) Study and Genetic Sub-stu
 
 Intervention: : Genetic sub-study — One time saliva sample collection
 Link: https://clinicaltrials.gov/study/NCT04906356
-
-SUMMARY:
-
-
-## NCT06657430
-A Study on the Preference of Risperidone Dosage Forms
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06657430
 
 SUMMARY:
 

@@ -2898,17 +2898,6 @@ Link: https://clinicaltrials.gov/study/NCT06153147
 
 SUMMARY:
 
-## NCT06153199
-Effectiveness and Implementation of Self-management Strategies for Low Back Pain Among Horticulture Workers
-
-Intervention: : Self-management videos — Short video modules on self-management of back pain without medication and ergonomic adjustments for limiting back pain in nursery and landscape work
-: Check lists for ergonomic options — Guidance on ergonomic choices appropriate for work tasks not currently being used that are the most difficult due to back pain, using a checklist
-: Text reminders — Reminders to implement choices using graphics and gifs as well as motivational messages
-: Video review — Participants will review videos of their movement during their most difficult work tasks to help problem solving to adjust ergonomic adjustments
-Link: https://clinicaltrials.gov/study/NCT06153199
-
-SUMMARY: Low back pain is common among people who do physical work in horticulture. This study tests short self management videos and strategies to reduce low back pain in these workers.
-
 ## NCT06153563
 Evaluation of the Elasticity of the Mitral Valve Chordae by Uniaxial Traction in the Context of Mitral Valve Regurgitation With a Comparison of the Results: Mitral Valve Prolapse vs Restriction of Mitral Valve Movement
 
@@ -16616,14 +16605,6 @@ Intervention: : Home dialysis or In-Center dialysis — Initiation of dialysis w
 Link: https://clinicaltrials.gov/study/NCT06458322
 
 SUMMARY:
-
-## NCT06458595
-A Phase I/II Study to Evaluate the Tolerability, Safety and Efficacy of KH658 Gene Therapy in Subjects With Neovascular Age-related Macular Degeneration (nAMD).
-
-Intervention: : KH658 — KH658 Ophthalmic Injection
-Link: https://clinicaltrials.gov/study/NCT06458595
-
-SUMMARY: Wet macular degeneration causes leaking blood vessels in the eye that damage central vision, and frequent injections are needed. This study tests KH658, a one time gene therapy injection, to see whether it safely controls the disease.
 
 ## NCT06458972
 Safety and Efficacy of Telitacicept in the Treatment of Systemic Lupus Erythematosus (SLE) in the Real World: a Multicenter Retrospective Study

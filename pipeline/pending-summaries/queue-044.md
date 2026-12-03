@@ -11225,15 +11225,6 @@ Link: https://clinicaltrials.gov/study/NCT05908409
 
 SUMMARY: Blood cancers that have come back or stopped responding need new treatment options. This study tests IDP-121 at increasing doses in these patients.
 
-## NCT05908565
-Project 2: Optimizing Engagement and Outcomes in STAND Digital Therapy
-
-Intervention: : Demographic Matching — At randomization, students will be randomized to a Latinx or non-Latinx coach and will be informed whether or not their coach identifies as Latinx. Although we are not recruiting coaches or matching coaches with participants based on gender, gender identity or lived experience with mental health problems, we will collect these data from coaches in order to do conduct secondary exploratory analyses examining these variables as predictors or moderators of outcome.
-: Supervision Intensity — Coaches will be assigned to either standard supervision or reduced supervision, with equal distribution across Latinx vs non-Latinx. Coaches assigned to standard supervision will receive weekly supervision by a licensed provider consistent with the procedures outlined in the Data and Safety Monitoring Plan for the Signature Project. Coaches assigned to reduced supervision will attend weekly group supervision, but their session recordings or live sessions will not be reviewed by licensed supervisors or advanced peers and they will not receive personalized feedback about how they are performing in their sessions. Students will not be informed which supervision condition they have been assigned to in order to maintain high treatment expectancies. Of note, this design prohibits the coach and supervisors from being blind to participant condition.
-Link: https://clinicaltrials.gov/study/NCT05908565
-
-SUMMARY:
-
 ## NCT05909111
 MR-Only Based Adaptive External Beam Radiation Therapy of Cervical Cancer on Ethos
 

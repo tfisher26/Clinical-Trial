@@ -103853,3 +103853,28 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT04524481
+Osteoporosis Screening in Adult Patients With Haemophilia and Influence of Physical Activity on the Prevalence of Osteoporosis
+Conditions: blood/hemophilia_a, metabolic/osteoporosis
+
+Inclusion criteria:
+"""
+* Adult patients (≥ 18 years of age) suffering from mild (FVIII or IX \>5 %), moderate (FVIII or IX 1-5 %) or severe (FVIII or IX \<1 %) haemophilia A or B
+* Submitted written consent to participate in the study
+"""
+
+RELATIONSHIP:
+
+## NCT05635266
+A Single-Site Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives
+Conditions: blood/anemia_sickle_cell, blood/breast_cancer_lymphedema, blood/leukemia, cancer/myasthenia_gravis, cardiovascular/heart_diseases, digestive/celiac_disease, digestive/colitis_ulcerative, digestive/crohn_disease, digestive/hepatitis_a, digestive/hepatitis_autoimmune, digestive/liver_cirrhosis, eye/macular_degeneration, genetic/beta_thalassemia, genetic/dermatitis_atopic, immune/hypersensitivity, infectious/burkitt_lymphoma, infectious/hidradenitis_suppurativa, mental_health/alzheimer_disease, mental_health/autistic_disorder, mental_health/schizophrenia, metabolic/amyloidosis_familial, metabolic/graves_disease, metabolic/thyroid_diseases, musculoskeletal/arthritis_experimental, musculoskeletal/fibromyalgia, musculoskeletal/spondylitis_ankylosing, neurological/embolic_stroke, neurological/epilepsies_myoclonic, neurological/multiple_sclerosis, neurological/parkinson_disease, other/behcet_syndrome, renal/chronic_kidney_diseases_of_uncertain_eti, renal/diabetes_insipidus, respiratory/asthma, respiratory/cystic_fibrosis, respiratory/pulmonary_disease_chronic_obstructive, skin/alopecia_areata, skin/anti_neutrophil_cytoplasmic_antibody_ass, skin/pemphigus, skin/psoriasis, skin/scleroderma_diffuse, skin/vitiligo
+
+Inclusion criteria:
+"""
+* Persons 18 to 85 years of age at the date of informed consent.
+* If presenting with a history of a specific condition, the diagnosis is confirmable in the medical record or may be confirmed using other forms of verification including self-reporting.
+* Understands the procedures and requirements of the study by providing written informed consent (or verbal assent if a legally authorized representative will sign the ICF), including consent for authorization for protected health information disclosure.
+"""
+
+RELATIONSHIP:
+

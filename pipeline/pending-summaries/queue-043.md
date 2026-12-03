@@ -1531,22 +1531,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04557293
-Effort-based Decision-making as a Possible Predictor of Poor Adherence to CPAP Treatment in Obstructive Sleep Apnea
-
-Intervention: : Continuous Positive Airway Pressure (CPAP) treatment — Treatment of Obstructive sleep apnoea syndrome with CPAP
-Link: https://clinicaltrials.gov/study/NCT04557293
-
-SUMMARY:
-
-## NCT04557969
-Prospective Study of Surgery in Gastrointestinal Stromal Tumors (GISTs) for Treatment, Tumor Modeling, and Genomic Analysis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04557969
-
-SUMMARY:
-
 ## NCT04558723
 Randomized Controlled, Multi-centre Trial of Cardiac Magnetic Resonance Guidance of Implantable Cardioverter Defibrillator Implantation in Non-ischemic Dilated Cardiomyopathy
 
@@ -3658,18 +3642,6 @@ Intervention:
 Link: https://clinicaltrials.gov/study/NCT04749927
 
 SUMMARY:
-
-## NCT04750876
-Early Evaluation of the Introduction of Pre- and Post-operative Psychological and Physiotherapeutic Follow-up in Vascular Surgery in Amputee Patients
-
-Intervention: : Conventional support — Patients in the "Conventional support" randomisation arm will follow the usual care of amputee patients in the vascular surgery department. They will be cared for by the surgeon, nurses and nursing auxiliaries, who will provide individualised care (nursing care, mobilisation, pain management, technical care, etc.), listening and support.
-: Specific care, including the intervention of a psychologist and a physical therapist. — In the case where the patient is in the "Specific care, including the intervention of a psychologist and a physical therapist." arm, the usual care will be associated with :
-
-* consultations with a psychologist
-* The patient will also be cared for on a daily basis by a physical therapist.
-Link: https://clinicaltrials.gov/study/NCT04750876
-
-SUMMARY: Amputation after vascular surgery is a major physical and emotional change. This study tests adding psychological and physiotherapy follow up before and after surgery, compared with conventional support, for people having an amputation.
 
 ## NCT04751409
 Evaluating the Impact of Limited vs. Intense Post-Operative Surveillance on Patient-Reported Outcomes in Patients With Soft Tissue Sarcoma
@@ -5825,16 +5797,6 @@ Intervention: : upper extremity stimulation — transcutaneous stimulation of th
 Link: https://clinicaltrials.gov/study/NCT04921592
 
 SUMMARY: A spinal cord injury in the neck can leave lasting weakness in the arms and hands. This study tests neuromodulation training with stimulation through the skin to improve arm and hand recovery.
-
-## NCT04921865
-Observational Case Series on the Clinical Performance of the DePuy Synthes Variable Angle Clavicle Plate and Clavicle Hook Plate 2.7 Systems
-
-Intervention: : DPS VA-LCP® Clavicle Plate 2.7 System; DPS VA-LCP® Clavicle Hook Plate 2.7 System — The DPS VA-LCP® Clavicle Plate 2.7 System is indicated for the fixation of clavicle bone fragments. The system consists of three plate types: lateral, shaft, and medial, each available in different sizes and materials (titanium alloy and stainless steel). Each plate is available in left and right.
-
-The DPS VA-LCP® Clavicle Clavicle Hook Plate 2.7 System is indicated or the fixation of lateral clavicle fractures and AC joint dislocations. The Clavicle Hook Plate system consists of three plate types: long, short and button plates.
-Link: https://clinicaltrials.gov/study/NCT04921865
-
-SUMMARY:
 
 ## NCT04921943
 Hypertonic Saline for Treatment of Pulmonary Mycobacterium Avium Complex (MAC) Disease

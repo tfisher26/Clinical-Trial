@@ -15771,16 +15771,6 @@ Link: https://clinicaltrials.gov/study/NCT07465757
 
 SUMMARY:
 
-## NCT07465952
-The Effects of Price Reductions on Uptake of Preventive Dental Care
-
-Intervention: : Dental appointment message with intermediate price discount — Patients receive a WhatsApp message offering a preventive dental check-up for $9,990.
-: Dental appointment message with large price discount — Patients receive a WhatsApp message offering a preventive dental check-up for $4,990.
-: Dental appointment message with intermediate price discount and coupon — Patients receive a WhatsApp message offering a preventive dental check-up for $9990, plus a coupon for future treatments.
-Link: https://clinicaltrials.gov/study/NCT07465952
-
-SUMMARY:
-
 ## NCT07465978
 Clinical Behavior of 3D-Printed VarseoSmile TriniQ Resin Versus CAD/CAM Cerasmart in Indirect Restorations for Endodontically Treated Teeth: A Randomized Clinical Trial
 

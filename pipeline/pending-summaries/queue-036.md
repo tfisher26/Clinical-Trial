@@ -588,15 +588,6 @@ Link: https://clinicaltrials.gov/study/NCT04770025
 SUMMARY:
 
 
-## NCT07136298
-Seizure Semiology Identification and Agreement in the Intensive Care Setting: How do Clinical Scientists Compare to Other Healthcare Professionals (Intensivists, Neurologists, ITU Nurses and Neurophysiologists) in Identifying and Interpreting Clinical Signs in Patients on the Adult Intensive Care Unit
-
-Intervention: : Clinical Opinion — Staff participants will be asked to review video clips of events captured during EEGs performed on the ICU and asked to state whether they think the event was an epileptic seizure or not, and what aspects of each event led them to that decision
-Link: https://clinicaltrials.gov/study/NCT07136298
-
-SUMMARY:
-
-
 ## NCT06216600
 Women Focused Encounters for Resilience Independence Strength and Eudaimonia
 

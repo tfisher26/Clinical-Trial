@@ -1088,16 +1088,6 @@ Link: https://clinicaltrials.gov/study/NCT05809115
 SUMMARY:
 
 
-## NCT07526116
-A Randomized, Double-Blind, Placebo-Controlled, Single Ascending Dose Study to Assess the Safety, Tolerability, and Pharmacokinetics of Intravenously or Subcutaneously Administered REGN22044 in Healthy Adult Participants
-
-Intervention: : REGN22044 — Administered per the protocol
-: Placebo — Administered per the protocol
-Link: https://clinicaltrials.gov/study/NCT07526116
-
-SUMMARY:
-
-
 ## NCT05890716
 Evaluation of Electrocardiographic Data From High-risk Cardiac Patients Using Willem™ Cardiologist-level Artificial Intelligence Software. WILLEM Trial.
 

@@ -2496,16 +2496,6 @@ Link: https://clinicaltrials.gov/study/NCT07627542
 SUMMARY:
 
 
-## NCT06647524
-Pilot fMRI Studies of Aging-Related Effects of THC
-
-Intervention: : THC — Participants will be administered 0.5g of vaporized THC cannabis (12% THC cannabis)
-: Placebo — Participants will be administered identical plant material from which all THC has been removed by solvent extraction.
-Link: https://clinicaltrials.gov/study/NCT06647524
-
-SUMMARY:
-
-
 ## NCT06791382
 Predicting Hospital-Acquired Infections Using Electronic Health Records: An AI-Assisted Approach
 

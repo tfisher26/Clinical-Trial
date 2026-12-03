@@ -2729,16 +2729,6 @@ Link: https://clinicaltrials.gov/study/NCT06206148
 SUMMARY:
 
 
-## NCT04558593
-Surveillance of Complex Renal Cysts - The SOCRATIC Study
-
-Intervention: : Active surveillance — Per standard of care: Imaging and blood tests every 6 months (3 first years) and annually (following years)
-: Surgery — Per standard of care: partial or full resection of the kidney, imaging annually
-Link: https://clinicaltrials.gov/study/NCT04558593
-
-SUMMARY:
-
-
 ## NCT07343674
 PERFECT - Portuguese Evolut Registry Studying the Outcomes of Medtronic Evolut™ FX+ TAVI System by Evaluating an Optimal Care Pathway for TAVI
 

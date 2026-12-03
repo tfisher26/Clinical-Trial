@@ -1606,16 +1606,6 @@ Link: https://clinicaltrials.gov/study/NCT06776510
 
 SUMMARY:
 
-## NCT06776523
-Boosting Refugee Integration Through Psychological Intervention
-
-Intervention: : Problem Management Plus — Problem Management Plus (PM+) is a brief, psychological intervention program based on CBT techniques that are empirically supported and formally recommended by the WHO. The full protocol was developed by the WHO and the University of New South Wales, Australia. The manual involves the following empirically supported elements: problem solving plus stress management, behavioural activation, and accessing social support. These elements have been recommended in recent WHO guidelines.
-
-Additionally, the original five PM+ sessions will be augmented in two ways. First, the participants will receive three 30-45-minutes telephone booster sessions 10, 22, and 34 weeks after the final original PM+ session. The second augmentation strategy involves handouts and homework reminders.
-Link: https://clinicaltrials.gov/study/NCT06776523
-
-SUMMARY:
-
 ## NCT06776562
 Effect of Corrective Exercises on Lower Extremity Biomechanics and Performance in Asymptomatic Dynamic Knee Valgus
 
@@ -2817,15 +2807,6 @@ Non-pharmacologial, Non-invassive Intervention Before Cardiac Surgry: a Randomiz
 Intervention: : active RIPC and tDCS — Preoperative use of a therapeutic device with sleeves fixed on the upper side of both arms, compressing the bilateral brachial arteries to 200mmHg for 5 minutes, resting for 5 minutes, repeating 5 times, recorded as 1 time, training once in the morning and afternoon each day, and continuing treatment for at least 3 days; Administer transcranial electrical stimulation, 2mA, 30min, for 3 days;
 : Sham (No Treatment) — received sham treatment with the same appearance instrument;
 Link: https://clinicaltrials.gov/study/NCT06791551
-
-SUMMARY:
-
-## NCT06791915
-The Effect of Mechanical Ventilation on Radiofrequency Ablation in The Treatment of Atrial Fibrillation.
-
-Intervention: : Radiofrequency Ablation with FCV. — Treatment of atrial fibrillation patients with radiofrequency ablation under general anesthesia with Flow Controlled Mechanical Ventilation (FCV).
-: Radiofrequency Ablation with VCV. — Treatment of atrial fibrillation patients with radiofrequency ablation under general anesthesia with Volume Controlled Mechanical Ventilation (VCV).
-Link: https://clinicaltrials.gov/study/NCT06791915
 
 SUMMARY:
 

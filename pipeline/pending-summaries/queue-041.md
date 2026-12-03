@@ -1339,16 +1339,6 @@ Link: https://clinicaltrials.gov/study/NCT06902415
 SUMMARY:
 
 
-## NCT04558541
-A Developmental Framework For Linking Phonological And Morpho-syntactic Sequential Pattern Rules In Developmental Language Disorder: Production
-
-Intervention: : Sensitivity to phonological rules — Assess whether children with developmental language disorder (DLD) are sensitive to different phonological patterns that are predicted to align with development of morphosyntax or the lexicon; children with speech sound disorder (SSD) are not predicted to be sensitive to the same phonological patterns.
-: Sensitivity to semantic category cues. — Assess whether all children, including those with DLD, show improved learning of OR rules when a semantic category cue is used.
-Link: https://clinicaltrials.gov/study/NCT04558541
-
-SUMMARY:
-
-
 ## NCT06665074
 Inflammatory Challenge in Human Aggression.
 
@@ -2980,15 +2970,6 @@ Obstructive Sleep Apnea Hypopnea Syndrome (OSAHS) and Transverse Orthodontic Def
 
 Intervention: : over nigtht ventilatory polysomnograph test — Every patient will have an overnight polysomnography test.
 Link: https://clinicaltrials.gov/study/NCT07086612
-
-SUMMARY:
-
-
-## NCT04924712
-Controlled Multicenter Epidemiological Study of Peripheral Leukocyte Populations and Microbiota in Patients With Idiopathic Nephrotic Syndrome (INS)
-
-Intervention: : Measurement of blood immune populations and microbiota distribution. — Measurement of peripheral cell populations by spectral cytometry and in parallel, sequencing of intestinal and urinary bacterial 16S RNA of each patient.
-Link: https://clinicaltrials.gov/study/NCT04924712
 
 SUMMARY:
 

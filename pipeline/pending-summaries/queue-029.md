@@ -891,21 +891,6 @@ Link: https://clinicaltrials.gov/study/NCT05955859
 SUMMARY:
 
 
-## NCT05616988
-Metabolomic Evaluation of Psycho-surgical Synergy on Body Image Restoration After Breast Cancer
-
-Intervention: : psychological-clinical intervention with three days of expressive writing by Pennebaker — The psychological-clinical intervention involves five interviews with three days of expressive writing by Pennebaker. During the psychological-clinical interviews the following aspects will be explored:
-
-* Emotions and expectations related to the breast reconstruction process.
-* Feelings related to the perception of one's own body image to promote an integration between the image of one's body and the aspects related to one's own identity and femininity.
-* Thoughts and feelings related to one's relational and social life.
-
-Expressive writing is a technique devised by Pennebaker (1986), who states that expressing deeper thoughts and feelings through writing can improve the physical and psychological health of the individual. The writing task consists of writing about a traumatic experience or a significant event for the person, for a controlled period (usually 15-30 minutes) and on consecutive days (from 2 to 3 days).
-Link: https://clinicaltrials.gov/study/NCT05616988
-
-SUMMARY:
-
-
 ## NCT07081009
 Evaluation of the Incidence and Risk Factors of Myocardial Injury After Noncardiac Surgery (MINS) in Lumbar Surgery Patients
 
@@ -1982,15 +1967,6 @@ Population Pharmacokinetic of Piperacillin/Tazobactam in Maternal and Neonatal P
 
 Intervention: : Piperacillin Sodium and Tazobactam Sodium for Injection — Piperacillin/Tazobactam, specification: 4g; 0.5g. Anti-infective therapy with piperacillin/tazobactam, specific regimen based on clinical practice, without intervention.
 Link: https://clinicaltrials.gov/study/NCT06076200
-
-SUMMARY:
-
-
-## NCT06219200
-Automatic Voice Analysis for Dysphagia Screening in Neurological Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06219200
 
 SUMMARY:
 

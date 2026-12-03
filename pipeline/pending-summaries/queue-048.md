@@ -10546,15 +10546,6 @@ Link: https://clinicaltrials.gov/study/NCT07154589
 
 SUMMARY:
 
-## NCT07154693
-Wound Healing Following Tooth Extraction and Ridge Preservation Using Resorbable Non-ceramic Calcium Apatite Granules in Type I Bovine Collagen Plugs (OsteoGen®)
-
-Intervention: : Combination 70% FDBA and 30% DFDBA — A combination freeze-dried bone allograft consisting of 70% mineralized FDBA and 30% demineralized FDBA
-: OsteoGen Plug — A synthetic calcium apatite material combined with Type 1 bovine collagen (in a sponge-like product)
-Link: https://clinicaltrials.gov/study/NCT07154693
-
-SUMMARY:
-
 ## NCT07154758
 Optimizing HF Treatment by Registry Screening for Need of Implementation and Referral to the Optimization Outpatient Clinic
 

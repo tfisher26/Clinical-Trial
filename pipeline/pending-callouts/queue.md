@@ -406055,3 +406055,935 @@ Exclusion criteria:
 CALLOUT_HEADING:
 CALLOUT_TEXT:
 
+## NCT06475755
+A Phase II, Prospective, Randomized, Open Label, Multi-center Study of Tislelizumab Combined With Anlotinib and Platinum Doublet Chemotherapy as Neoadjuvant/Adjuvant With Resectable Stage II-IIIB Non-Small Cell Lung Cancer
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. aged 18\~75 years old
+2. histologically confirmed stage IIA to stage IIIB (IIIB term T2/3/4N2) non-small cell lung cancer (staging based on AJCC 9th edition)
+3. ECOG PS score of 0-1;
+4. patients are asked to provide an archived tumor tissue sample (FFPE tissue block or approximately ≥ 6 freshly cut unstained FFPE sections) and a pathology report of this baseline sample for PD-L1 and other biomarker analysis). Biopsy samples are requested at baseline if there are no available archival samples or samples are unavailable.
+5. Adequate organ and marrow function
+6. expected survival ≥ 3 months;
+7. be evaluated by a thoracic surgeon and confirmed to be eligible for R0 resection for the purpose of radical treatment
+8. At least 1 lesion, not previously irradiated, that qualifies as a RECIST 1.1 Target Lesion (TL) at baseline
+"""
+Exclusion criteria:
+"""
+1. those with a known history of CNS metastases;
+2. patients with EGFR mutations or ALK translocations;
+3. those with imaging (CT or MRI) showing tumor invasion of a major blood vessel (e.g., pulmonary artery or superior vena cava) or those with a high likelihood of fatal hemorrhage due to tumor invasion of a major blood vessel during the follow-up study;
+4. prior treatment with immune checkpoint inhibitors, including but not limited to anti-CTLA-4, anti-PD-1 and anti-PD-L1 therapeutic antibodies, and OX-40;
+5. previous systemic antivascular therapy;
+6. current participation in an interventional clinical trial or receipt of another investigational drug or medical intervention within 4 weeks;
+7. presence of active hemoptysis, active diverticulitis, abdominal abscess, gastrointestinal obstruction (or other factors affecting the absorption of oral medications such as inability to swallow, nausea and vomiting, abnormal physiologic function, malabsorption syndrome, etc.) that require clinical intervention
+8. the presence of any signs or history of bleeding constitution; the presence of unhealed wounds, ulcers, or fractures in patients who have experienced any bleeding or hemorrhagic event ≥ CTCAE Grade 3 within 4 weeks prior to enrollment;
+9. class III-IV congestive heart failure with poorly controlled and clinically significant arrhythmias (including QTcF ≥450ms in men and ≥470ms in women);
+10. difficult-to-control hypertension;
+11. history of severe allergy to anlotinib or its prophylactic agents;
+12. any arterial thrombosis, embolism, or ischemia, such as myocardial infarction, unstable angina, cerebrovascular accident, or transient cerebral ischemic attack, that has occurred within 6 months prior to enrollment in therapy
+13. patients whose medical history or test results indicate a hereditary predisposition to bleeding or coagulation disorders that may increase the risk of bleeding
+14. active autoimmune disease requiring systemic treatment or history of autoimmune disease with potential for relapse
+15. patients requiring long-term systemic glucocorticosteroids (patients requiring inhaled or locally injected glucocorticosteroids due to COPD, asthma may be enrolled) or who have received immunosuppressive therapy within 7 days prior to treatment
+16. have an active infection requiring treatment or have used systemic anti-infective medications within one week prior to the first dose;
+17. a history of interstitial lung disease, non-infectious pneumonia, or poorly controlled disease, including pulmonary fibrosis, acute lung disease
+18. a known history of human immunodeficiency virus (HIV) infection, untreated active hepatitis B (defined as HBsAg positivity along with a detectable HBV-DNA copy number greater than 2,000 IU/ml, and active HCV-infected subjects (HCV antibody positivity with HCV-RNA levels above the lower limit of detection);
+19. previous allogeneic stem cell transplantation or organ transplantation.
+20. have received a live vaccine within 30 days prior to the first dose (Cycle 1, Day 1);
+21. pregnant or lactating women;
+22. patients with hypersensitivity to the study drug or excipients;
+23. history or evidence of disease that may interfere with the results of the trial, prevent the subject from participating in the study in its entirety, abnormal values of therapeutic or laboratory tests, or other conditions that, in the opinion of the investigator, make enrollment inappropriate The investigator believes that there are other potential risks that make participation in the study inappropriate;
+24. stage IIIB exclusion of patients with TxN3 non-small cell lung cancer (staging based on AJCC 9th edition);
+25. renal insufficiency: routine urinalysis suggestive of urinary protein ≥++ or confirmed 24-hour urinary protein volume ≥1.0 g;
+26. patients with central squamous cell carcinoma confirmed by imaging and pathology;
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06478290
+Pilot Assessment of the Safety of a Combination of Curcumin, Omega-3, and Vitamin D Supplements (PASCOD) in ACPA+ Individuals
+Keyword hit(s): washout
+
+Inclusion criteria:
+"""
+* Verified to be ACPA+ based on serum testing
+* Age 18 to 65 years old
+* Willing to provide contact information by email, telephone and mailing address
+* Participant agrees to take the supplements every day for 84 days
+* Female participants of child-bearing potential must be willing to ensure that they use contraception during the trial
+* Participant has clinically acceptable laboratory results including routine hematology (CBC) and biochemistry (electrolytes, creatinine, ALT, ALP, GGT, AST, Glucose)
+* In the Investigator's opinion, is able and willing to comply with all trial requirements
+* If participant is currently taking curcumin, vitamin D and/or omega-3 supplements they must agree to a washout period of at least 1 month prior to the start of the trial.
+* Participant agrees to be followed longitudinally in the PRE-RA cohort study, following the completion of this trial.
+* Participant is willing and able to give free informed consent and written consent in English, for participation in the trial.
+
+Exclusion Criteria
+
+The participant may not enter the trial if ANY of the following apply:
+
+* Current use of warfarin or similar anticoagulant medication (at the discretion of the P.I.)
+* Female participant who is pregnant, lactating or planning pregnancy during the course of the trial
+* Female of childbearing potential who is unwilling to use contraception during the trial
+* Scheduled elective surgery or other procedures requiring general anaesthesia during the trial
+* Any significant disease or disorder which, in the opinion of the Investigator, may either put the participant at risk because of participation in the trial, or may influence the result of the trial, or the participant's ability to participate in the trial.
+* Concurrent commitment to enroll in another clinical trial
+* Regular consumption of vitamin D, omega-3, curcumin supplements and/or curcumin containing product within the last 3 months and unwilling to stop consumption for at least a month prior to the start of the trial.
+* Self-report of allergic reaction to fish
+* Participants who indicate that they will not consume the treatments on a daily basis
+* Current consumption of \> 14 drinks per week, (1 drink = 12oz of beer, 5oz of wine or 1.5oz distilled spirits)
+* Participants who report they have had viral or bacterial infection in the last 4 weeks (e.g. COVID-19, the flu, a cold, stomach flu, bladder infection, strep throat), and are not fully recovered. Once fully recovered they can participate.
+* Participant has been recently vaccinated (past 4 weeks). Participant can continue in the trial 1-month after receiving the vaccination.
+* Has vacation/s planned during the trial that may interfere with study monitoring and visit 2. The start of the trial can be adjusted to accommodate planned vacations.
+"""
+Exclusion criteria:
+"""
+The participant may not enter the trial if ANY of the following apply:
+
+* Current use of warfarin or similar anticoagulant medication (at the discretion of the P.I.)
+* Female participant who is pregnant, lactating or planning pregnancy during the course of the trial
+* Female of childbearing potential who is unwilling to use contraception during the trial
+* Scheduled elective surgery or other procedures requiring general anaesthesia during the trial
+* Any significant disease or disorder which, in the opinion of the Investigator, may either put the participant at risk because of participation in the trial, or may influence the result of the trial, or the participant's ability to participate in the trial.
+* Concurrent commitment to enroll in another clinical trial
+* Regular consumption of vitamin D, omega-3, curcumin supplements and/or curcumin containing product within the last 3 months and unwilling to stop consumption for at least a month prior to the start of the trial.
+* Self-report of allergic reaction to fish
+* Participants who indicate that they will not consume the treatments on a daily basis
+* Current consumption of \> 14 drinks per week, (1 drink = 12oz of beer, 5oz of wine or 1.5oz distilled spirits)
+* Participants who report they have had viral or bacterial infection in the last 4 weeks (e.g. COVID-19, the flu, a cold, stomach flu, bladder infection, strep throat), and are not fully recovered. Once fully recovered they can participate.
+* Participant has been recently vaccinated (past 4 weeks). Participant can continue in the trial 1-month after receiving the vaccination.
+* Has vacation/s planned during the trial that may interfere with study monitoring and visit 2. The start of the trial can be adjusted to accommodate planned vacations.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06915428
+Personalized Toolkit Building a Comprehensive Approach to Resource Optimization and Empowerment in Pregnancy & Beyond (PTBCARE+) A Randomized Controlled Trial (RCT) of Personalized Care for Prenatal Stress Reduction and Preterm Birth Disparities Prevention
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Viable, singleton pregnancy, 8+0 to 19+6 weeks, dated by last menstrual period ± ultrasound using standard obstetric criteria per American College of Obstetricians and Gynecologists.
+
+   Gestational age at first ultrasound by last menstrual period (LMP) / Ultrasound method / Measurement agreement with LMP required • Up to 8 weeks 6 days / crown rump length / ± 5 days
+   * 9 weeks 0 days to 13 weeks 6 days / crown rump length / ± 7 days
+   * 14 weeks 0 days to 15 weeks 6 days / standard fetal biometry / ± 7 days
+   * 16 weeks 0 days to 19 weeks 6 days / standard fetal biometry / ± 10 days
+   * Gestational dating / fetal viability must be confirmed by ultrasound prior to enrollment / randomization.
+   * Ultrasound report must include documentation of normal fetal heart rate of ≥ 120 beats per minute, or subsequent medical record documentation of auscultation of fetal heart rate ≥ 120 beats per minute.
+   * Viability must be confirmed / re-confirmed within 7 days of randomization.
+
+   If initial consent occurs early in pregnancy and V1/randomization occur later, viability must be reconfirmed to ensure ongoing eligibility prior to initiating V1 activities (including surveys) and proceeding with randomization.
+2. No signs or symptoms of, or clinical diagnosis of, evolving miscarriage, active preterm labor, preterm prelabor rupture of membranes at the time of enrollment.
+
+   * Cervical dilation at the time of enrollment is an exclusion criterion. However, cervical evaluation and digital cervical exam is not required prior to enrollment.
+
+     (3a) High a priori risk for medically indicated preterm birth - must meet at least one of the following 3 criteria (maternal medical history, prior pregnancy history, or moderate risk factor history)
+   * miPTB criteria #1: Maternal Medical History - any one of the following:
+
+     o Known chronic hypertension requiring medications in the 3 months prior to conception or prior to 22 weeks gestation.
+
+     o At least 2 blood pressure readings 6 hours apart, \<20 weeks gestation, with systolic ≥ 130 mmHg or diastolic ≥ 80 mmHg \*regardless of need for medication or formal diagnosis of hypertension in chart\*
+
+     o Pre-gestational diabetes mellitus.
+     * Diabetes diagnosed \<20 weeks gestation.
+     * Maternal chronic or sub-acute renal disease, including chronic kidney failure, chronic renal insufficiency, glomerulonephritis, lupus nephritis, defined as any:
+
+       \*biopsy proven chronic renal disease history; and/or
+
+       \*serum creatinine ≥ 1.1 mg/dL at any time during pregnancy prior to enrollment, in the absence of other identifiable transient factors per clinician's assessment (e.g., extreme dehydration, cystitis, pyelonephritis); and/or
+
+       \*chronic proteinuria, defined as baseline urine protein:creatinine ratio ≥ 0.30 mg/dL or 24 hour total urine protein ≥ 300 mg in the absence of other identifiable transient factors per clinician's assessment (e.g., extreme dehydration, cystitis, pyelonephritis)
+
+       \*Systemic Lupus Erythematosus
+       * Antiphospholipid Antibody Syndrome
+   * miPTB criteria #2: Prior pregnancy history - any ONE of the following: o Previous pregnancy complicated by preeclampsia or hypertensive disorders of pregnancy at any gestational age, in a singleton gestation; the fetus must not have had major structural anomalies or aneuploidy.
+
+     o Previous history of stillbirth ≥ 16+0 weeks in a singleton gestation; the fetus must not have had major structural anomalies or aneuploidy. The stillbirth etiology must not have been attributed to physical trauma (e.g., domestic violence, motor vehicle accident) or illicit drug use (e.g., cocaine use leading to abruption and stillbirth).
+   * miPTB criteria #3: Any two or more of the following moderate risk factors: o Nulliparity, defined as no prior pregnancy to reach at least 20 weeks gestation note that this is the traditional / classic definition of 'nulliparous' and that there is overlap between nulliparity as defined this way and 'preterm birth' due to cervical insufficiency, which allows for deliveries in the 16-19 week gestational age range to be considered as 'preterm births'
+
+     o Obesity: current or pre-pregnancy body mass index ≥30 kg/m\^2
+
+     o Family history: first degree relative with a history of preeclampsia
+
+     o Advanced maternal age: maternal age ≥ 35 years at estimated date of confinement
+
+     o Prior adverse obstetric history - one or more of the following:
+
+     \- history of low birth weight or small for gestational age baby in a singleton gestation, defined as weight \<10% for gestational age and fetal sex; the fetus must not have had major structural anomalies or aneuploidy.
+
+     \- history of adverse pregnancy outcome in a singleton gestation; the fetus must not have had major structural anomalies or aneuploidy.
+
+     o Long interpregnancy interval: ≥ 10 year (3650 day) pregnancy interval, defined as the time (in days) between the date of delivery of the last pregnancy to reach ≥ 20 weeks gestation and the first day of the last menstrual period for the current pregnancy.
+
+     o Black or African-American race (as a proxy for underlying racism) - self-reported. Participants who self-identify as being of more than one racial group will be considered to be of Black race for the purposes of this criterion if one of the racial groups is Black or African-American.
+     * Low socioeconomic status, defined as one or more of the following: housing or food insecurity noted in chart within the last year, self-pay or Medicaid insurance, less than high school education
+
+and/or
+
+(3b) High a priori risk for spontaneous preterm birth - must meet at least one of the following 2 criteria (prior pregnancy history or current pregnancy course)
+
+* sPTB criteria #1: Prior pregnancy history
+
+  * EITHER a history of a delivery of a singleton, non-anomalous baby between 16+0 and 34+6 weeks gestation or delivery of a twin, non-anomalous pregnancy between 160 /7and 276 /7 weeks gestation due to spontaneous preterm labor, preterm premature rupture of membranes, cervical insufficiency, or placental abruption - Chart documentation of prior preterm birth, the gestational age of the prior preterm birth (referred to as the 'qualifying delivery') should be determined. If the gestational age at delivery is obtained directly from the medical record and more than one gestational age appears, the greater of the two will be used assuming that neither is the 'source document' (i.e. an ultrasound report with a due date, a c-section report, a delivery note, etc).
+
+Use the following table as a validation of the previous delivery. For example, if the infant was male and weighed more than 2763 grams (6 pounds, 1.5 ounces) then the patient would be ineligible based on history of a preterm birth criteria. This table should only be used to determine whether the qualifying delivery is most likely to be preterm less than 35 weeks gestation when the gestational age CANNOT be verified/calculated by review of the medical records or is not available in the medical records.
+
+Gestational age 90th percentile - boys 90th percentile - girls 33 weeks \> 2488g 5 lbs 7.8 oz \> 2116g 4 lbs 10.6 oz 34 weeks \> 2763g 6 lbs 1.5 oz \> 2379g 5 lbs 3.9 oz 35 weeks \> 3084g 6 lbs 12.8 oz \> 2661g 5 lbs 13.9 oz
+
+* Documented history of a prior pregnancy complicated by asymptomatic cervical shortening \<25mm between 16+0 and 23+6 weeks gestation or cervical dilation ≥ 0.5cm requiring cervical cerclage placement prior to 24+0 weeks gestation, even if delivery ultimately occurred ≥ 35 weeks gestation or at term.
+
+  • sPTB criteria #2: Current pregnancy course
+* Asymptomatic cervical shortening \<25mm in the current pregnancy, diagnosed by transvaginal ultrasound that is performed ≥14+0 weeks gestation, per Registered Diagnostic Medical Sonographer(RDMS) certified Sonographer or physician with transvaginal ultrasound training program (or similar) qualifications
+* Cervical cerclage in situ in the current pregnancy due to concern for risk of preterm birth, at the discretion of the primary obstetric provider
+
+  (4) Ability to provide written, informed consent in English or Spanish
+
+  (5) Planned prenatal care at the University of North Carolina at Chapel Hill obstetrics clinics and planned delivery at the University of North Carolina Women's Hospital (Chapel Hill, NC).
+"""
+Exclusion criteria:
+"""
+1. Participation in another intervention based clinical trial during pregnancy that is deemed, at the discretion of the investigative team for the current study or the other concurrent study, to conflict with this research and/or confound the study results.
+
+   o There are some concurrent studies, even those designed to test an intervention, which may be compatible with the current study; this will be reviewed by the investigative leadership team on a case-by-case basis.
+2. Previous participation in the PTBCARE+ program in another pregnancy, with randomization to the PTBCARE+ (active intervention) group.
+3. Current, ongoing, illicit drug use ≥ 12 weeks gestation.
+
+   * Use of tobacco and/or marijuana products is not an exclusion.
+   * Receiving treatment for opioid use disorder with methadone, suboxone, or similar in an approved treatment program is not an exclusion.
+4. History of radical trachelectomy
+5. Planned voluntary termination of pregnancy.
+6. Heavy vaginal bleeding or large subchorionic hemorrhage - defined as:
+
+   * Bleeding as primary reason for unplanned clinic evaluation or emergency room visit within 14 days of potential enrollment
+   * Subjective bleeding accompanied by ≥ 4 point drop in the hematocrit within 14 days of potential enrollment
+   * Subchorionic hemorrhage or abruption on formal ultrasound with a volume ≥ 64 cubic cm (4cm x 4cm x 4cm) within 14 days of potential enrollment
+7. Major congenital anomaly such as major structural deficit of the heart, lungs, brain, or other major organ system
+
+   1. Mild renal abnormalities, clubfoot, isolated cleft lip/palate, etc. in the fetus are not a reason for exclusion.
+   2. Isolated 'soft markers' for aneuploidy (such as choroid plexus cysts, echogenic bowel, etc.) are not a reason for exclusion.
+   3. If a major congenital anomaly is diagnosed \*after\* enrollment, the patient will continue to participate in the study, however, the investigators will plan to analyze the study results with and without these individuals included.
+8. Positive aneuploidy screening test (traditional biochemical assay, e.g., quad screen - risk of aneuploidy of 1:25 or higher or cell free deoxynucleic acid (DNA) test result that is screen positive for trisomy 13, trisomy 18, trisomy 21, or sex chromosome abnormality) in the absence of definitive fetal karyotype evaluation.
+
+   * Definitive fetal karyotype evaluation can only be obtained through direct testing of the tissue from the conceptus - by chorionic villus sampling or amniocentesis during pregnancy.
+   * The term "suspected aneuploidy" is commonly used in the medical record but this is not a diagnosis and by itself is not informative and not an exclusion criteria.
+9. Cystic hygroma or abnormally thickened nuchal translucency ≥ 3 mm at any time in the current gestation, regardless of subsequent diagnostic testing results.
+
+   * Note that a cystic hygroma remains an exclusion criterion regardless of subsequent diagnostic testing results because fetuses with this history carry an elevated risk of major congenital heart disease.
+   * Fetal echocardiogram is most accurately performed at 22-24 weeks gestation, which is later than the enrollment gestational age window.
+10. Polyhydramnios at or prior to enrollment.
+
+    o Polyhydramnios is defined as a maximum vertical pocket ≥ 8.0 cm, given that polyhydramnios \<22 weeks has a high likelihood of being associated with congenital anomalies/aneuploidy and/or preterm birth due to preterm prelabor rupture of membranes.
+11. For potential participants who meet eligibility criteria ONLY due to prior spontaneous or medically indicated preterm birth: if the prior preterm birth was in a pregnancy complicated by twins, confirmed fetal aneuploidy, or major congenital fetal anomalies in the absence of another pregnancy meeting inclusion criteria they are not eligible.
+12. Known HIV positive with viral load greater than 1,000 copies/mL or cluster of differentiation 4 (CD4) count less than 350/mm\^3
+13. Unwillingness to undergo randomization.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07033598
+A Randomized Phase 2 Study of Pacritinib vs. Hydroxyurea in Patients With Advanced Proliferative Chronic Myelomonocytic Leukemia
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Diagnosis of CMML-1 (5th WHO classification), with \<10% bone marrow blasts on morphology and \<5% peripheral blood blasts. A standard-of-care bone marrow aspirate and biopsy obtained within 3 months before randomization may serve as baseline if blood counts are stable, and there is no suspected transformation or clinically meaningful progression.
+* Proliferative disease, defined as white blood cell count ≥10 × 10⁹/L.
+* Advanced disease, defined as at least one of the following features during screening: spleen palpable ≥5 cm below the lower costal margin in the midclavicular line; TSS ≥20; hemoglobin \<10 g/dL; or platelet count \<100 × 10⁹/L. If spleen palpation is not feasible or reliable, craniocaudal spleen length of ≥12 cm by ultrasound is considered splenomegaly.
+* ECOG performance status ≤2.
+* Adequate organ function: AST and ALT ≤3 × ULN, total bilirubin ≤4 × ULN (≤8 × ULN in participants with Gilbert's syndrome), eGFR \>30 mL/min/1.73 m², absolute neutrophil count ≥0.5 × 10⁹/L, PT and PTT ≤1.5 × ULN.
+* Women of childbearing potential must have a negative serum pregnancy test within 7 days prior to enrollment and, along with male participants, must agree to use a highly effective method of contraception from the first dose through 30 days after the last dose of pacritinib, and through 6 months after the last dose of hydroxyurea for women of childbearing potential (12 months for male participants).
+"""
+Exclusion criteria:
+"""
+* Active malignancy diagnosed within the past 2 years, except for curatively treated non-invasive cancers (e.g., basal/squamous cell skin cancer, low-risk prostate cancer on stable endocrine therapy with PSA stable ≥3 months).
+* Allogeneic hematopoietic stem cell transplant within 12 months prior to enrollment, or requiring immunosuppressive therapy within 6 months before enrollment.
+* Likely to undergo allogeneic hematopoietic stem cell transplant within 6 months, per investigator assessment.
+* Prior systemic treatment with any JAK inhibitor.
+* Treatment with hypomethylating agents or cytotoxic chemotherapy (excluding hydroxyurea) within 28 days prior to enrollment.
+* Participation in another interventional study or use of experimental therapy within 28 days or 5 half-lives, whichever is longer.
+* Use of hematologic support drugs within 28 days prior to enrollment. Supportive care permitted.
+* Use of strong CYP3A4 inhibitors or inducers within 14 days or 5 half-lives before enrollment, whichever is shorter.
+* Use of systemic anticoagulants or antiplatelets (except aspirin ≤100 mg/day) within 14 days prior. Therapeutic anticoagulation allowed if stable for ≥90 days without bleeding events.
+* CTCAE Grade ≥2 bleeding within 3 months prior to enrollment, unless due to a reversible cause (e.g., trauma, surgery).
+* QTcF \>450 ms (men) or \>470 ms (women); QTcF up to 480 ms allowed if QRS \>100 ms. QTcF may be repeated if affected by reversible factors.
+* CTCAE Grade ≥3 cardiac event within 3 months before enrollment.
+* Symptomatic heart failure with limitations on ordinary activity.
+* Uncontrolled infection at study entry.
+* Moderate/severe hepatic impairment (Child-Pugh B or C), or active viral hepatitis:
+
+  * HBV: HBsAg+ or HBV DNA detectable excluded.
+  * HCV: HCV Ab+ but RNA negative allowed.
+* Uncontrolled HIV or detectable viral load while on antiretrovirals.
+* Known hypersensitivity to pacritinib or its excipients (microcrystalline cellulose, polyethylene glycol, magnesium stearate).
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07134296
+MRI-guided Rectal Cancer Preservation Program
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Patients aged 18 or older with primary Stage II (T3-4, N0) or Stage III (any T, N1-2) biopsy-proven rectal cancer
+* No prior radiation therapy to the target areas;
+* ECOG 0-2 with medical status not contraindicating treatment with radical intent including TNT and TME (if required) and with basal laboratory values as follows:
+
+  * Absolute neutrophil count (ANC) ≥ 1,000 cells/mm3
+  * Platelets ≥ 50,000 cells/mm3.
+  * Hemoglobin ≥ 8.0 g/dl.
+  * Alanine aminotransferase (ALT) or aspartate aminotransferase (AST) \< 4 x upper limit of normal.
+  * Total bilirubin \< 2 x upper normal mg/dL.
+  * Alkaline phosphatase \< 4 x upper limit of normal.
+"""
+Exclusion criteria:
+"""
+* Patient unable to undergo an MRI examination
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07280325
+Moxie: A Self-management Education and Support Program Using Advertising Principles to Reduce Rehospitalization for Cardiovascular-related Illnesses
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+Eligible participants will be adults aged 40-85 years who are being discharged to their home from general internal medicine or family medicine inpatient services (hospitalist) in one of 10 Alberta acute care facilities, whose admitting diagnosis was diabetes, coronary artery disease, heart failure, chronic kidney disease, or hypertension (see appendix for list of inclusion diagnoses).
+"""
+Exclusion criteria:
+"""
+Individuals who live at the same address/household as a person who is already in the study and/or those discharged from hospitals to continuing care facilities, rehabilitation facilities or another hospital will not be eligible to take part in the study. Individuals whose goals of care at the time of discharge from acute care were oriented towards comfort (i.e. C1 or C2 Goals of Care) will not be eligible to take part in the study. Individuals with markers indicating lack of competency/capacity in their inpatient ConnectCare record such as anything but full capacity on the medical record (i.e. "incapacitated" or "needs review"), or presence of an alternative decision maker, agent, or legal guardian listed on the medical record.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07511023
+Phase 2 Trial Of Sacituzumab Tirumotecan For Treatment Of Refractory Metastatic Or Unresectable Squamous Cell Carcinoma Of The Anus/Rectum
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+Eligibility Criteria
+
+1. Participants must have histologically or cytologically confirmed squamous cell carcinoma of the anus or rectum that is metastatic or unresectable at the discretion of the treating investigator.
+2. Participants must have measurable disease according to the standard RECIST version 1.1 as assessed by the local site investigator/radiology. Measurable disease is defined as at least one lesion that can be accurately measured in at least one dimension (longest diameter to be recorded for non-nodal lesions and short axis for nodal lesions) as ≥20 mm (≥2 cm) by chest x-ray or as ≥10 mm (≥1 cm) with CT scan, MRI, or calipers by clinical exam. Lesions situated in a previously irradiated area are considered measurable if progression has been shown in such lesions.
+3. Participants must have been treated with at least one, but no more than three, prior line(s) of systemic treatment, including prior cytotoxic chemotherapy and immunotherapy, for incurable advanced or metastatic SCC of the anal canal. Prior cytotoxic chemotherapy for metastatic disease is not required for participants who develop new metastatic lesions during or within 6 months of completion of chemoradiation for limited-stage disease.
+4. Participants must be ≥18 years old.
+5. ECOG performance status 0 or 1.
+6. Ability to understand and the willingness to sign a written informed consent document. 7. For male participants, if capable of producing sperm, the participant agrees to the following during the intervention period and for at least the time needed to eliminate the study intervention after the last dose of study intervention. The length of time required to continue contraception for Sacituzumab tirumotecan is 120 days. o Refrains from donating sperm o Uses a penile/external condom when having penile-vaginal intercourse with a nonparticipant of childbearing potential who is not currently pregnant PLUS partner use of an additional contraceptive method (refer to Section 14.3.3), as a condom may break or leak.
+
+8\. Contraceptive use should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. If the contraception requirements in the local label for any of the study interventions are more stringent than the requirements above, the local label requirements are to be followed.
+
+9\. Note: If the participant is azoospermic (vasectomized or secondary to medical cause, documented from the site personnel's review of the participant's medical records, medical examination, or medical history interview), no contraception is required.
+
+10\. For female participants, a participant assigned female sex at birth is eligible to participate if not pregnant or breastfeeding, and at least one of the following conditions applies:
+
+* Is not a POCBP, OR OR o Is a POCBP and:
+
+  * Uses a contraceptive method that is highly effective (with a failure rate of 1% per year), with low user dependency, or is abstinent from penile-vaginal intercourse as their preferred and usual lifestyle (abstinent on a long-term and persistent basis), as described in Appendix 4 during the intervention period and for at least the time needed to eliminate the study intervention after the last dose of study intervention. The participant agrees not to donate eggs (ova, oocytes) to others or freeze/store eggs during this period for the purpose of reproduction. The length of time required to continue contraception for sacituzumab tirumotecan is 210 days.
+  * The investigator should evaluate the potential for contraceptive method failure (ie, noncompliance, recently initiated) in relationship to the first dose of study intervention. Contraceptive use by POCBPs should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. If the contraception requirements in the local label for any of the study interventions are more stringent than the requirements above, the local label requirements are to be followed.
+  * Has a negative highly sensitive pregnancy test (urine or serum) as required by local regulations within 24 hours (for a urine test) or 72 hours (for a serum test) before the first dose of study intervention. If a urine test cannot be confirmed as negative (eg, an ambiguous result), a serum pregnancy test is required. In such cases, the participant must be excluded from participation if the serum pregnancy result is positive. Additional requirements for pregnancy testing during and after study intervention are in Section 6.3.1.
+  * Abstains from breastfeeding during the study intervention period and for at least 10 days after study intervention.
+  * Medical history, menstrual history, and recent sexual activity has been reviewed by the investigator to decrease the risk for inclusion of a POCBP with an early undetected pregnancy.
+
+    11\. Has provided an archival tumor tissue sample or most recently obtained core, incisional, or excisional biopsy of a tumor lesion from any site not previously irradiated. Tumors that have grown following previous radiotherapy are permitted. Sites should follow local guidelines regarding fresh tissue collection. Tissue is required for determination of TROP2 status by the supporting company's (Merck) central laboratory.
+
+    12\. Participants who have AEs due to previous anticancer therapies must have recovered to Grade ≤1 or baseline (except for alopecia and vitiligo). Participants with endocrine-related AEs who are adequately treated with hormone replacement therapy are eligible.
+
+    13\. Adequate laboratory evaluation (within 10 days before the start of study intervention), defined as:
+* ANC ≥1,500/mcL
+* Hemoglobin ≥ 9.0 gm/dL
+* Platelet count ≥100,000/mcL
+* Total bilirubin ≤ 1.5x \~ institutional upper limit of normal (ULN) OR direct bilirubin ≤ULN for participants with total bilirubin levels \>1.5 × ULN
+* AST(SGOT)/ALT(SGPT) ≤ 2.5x\~ ULN (≤5 × ULN for participants with liver metastases)
+* Creatinine clearance (CrCl) ≥ 30 mL/min
+* INR or PT and aPTT ≤ 1.5x\~ ULN unless participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants
+
+  * Criteria must be met without colony-stimulating factors, erythropoietin dependency, and without pRBC transfusion within the preceding 2 weeks.
+  * Criteria must be met without albumin supplementation within the last 72 hours.
+  * CrCl is calculated by the Cockcroft-Gault CrCl formula = \[\[140 - age (years)\] × weight (kg)\] / \[72 × serum Cr (mg/dL) × 0.85 for female participants\]. As an alternative, CrCl can be determined from a 24-hour urine collection.
+
+    14\. Be willing and able to comply with study procedures, laboratory tests, and other requirements of the study.
+
+    15\. HIV-infected participants must have well-controlled HIV on ART, defined as:
+* Having a CD4+ T-cell count ≥350 cells/mm3 at the time of screening
+* Having achieved and maintained virologic suppression, defined as confirmed HIV RNA level below 50 or the LLOQ using the locally available assay, at the time of screening and for at least 12 weeks before screening
+* Absence of any AIDS-defining opportunistic infections within the past 12 months
+* Being on a stable regimen, without changes in drugs or dose modification, for at least 4 weeks before start of treatment and agreeing to continue ART throughout the study. The ART regimen must not contain any antiretroviral medications that are strong CYP3A4 inducers/inhibitors/substrates. Refer to https://www.fda.gov/drugs/drug-interactionslabeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers. Please note that this list is not exhaustive and that investigators should review the locally approved label for all concomitant therapy to ensure it is not a strong inducer/inhibitor/substrate of CYP3A4. HIV testing at screening is not required unless:
+
+  * There is a known history of HIV infection
+  * Mandated by local guidelines 16. Participants who are HBsAg positive are eligible if they have received HBV antiviral therapy for at least 4 weeks and have undetectable HBV viral load before start of treatment. Participants should remain on antiviral therapy throughout study intervention and follow local guidelines for HBV antiviral therapy post completion of study intervention. Hepatitis B testing at screening is not required unless: o There is a known history of HBV infection o Mandated by local guidelines 17. Participants with a history of HCV infection are eligible if HCV viral load is undetectable at screening. Participants must have completed curative antiviral therapy at least 4 weeks before start of treatment. Hepatitis C testing at screening is not required unless: o There is a known history of HCV infection o Mandated by local guideline
+
+Exclusion Criteria
+
+1. Has a history of documented severe dry eye syndrome, severe Meibomian gland disease and/or blepharitis, or severe corneal disease that prevents/delays corneal healing.
+2. Has active inflammatory bowel disease requiring immunosuppressive medication or previous history or inflammatory bowel disease (eg, Crohn's disease, ulcerative colitis, or chronic diarrhea).
+3. Has uncontrolled, significant cardiovascular disease or cerebrovascular disease, including New York Heart Association Class III or IV congestive heart failure, unstable angina, myocardial infarction, uncontrolled symptomatic arrhythmia, prolongation of QTcF interval to \>480 ms, and/or other serious cardiovascular and cerebrovascular disease within 6 months before the first dose of study intervention.
+4. Exposure to prior systemic anticancer therapy or radiotherapy within 2 weeks before the first dose of study intervention, has radiation-related toxicities, requiring corticosteroids, and/or has had radiation pneumonitis.
+5. Note: Two weeks or fewer of palliative radiotherapy for non-CNS disease is permitted. The last radiotherapy treatment must have been performed at least 7 days before the first dose of study intervention.
+6. Receipt of any other investigational agent(s) or investigational device within 4 weeks before the first dose of study intervention.
+7. Is currently enrolled on another therapeutic clinical trial. Concurrent enrollment on another therapeutic clinical trial or any trial designed to impact the efficacy of anti-cancer therapy is prohibited.
+8. Prior treatment with a topoisomerase 1 inhibitor-containing ADC.
+9. Prior treatment with irinotecan or topotecan.
+10. Prior treatment with a TROP2-targeted ADC.
+11. Receipt of a live or live-attenuated vaccine within 30 days before the first dose of study intervention. Administration of killed vaccines are allowed.
+12. Treatment with strong inhibitors or inducers of cytochrome P450 3A4 enzyme (CYP3A4) within 2 weeks prior to the first dose and during the study treatment.
+13. Has a known additional malignancy that is progressing or has required active treatment within the past 3 years.
+14. Note: Participants with basal cell carcinoma of the skin, squamous cell carcinoma of the skin, or carcinoma in situ (excluding carcinoma in situ of the bladder) who have undergone potentially curative resection are not excluded.
+15. Note: Participants with low-risk early-stage prostate cancer (T1-T2a, Gleason score ≤6, and PSA \<10 ng/mL) either treated with definitive intent or untreated in active surveillance with stable disease are not excluded.
+16. Has known active CNS metastases and/or carcinomatous meningitis. Participants with previously treated brain metastases may participate provided they are radiologically stable (ie, without evidence of progression) for at least 4 weeks as confirmed by repeat imaging performed during study screening, are clinically stable, and have not required steroid treatment for at least 14 days before the first dose of study intervention.
+17. Has an active infection requiring systemic therapy other than those permitted in Section 4.1.
+18. Severe hypersensitivity (Grades ≥3) to study intervention, any of their excipients, and/or to another biologic therapy.
+19. Has had major surgery or significant traumatic injury within 4 weeks before the first dose of study intervention. Anticipation of the need for major surgery during the course of treatment with study intervention is also exclusionary.
+20. Note: Participants who underwent major surgery must have adequately recovered from toxicity and/or complications from the surgery before starting study intervention.
+21. Has a history of (noninfectious) pneumonitis/interstitial lung disease that required steroids or has current pneumonitis/interstitial lung disease.
+22. History or current evidence of any condition, therapy, laboratory abnormality, or other circumstance that might confound the results of the study or interfere with the participant's ability to cooperate with the requirements of the study, such that it is not in the best interest of the participant to particip
+"""
+Exclusion criteria:
+"""
+1. Has a history of documented severe dry eye syndrome, severe Meibomian gland disease and/or blepharitis, or severe corneal disease that prevents/delays corneal healing.
+2. Has active inflammatory bowel disease requiring immunosuppressive medication or previous history or inflammatory bowel disease (eg, Crohn's disease, ulcerative colitis, or chronic diarrhea).
+3. Has uncontrolled, significant cardiovascular disease or cerebrovascular disease, including New York Heart Association Class III or IV congestive heart failure, unstable angina, myocardial infarction, uncontrolled symptomatic arrhythmia, prolongation of QTcF interval to \>480 ms, and/or other serious cardiovascular and cerebrovascular disease within 6 months before the first dose of study intervention.
+4. Exposure to prior systemic anticancer therapy or radiotherapy within 2 weeks before the first dose of study intervention, has radiation-related toxicities, requiring corticosteroids, and/or has had radiation pneumonitis.
+5. Note: Two weeks or fewer of palliative radiotherapy for non-CNS disease is permitted. The last radiotherapy treatment must have been performed at least 7 days before the first dose of study intervention.
+6. Receipt of any other investigational agent(s) or investigational device within 4 weeks before the first dose of study intervention.
+7. Is currently enrolled on another therapeutic clinical trial. Concurrent enrollment on another therapeutic clinical trial or any trial designed to impact the efficacy of anti-cancer therapy is prohibited.
+8. Prior treatment with a topoisomerase 1 inhibitor-containing ADC.
+9. Prior treatment with irinotecan or topotecan.
+10. Prior treatment with a TROP2-targeted ADC.
+11. Receipt of a live or live-attenuated vaccine within 30 days before the first dose of study intervention. Administration of killed vaccines are allowed.
+12. Treatment with strong inhibitors or inducers of cytochrome P450 3A4 enzyme (CYP3A4) within 2 weeks prior to the first dose and during the study treatment.
+13. Has a known additional malignancy that is progressing or has required active treatment within the past 3 years.
+14. Note: Participants with basal cell carcinoma of the skin, squamous cell carcinoma of the skin, or carcinoma in situ (excluding carcinoma in situ of the bladder) who have undergone potentially curative resection are not excluded.
+15. Note: Participants with low-risk early-stage prostate cancer (T1-T2a, Gleason score ≤6, and PSA \<10 ng/mL) either treated with definitive intent or untreated in active surveillance with stable disease are not excluded.
+16. Has known active CNS metastases and/or carcinomatous meningitis. Participants with previously treated brain metastases may participate provided they are radiologically stable (ie, without evidence of progression) for at least 4 weeks as confirmed by repeat imaging performed during study screening, are clinically stable, and have not required steroid treatment for at least 14 days before the first dose of study intervention.
+17. Has an active infection requiring systemic therapy other than those permitted in Section 4.1.
+18. Severe hypersensitivity (Grades ≥3) to study intervention, any of their excipients, and/or to another biologic therapy.
+19. Has had major surgery or significant traumatic injury within 4 weeks before the first dose of study intervention. Anticipation of the need for major surgery during the course of treatment with study intervention is also exclusionary.
+20. Note: Participants who underwent major surgery must have adequately recovered from toxicity and/or complications from the surgery before starting study intervention.
+21. Has a history of (noninfectious) pneumonitis/interstitial lung disease that required steroids or has current pneumonitis/interstitial lung disease.
+22. History or current evidence of any condition, therapy, laboratory abnormality, or other circumstance that might confound the results of the study or interfere with the participant's ability to cooperate with the requirements of the study, such that it is not in the best interest of the participant to particip
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07638332
+A Single-Center, Open-Label, Phase 1/2 Clinical Trial to Evaluate the Safety and Efficacy of LB-DTK-BKV in Patients With BK Virus-Associated Hemorrhagic Cystitis Following Allogeneic Hematopoietic Stem Cell Transplantation in Children, Adolescents, and Adults
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+1. Patients who have undergone allogeneic hematopoietic stem cell transplantation, including pediatric and adolescent patients as well as adults who were 12 years of age or older at the time of transplantation. However, only adults aged 19 years or older are eligible for enrollment in Phase 1.
+2. Patients diagnosed with BK virus-associated hemorrhagic cystitis who meet all three of the following criteria.
+
+   * Clinical symptoms and signs of cystitis, such as lower abdominal pain and dysuria
+   * Hematuria of grade 2 or higher according to the Bedi criteria
+   * Detection of BKV \>7log10 copies/mL in urine
+3. Subjects confirmed by the investigator to be unresponsive to treatment despite at least 7 days of standard inpatient therapy.
+4. Patients with evidence of neutrophil engraftment, defined as an absolute neutrophil count (ANC) maintained at 0.5 × 10³/μL or higher for 3 consecutive days following allogeneic hematopoietic stem cell transplantation.
+5. Patients for whom at least 21 days (D+21) have elapsed since allogeneic hematopoietic stem cell transplantation as of the screening date.
+6. Patients who are able to reduce their steroid dosage to 0.5 mg/kg/day of prednisolone (or an equivalent dose) or less.
+7. For women of childbearing potential, those who tested negative on a pregnancy test (blood test) performed on the screening visit.
+8. Female subjects or male subjects with female partners who agree to use the following contraceptive methods during the duration of this clinical trial and who meet the following criteria:
+
+   * Female participants or male participants with female partners who are postmenopausal (diagnosed with non-therapy-induced amenorrhea for 12 months or more or menopause)
+   * Female subjects or the female partners of male subjects who are surgically sterile (i.e., lacking ovaries and/or a uterus)
+   * Individuals who have agreed to strict abstinence during the clinical trial period \[For female participants, intermittent abstinence (e.g., withdrawal during ovulation, the basal body temperature method, or withdrawal after ovulation) does not constitute agreement to abstinence\]
+   * If the female subject or the female partner of a male subject is a woman of childbearing potential (WOCBP) who has not undergone sterilization, those who meet the following criteria:
+
+     * Hormonal contraceptives (implant, patch, oral)
+     * Intrauterine devices
+     * Dual barrier method (simultaneous use of the following two contraceptive methods: male condoms, female condoms, cervical caps, contraceptive diaphragms, contraceptive sponges)
+9. Individuals who have voluntarily decided to participate in this clinical trial and have provided written consent to comply with the restrictions.
+10. Individuals deemed suitable as trial subjects through screening tests (vital signs, physical examination, medical and surgical history, electrocardiogram, laboratory tests, etc.).
+"""
+Exclusion criteria:
+"""
+1. Individuals who have received treatment with ATG (Antithymocyte Globulin), Campath (Alemtuzumab), or other T-cell immunosuppressive monoclonal antibodies within 28 days prior to the first dose.
+2. Patients with hemorrhagic cystitis caused by adenovirus (excluded via urine PCR)
+3. Patients with bacterial growth in urine culture (excluded via bacterial culture)
+4. Individuals who meet any of the following criteria at the time of screening:
+
+   * Uncontrolled hypertension
+
+     * Systolic BP ≥ 160 mmHg or diastolic BP ≥ 100 mmHg despite taking antihypertensive medication.
+   * Uncontrolled diabetes: Severe diabetes is defined as follows.
+
+     * Severe hyperglycemia with HbA1C ≥ 10.0%
+     * Individuals who have been hospitalized for diabetic ketoacidosis within the past 12 weeks.
+     * Individuals who have received emergency treatment or been hospitalized within the past 12 weeks for severe hypoglycemia (glucose \<54 mg/dL) accompanied by seizures and loss of consciousness.
+   * Human Immunodeficiency Virus (HIV) infection
+   * Hepatitis B Virus (HBV) infection. However, individuals who are HBsAg-negative and Anti-HBcAb-positive are not subject to this exclusion criterion.
+   * Hepatitis C Virus (HCV) infection
+   * Tuberculosis
+   * Syphilis
+   * Moderate or severe liver damage \[Aspartate aminotransferase (AST) or Alanine aminotransferase (ALT) \> 5 times the upper limit of normal (ULN)\]
+   * Patients with other uncontrolled infections. However, the following cases are considered controlled infections and do not meet the exclusion criteria.
+
+     * Bacterial infection Patients must be undergoing definitive antibiotic treatment for the infection and must have shown no signs of progression of the infection for 72 hours prior to enrollment in this clinical trial.
+     * Fungal infection The patient must be receiving systemic antifungal therapy and must have shown no signs of infection progression for 1 week prior to enrollment in this clinical trial.
+5. Patients who have undergone allogeneic hematopoietic stem cell transplantation within 28 days prior to the scheduled first dose, or who have received donor lymphocyte infusion (DLI) within 28 days prior to enrollment in this clinical trial.
+6. Active acute graft-versus-host disease (GvHD) of grade 3 or higher.
+7. Patients requiring urgent anticancer therapy due to rapid tumor progression.
+8. Patients with a history of substance abuse within 24 weeks prior to administration of the investigational drug, or patients suspected of taking drugs of concern based on medical history and physical examination.
+9. Patients requiring vasopressors.
+10. Patients who have previously shown hypersensitivity to T-cell therapy.
+11. Patients with a history of autoimmune disease.
+12. Patients with hemophilia who are at risk of severe bleeding during administration, or patients receiving anticoagulants.
+13. Patients who have received another investigational drug within 24 weeks prior to administration of the investigational drug.
+14. Patients with a life expectancy of less than 24 hours at the time of the screening visit.
+15. Patients deemed ineligible for participation in this clinical trial by the investigator.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07705100
+Clinical Feasibility Study of Upright, Low-dose, High-resolution, 3D Breast CT (UBCT).
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+For the screening cohort, the inclusion criteria are, women:
+
+* (1) who were 40 years of age or older (typical screening age range), and,
+* (2) who were asymptomatic, and,
+* (3) who underwent or scheduled to undergo a standard-of-care 2-view bilateral digital breast tomosynthesis screening exam.
+
+For the diagnostic cohort, the inclusion criteria are, women:
+
+* (1) who were 40 years of age or older, and,
+* (2) who underwent a standard-of-care 2-view bilateral digital breast tomosynthesis exam, and,
+* (3) who were assigned BI-RADS category 4 or 5 after diagnostic work-up and are scheduled for biopsy.
+"""
+Exclusion criteria:
+"""
+* Males
+* Women less than 40 years old
+* pregnant or lactating women
+* women with physical limitations (e.g., kyphosis) that may prohibit UBCT exam
+* women who have received radiation treatments to the thorax
+* women who have participated in a prior breast clinical trial that gave additional radiation dose
+* women who have received large numbers of diagnostic x-ray examinations for monitoring of disease such as tuberculosis, and severe scoliosis.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07728097
+A Phase 3b/4, Interventional, Prospective, Multicenter, Open-Label Study Evaluating the Effectiveness of a Gradual Titration Regimen to Optimize CBD-OS as Add-On Therapy in Adults With Lennox-Gastaut Syndrome
+Keyword hit(s): caregiver, washout
+
+Inclusion criteria:
+"""
+1. Has a confirmed clinical diagnosis of LGS with a history of seizures and actively experiencing seizures within 6 months of screening.
+2. Is naïve to CBD-OS treatment or has been off CBD-OS treatment for at least 3 months prior to screening.
+3. Is willing to maintain any factors expected to affect seizures (eg, alcohol consumption, smoking, concomitant medication usage) stable for the duration of the study.
+4. Is currently treated with at least 1 ASM, but no more than 3 ASMs, and is on a stable regimen for at least 4 weeks prior to screening.
+5. Adequate contraceptive precautions
+6. Participant has a primary caregiver/legally authorized representative (LAR) who is willing and able, in the investigator's opinion, to participate throughout the duration of the study and to comply with all study requirements
+7. Experienced at least 4 or more countable major motor seizures (isolated seizures or seizures occurring in a cluster) during the 5-week Baseline Period preceding treatment.
+8. Caregiver completed at least 80% of seizure diary entries during the Baseline Period with no more than 3 consecutive days of missing entries.
+"""
+Exclusion criteria:
+"""
+1. Has a significant psychiatric illness
+2. Has an illness during the 4 weeks prior to screening other than epilepsy which, in the investigator's opinion, could affect study outcomes or seizure frequency.
+3. Has history of SE in the 3 months prior to screening.
+4. Has any other significant disease other than epilepsy, which, in the investigator's opinion, may either put the participant, other participants, or site staff at risk because of participation in the study, may influence the result of the study, or may affect the participant's ability to take part in the study.
+5. Has previously undergone significant surgery for epilepsy in the 6 months prior to screening or planned to undergo surgery for epilepsy during the study.
+6. Is currently using or has in the past used recreational or medicinal cannabis or synthetic cannabinoid-based medications, products, or supplements within the 3 months prior to screening and is not willing to undergo a 1-month washout period before being rescreened.
+7. Has initiated felbamate within the 12 months prior to screening.
+8. Is not willing to adjust dosage of CBD-OS if needed when using strong inducers of CYP3A4 and/or strong inducers of CYP2C19 concomitantly with CBD-OS
+9. Previously discontinued cannabidiol due to severe adverse events (SAE), hypersensitivity or lack of efficacy
+10. Has clinically significant abnormal lab values
+11. Has clinically impaired hepatic or renal function
+12. History of, current risk or presence of actual suicidal ideations
+13. Has any known or suspected hypersensitivity to cannabinoids or any of the excipients of CBD-OS, such as sesame oil.
+14. Has a known or suspected history of alcohol or substance abuse disorder
+15. Is currently consuming, and unwilling to stop consumption, or planning to consume tonic water on a regular basis throughout the study.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07786428
+A Phase 2 Randomized Pilot Study to Develop Tailored Neoadjuvant Chemoimmunotherapy Strategies in Stage I Triple-negative Breast Cancer (DETENTE-1)
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Must have histologically confirmed invasive triple negative breast cancer as defined by ER/PR \<10% and HER2 negative by ASCO/CAP criteria or disease consistent with TNBC by physician assessment, with confirmation by study PI.
+* Must have untreated, non-metastatic (M0), cT1 (T1a-T1c) N0 disease. Biopsies of suspicious lymph nodes to confirm nodal status are required.
+* Bilateral or multifocal disease can be included as long as all areas have been biopsied and are consistent with invasive triple negative breast cancer. In the case of bilateral or multifocal disease, the tumor with the most advanced T stage should be used to assess eligibility.
+* The patient must be ≥ 18 years of age on day of signing informed consent.
+* Male participants must agree to use a contraception as detailed in Appendix A of this protocol during the treatment period and for at least 6 months after the last dose of study treatment and refrain from donating sperm during this period.
+* A female participant is eligible to participate if she is not pregnant (see Appendix A), not breastfeeding, and if at least one of the following conditions apply:
+
+  * Not a WOCBP as defined in Appendix A; -OR-
+  * A WOCBP who agrees to follow the contraceptive guidance in Appendix A during the treatment period and for at least 6 months after the last dose of study treatment.
+* The participant (or legally acceptable representative if applicable) provides written informed consent for the trial.
+* Provides adequate archival tumor tissue sample or newly obtained core or excisional biopsy of a tumor lesion not previously irradiated. Formalin-fixed, paraffin embedded (FFPE) tissue blocks are preferred to slides. Newly obtained biopsies are preferred to archived tissue. Note: If submitting unstained cut slides, newly cut slides should be submitted to the testing laboratory within 14 days from the date slides are cut (see Section 9.3).
+* Have an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.
+* Patients living with HIV must have well-controlled HIV on ART, defined as:
+
+  * CD4 count ≥350 cells/mm3 at time of screening
+  * Must have achieved and maintained virologic suppression. This is defined as an HIV RNA level below 50 or the lower limit of detection using the locally available assay at the time of screening and for at least 12 weeks before screening.
+  * It is advised that participants must not have had any AIDS-defining opportunistic infections within the past 12 months
+  * Participants on ART must have been on a stable regimen, without changes in drugs or dose modifications, for at least 4 weeks before study entry (Day 1) and agree to continue ART throughout the study
+  * The combination ART regimen must not contain any anti-retroviral medications that interact with CYP3A4 inhibitors/inducers/substrates (https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and- drug-interactions-table-substrates-inhibitors-and-inducers)
+* Participants who have a history of hepatitis B surface antigen positive are eligible if they have received HBV antiviral therapy for at least 4 weeks and have undetectable HBV viral load prior to randomization. Patients should remain on antiviral therapy throughout study interventions and follow local guidelines for HBV antiviral therapy post completion of study intervention.
+* Participants with history of hepatitis C virus infection are eligible if HCV viral load is undetectable at screening. Participants must have completed curative antiviral therapy at least 4 weeks prior to randomization.
+* Have adequate organ function
+"""
+Exclusion criteria:
+"""
+* A WOCBP who has a positive urine pregnancy test within 72 hours prior to randomization (see Appendix A). If the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required. If 72 hours have elapsed between the screening pregnancy test and the first dose of study treatment, another pregnancy test (urine or serum) must be performed and must be negative for subject to start receiving study medication.
+* Has received prior therapy with an anti-PD-1, anti-PD-L1, or anti-PD-L2 agent or with an agent directed to another stimulatory or co-inhibitory T-cell receptor (e.g., CTLA-4, OX 40, CD137).
+* Has received systemic anti-cancer therapy, including investigational agents, prior to randomization.
+* If the participant has received major surgery, they must have recovered adequately from the toxicity and/or complications from the intervention prior to starting study treatment.
+* Has received radiotherapy within 2 weeks of start of study treatment. Participants must have recovered from all radiation-related toxicities, not require corticosteroids, and not have had radiation pneumonitis.
+* Has received a live vaccine or live-attenuated vaccine within 30 days prior to the first dose of study drug. Administration of killed vaccines is allowed.
+* Is currently participating in or has participated in a study of an investigational agent or has used an investigational device within 4 weeks prior to the first dose of study treatment.
+
+  o Note: Participants who have entered the follow-up phase of an investigational study may participate as long as it has been 4 weeks after the last dose of the previous investigational agent.
+* Has a diagnosis of immunodeficiency or is receiving chronic systemic steroid therapy (in dosing exceeding 10 mg daily of prednisone equivalent) or any other form of immunosuppressive therapy within 7 days prior to the first dose of study drug.
+* Has a known additional malignancy (other than their current breast cancer diagnosis) that is progressing or has required active systemic treatment within the past 3 years.
+
+  o Note: Participants with basal cell carcinoma of the skin, squamous cell carcinoma of the skin, or carcinoma in situ (e.g., breast carcinoma, cervical cancer in situ) that have undergone potentially curative therapy are not excluded.
+* Has active autoimmune disease that has required systemic treatment in the past 2 years (i.e. with use of disease modifying agents, corticosteroids or immunosuppressive drugs). Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment.
+* Has a history of non-infectious pneumonitis/interstitial lung disease that required steroids within the previous 5 years or has current pneumonitis/interstitial lung disease.
+* Has an active infection requiring systemic therapy.
+* Has a known history of active mycobacterium tuberculosis.
+* Has a history or current evidence of any condition, therapy, or laboratory abnormality that might confound the results of the study, interfere with the subject's participation for the full duration of the study, or is not in the best interest of the subject to participate, in the opinion of the treating investigator.
+* Has known psychiatric or substance use disorders that would interfere with cooperation with the requirements of the trial.
+* Is pregnant, breastfeeding, or is expecting to conceive or father children within the projected duration of the study, starting with the screening visit through 120 days after the last dose of trial treatment.
+* Has significant cardiovascular disease, such as:
+
+  * History of myocardial infarction, acute coronary syndrome or coronary angioplasty/stenting/bypass grafting within the last 6 months
+  * Congestive heart failure (CHF) New York Heart Association (NYHA) Class II-IV or history of CHF NYHA class III or IV
+  * Angina pectoris requiring anti-anginal medication, uncontrolled arrhythmias, or uncontrolled hypertension (systolic blood pressure ≥ 180mmHg and/or diastolic blood pressure ≥ 100mmHg).
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07968896
+A Pilot Trial of Individualized PEEP to Prevent Alveolar Damage During Robotic Assisted Laparoscopic Surgery
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+* Patient undergoing robotic-assisted, laparoscopic surgery at UVMMC
+* Receiving general anesthesia with an endotracheal tube
+* Body Mass Index (BMI) ≥ 35 kg / m2
+* Scheduled for inpatient admission following surgery
+* Age ≥ 18 years
+* Signed consent form
+"""
+Exclusion criteria:
+"""
+* Inability to sign consent form
+* Inability to speak English
+* Emergent surgery
+* Esophageal pathology: Strictures, varices, history of esophageal dilatation or surgery
+* Intrinsic lung disease (e.g. asthma, COPD, emphysema, interstitial lung disease, lung cancer)
+* Current smoker?
+* History of smoking ≥20 pack years
+* Pregnancy
+* Implanted electronic device: Pacemaker, cardioverter-defibrillator, or nerve stimulator
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07969065
+Piloting Nudges to Improve Parent Engagement in Triple-P
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* primary, legal guardian of a child between the ages of 3 to 5 at risk for ADHD
+* based in the United States
+* English speaking
+"""
+Exclusion criteria:
+"""
+* the child or caregiver has emergency psychiatric beyond the scope of the intervention
+* child has been enrolled in therapy within the past year
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07969234
+Study on PET Imaging of MUC16 Antigen Expression in Various Tumors
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Age 18-65 years, either sex.
+2. Ovarian, pancreatic, or gastric cancer confirmed by needle biopsy or surgical pathology.
+3. Written informed consent signed by the participant or their legal guardian.
+4. Willingness and ability to comply with all study procedures.
+"""
+Exclusion criteria:
+"""
+1. Severe hepatic or renal impairment.
+2. Radiotherapy, chemotherapy, or targeted therapy before the PET/CT scan.
+3. Renal function: serum creatinine at or below the upper limit of normal. Hepatic function: bilirubin, AST (SGOT), and ALT (SGPT) at or below the upper limits of normal.
+4. History of major surgery within the past month.
+5. Concurrent participation in another clinical trial.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07969260
+A Pan-Cancer PET Imaging Study of Mesothelin (MSLN) Antigen Expression
+Keyword hit(s): caregiver, biopsy
+
+Inclusion criteria:
+"""
+* 1\. Age 18-65 years, regardless of sex. 2. Ovarian, pancreatic, or gastric cancer confirmed by needle biopsy or surgical pathology.
+
+  3\. Written informed consent signed by the participant or their legal guardian or caregiver.
+
+  4\. Willingness and ability to comply with all study procedures.
+"""
+Exclusion criteria:
+"""
+* 1\. Severe hepatic or renal impairment. 2. Radiotherapy, chemotherapy, or targeted therapy before the PET/CT scan. For renal function, the serum creatinine level must be at or below the upper limit of normal.
+
+  3\. For hepatic function, bilirubin, AST (SGOT), and ALT (SGPT) levels must be at or below the upper limits of normal.
+
+  4\. History of major surgery within the past month. 5. Concurrent participation in another clinical trial.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07969481
+A Prospective Study on the Clinical Outcomes of Early Advance Care Planning in Patients With Glioblastoma
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* Age 19 years or older
+* Histologically or radiologically confirmed glioblastoma or other WHO grade 4 malignant glioma, diagnosed within the previous 8 weeks
+* Eastern Cooperative Oncology Group (ECOG) performance status 0 to 3
+* Able to communicate and provide informed consent
+* Has an identified family caregiver
+"""
+Exclusion criteria:
+"""
+* Currently receiving palliative care services
+* Presence of another comorbid condition that in the investigator's judgment would prevent protocol participation, such as a severe psychiatric disorder including schizophrenia, bipolar disorder, or active substance use disorder
+* No available family caregiver
+* Previously completed an advance directive (AD) or physician orders for life-sustaining treatment (POLST) form
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07969507
+Enhancing Teletherapy Through Alliance-Focused Training
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+- Patients:
+
+* Adults (18 or older)
+* Currently residing in New York State
+* Ability to provide consent
+* Willingness to be videotaped and complete assessments
+* English proficiency sufficient to communicate in therapy and complete questionnaires
+* Either not taking psychotropic medication or stabilized on psychotropic medications (with no dosage adjustments for at least one month prior to intake)
+* Access to a private space and a device with a stable internet connection and webcam
+* Not currently in another psychotherapy, or willing and able to pause current psychotherapy treatment
+
+Exclusion Criteria - Patients:
+
+* Evidence of intellectual disability or neurocognitive impairment that would prevent full participation in telehealth-based psychotherapy sessions or assessments
+* Active psychotic symptoms or acute psychiatric distress requiring inpatient hospitalization or intensive crisis intervention
+* Severe personality pathology requiring long-term, open-ended, or specialized psychiatric treatment that exceeds the scope of short-term therapy
+* Current diagnosis of Major Depressive Disorder, Severe
+* Current or past diagnosis of Bipolar I or Bipolar II disorder
+* Current Moderate to Severe Substance Use Disorder (excluding mild tobacco or caffeine use) within the past 12 months
+* Active moderate-to-severe feeding or eating disorder (including Anorexia Nervosa, Bulimia Nervosa, or Binge-Eating Disorder) or any eating pathology involving active compensatory behaviors (e.g., purging, severe restriction, or laxative misuse) within the past 3 months
+* Unstable medical condition or acute physical illness that would interfere with regular attendance or active participation in psychotherapy sessions
+* History of severe violent behavior, significant physical aggression, or severe impulse control difficulties
+* Active suicidal ideation with intent or plan, severe self-harming behavior, or suicide attempt within the past two years
+
+Inclusion Criteria - Therapists:
+
+* Professional clinicians licensed to provide psychotherapy in the state of New York (e.g., clinical and counseling psychologists, clinical social workers, licensed mental health counselors)
+* Able to provide consent
+* Willing to be videotaped and complete assessments
+* English proficiency sufficient to conduct psychotherapy in English and complete questionnaires
+* Available to provide 20 sessions of teletherapy to an assigned study patient
+* Available for at least one of the weekly one-hour AFT training times for all 20 weeks
+
+Inclusion Criteria - Consultants:
+
+\* Licensed clinicians who have completed advanced levels of Alliance-Focused Training for therapists and supervisors
+"""
+Exclusion criteria:
+"""
+- Patients:
+
+* Evidence of intellectual disability or neurocognitive impairment that would prevent full participation in telehealth-based psychotherapy sessions or assessments
+* Active psychotic symptoms or acute psychiatric distress requiring inpatient hospitalization or intensive crisis intervention
+* Severe personality pathology requiring long-term, open-ended, or specialized psychiatric treatment that exceeds the scope of short-term therapy
+* Current diagnosis of Major Depressive Disorder, Severe
+* Current or past diagnosis of Bipolar I or Bipolar II disorder
+* Current Moderate to Severe Substance Use Disorder (excluding mild tobacco or caffeine use) within the past 12 months
+* Active moderate-to-severe feeding or eating disorder (including Anorexia Nervosa, Bulimia Nervosa, or Binge-Eating Disorder) or any eating pathology involving active compensatory behaviors (e.g., purging, severe restriction, or laxative misuse) within the past 3 months
+* Unstable medical condition or acute physical illness that would interfere with regular attendance or active participation in psychotherapy sessions
+* History of severe violent behavior, significant physical aggression, or severe impulse control difficulties
+* Active suicidal ideation with intent or plan, severe self-harming behavior, or suicide attempt within the past two years
+
+Inclusion Criteria - Therapists:
+
+* Professional clinicians licensed to provide psychotherapy in the state of New York (e.g., clinical and counseling psychologists, clinical social workers, licensed mental health counselors)
+* Able to provide consent
+* Willing to be videotaped and complete assessments
+* English proficiency sufficient to conduct psychotherapy in English and complete questionnaires
+* Available to provide 20 sessions of teletherapy to an assigned study patient
+* Available for at least one of the weekly one-hour AFT training times for all 20 weeks
+
+Inclusion Criteria - Consultants:
+
+\* Licensed clinicians who have completed advanced levels of Alliance-Focused Training for therapists and supervisors
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07970131
+A Randomized Trial of Bipolar Androgen Therapy in Conjunction With Lu177-PSMA-617 Ligand Use for TP53-Altered Metastatic Castration-Resistant Prostate Cancer
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Metastatic castration-resistant prostate cancer, with ongoing medical/surgical castration.
+* At least one osseous or soft-tissue metastasis.
+* Positive PSMA-PET/CT scan with at least one lesion having SUV \> liver.
+* Disease progression by PSA, radiographic, or clinical criteria per PCWG441.
+* Presence of a qualifying pathogenic TP53 alteration on any clinical-grade molecular test.
+* Prior receipt of ≥1 potent AR-pathway inhibitor (abiraterone, enza-, apa, darolutamide). Up to 1 prior chemotherapy is permitted, but not required.
+* Prior receipt of ≤1 taxane chemotherapy (prior taxane therapy is not required).
+* Males ≥ 18 years at the time of consent.
+* Eastern Cooperative Oncology Group (ECOG) performance status 0-2
+* PSA at screening of ≥0.5 ng/mL
+* Testosterone ≤50 ng/dL
+* Adequate organ function within 14 days of Cycle 1 Day 1 defined as the following:
+
+Absolute neutrophil count (ANC) ≥1000 cells/mm3
+
+* Hemoglobin ≥ 8 g/dL
+* Platelets ≥75,000 cells/mm3
+* Bilirubin ≤2.0 x upper limit of normal (ULN) (or ≤3.0 x ULN in those with Gilbert's syndrome)
+* Albumin ≥2.5 g/dL
+* Serum creatinine clearance (CrCl) ≥30 mL/min, per 2021 CKDEPI creatinine equation or similar
+* International normalized ratio (INR) ≤1.8 (or ≤3.0 if on anticoagulants)
+
+  * At least 3 weeks since completion of prior radiotherapy or chemotherapy.
+  * At least 3 weeks since prior major surgery.
+  * Agreement to undergo a research metastatic tumor biopsy, if safe and feasible.
+  * Sexually active persons with partners of childbearing potential must agree to use a highly effective form of contraception during study treatment and for 6 weeks after the last dose of study treatment. Nonchildbearing is defined as \> 1 year post-menopausal or surgically sterilized.
+  * Willing and able to adhere to the procedures and restrictions specified in the protocol.
+  * Voluntary written consent prior to the performance of any research related procedures.
+"""
+Exclusion criteria:
+"""
+* Presence of cancer-related pain requiring long-acting opioid analgesics.
+* Recent (within the last 2 weeks) or imminent spinal cord compression or significant epidural mass.
+* Recent (within the last 2 weeks) or imminent urinary tract obstruction.
+* Prior receipt of BAT (supraphysiologic testosterone cypionate) or 177LuPSMA-617.
+* Two or more lines of prior chemotherapy.
+* NYHA Class III-IV heart failure (refer to Appendix II), or 3+ pitting peripheral edema.
+* History of recent venous thromboembolic disease in the last 6 months, except in cases where the patient is receiving active systemic anticoagulation.
+* Hematocrit \>50%. 4.2.9 Untreated severe obstructive sleep apnea.
+* Severe intercurrent medical or surgical illnesses precluding participation.
+* Unwilling to undergo randomization or research biopsy, or to comply with the allocated treatment arm.
+* Presence of any medical or social issues that are likely to interfere with study conduct or may cause increased risk to patient, per treating provider discretion.
+* Any medical condition or clinical laboratory abnormality that, per investigator judgement, precludes safe participation in and completion of the study or that could affect compliance with protocol conduct or interpretation of results.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07970508
+Validation of HAS-GCA Score for Giant Cell Arteritis Diagnosis
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Suspected new-onset giant cell arteritis
+* Age ≥ 50 years
+* Participants must have capacity and willing to give informed written consent
+"""
+Exclusion criteria:
+"""
+* A previous diagnosis of GCA
+* A previous temporal artery biopsy
+* Treatment with prednisolone (equivalent) \>7.5 mg/day for suspected GCA for ≥72 hours prior to diagnostic evaluation'
+* Treatment with prednisolone (equivalent) \>7.5 mg/day for any disease other than GCA in 4 weeks prior to diagnostic evaluation'
+* Previous treatment with immune checkpoint inhibitor therapy
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07970625
+Hybrid Multidisciplinary Rehabilitation in Children, Adolescents, and Young Adults With Brain Tumors: The QUALIREHAB-BRAIN Study
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+1. Age between 8 and 25 years at the time of enrollment
+2. History of primary brain tumor diagnosed during childhood or adolescence
+3. Completion of primary oncologic treatment at least 6 months prior to enrollment
+4. Impaired cardiopulmonary fitness assessed by cardiopulmonary exercise testing (CPET), defined as:
+
+   * In children (8-17 years): VO₂peak and/or VAT \< -1.64 Z-score
+   * In young adults (18-25 years): VO₂peak \< 80% predicted and/or VAT \< 55% predicted
+5. Medically stable, without evidence of recurrent or progressive tumor, and cleared for participation in exercise training by the primary oncology care team.
+6. Written informed consent (parent/legal guardian for minors, and assent as appropriate; consent for adults) .
+"""
+Exclusion criteria:
+"""
+1. Absolute contraindication to cardiopulmonary exercise testing (CPET), or exercise training (including fever, uncontrolled asthma, respiratory failure, acute myocarditis or pericarditis, uncontrolled arrhythmia causing symptoms or hemodynamic compromise, uncontrolled heart failure, acute pulmonary embolism, or inability to cooperate)
+2. Restricted weightbearing status, evidence of increased intracranial pressure, suspected or confirmed cerebrospinal fluid shunt malfunction, or acute or unstable medical condition, including acute systemic illness or infection.
+3. Severe hypoxemia, defined as:
+
+   * SpO₂ \<85% at rest and/or
+   * SpO₂ \<80% during exercise and/or
+   * Requirement for supplemental oxygen
+4. Uncontrolled seizures or neurologic decline within 3 months of enrollment
+5. Cognitive, behavioral, or neurological impairment that significantly interferes with safe participation in study procedures (e.g., inability to follow simple instructions communicate distress, or maintain behavioral regulation during intervention activities or CPET), as determined by the investigator
+6. Ongoing oncology treatment (excluding stable maintenance therapies if approved by the investigator)
+7. Planned major medical or surgical intervention during the rehabilitation (e.g., neurosurgery, orthopedic surgery, inpatient chemotherapy)
+8. Recent (\<6 months) major medical event or invasive procedure limiting participation
+9. Severe functional impairments, including nonadaptive neurologic or musculoskeletal conditions (e.g., quadriplegia), that prevent safe participation despite the use of adaptive equipment or close supervision.
+10. Participation in another interventional clinical trial that may interfere with study outcomes
+11. In females: Pregnancy, planned pregnancy, or breastfeeding
+12. Wards of the state, individuals under legal protection (guardianship/curatorship), or unable to consent
+13. Unable to provide assent or consent due to severe cognitive impairments.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+

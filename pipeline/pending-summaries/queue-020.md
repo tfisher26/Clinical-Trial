@@ -1683,16 +1683,6 @@ Link: https://clinicaltrials.gov/study/NCT06705829
 SUMMARY:
 
 
-## NCT07415460
-Breath of Resilience: Evaluating the Impact of SKY Breath Meditation on Stress, Well-being, and Connection in College Students - A Pilot Feasibility Randomized Controlled Trial
-
-Intervention: : SKY Breath Meditation — Three day in person retreat, weekly virtual sessions, home practice
-: Yoga Videos — Pre-recorded yoga videos will be sent to the participants to perform yoga three times per week
-Link: https://clinicaltrials.gov/study/NCT07415460
-
-SUMMARY:
-
-
 ## NCT06850402
 Evaluation of a Novel Optical Microscope With a Deep Depth of Field (DeepDOF) to Provide Histologic-quality Images on Cervical Biopsies and Loop Electrosurgical Excision Procedure (LEEP) Specimens at the Point-of-care
 
@@ -2531,19 +2521,6 @@ Prospective Monocentric Study Comparing Cerebral Perfusion Parameters From an UL
 
 Intervention: : Ultrasound contrast agent (Contrast-enhanced ultrasound) — The V0 (screening) visit occurs during ICU/CCU hospitalization, with routine clinical exam, eligibility check, and informed consent from the patient or a relative. Assessments include demographics, medical history, clinical exam, treatments, cerebral perfusion by CTP, anatomy by CTA, SYLVER perfusion/anatomy, TCD velocities, and AE/device deficiency recording. V0 lasts \~30 min. V1 (Day 1 or possibly Day 0 in urgent cases) includes clinical exam, TCD, CTP/CTA, and SYLVER use (\~30 min extra; total \~1h30). Imaging order is flexible but times are logged. V2-V5 occur if, by Day 21, ICU/CCU stay continues and care requires further CTP for suspected hypoperfusion (max once/day).
 Link: https://clinicaltrials.gov/study/NCT07324421
-
-SUMMARY:
-
-
-## NCT07318506
-Effects of Staged Adapted Inclusions in Infant Cereals on Oral-motors Patterns of 6-24 Month-old Children
-
-Intervention: : A — Control: base infant rice-based cereal with no added sugar
-: B — Test product: base infant rice-based cereal with age appropriate inclusions. Inclusion type 1 for 6-8 months age group; type 4 for 8-12 months age group; type 4 for 12-18 months age group; type 9 for 18-24 months age group.
-: C — Test product: base infant rice-based cereal with age appropriate inclusions. Inclusion type 2 for 6-8 months age group; type 5 for 8-12 months age group; type 6 for 12-18 months age group; type 10 for 18-24 months age group.
-: D — Test product: base infant rice-based cereal with age appropriate inclusions. Inclusion type 3 for 6-8 months age group; type 6 for 8-12 months age group; type 8 for 12-18 months age group; type 11 for 18-24 months age group.
-: E — Test product: base infant rice-based cereal with age appropriate inclusions. Inclusion type 7 for 8-12 months and 18-24 months age groups. Not applicable for 6-8 months and 18-24 months age group.
-Link: https://clinicaltrials.gov/study/NCT07318506
 
 SUMMARY:
 

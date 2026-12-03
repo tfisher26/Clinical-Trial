@@ -584,16 +584,6 @@ Link: https://clinicaltrials.gov/study/NCT05483426
 SUMMARY:
 
 
-## NCT07650721
-Effect of Artificial Intelligence-Assisted Interactive Case-Based Training on Smoking Cessation Counseling Performance Among Medical Interns
-
-Intervention: : Artificial Intelligence assisted interactive case-based training for smoking cessation counselling — Participants will receive AI-assisted interactive case-based training in addition to the standard educational materials. The intervention will consist of a series of standardized clinical scenarios related to smoking cessation counseling, followed by structured AI-generated educational feedback based on the 5A model
-: standard guideline-based smoking cessation training — Participants will receive standard guideline-based smoking cessation training consisting of educational materials covering the 5A smoking cessation counseling model, nicotine dependence, pharmacological treatment options, and smoking cessation referral strategies.
-Link: https://clinicaltrials.gov/study/NCT07650721
-
-SUMMARY:
-
-
 ## NCT07362225
 The MPN PROGRESSion Registry: A Retrospective and Prospective Observational Study Collecting Patient-Reported Outcomes, Electronic Health Records, and Claims Data to Track Symptoms, Treatments, and Disease Progression in Individuals Diagnosed With Myeloproliferative Neoplasms (MPNs).
 
