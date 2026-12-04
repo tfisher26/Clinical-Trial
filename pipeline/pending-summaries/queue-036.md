@@ -3784,16 +3784,6 @@ Link: https://clinicaltrials.gov/study/NCT06140940
 SUMMARY:
 
 
-## NCT06587646
-A Feasibility Study to Assess a &#34;Virtual&#34; (vEUA) Technology to Improve the Management of Perianal Crohn&#39;s Disease
-
-Intervention: : Virtual Examination under Anaeastehtic - 3D reconstruction imaging — 3D reconstruction of MRI imaging and review by patient and surgeon prior to surgical intervention.
-: Standard Care - Written MRI report — A standard written MRI report will be provided to the surgeon and patient prior to surgical intervention.
-Link: https://clinicaltrials.gov/study/NCT06587646
-
-SUMMARY:
-
-
 ## NCT07363525
 Michigan Initial Experience Using Tigertriever for Thrombectomy
 

@@ -3153,16 +3153,6 @@ Link: https://clinicaltrials.gov/study/NCT05837884
 SUMMARY:
 
 
-## NCT05622344
-StableEyes With Active Neurophysiological Feedback
-
-Intervention: : Traditional Therapy — Exercises that teaches subjects to move their heads while viewing still or moving targets.
-: SWAN — The SWAN device uses video-oculography to monitor head motion while guiding participants to move their head in yaw, pitch, roll planes for 15 minutes. Feedback is provided regarding frequency and plane of head rotation
-Link: https://clinicaltrials.gov/study/NCT05622344
-
-SUMMARY:
-
-
 ## NCT05169177
 Radio-opaque Contrast Agents for Liver Cancer Targeting With KIM During Radiation Therapy
 

@@ -4390,14 +4390,6 @@ Link: https://clinicaltrials.gov/study/NCT07535099
 
 SUMMARY:
 
-## NCT07535177
-Evaluation of Gas6 and Soluble MerTK Levels in Gingival Crevice Fluid in Individuals With Periodontal Health, Gingivitis, and Periodontitis
-
-Intervention: : gingival crevicular fluid collection — Gingival crevicular fluid collection using sterile paper strips inserted into the gingival sulcus for 30 seconds from selected periodontal sites (healthy, gingivitis, and periodontitis) for biomarker analysis (Gas6 and sMerTK).
-Link: https://clinicaltrials.gov/study/NCT07535177
-
-SUMMARY:
-
 ## NCT07535190
 Prospective Study on Endometrial Immune Profile Changes After Autologous Intrauterine Platelet Rich Plasma (PRP) Treatment
 
@@ -8812,14 +8804,6 @@ Link: https://clinicaltrials.gov/study/NCT07600684
 
 SUMMARY:
 
-## NCT07600788
-A Clinical Study Evaluating the Pharmacokinetic Characteristics and Safety of AHB-137 Injection in Participants With Mild to Moderate Liver Dysfunction and Those With Normal Liver Function.
-
-Intervention: : AHB-137 injection — Single use subcutaneous injection
-Link: https://clinicaltrials.gov/study/NCT07600788
-
-SUMMARY:
-
 ## NCT07601243
 A Phase 1, Multicenter, Open-Label Clinical Study to Evaluate the Safety and Tolerability of GS-2426 in Participants With Advanced MTAP-Deleted Solid Tumors
 
@@ -11464,14 +11448,6 @@ Intervention: : CAB ULA — CAB ULA will be administered.
 : CAB LA — CAB LA will be administered.
 : RPV LA — RPV LA will be administered.
 Link: https://clinicaltrials.gov/study/NCT07650916
-
-SUMMARY:
-
-## NCT07651306
-Radiographic Cortical Thickness of the Humerus in Detecting Post-Stroke Regional Bone Loss
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07651306
 
 SUMMARY:
 

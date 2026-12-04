@@ -900,14 +900,6 @@ Link: https://clinicaltrials.gov/study/NCT06223607
 
 SUMMARY:
 
-## NCT06124833
-Building an Integrated Gut Microbiome Data Analysis Platform and Conducting Comparative Clinical Studies in Inflammatory Bowel Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06124833
-
-SUMMARY:
-
 ## NCT05729009
 The Evolution of Systemic Microvascular Reactivity in Heart Transplant Patients
 
@@ -2236,16 +2228,6 @@ Optical Coherence Tomography Imaging to Visualize Bacteria or Biofilm on Hardwar
 Intervention: : Open Fracture — Patients 18 years of age or older with open fracture. Provision of informed consent.
 : Infected Fracture — Patients 18 years of age or older with infected fracture. Provision of informed consent.
 Link: https://clinicaltrials.gov/study/NCT05785182
-
-SUMMARY:
-
-## NCT04946253
-Care Team and Practice Level Implementation Strategies to Optimize Pediatric Collaborative Care: A Cluster-Randomized Trial
-
-Intervention: : DOCC: Evidence-based treatment for disruptive behavior and ADHD — Practices will learn and then deliver DOCC in treatment sessions with caregivers and/or children. The content covers key topics related to the treatment of behavior problems (e.g., self-management, positive parenting) and ADHD (e.g., psychoeducation, medication).
-: TEAM: Implementation support strategies at the care team level following standard implementation of DOCC — Practices will learn and then deliver DOCC in treatment sessions with caregivers and/or children. Coaching and consultation will be provided to the provider care team to support the use of collaborative care for behavior problems and ADHD. The TEAM intervention includes regular virtual meetings or calls with the providers (about once/month, on average) that cover core chronic care model functions, including registry use, case-finding, collaborative care team roles, and workflows outlining how DOCC is delivered in the practice.
-: Implementation support strategies at the leadership level following standard implementation of DOCC — Practices will learn and then deliver DOCC in treatment sessions with caregivers and/or children. Practice facilitation will be provided to practice leaders to help them support the care team's use of collaborative care for behavior problems and ADHD. The LEAD intervention includes regular virtual meetings or calls with practice leaders (about once/month, on average) that cover the assessment of practice capacity/barriers, ways to overcome organizational barriers and support staff use of DOCC, promoting innovation, and leveraging practice resources to support DOCC delivery and maintenance in the practice.
-Link: https://clinicaltrials.gov/study/NCT04946253
 
 SUMMARY:
 
@@ -3839,15 +3821,6 @@ Link: https://clinicaltrials.gov/study/NCT07352930
 
 SUMMARY:
 
-## NCT05922462
-Effects of Increased Greek Yogurt Consumption on Circulating Markers of Bone Metabolism and Inflammation in Youth and Young Adult Athletes
-
-Intervention: : Greek yogurt — For 16 weeks, athletes will consume 2 servings/day of 175 g GY (0% MF, flavoured, 130 calories, 17 g protein, 225 g calcium; e.g., OIKOS High Protein GY)
-: Whey protein — For 16 weeks, athletes will consume 2 servings/day of 2/3 of a scoop of commercially available WP powder (flavoured, \~29 g, 120 calories, 19 g protein, 112.5 g calcium; e.g., PURE Whey Protein, Walmart)
-Link: https://clinicaltrials.gov/study/NCT05922462
-
-SUMMARY:
-
 ## NCT06825715
 Multilevel Veteran-centric Intervention to Improve Precision Oncology
 
@@ -4819,14 +4792,6 @@ Evaluation of Frailty in Patients With Fibrosing Interstitial Lung Diseases: Pro
 
 Intervention: : Evaluation of patient frailty — Quality of Life questionnaire
 Link: https://clinicaltrials.gov/study/NCT07004595
-
-SUMMARY:
-
-## NCT07535177
-Evaluation of Gas6 and Soluble MerTK Levels in Gingival Crevice Fluid in Individuals With Periodontal Health, Gingivitis, and Periodontitis
-
-Intervention: : gingival crevicular fluid collection — Gingival crevicular fluid collection using sterile paper strips inserted into the gingival sulcus for 30 seconds from selected periodontal sites (healthy, gingivitis, and periodontitis) for biomarker analysis (Gas6 and sMerTK).
-Link: https://clinicaltrials.gov/study/NCT07535177
 
 SUMMARY:
 

@@ -3059,17 +3059,6 @@ Link: https://clinicaltrials.gov/study/NCT07044908
 
 SUMMARY:
 
-## NCT07045051
-Effects of Fresh Mango as a Sugar Substitute Within High and Low Glycemic Breakfasts on Postprandial Glucose and Insulin
-
-Intervention: : Low-Glycemic Breakfast Containing Oats and Mango — Low-glycemic breakfast of 80 grams of oats prepared with 473mL water and sweetened with 146 grams of mango.
-: High-Glycemic Breakfast Containing Cereal and Mango — High-glycemic breakfast of 84 grams of corn flakes prepared with 355mL of 2% milk and sweetened with 262 grams of mango.
-: Low-Glycemic Breakfast Containing Oats and Table Sugar — Low-glycemic breakfast of 80 grams of oats prepared with 473mL of water and sweetened with 20 grams of table sugar.
-: High-Glycemic Breakfast Containing Cereal and Table Sugar — High-glycemic breakfast of 84 grams of corn flakes prepared with 355mL of 2% milk and sweetened with 36 grams of table sugar.
-Link: https://clinicaltrials.gov/study/NCT07045051
-
-SUMMARY:
-
 ## NCT07045064
 Aerobic Versus Resistive Intradialytic Training Effect on Atherogeinc Index in Hemodialysis Patients
 
@@ -8503,14 +8492,6 @@ Link: https://clinicaltrials.gov/study/NCT07127250
 
 SUMMARY:
 
-## NCT07127354
-The Impact of GLP-1 Agonist and GIP Agonist on Bowel Preparation Quality: A Randomized Controlled Trial
-
-Intervention: : Continue GLP/GIP — Continue GLP-1 or GIP-based therapy as prescribed prior to the procedure.
-Link: https://clinicaltrials.gov/study/NCT07127354
-
-SUMMARY:
-
 ## NCT07127380
 MID-MIS Trail Protocol - Comparison of Clinical Outcomes, Complications Rate and Treatment Costs of Mini-TLIF and MIDLIF in the Treatment of Discogenic Low Back Pain
 
@@ -11089,18 +11070,6 @@ Link: https://clinicaltrials.gov/study/NCT07165938
 
 SUMMARY:
 
-## NCT07165951
-A Randomized, Double-blind, Parallel-controlled, Multicenter Phase III Clinical Trial Comparing TQB2868 Injection Combined With Anlotinib Hydrochloride Capsules to Placebo Combined With Chemotherapy as First-line Treatment for Metastatic Pancreatic Ductal Adenocarcinoma (mPDAC)
-
-Intervention: : TQB2868 Injection — TQB2868 injection: PD-L1 and Transforming Growth Factor-beta (TGF - β) dual antibody
-: Anlotinib Hydrochloride Capsules — Anlotinib Hydrochloride Capsules
-: Gemcitabine Hydrochloride Injection — Gemcitabine Hydrochloride Injection
-: Paclitaxel for Injection — Paclitaxel for Injection
-: TQB2868 Placebo — TQB2868 Placebo without drug substance
-Link: https://clinicaltrials.gov/study/NCT07165951
-
-SUMMARY:
-
 ## NCT07166042
 Med-RT BG: An Interventional Trial Using Guided Meditation During Radiation Therapy for Breast and Gynecological Malignancies
 
@@ -12293,14 +12262,6 @@ Link: https://clinicaltrials.gov/study/NCT07182149
 
 SUMMARY:
 
-## NCT07182240
-Pilot Study of Line-Field Confocal Optical Coherence Tomography for Detection of Mohs Micrographic Surgery Margins of Basal Cell Carcinomas
-
-Intervention: : LC-OCT Imaging — handheld imaging device will take high resolution images of lesion
-Link: https://clinicaltrials.gov/study/NCT07182240
-
-SUMMARY:
-
 ## NCT07182279
 High Dose Rate Brachytherapy Prior to Robotic Assisted Laparoscopic Prostatectomy With Selective Adjuvant Androgen Blockade for Localized High-risk Prostate Cancer (NEOHDR-B)
 
@@ -12745,15 +12706,6 @@ Intervention: : Liberal inspired oxygen — The concentration of Oxygen will dif
 : Conservative inspired oxygen — Conservative inspired oxygen
 : Intermediate inspired oxygen — Intermediate inspired oxygen
 Link: https://clinicaltrials.gov/study/NCT07186634
-
-SUMMARY:
-
-## NCT07186751
-Comparing the Efficacy and Safety of Pregabalin Monotherapy With Pregabalin Combined Other Neuromodulatory Drugs (Venlafaxine) in the Treatment of Fibromyalgia: A Multicenter Clinical Study
-
-Intervention: : Pregabalin — In general, for the pregabalin monotherapy group (Pregabalin Capsules, Pfizer, New York, USA), treatment will be initiated at 150 mg/day, administered in two divided doses. After 7 days, the dose will be increased to 300 mg/day. Thereafter, based on individual response and tolerability, the dose may be further increased to a maximum of 450 mg/day.
-: Pregabalin with venlafaxine — For the combination therapy group, participants will receive both pregabalin and venlafaxine (Venlafaxine Hydrochloride Sustained-Release Capsules, Pfizer, Co Kildare, Ireland). The dose titration for pregabalin will be identical to that of the monotherapy group. Concurrently, venlafaxine will be initiated at 75 mg/day. If well-tolerated, the dose may be increased in 75 mg/day increments at weekly intervals, guided by clinical response and side effects profile, to a maximum dose of 225 mg/day.
-Link: https://clinicaltrials.gov/study/NCT07186751
 
 SUMMARY:
 
@@ -15027,21 +14979,6 @@ KInetics of Procalcitonin to Reduce Unnecessary aNtibiotic Use (KIPRUN) - Protoc
 Intervention: : Kinetics — Initiation of the AB therapy is recommended for the clinician if PCT ≥ 0.5 ng/ml and PCT elevation ≥100% from the previous day's value.
 : Absolute — According to the antibiotic protocol, starting ABs is recommended if PCT ≥ 0.5 ng/ml.
 Link: https://clinicaltrials.gov/study/NCT07211620
-
-SUMMARY:
-
-## NCT07211698
-A Qualitative Study Exploring Ethnic Minorities Experiences of Healthcare Interventions Delivered at Home or in Community Centres
-
-Intervention: : Qualitative study - Phase 1 — Semi-structured interviews will enable an in-depth conversation between the researcher and the participant, delving deeply into personal and sometimes sensitive issues that participants are unable to talk about in a focus group.
-
-Focus groups allow participants to share their thoughts and experiences as part of a group, bouncing off each other instead of answering questions alone. People can discuss with each other and the researcher can learn not just what people think, but also how and why they think that way.
-
-Both semi-structured interviews and focus groups will be audio recorded with participants consent, which may influence what participants say or do not say during the conversations. This could also make people uncomfortable, and therefore, they may decide not to participate in the study.
-
-Therefore, an informal conversational interview is needed as an option. Informal conversations will not be recorded, creating a more friendly and comfortable atmosphere for people to share their
-: Qualitative study - Phase 2 — Individuals delivering falls prevention intervention in the community will be recruited from established professional networks, social media and through existing collaborations and contacts. We want to understand how fall interventions are tailored and delivered in the community to ethnic minority individuals and what ideal falls prevention intervention services could look like when delivered in people's homes or community centres, so we can learn from experiences and inform future practice.
-Link: https://clinicaltrials.gov/study/NCT07211698
 
 SUMMARY:
 

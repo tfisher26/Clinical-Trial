@@ -436,15 +436,6 @@ Link: https://clinicaltrials.gov/study/NCT06159660
 SUMMARY:
 
 
-## NCT07281820
-FRAME (Focused Recognition, Assessment and Management of Late Effects): A Single-Center Implementation Study Using RE-AIM to Guide Evaluation in the Department of Oncology, Vejle Hospital
-
-Intervention: : FRAME model (questionnaire + dialogue + management plan) — Administration of the patient-developed FRAME-PRO prior to the visit; clinician-patient dialogue guided by responses; stepped-care management/referrals; documentation via standard EHR phrase. Implementation strategies include educational meetings/materials, ongoing training, audit \& feedback at weekly huddles, reminders/prompts, local champions, and local technical assistance.
-Link: https://clinicaltrials.gov/study/NCT07281820
-
-SUMMARY:
-
-
 ## NCT05880641
 No-profit, Pilot, Observational, Multicentric, Prospective Study on the Use of Shockwave M5+/L6 IVL Catheter (Intravascular Lithotripsy) in Hostile and Calcified Iliac Access to Facilitate Aortic Endovascular Repair. SHOCK-ACCESS STUDY.
 

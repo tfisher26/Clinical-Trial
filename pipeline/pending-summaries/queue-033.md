@@ -494,16 +494,6 @@ Link: https://clinicaltrials.gov/study/NCT06874517
 SUMMARY:
 
 
-## NCT07331012
-The Effects of Upper Extremity Flywheel Exercises on Athletic Skills, Muscle Oxygenation and Physical Fatigue in Adolescent Basketball Players
-
-Intervention: : Flywheel Exercises — Participants perform 8 weeks of upper extremity eccentric resistance exercises using the flywheel device, 3 sessions per week, with progressive load increase over time.
-: Traditional Resistance Training — Participants perform 8 weeks of upper extremity resistance exercises using dumbbells, 3 sessions per week, with individualized progressive load based on 1 repetition maximum (1RM).
-Link: https://clinicaltrials.gov/study/NCT07331012
-
-SUMMARY:
-
-
 ## NCT07397754
 Sodium-rich COndiments Unifying Health and Taste
 
@@ -1786,15 +1776,6 @@ Nen ŨnkUmbi/EdaHiYedo Plus (NE+): a Multi-level Intervention to Reduce Health D
 Intervention: : NE+ — School-based learning intervention consisting of 18 learning modules taught over 9 months.
 : Control — Participants will not receive any educational material in this arm and will only provide survey responses to act as control observations.
 Link: https://clinicaltrials.gov/study/NCT07460973
-
-SUMMARY:
-
-
-## NCT04986891
-Chemotherapy Induced Peripheral Neurotoxicity (CIPN): Why Should we Care (CIPN COST) - Pilot Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04986891
 
 SUMMARY:
 
@@ -3335,16 +3316,6 @@ Link: https://clinicaltrials.gov/study/NCT04651010
 SUMMARY:
 
 
-## NCT06226168
-Effect of the Author's Training Program in Normobaric Hypoxia on Changes in Bone Turnover Markers and Carbohydrate and Lipid Metabolism in Premenopausal Women
-
-Intervention: : exercise and environmental conditions — Participants will perform endurance-strength training for 4 weeks in a variety of environmental conditions. Somatic indices and quantitative indicators of bone mass (bone mineral density) will be measured both before and after the training period. Before the first training day and the day after the last training day, blood will be drawn for biochemical analysis.
-: exercise and environmental conditions — Passive exposure to normobaric hypoxia conditions. No training intervention. There will be a measurement of selected somatic indices and a quantitative measurement of bone mass indices (bone mineral density). A blood draw for biochemical analysis will be performed.
-Link: https://clinicaltrials.gov/study/NCT06226168
-
-SUMMARY:
-
-
 ## NCT04721652
 Fluid Intake After Hemodialysis: Investigating the Relationship Between Time and Weight Gain During the Interdialytic Interval
 
@@ -4226,15 +4197,6 @@ Link: https://clinicaltrials.gov/study/NCT06043622
 SUMMARY:
 
 
-## NCT06659393
-Entresto Tablets and Granules for Pediatric Specified Drug-use Survey (Pediatric Chronic Heart Failure, CLCZ696F1401)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06659393
-
-SUMMARY:
-
-
 ## NCT07516184
 A Multicentre Study to Explore the Diagnostic Value of Bronchodilation Test With Portable Oscillometry in Asthma Diagnosis
 
@@ -4906,15 +4868,6 @@ Intervention: : perfusion ultrasound — During the examination, the power of th
 
 The contrast agent bubbles are destroyed by applying a 'flash', i.e. a temporary increase in the power of the ultrasound beam. Systole after systole, on a recorded loop, the filling velocity of the myocardium, which depends on myocardial blood flow, is analysed. The assessment of perfusion is visual and qualitative.
 Link: https://clinicaltrials.gov/study/NCT07112820
-
-SUMMARY:
-
-
-## NCT05596539
-Prospective, Longitudinal, Observational Registry of Adult Patients With Hypophosphatasia
-
-Intervention: : Data collection — Collection data from diagnostic Data collected following to medical exam as part of care
-Link: https://clinicaltrials.gov/study/NCT05596539
 
 SUMMARY:
 
@@ -6253,17 +6206,6 @@ VIRTUGUIDE™ SYSTEM REGISTRY
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07567092
-
-SUMMARY:
-
-
-## NCT07376200
-An I-phase Clinical Trial Evaluating the Safety, Tolerability, Pharmacokinetic/Pharmacodynamic Characteristics of a Single Dose of HEC-151 Injection in Healthy Chinese Participants in a Single-center, Randomized, Placebo (Single-blind) and Positive Control (Open-label) Study
-
-Intervention: : HEC-151 Injection — Subcutaneous injection in the abdominal area
-: Degludec insulin — Subcutaneous injection in the abdominal area
-: Placebo — Subcutaneous injection in the abdominal area
-Link: https://clinicaltrials.gov/study/NCT07376200
 
 SUMMARY:
 

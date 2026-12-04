@@ -7913,14 +7913,6 @@ Link: https://clinicaltrials.gov/study/NCT07341984
 
 SUMMARY:
 
-## NCT07342049
-A Study to Determine the Safety and Performance of ConvaVAC™ Ag+ Negative Pressure Wound Therapy System in Chronic Wounds
-
-Intervention: : ConvaVAC™ Ag+ Negative Pressure Wound Therapy System — ConvaVAC™ Ag+ Negative Pressure Wound Therapy System
-Link: https://clinicaltrials.gov/study/NCT07342049
-
-SUMMARY:
-
 ## NCT07342283
 QL1706 Plus Chemotherapy as Neoadjuvant Therapy in Triple-Negative Breast Cancer
 

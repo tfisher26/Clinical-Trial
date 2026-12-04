@@ -12,14 +12,6 @@ Link: https://clinicaltrials.gov/study/NCT06068647
 
 SUMMARY:
 
-## NCT06069531
-Effect of Oral Probiotic Heat-killed Lactobacillus Johnsonii TCI250 or White Pomegranate Extract on the Vaginal Flora
-
-Intervention: : Lactobacillus johnsonii, Placebo Comparator: White pomegranate extract — Group A: Placebo; Group B: heat-killed Lactobacillus johnsonii TCI250; Group C: White pomegranate extract, dosage of 500mg for 8 weeks.
-Link: https://clinicaltrials.gov/study/NCT06069531
-
-SUMMARY:
-
 ## NCT06069622
 The Role of Glucagon-like Peptide 1 (GLP-1) Receptor Agonist Treatment of Overweight/Obese Individuals for Improving Adverse Cardiometabolic Phenotype Associated With CAV-1 Deficiency
 
@@ -850,15 +842,6 @@ Effects of Sufentanil on the Intraoperative Hemodynamic Parameters in Patients U
 Intervention: : Sufentanil — Induction: sufentanil TCI 0.3 ng/ml Maintenance: sufentanil TCI 0.05-0.5 ng/ml
 : Remifentanil — Induction: remifentanil TCI 3 ng/ml Maintenance: remifentanil TCI 0.5-5 ng/ml
 Link: https://clinicaltrials.gov/study/NCT06091904
-
-SUMMARY:
-
-## NCT06092437
-TAILOR-AHF: Randomized Trial Investigating a Tailored Diuretic Algorithm in Acute Heart Failure Patients
-
-Intervention: : Urine sodium guided diuretic algorithm — Loop diuretics are administered intravenously as soon as possible after diagnosis of ADHF and continued 3dd until recompensation. Spot urine sodium is measured 2 hours after administration of the first in-hospital IV diuretic dose and repeated until the target of 100mmol/L is reached in the first 72 hours of admission (after which, UrNa will be measured once daily). When target is not met, the next dosage of loop diuretic is doubled (max 3dd 250mg furosemide) and thereafter, other diuretics (thiazide, MRA) are added. Acetazolamide in the first 72 hours is advised as background therapy in both treatment arms.
-: Usual care — Treatment with IV loop diuretics left to the discretion of the treating physician. Acetazolamide in the first 72 hours is advised as background therapy in both treatment arms.
-Link: https://clinicaltrials.gov/study/NCT06092437
 
 SUMMARY:
 
@@ -1891,14 +1874,6 @@ Study of Venous Outflow From the Lower Limbs in Patients With Pelvic Varicositie
 Intervention: : Radionuclide venography — With the patient in an upright position, 370 MBq of 99mTc pertechnetate is injected into one of the dorsal veins of the foot after applying a tourniquet in the area of the ankle joint. Then, with the help of a gamma camera detector, the movement of the radiopharmaceutical is monitored in the following segments: tibial (muscular-venous pump of the lower leg), popliteal, femoral and iliocaval. To study the evacuation function of the muscular-venous pump (MVP) of the leg, using an analytical computer program, areas of interest are identified in the tendon, muscle parts of the veins of the leg and the popliteal vein. The time of evacuation of the radiopharmaceutical from the MVP of the leg is estimated - the average transport time of the isotope.
 : single-photon emission computed tomography — SPECT of the pelvic veins with in vivo-labelled red blood cells (RBCs). For radionuclide assessment of the state of the pelvic veins, 2 ml of Perfotech solution is injected into the cubital vein for subsequent "labeling" of red blood cells in vivo. In 20 minutes. 370 MBq of 99mTc-pertechnetate is injected into one of the veins of the dorsum of the foot and radionuclide venoscintigraphy is performed according to the method presented above. 20 minutes after the administration of the radiopharmaceutical and the venography, SPECT of the pelvic veins is performed. Tomography of the distribution of labeled erythrocytes in the pelvic veins is carried out in a circular orbit with the gamma camera detector rotated 360°. The analysis of the obtained information is carried out using the standard ECT Protocol software package, which allows obtaining sections in 3 projections (sagittal, transversal and coronal) with a slice step of 8 mm.
 Link: https://clinicaltrials.gov/study/NCT06124664
-
-SUMMARY:
-
-## NCT06124833
-Building an Integrated Gut Microbiome Data Analysis Platform and Conducting Comparative Clinical Studies in Inflammatory Bowel Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06124833
 
 SUMMARY:
 
@@ -4846,14 +4821,6 @@ Link: https://clinicaltrials.gov/study/NCT06204094
 
 SUMMARY: MSS locally advanced middle and low rectal cancer is treated before surgery. This study tests total neoadjuvant CAPOX and sintilimab with node sparing short course radiotherapy.
 
-## NCT06204731
-The Influence of Physical Training in Normobaric Hypoxia on Prooxidant-Antioxidant Imbalance, Inflammatory Marker Levels, Intestinal Damage Degree, and Mitochondrial Energy Release Rate in Young Non-trained Males
-
-Intervention: : Exercise and environmental conditions — Participants will engage in interval training and will reside and sleep at different altitudes for a period of 4 weeks. Aerobic and anaerobic capacity tests and an eccentric exercise test will be performed before and after the training intervention. Before and after the training program, somatic measurements will also be taken. Before and after the first and last workout, blood will be drawn for biochemical analysis.
-Link: https://clinicaltrials.gov/study/NCT06204731
-
-SUMMARY:
-
 ## NCT06204744
 Scale-out of a Home-based Arm and Hand Exercise Program for Stroke: A Multisite Implementation-efficacy Trial
 
@@ -5290,21 +5257,6 @@ Intervention: : Efruxifermin — Administered by subcutaneous injection
 Link: https://clinicaltrials.gov/study/NCT06215716
 
 SUMMARY: Non cirrhotic MASH with fibrosis is a serious form of fatty liver disease that can progress to cirrhosis. This study tests efruxifermin against a placebo for safety and effect.
-
-## NCT06216496
-Evaluation of Amino Acid Metabolism Changes in Participants With Ovarian Cancer by Dynamic Test
-
-Intervention: : dynamic test for amino acid metabolism — Subjects are fasting, and the dynamic test is performed as follows:
-
-Placement of 1 peripheral venous line (for infusions).
-
-* H0-H1.5: infusion of a 10% glucose solution at increasing flow rate (3 steps of 30 min each: 0.06g/kg/h then 0.12g/kg/h then 0.25g/kg/h of glucose)
-* H1,5: initial blood sampling (amino acid assay)
-* H1.5-H4.5: infusion of amino acid solution (Aminoven 5%, Fresenius Kabi, Sèvres, France) at constant speed (flow rate 10.5 mg/kg/h of nitrogen or 1.30 ml/kg/H) in Y with glucose infusion (0.25g/kg/h of glucose)
-* H4.5: Final blood sampling (amino acid assay) Each amino acid is plotted as a function of its perfusion rate on the abscissa and its variation in plasma concentration on the ordinate.
-Link: https://clinicaltrials.gov/study/NCT06216496
-
-SUMMARY:
 
 ## NCT06216678
 The Effects of Healthy Diets With Plant Oils on Heart and Metabolic Health: A Randomized, Crossover, Controlled-feeding Study
@@ -6389,14 +6341,6 @@ Intervention: : Usual Practice + JoyPop — Participants will be asked to use th
 Link: https://clinicaltrials.gov/study/NCT06239519
 
 SUMMARY: Many teens aged 12 to 17 lack access to mental health support. This study tests JoyPop, a mobile mental health app, to see if it improves well-being and access to support.
-
-## NCT06239636
-First-in-human Safety Study of Hypoimmune Pancreatic Islet Transplantation in Adult Subjects With Type 1 Diabetes
-
-Intervention: : UP421 — Intramuscular transplantation with the ATMP UP421 composed of genetically modified human pancreatic islet cells
-Link: https://clinicaltrials.gov/study/NCT06239636
-
-SUMMARY: Type 1 diabetes destroys insulin making cells. This first in human study tests UP421, hypoimmune pancreatic islet cells transplanted into muscle.
 
 ## NCT06239688
 Evaluating a National Person-Centered Training Program to Strengthen the Dementia Care Workforce
@@ -8111,41 +8055,6 @@ Intervention: : Interviews with a psychologist/psychiatrist — All patients wit
 Link: https://clinicaltrials.gov/study/NCT06278558
 
 SUMMARY:
-
-## NCT06278779
-Comparative Effectiveness Study of Two Forms of Ketamine for Treatment-Resistant Depression: a Randomised, Rater-blinded Trial
-
-Intervention: : Esketamine group — The recommended dosing for Spravato is:
-
-Weeks 1-4:
-
-Starting Day 1 dose:
-
-\< 65 years: 56 mg
-
-≥ 65 years: 28 mg
-
-Subsequent doses:
-
-28 mg (≥ 65 years), 56 mg or 84 mg twice weekly
-
-Weeks 5-8:
-
-28 mg (≥ 65 years), 56 mg or 84 mg once weekly
-
-From Week 9:
-
-28 mg (≥ 65 years), 56 mg or 84 mg every 2 weeks or once weekly
-: Racemic ketamine — Typically, dosing will begin at the standard dose of 0.5 mg/kg and adjusted as needed using an ascending dose titration schedule:
-
-1. 0.5 mg/kg
-2. 0.6 mg/kg
-3. 0.75 mg/kg
-4. 0.9 mg/kg
-5. Further increments by 0.1-0.2 mg/kg, up to max 1.5 mg/kg
-Link: https://clinicaltrials.gov/study/NCT06278779
-
-SUMMARY: Treatment resistant depression can respond to ketamine. This study compares two forms of ketamine, including esketamine, for effectiveness.
 
 ## NCT06278974
 A Comparative Study on the Clinical Efficacy, Quality of Life, and Cost of Use of Peripheral Defocus Spectacles, Frame Glasses, and Orthokeratology Lenses in Myopic Children and Adolescents
@@ -14878,19 +14787,6 @@ Link: https://clinicaltrials.gov/study/NCT06424743
 
 SUMMARY:
 
-## NCT06424756
-Role of Mitochondria-derived Oxidative Stress on Microvascular Endothelial Function in Healthy Non-Hispanic Black and White Adults
-
-Intervention: : MitoQ — MitoQ supplement is composed of mitoquinol mesylate, which is a synthetic analog of coenzyme Q10
-: Placebo — MitoQ matched Placebo
-: MitoTempo — During each experimental visit, intradermal microdialysis will be used to locally infuse MitoTempo (a mitochondria-specific superoxide dismutase mimetic) into the cutaneous microvasculature in the ventral aspect of the left forearm.
-: Tempol — During each experimental visit, intradermal microdialysis will be used to locally infuse Tempol (a superoxide dismutase mimetic) into the cutaneous microvasculature in the ventral aspect of the left forearm.
-: L-NAME — During each experimental visit, L-NAME (nitric oxide synthase inhibitor) will be perfused through microdialysis fibers for quantification of nitric oxide-mediated vasodilation.
-: SNP - Sodium Nitroprusside — At the end of each experimental visit, SNP will be perfused through microdialysis fibers to elicit a maximal vasodilation response.
-Link: https://clinicaltrials.gov/study/NCT06424756
-
-SUMMARY:
-
 ## NCT06425133
 Impact of Regorafenib in Combination With Multimodal Metronomic Chemotherapy on Progression-free Survival Compared With Standard Regorafenib for the Treatment of Chemo-resistant Metastatic Colorectal Cancers
 
@@ -15936,20 +15832,6 @@ Intervention: : High Intensity — Daily texts
 Link: https://clinicaltrials.gov/study/NCT06446661
 
 SUMMARY: Teens and adults with acute lymphoblastic leukemia must take chemotherapy pills at home for years, and missed doses raise the risk of relapse. This study tests daily or less frequent text message reminders to see whether they help people take their pills.
-
-## NCT06446713
-Proton Image-guided Radiation Assignment for Therapeutic Escalation Via Selection of Locally Advanced Head and Neck Cancer Patients
-
-Intervention: : Image guided hybrid hyper-fractioned dose escalation with proton therapy — Radiation: Image-guided hybrid hyper-fractioned dose escalation with proton therapy
-
-The investigational radiation regime will be administered in a two-part schedule:
-
-* The first 4 weeks (i.e. first 20 fractions) of the radiation treatment of the pathological tumor will be according to the conventional clinical standard with proton therapy: 20x 2 Gy to the CTV70 and 20 x 1.55 Gy to the CTV54.
-* In week 4 (\~ fraction 16) GTV80 will be determined on conventional weekly CT and additional MR imaging (conventional clinical protocol). Only this adapted tumor volume, the so-called GTV80, will receive the dose escalation (i.e., 80.5 Gy).
-* In the last 3 weeks (last 15 fractions) patients will be radiated twice per day (i.e. hyperfractionation). The GTV80, CTV70 and CTV54 will receive 1.55 Gy in the morning, and the GTV80 and CTV70 will receive additional dose in the afternoon.
-Link: https://clinicaltrials.gov/study/NCT06446713
-
-SUMMARY:
 
 ## NCT06446726
 Efficacy and Safety of Low-dose Radiation Combined With Neoadjuvant Chemotherapy and Immunotherapy in Locally Advanced Esophageal Squamous Cell Carcinoma

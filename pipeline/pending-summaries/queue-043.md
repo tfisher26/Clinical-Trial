@@ -207,15 +207,6 @@ Link: https://clinicaltrials.gov/study/NCT05597345
 
 SUMMARY: Smoldering multiple myeloma is an early, symptom free form of blood cancer that can progress to active myeloma. This study tests a low dose of a targeted cancer drug for people with intermediate or high risk disease.
 
-## NCT06092437
-TAILOR-AHF: Randomized Trial Investigating a Tailored Diuretic Algorithm in Acute Heart Failure Patients
-
-Intervention: : Urine sodium guided diuretic algorithm — Loop diuretics are administered intravenously as soon as possible after diagnosis of ADHF and continued 3dd until recompensation. Spot urine sodium is measured 2 hours after administration of the first in-hospital IV diuretic dose and repeated until the target of 100mmol/L is reached in the first 72 hours of admission (after which, UrNa will be measured once daily). When target is not met, the next dosage of loop diuretic is doubled (max 3dd 250mg furosemide) and thereafter, other diuretics (thiazide, MRA) are added. Acetazolamide in the first 72 hours is advised as background therapy in both treatment arms.
-: Usual care — Treatment with IV loop diuretics left to the discretion of the treating physician. Acetazolamide in the first 72 hours is advised as background therapy in both treatment arms.
-Link: https://clinicaltrials.gov/study/NCT06092437
-
-SUMMARY:
-
 ## NCT05892354
 Efficacy of Immunonutrients in Reducing Oral Mucositis in Patients With Locoregionally Advanced Nasopharyngeal Carcinoma: A Prospective, Multicenter, Randomized Controlled Clinical Trial
 
@@ -1528,31 +1519,6 @@ Intervention: : Sacituzumab Govitecan (SG)+Toripalimab — Sacituzumab govitecan
 
 Toripalimab: 240mg, administered by intravenous infusion on day 1.
 Link: https://clinicaltrials.gov/study/NCT06991790
-
-SUMMARY:
-
-## NCT04558723
-Randomized Controlled, Multi-centre Trial of Cardiac Magnetic Resonance Guidance of Implantable Cardioverter Defibrillator Implantation in Non-ischemic Dilated Cardiomyopathy
-
-Intervention: : ICD/CRT-D implantation — ICD/CRT-D implantation (if indicated)
-Link: https://clinicaltrials.gov/study/NCT04558723
-
-SUMMARY:
-
-## NCT04559373
-A Virtual Reality and Field Training Toolkit to Enhance Community Ambulation and Participation in Stroke Survivors
-
-Intervention: : Virtual Reality and Field Training (VRFT) — The VRFT intervention involves the intensive practice of community ambulation skills. Some of the training sessions will be performed in a virtual environment, while others will consist of field training exercises in the community. During the intervention, stroke participants will be invited to practice different dimensions of community ambulation, such as postural transitions, avoiding other pedestrians, dual-task walking, etc.
-Link: https://clinicaltrials.gov/study/NCT04559373
-
-SUMMARY: Many stroke survivors have trouble walking in their community. This study tests a toolkit that combines intensive virtual reality practice with real world field training to improve walking and participation.
-
-## NCT04559425
-Slow Heart Registry: A Prospective Observational Cohort Study of Fetal Immune-mediated High Degree Heart Block
-
-Intervention: : Dexamethasone — All management decisions are made by the primary physician and may include: 1) no treatment with dexamethasone or 2) treatment with dexamethasone from the time of enrollment
-: No Dexamethasone — All management decisions are made by the primary physician and may include: 1) no treatment with dexamethasone or 2) treatment with dexamethasone from the time of enrollment
-Link: https://clinicaltrials.gov/study/NCT04559425
 
 SUMMARY:
 
@@ -6066,16 +6032,6 @@ Link: https://clinicaltrials.gov/study/NCT04945213
 
 SUMMARY: Traumatic brain injury can lead to epilepsy later on. This study tests biperiden given by IV every six hours for ten days, compared with a placebo, to prevent epilepsy after brain injury.
 
-## NCT04946253
-Care Team and Practice Level Implementation Strategies to Optimize Pediatric Collaborative Care: A Cluster-Randomized Trial
-
-Intervention: : DOCC: Evidence-based treatment for disruptive behavior and ADHD — Practices will learn and then deliver DOCC in treatment sessions with caregivers and/or children. The content covers key topics related to the treatment of behavior problems (e.g., self-management, positive parenting) and ADHD (e.g., psychoeducation, medication).
-: TEAM: Implementation support strategies at the care team level following standard implementation of DOCC — Practices will learn and then deliver DOCC in treatment sessions with caregivers and/or children. Coaching and consultation will be provided to the provider care team to support the use of collaborative care for behavior problems and ADHD. The TEAM intervention includes regular virtual meetings or calls with the providers (about once/month, on average) that cover core chronic care model functions, including registry use, case-finding, collaborative care team roles, and workflows outlining how DOCC is delivered in the practice.
-: Implementation support strategies at the leadership level following standard implementation of DOCC — Practices will learn and then deliver DOCC in treatment sessions with caregivers and/or children. Practice facilitation will be provided to practice leaders to help them support the care team's use of collaborative care for behavior problems and ADHD. The LEAD intervention includes regular virtual meetings or calls with practice leaders (about once/month, on average) that cover the assessment of practice capacity/barriers, ways to overcome organizational barriers and support staff use of DOCC, promoting innovation, and leveraging practice resources to support DOCC delivery and maintenance in the practice.
-Link: https://clinicaltrials.gov/study/NCT04946253
-
-SUMMARY:
-
 ## NCT04946370
 Phase I/II Trial of Pembrolizumab and Androgen-receptor Inhibitor With or Without 225Ac-J591 for Progressive Metastatic Castration Resistant Prostate Cancer
 
@@ -9849,14 +9805,6 @@ Link: https://clinicaltrials.gov/study/NCT05198570
 
 SUMMARY:
 
-## NCT05199025
-Biomarkers to Guide Perioperative Management and Improve Outcome in High-risk Surgery
-
-Intervention: : Biomarker — Perioperative biomarker analyses
-Link: https://clinicaltrials.gov/study/NCT05199025
-
-SUMMARY:
-
 ## NCT05199194
 Randomization to EndoVascular Treatment Alone or Preceded by Systemic Thrombolysis With Tenecteplase in Acute Ischemic Stroke Due to Large Intracranial VEssel OcclusioN Trial - DIRECT Thrombectomy vs. Intravenous TNK Plus Thrombectomy
 
@@ -12175,15 +12123,6 @@ Ability of a Precision Medicine Approach to Identify Stable CAD Patients Undergo
 Intervention: : Assessment of platelet reactivity — Assessment of platelet reactivity and HPR status will be performed post-PCI. Platelet reactivity will be measured by VerifyNow P2Y12 and HPR status will be defined using a cut-off value of platelet reactivity units (PRU)\>208.
 : Troponin measurement — Measurement of high sensitivity troponin for the assessment for the presence of myocardial infarction/myocardial injury will be performed post-PCI.
 Link: https://clinicaltrials.gov/study/NCT05332262
-
-SUMMARY:
-
-## NCT05332275
-A Web-Based Media Parenting Intervention to Prevent Youth Substance Use
-
-Intervention: : Intervention Arm - T.E.C.H. Parenting — Intervention Arm participants will enroll in a web-based psychoeducational group (15 parents per group across 4 groups). Participants will receive psychoeducational information on media parenting, and they will be invited to participate in an online group discussion board to share their experiences with other parents in the intervention. In weeks 2-5, participants will learn about 4 domains of media parenting: 1) Talk to your child about media; 2) Educate your child about media-related risks; 3) Co-View/Co-Use media and technology actively with your child; and 4) establish House rules for media usage. Week 6 will review information and provide an "expert clinician" to support parent problem solving. Participants will receive 2-3 weekly push messages via text messaging prompting practice of skills learned in the group setting. Participants will be assessed at baseline, immediately following the 6 week intervention, and 3 months after the intervention is completed.
-: Control Arm - General Positive Parenting — The Control Arm of the RCT is the attention control group. These participants will enroll in a web-based psychoeducational group (four groups of 15 parents each). They will receive 6 weeks of online psychoeducational material, including 2-3 push messages prompting skill practice. Parents will have access to an online discussion board to share experiences with other parents. This group will match the intervention arm of the study in number of study staff contacts, time of start/duration of the group, peer support, and availability of a professional in week six for consultation on parenting issues. Control participants will not receive information on media parenting. Participants in this group will be assessed at baseline, immediately following the six-week intervention period, and 3 months after intervention completion. Participants will be asked about exposure to TECH Parenting content at baseline and followup to address potential contamination effects across study arms.
-Link: https://clinicaltrials.gov/study/NCT05332275
 
 SUMMARY:
 

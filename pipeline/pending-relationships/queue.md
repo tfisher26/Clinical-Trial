@@ -103878,3 +103878,95 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT00439049
+General Evaluation of Eligibility for Substance Abuse/Dependence Research
+Conditions: other/alcoholism, other/cocaine_related_disorders, other/opioid_related_disorders, other/substance_abuse_intravenous
+
+Inclusion criteria:
+"""
+* Willing and able to participate in 3- to 6-month treatment program.
+* At least 18 years of age.
+* Seeking treatment for substances of abuse including (cocaine, opiates, and alcohol).
+* Generally physically healthy.
+"""
+
+RELATIONSHIP:
+
+## NCT02650414
+Pilot Study of Autologous Anti-CD22 Chimeric Antigen Receptor Redirected T Cells in Pediatric Patients With Chemotherapy Resistant Or Refractory Acute Lymphoblastic Leukemia
+Conditions: cancer/leukemia_b_cell, cancer/lymphoma_b_cell
+
+Inclusion criteria:
+"""
+1. Signed informed consent form must be obtained prior to any study procedure.
+2. Relapsed or refractory B-cell ALL:
+
+   1. 2nd or greater relapse OR
+   2. Any marrow or extramedullary relapse after allogeneic HSCT and ≥ 6 months from SCT at infusion OR
+   3. Any marrow relapse after CAR-modified T cell therapy OR
+   4. Refractory disease defined as having not achieved a CR after \> 2 chemotherapy regimens OR
+   5. Patients with Ph+ ALL are eligible if they are intolerant to or have failed tyrosine kinase inhibitor therapy OR
+   6. Ineligible for allogeneic SCT because of:
+
+   i. Comorbid disease ii. Other contraindications to allogeneic SCT conditioning regimen iii. Lack of suitable donor iv. Prior SCT v. Declines allogeneic SCT as a therapeutic option after documented discussion, with expected outcomes, about the role of SCT with a BMT physician not part of the study team g. Patients with CNS3 disease will be eligible if CNS disease is responsive to therapy (at infusion, must meet criteria in Section 5.2)
+3. Documentation of CD22 tumor expression in bone marrow, other tumor biopsy, CSF or peripheral blood by flow cytometry (or a recent marrow in the case of refractory disease). If the patient has received CD22-directed therapy (i.e., inotuzumab), then the marrow or other sample should be obtained after this therapy to show CD22 expression.
+4. Adequate organ function defined as:
+
+   1. A serum creatinine based on age/gender as follows:
+
+      Maximum Serum Creatinine (mg/dL) Age 1 to \< 2 years Male 0.6 Female 0.6 Age 2 to \< 6 years Male 0.8 Female 0.8 Age 6 to \< 10 years Male 1.0 Female 1.0 Age 10 to \< 13 years Male 1.2 Female 1.2 Age 13 to \< 16 years Male 1.5 Female 1.4 Age ≥ 16 years Male 1.7 Female 1.4
+   2. Adequate liver function
+
+   i. ALT \< 500 U/L ii. Bilirubin \<3x upper limit of normal iii. ALT and/or bilirubin that exceed these ranges is acceptable if, in the opinion of the investigator (or by liver biopsy), the abnormalities are directly related to ALL infiltration of the liver c. Must have a minimum level of pulmonary reserve defined as ≤ Grade 1 dyspnea, pulse oxygen \> 92% on room air; DLCO \> 40% (corrected for anemia) if PFTs are clinically appropriate as determined by the treating investigator d. Left Ventricle Shortening Fraction (LVSF) ≥ 28% or Ejection Fraction (LVEF) ≥ 40% confirmed by ECHO/MUGA; in cases where quantitative assessment of LVEF is not possible, a statement by the cardiologist that the ECHO shows qualitatively normal ventricular function will suffice.
+5. Evidence of disease by standard morphologic or by MRD criteria. If the results of a historical biopsy (obtained at the time of the patient's most recent relapse) are available, this does not need to be repeated at screening.
+6. Age 1-29 years.
+7. Adequate performance status (Lansky or Karnofsky score ≥50).
+8. Subjects of reproductive potential must agree to use acceptable birth control methods.
+
+Exclusion Criteria:
+
+1. Active hepatitis B or active hepatitis C.
+2. HIV Infection.
+3. Active acute or chronic graft-versus-host disease (GVHD) requiring systemic therapy.
+4. Concurrent use of systemic steroids or immunosuppressant medications. Recent or current use of inhaled steroids or physiologic replacement with hydrocortisone is not exclusionary.
+5. CNS3 disease that is progressive on therapy, or with CNS parenchymal lesions that might increase the risk of CNS toxicity.
+6. Pregnant or nursing (lactating) women.
+7. Receipt of a prior investigational study agent within 4 weeks prior to screening visit. \*Note - patients who have received anti-CD19 CART cells (e.g., CART19/CTL019) on an investigational study where cell infusion occurred greater than 4 weeks before the screening visit are NOT excluded.
+"""
+
+RELATIONSHIP:
+
+## NCT04903951
+A Single-center, Randomized, Open Label, Parallel Arm, Prospective Study to Evaluate the Impact of Early Ventilation in Stroke Outcomes in Patients With Sleep Apnea After First Ever Stroke
+Conditions: neurological/embolic_stroke, neurological/sleep_apnea_syndromes
+
+Inclusion criteria:
+"""
+1. Written informed consent obtained from the participant or the legally acceptable representative, prior to any study-related procedure.
+2. Male or female between 18 and 80 years, inclusive, at the time of signing the informed consent.
+3. Admission to the hospital within 48 h of stroke symptoms onset.
+4. Ischemic first stroke diagnosis.
+5. NIHSS ≥2 at screening.
+6. Sleep apnea with AHI ≥15.
+"""
+
+RELATIONSHIP:
+
+## NCT05232331
+Effect of Nitrate-rich Vegetable Intake on Inflammatory Molecule Levels, Nitrate-reducing Capacity and Oral Microbiota Composition in Patients With Periodontitis
+Conditions: other/chronic_periodontitis, other/periodontal_diseases
+
+Inclusion criteria:
+"""
+* Men and/or women from 30 to 65 years old
+* Voluntary participation and signing the written informed consent
+* Not receiving nutritional treatment at the time of uptake
+* Availability to attend all scheduled visits
+* Have an indication to receive nonsurgical periodontal treatment (NSPT)
+* Interdental clinical insertion loss ≥3mm and ≥5mm in the buccal or oral area of two or more non-adjacent teeth
+* Detectable depths ≥ 5mm in two or more teeth
+* Radiographic evidence of periodontal bone loss
+"""
+
+RELATIONSHIP:
+

@@ -1288,15 +1288,6 @@ Link: https://clinicaltrials.gov/study/NCT06918301
 SUMMARY:
 
 
-## NCT05979532
-A Longitudinal Prospective, Observational, Cohort Study in Lactating Mothers and Their Newborns to Further Unravel the Complexity of Human Milk
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05979532
-
-SUMMARY:
-
-
 ## NCT05717153
 Intratumoral Extracellular Metabolic Impact of DFMO and AMXT 1501
 
@@ -1336,19 +1327,6 @@ Inorganic Pyrophosphate Homeostasis (PPi) in Pediatric Chronic Kidney Disease - 
 
 Intervention: : PPI and T50 dosing — Sampling for PPI determination and T50 in blood and urine.
 Link: https://clinicaltrials.gov/study/NCT06300788
-
-SUMMARY:
-
-
-## NCT04559919
-Prospective Regional Epilepsy Database and Biobank for Individualized Clinical Treatment
-
-Intervention: : Seizure status — We will collect information on first seizure ever, last seizure ever, number of seizure in last two months.
-: Tests — We will collect results from imaging, electroencephalogram, and laboratory tests.
-: Epilepsy — We will collect information on risk factors of epilepsy, cause of epilepsy, epilepsy type/syndrome, medications tried, if the epilepsy is drug resistent, side effects of antiepileptic drugs.
-: Demographics and psychosocial — We will collect information on age, sex, date of death if applicable, marital status, education level, income type, driving status, employment, benefits, sick leave, number of household members.
-: Health care — We will collect information on received health care; visit dates, caregiver, dispensation dates of antiepileptic drugs
-Link: https://clinicaltrials.gov/study/NCT04559919
 
 SUMMARY:
 
@@ -1748,15 +1726,6 @@ Deep Geno- and Phenotyping of Patients With Thyroid Hormone Resistance, a Regist
 
 Intervention: : no intervention — register study without intervention
 Link: https://clinicaltrials.gov/study/NCT06566066
-
-SUMMARY:
-
-
-## NCT06815653
-Digital Intervention for Psychedelic Preparation (DIPP): A Randomised Controlled Feasibility Trial Comparing Meditation and Music-Based Programs in Healthy Volunteers.
-
-Intervention: : Psilocybin 25mg — Psilocybin PEX010 is an investigational drug provided in capsule form, containing a 25 mg dose of synthetic psilocybin. The product is manufactured under Good Manufacturing Practice (GMP) standards to ensure purity, potency, and consistency. Each participant will receive a single oral dose of 25 mg psilocybin in a hydroxypropyl methylcellulose (HPMC) capsule. The intervention is administered once during the study session, with the effects expected to last approximately 4 to 6 hours.
-Link: https://clinicaltrials.gov/study/NCT06815653
 
 SUMMARY:
 

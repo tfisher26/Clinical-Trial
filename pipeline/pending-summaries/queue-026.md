@@ -603,16 +603,6 @@ Link: https://clinicaltrials.gov/study/NCT07472244
 SUMMARY:
 
 
-## NCT07271693
-A Phase I, Randomized, Investigator/Participant-blind, Parallel-group, Placebo-controlled, Single and Multiple Ascending Dose Study to Determine the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7806881 in Healthy Participants
-
-Intervention: : RO7806881 — RO7806881 will be administered as per the schedule specified in the protocol.
-: Placebo — Placebo will be administered as per the schedule specified in the protocol.
-Link: https://clinicaltrials.gov/study/NCT07271693
-
-SUMMARY:
-
-
 ## NCT06507241
 Clinical and Instrumental Assessment of Meniscal ROOT Tears Treated Through Suture to the Posterior Cruciate Ligament
 

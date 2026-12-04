@@ -520,21 +520,6 @@ Link: https://clinicaltrials.gov/study/NCT07557628
 
 SUMMARY:
 
-## NCT07583810
-A Phase II Study of the Non-Covalent BTK Inhibitor Nemtabrutinib in Combination With the CD20 Monoclonal Antibody Rituximab in Patients With Marginal Zone Lymphoma
-
-Intervention: : Biopsy Procedure — Undergo tissue biopsy
-: Biospecimen Collection — Undergo blood sample collection
-: Bone Marrow Biopsy — Undergo bone marrow biopsy
-: Computed Tomography — Undergo CT or PET/CT
-: Magnetic Resonance Imaging — Undergo MRI
-: Nemtabrutinib — Given PO
-: Positron Emission Tomography — Undergo PET/CT
-: Rituximab — Given IV
-Link: https://clinicaltrials.gov/study/NCT07583810
-
-SUMMARY:
-
 ## NCT07594483
 Regulated Stimulation for Optimized Network Activity and Therapeutic Equilibrium
 

@@ -50,16 +50,6 @@ Link: https://clinicaltrials.gov/study/NCT05419726
 SUMMARY:
 
 
-## NCT07024160
-A Single-center, Randomized, Double-blind, Placebo-controlled Phase I Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single Ascending Dose (SAD) Administration of MT1011 Injection in Healthy Subjects
-
-Intervention: : MT1011 — MT1011 is a novel synthetic small molecule anticoagulant reversal agent for reversing anticoagulant effects including factor IIa and Xa inhibitors.
-: Placebo — This intervention contains no active ingredients
-Link: https://clinicaltrials.gov/study/NCT07024160
-
-SUMMARY:
-
-
 ## NCT07272811
 Neurocognitive Assessment Platform 4 Alzheimer
 

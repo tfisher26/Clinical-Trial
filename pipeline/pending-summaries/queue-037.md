@@ -2992,18 +2992,6 @@ Link: https://clinicaltrials.gov/study/NCT07151859
 SUMMARY:
 
 
-## NCT06962007
-A Prospective, Randomized, Double-Blind Study of the Incidence, Severity, and Risk Factors of Clenching Induced by Sugammadex During Neuromuscular Blockade Reversal
-
-Intervention: : Sugammadex 1 mg/kg Group — Participants receive 1 mg/kg of sugammadex intravenously for reversal of rocuronium-induced neuromuscular blockade.
-: Sugammadex 2 mg/kg Group — Participants receive 2 mg/kg of sugammadex intravenously for reversal of rocuronium-induced neuromuscular blockade.
-: Sugammadex 4 mg/kg Group — Participants receive 4 mg/kg of sugammadex intravenously for reversal of rocuronium-induced neuromuscular blockade.
-: Pyridostigmine/Glycopyrrolate Group — Participants receive pyridostigmine 0.2 mg/kg and glycopyrrolate 0.01 mg/kg intravenously for reversal of rocuronium-induced neuromuscular blockade.
-Link: https://clinicaltrials.gov/study/NCT06962007
-
-SUMMARY:
-
-
 ## NCT06771700
 Feasibility of an Intra-operative and Non-fluoroscopic Subcutaneous ICD Positioning and Assessment of the PRAETORIAN Score During Implantation: a Pilot Study
 
@@ -3090,15 +3078,6 @@ Predictive Value of Soluble CD146 in Patients With Recurrent Glioblastoma Treate
 
 Intervention: : plasma collection — Plasma samples will be prospectively collected at relevant time points during patient treatment.
 Link: https://clinicaltrials.gov/study/NCT06001281
-
-SUMMARY:
-
-
-## NCT06939244
-Investigating the Effects of Krill Oil on the Recovery From Muscle Damaging Exercise: a Randomised Controlled Trial
-
-Intervention: : Krill oil — Krill oil supplement
-Link: https://clinicaltrials.gov/study/NCT06939244
 
 SUMMARY:
 

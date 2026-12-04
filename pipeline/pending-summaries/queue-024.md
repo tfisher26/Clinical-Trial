@@ -2199,15 +2199,6 @@ Link: https://clinicaltrials.gov/study/NCT06041555
 SUMMARY:
 
 
-## NCT06230783
-Connected Language and Speech Along the Spectrum of ADRD: Digital Assessment and Monitoring
-
-Intervention: : TalkTracker — Participants will be asked to complete the speech collection procedures remotely/at home once per week for 8 weeks. The 8-week period of weekly remote speech collection will take place yearly for a total of 3 years. At the end of each 8-week study period for years 1-3, participants will complete a survey that asks questions about how easy/difficult the application was to use, how frustrated they felt using the application, and other usability questions.
-Link: https://clinicaltrials.gov/study/NCT06230783
-
-SUMMARY:
-
-
 ## NCT07308561
 The Relationship Between Quality of Life, Anxiety Levels, and Attitudes Toward Artificial Intelligence Among Women Undergoing Infertility Treatment
 
@@ -2381,38 +2372,12 @@ Link: https://clinicaltrials.gov/study/NCT06277362
 SUMMARY:
 
 
-## NCT05153824
-Study of the Ecological and Evolutionary Dynamics of Escherichia Coli in the Digestive Commensal Flora
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05153824
-
-SUMMARY:
-
-
 ## NCT07036692
 The FaibaGo Study - Long-Term Weight Reduction Via Low-Threshold Intervention
 
 Intervention: : Placebo — To chew every day during a period of 4 months 3 chewing gums (morning, noon and evening) for at least 20 minutes each.
 : FibreGum — To chew every day during a period of 4 months 3 chewing gums (morning, noon and evening) for at least 20 minutes each.
 Link: https://clinicaltrials.gov/study/NCT07036692
-
-SUMMARY:
-
-
-## NCT05094115
-Enhancing Resiliency and Optimizing Readiness in Military Personnel
-
-Intervention: : Psychological Flexibility Training (PFT) — A 2-day workshop lasting approximately 8 hours per day. Day 1: an overview of the training and to describe the posture or stance that prepares one to respond to challenging situations in a psychologically flexible manner.
-
-Day 2: identifies common coping strategies that typically fail or even "backfire" over the long term and to practice skills that promote psychological flexibility. Experiential exercises will be integrated throughout the training.
-
-Following the PFT, 4 optional, monthly, one-hour booster sessions to supply refresher information.
-
-* An experiential exercise to highlight one or more process/concept that was introduced during the 2-day training.
-* Questions from the attendees about applying the concepts in their lives.
-* Comments and questions from the booster session facilitators to encourage application of the concepts.
-Link: https://clinicaltrials.gov/study/NCT05094115
 
 SUMMARY:
 
@@ -2897,15 +2862,6 @@ Intervention: : Avance eZZe drink — 25 mL liquid sachet, 1 sachet/day, consume
 : Avance eZZe drink (without liposomal) — 25 mL liquid sachet, 1 sachet/day, consume 1 sachet of the sample 1 hour before sleep daily
 : Placebo drink — 25 mL liquid sachet, 1 sachet/day, consume 1 sachet of the sample 1 hour before sleep daily
 Link: https://clinicaltrials.gov/study/NCT07172607
-
-SUMMARY:
-
-
-## NCT07056621
-Does Belimumab Modify the Natural History of SLE? A Propensity Score-matched, Real-world Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07056621
 
 SUMMARY:
 

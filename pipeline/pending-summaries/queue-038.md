@@ -2468,15 +2468,6 @@ Link: https://clinicaltrials.gov/study/NCT06995183
 SUMMARY:
 
 
-## NCT07054177
-Salivary Metabolomics of Pregnancy and Periodontal Disease Related Metabolic Pathways
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07054177
-
-SUMMARY:
-
-
 ## NCT06642129
 A Prospective Observational Study of Perioperative Lumbar Puncture Pressure and Shunt Valve Pressure Management in Patients with Traffic Hydrocephalus Undergoing Lumbopeitoneal Shunt Surgery
 

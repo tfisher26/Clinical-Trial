@@ -335,15 +335,6 @@ Link: https://clinicaltrials.gov/study/NCT06381037
 SUMMARY:
 
 
-## NCT07561593
-Improving Health Outcomes Through Investigations of Wabanaki Food Systems in Maine
-
-Intervention: : Upscaling the Wabanaki Mobile Food Pantry Program — Community-led expansion of a Mobile Food Pantry program designed to improve access to nutritious and culturally appropriate foods and address food insecurity among Wabanaki communities. Outcomes are evaluated using a pre-post study design.
-Link: https://clinicaltrials.gov/study/NCT07561593
-
-SUMMARY:
-
-
 ## NCT06454955
 Study of B7-H3 Mediated Tumor Immune Response Using a Whole-Body Kinetic Approach in Whole-Body PET
 

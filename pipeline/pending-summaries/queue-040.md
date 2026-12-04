@@ -3003,16 +3003,6 @@ Link: https://clinicaltrials.gov/study/NCT06842147
 SUMMARY:
 
 
-## NCT06899997
-Exploring the Effects of Time-restricted Feeding on the Immune Function of Obese Individuals: Multi-omic Approach
-
-Intervention: : Time-restrictred feeding — Time-restricted feeding pattern consisting of an 8 h eating window (from 6-8 am to 14-16 pm) followed by a 16 h fasting period
-: Non-time restricted feeding — 14h eating window (from 6-8 am to 8-10 pm), followed by a 10 h fasting period
-Link: https://clinicaltrials.gov/study/NCT06899997
-
-SUMMARY:
-
-
 ## NCT07277387
 A Multicenter Prospective Observational Study on the Plasma Proteomic Profiling of Human and Microbial Proteins for the Early Identification of Biomarker Combinations (Combitypes) Associated With Complications in Oncohematologic Patients With Febrile Neutropenia
 
@@ -3821,25 +3811,6 @@ Universal Biospecimen Collection Protocol for Extra Material From Clinical Pulmo
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07218939
-
-SUMMARY:
-
-
-## NCT06542822
-Immediate Effects of Intravenous Iron Therapy in Patients With Systolic Heart Failure and Iron Deficiency as Evaluated by Cardiac Magnetic Resonance Imaging: An Observational Prospective Study
-
-Intervention: : Ferric derisomaltose — See group descriptions
-Link: https://clinicaltrials.gov/study/NCT06542822
-
-SUMMARY:
-
-
-## NCT05620888
-Efficacy of a Tailored Communication Intervention Aimed At Increasing the Number of Daily Steps
-
-Intervention: : Walk behavior change: Tailored messages (TM) — Every afternoon at the same time, the mobile application sends a message to the participants of the TM arm. The message is tailored based on the answers provided to the pre-intervention questionnaire. An example message is: "you think you are not able to walk regularly when your morale is low: do not give up because physical activity is also good for the mood!" The intervention is provided for 30 days.
-: Walk behavior change: Non tailored messages (NTM) — Every afternoon at the same time, the mobile application sends a message to the participants of the NTM arm. The message concerns the emotional well-being resulting from the performance of the physical activity and is not tailored. An example message is: "walking regularly in the fresh air improves your mood." The intervention is provided for 30 days.
-Link: https://clinicaltrials.gov/study/NCT05620888
 
 SUMMARY:
 

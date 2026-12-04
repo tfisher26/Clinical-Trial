@@ -1013,15 +1013,6 @@ Link: https://clinicaltrials.gov/study/NCT06419361
 SUMMARY:
 
 
-## NCT07503067
-Development and Validation of a Measure of Substance-Related Consequences: A Novel Clinical Outcome Assessment for Substance Use Disorder Trials
-
-Intervention: : none, there is no intervention in this study — this is not an intervention study
-Link: https://clinicaltrials.gov/study/NCT07503067
-
-SUMMARY:
-
-
 ## NCT07377929
 Intradetrusor Onabotulinumtoxin A (Botox) at the Time of Transurethral Resection of the Prostate or Transurethral Waterjet Ablation of the Prostate for Mixed Lower Urinary Tract Symptoms
 

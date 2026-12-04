@@ -1687,15 +1687,6 @@ Link: https://clinicaltrials.gov/study/NCT06874868
 SUMMARY:
 
 
-## NCT05702502
-Liquid Biopsy for the Identification of Malignancy Associated Haemophagocytic Lymphohistiocytosis (HLH)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05702502
-
-SUMMARY:
-
-
 ## NCT05926219
 Skeletal Muscle Myosin Binding Protein C in Fatigue and Aging
 

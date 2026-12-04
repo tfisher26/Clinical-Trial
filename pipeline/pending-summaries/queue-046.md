@@ -1192,14 +1192,6 @@ Link: https://clinicaltrials.gov/study/NCT06487585
 
 SUMMARY: Low blood pressure after heart surgery is often treated with standard vasopressor medicines. This study tests angiotensin II, a hormone that tightens blood vessels, as the first choice vasopressor to see whether it works better.
 
-## NCT06487624
-A Phase 1, Open-label, Multicenter, Dose-escalation Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of HCB301 in Subjects With Advanced Solid Tumors or Relapsed and Refractory cHL
-
-Intervention: : HCB301 — HCB301 administered via. intravenous (IV) infusion.
-Link: https://clinicaltrials.gov/study/NCT06487624
-
-SUMMARY: Advanced solid tumors and classic Hodgkin lymphoma that return or resist treatment need new options. This study tests HCB301, a new medicine, to find a safe dose and see early signs that it works.
-
 ## NCT06487897
 Phase III Presbyopia Correction Using the VIS Optimal Keratoplasty (Opti-K™) System (Phase IIIa)
 
@@ -2202,17 +2194,6 @@ Intervention: : Lumbrokinase — Boluoke® brand lumbrokinase capsules will be t
 Link: https://clinicaltrials.gov/study/NCT06511050
 
 SUMMARY: Long COVID, post treatment Lyme disease and chronic fatigue syndrome cause lasting exhaustion and other symptoms with no proven treatment. This study tests lumbrokinase, an enzyme supplement that may break down small blood clots, taken daily for six weeks.
-
-## NCT06511089
-Carotid Artery Stenting During Endovascular Treatment of Acute Ischemic Stroke: A Randomized Multicenter Clinical Trial in Patients With Acute Ischemic Stroke and Carotid Artery Stenosis Undergoing Endovascular Treatment
-
-Intervention: : carotid artery stenting during EVT — Patients with an ipsilateral high grade carotid artery stenosis or occlusion of presumed atherosclerotic origin and an proximal intracranial large vessel occlusion in the anterior circulation will be randomized using a web-based randomization tool to immediate carotid artery stenting or deferred treatment strategy of carotid artery stenosis.
-
-In the intervention group, the cervical carotid artery lesion will be treated with a stent during the EVT (just before or directly after intracranial thrombus removal), the control group will be treated according to the national guidelines with carotid endarterectomy of carotid artery stenting (for patients with non-disabling stroke) or medical management alone (for patients with severe disabling stroke).
-: no carotid artery stenting during EVT — A deferred treatment approach: carotid revascularization within two weeks after stroke onset or best medical management only, depending on the functional recovery of the patient.
-Link: https://clinicaltrials.gov/study/NCT06511089
-
-SUMMARY: Some people having a stroke clot removed also have a narrowed neck artery. This study tests placing a stent in the narrowed carotid artery during the same procedure to see whether it improves recovery.
 
 ## NCT06511141
 Sacral Neuromodulation for Male Overactive Bladder
@@ -4141,15 +4122,6 @@ Intervention: : Analysis of plasma renin concentration — The concentration of 
 Link: https://clinicaltrials.gov/study/NCT06545838
 
 SUMMARY:
-
-## NCT06545942
-A Phase 1 Study of MOMA-313 Given as Monotherapy or in Combination With a PARP Inhibitor in Participants With Advanced or Metastatic Solid Tumors
-
-Intervention: : MOMA-313 — MOMA-313 administered orally
-: Olaparib — Olaparib administered orally
-Link: https://clinicaltrials.gov/study/NCT06545942
-
-SUMMARY: Advanced solid tumors that have spread need new treatment options. This study tests MOMA-313, a new pill, alone and with the PARP inhibitor olaparib to find a safe dose and see whether it works.
 
 ## NCT06546007
 Clinical Study To Evaluate the Sensitivity of Circulating Iset® by Rarecells Molecular Biomarkers for Early Detection of Lung Cancer
@@ -7657,14 +7629,6 @@ Link: https://clinicaltrials.gov/study/NCT06612034
 
 SUMMARY:
 
-## NCT06612047
-Comparison of 5.0T and 3.0T Biparametric Magnetic Resonance Imaging in the Diagnosis of Prostate Cancer: A Prospective, Single Center and Paired-design Diagnostic Study
-
-Intervention: : Prostate biopsy — All patients were required to underwent transperineal prostate biopsy (Systemetic + Targeted) and have corresponding pathological diagnosis results.
-Link: https://clinicaltrials.gov/study/NCT06612047
-
-SUMMARY:
-
 ## NCT06612294
 A Randomized Trial of Perception of Airflow Limitation Training to Improve Outcomes for Older Adults With Asthma
 
@@ -9164,14 +9128,6 @@ Intervention: : Biopsy of Breast — Undergo breast biopsy
 Link: https://clinicaltrials.gov/study/NCT06635980
 
 SUMMARY: Breast cancer that has not spread is treated with surgery and radiation. This study compares giving short course radiation before surgery with giving it after surgery in different risk groups to see which works better.
-
-## NCT06636032
-Dose Escalation of Allogeneic Adipose Derived Stroma/Stem Cells for the Treatment of Crohn's Fistula:a Phase I/II Clinical Study
-
-Intervention: : AdMSC (CellReady®) — At day 0, patients will have AdMSC injections. Patients will be followed-up for 6 months
-Link: https://clinicaltrials.gov/study/NCT06636032
-
-SUMMARY: Crohn's disease can cause fistulas, abnormal tunnels near the anus, that are hard to heal. This study tests injections of donor stem cells from fat tissue at increasing doses to see whether they are safe and heal the fistulas.
 
 ## NCT06636123
 GZ17-6.02 in Advanced Castration-Resistant Prostate Cancer (CRPC) After Progression on Anti-Androgen Therapy
@@ -14165,14 +14121,6 @@ Real-World Clinical Evaluation of the Shockwave Intravascular Lithotripsy (IVL) 
 
 Intervention: : Shockwave balloons — To evaluate the effectiveness and safety of the Shockwave intraperipheral shockwave catheter system in peripheral arterial angioplasty.
 Link: https://clinicaltrials.gov/study/NCT06713850
-
-SUMMARY:
-
-## NCT06713954
-Analysis of Dietary Intake in Professional Female Football Players: Variations According to Playing Position, Age, and Country
-
-Intervention: : Dietary assessment — Dietary intake data will be collected using the Snap-N-Send method, a tool with enhanced validity for assessing athlete total energy intake, where participants will take photographs of their meals and share them via WhatsApp directly with the researcher. Before the study commences, participants will receive standardised instructions on photographing food and adding details in the message such as title, portion sizes and ingredients alongside each photo to enhance data precision. The principal investigator will input these photographs with the added information into Nutritics dietary analysis software, where food weights, portion sizes, and nutritional content will be estimated and calculated. Nutritics will then calculate dependent variables and convert it into a food diary report, aggregating the three days of food diary into average intake.
-Link: https://clinicaltrials.gov/study/NCT06713954
 
 SUMMARY:
 

@@ -1717,16 +1717,6 @@ Link: https://clinicaltrials.gov/study/NCT06112509
 SUMMARY:
 
 
-## NCT07205432
-A Randomized, Double-blind, Placebo-controlled Phase I Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single Ascending Dose (SAD) and Multiple Ascending Dose (MAD) Administration of XTL6001 Injection in Healthy and Obese Subjects
-
-Intervention: : XTL6001 — XTL6001 is a triple-target Glucagon-like peptide-1 receptor （GLP-1R） relevant agonist, intending to manage overweight/obesity and other metabolic diseases
-: Placebo — This intervention contains no active ingredients
-Link: https://clinicaltrials.gov/study/NCT07205432
-
-SUMMARY:
-
-
 ## NCT04908696
 Department of Otorhinolaryngology, Eye & ENT Hospital
 
@@ -2508,19 +2498,6 @@ Enhancing Skin Appearance and Quality of Life in Breast Cancer Survivors on Arom
 
 Intervention: : Non-Interventional Study — Non-interventional study
 Link: https://clinicaltrials.gov/study/NCT06401889
-
-SUMMARY:
-
-
-## NCT06796686
-A Phase 1 Clinical Trial to Evaluate the Safety and Immunogenicity of a Priming Regimen of 426c.Mod.Core-C4b Followed by HxB2.WT.Core-C4b Boosts, Both Adjuvanted With 3M-052 AF + Alum, in Adult Participants Without HIV and in Overall Good Health
-
-Intervention: : 426c.Mod.Core-C4b — 426c.Mod.Core-C4b is supplied at a concentration of 2 mg/mL, 0.55 mL per vial.
-: HxB2.WT.Core-C4b — HxB2.WT.Core-C4b is supplied at a concentration of 1 mg/mL, 0.5 mL per vial
-: 3M-052-AF adjuvant — immune response modifier (IRM)
-: Aluminum hydroxide suspension (Alum) adjuvant — Alhydrogel.
-: Diluent — Tris-NaCl buffer
-Link: https://clinicaltrials.gov/study/NCT06796686
 
 SUMMARY:
 

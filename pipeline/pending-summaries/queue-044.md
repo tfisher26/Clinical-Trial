@@ -2031,15 +2031,6 @@ Link: https://clinicaltrials.gov/study/NCT05588453
 
 SUMMARY: Melanoma that has spread to the brain is hard to treat. This study tests infusions of donor natural killer cells, given with temozolomide to prepare the body.
 
-## NCT05589181
-Safety and Efficacy of High Dose Buprenorphine Induction in Fentanyl Positive Emergency Department Patients
-
-Intervention: : High Dose Buprenorphine — 32mg of BUP split as 16mg at 0 minutes and 16mg at 30-60 min as an induction dose
-: Standard Buprenorphine Dose — 12mg of buprenorphine (BUP) split as 8mg at 0 minutes and 4mg at time 30-60 min as an induction dose
-Link: https://clinicaltrials.gov/study/NCT05589181
-
-SUMMARY: Starting buprenorphine can be difficult for people who use fentanyl. This study tests a high dose buprenorphine induction for emergency department patients who test positive for fentanyl.
-
 ## NCT05589207
 Preoperative Imaging Diagnostic Evaluation Model Based on Evidence-based Pathological Diagnose Criteria for Renal Cell Carcinoma Tumor Thrombus With Inferior Vena Cava Wall Invasion
 
@@ -3215,14 +3206,6 @@ Intervention: : Biospecimen Collection — Undergo peripheral blood collection
 Link: https://clinicaltrials.gov/study/NCT05641831
 
 SUMMARY: Clonal cytopenias of unknown significance can progress to leukemia. This study tests canakinumab, an anti inflammatory antibody, against a placebo to prevent this progression.
-
-## NCT05641948
-Radiofrequency Denervation and Brain Structure, Function And Connectivity In Chronic Low Back Pain Patients
-
-Intervention: : MRI scan — Participants will undergo brain MRI scan at 3 intervals
-Link: https://clinicaltrials.gov/study/NCT05641948
-
-SUMMARY:
 
 ## NCT05642013
 SHort Interval Full Two-stage Implant Exchange
@@ -5417,14 +5400,6 @@ Intervention: : HEPA filter — HEPA filters with the capacity to reduce PM2.5 l
 Link: https://clinicaltrials.gov/study/NCT05718245
 
 SUMMARY: Fine particle air pollution can harm heart and metabolic health. This study tests indoor HEPA air filtration in at risk individuals.
-
-## NCT05718323
-A Single-arm Phase II Trial of the Addition of Niraparib to Anti-PD-L1 Antibody Maintenance in Patients With SLFN11-positive, Extensive-disease Small Cell Lung Cancer.
-
-Intervention: : Niraparib — 200 mg orally once daily, until PD 300 mg once daily if body weight ≥77 kg and platelets ≥150 g/L, until PD
-Link: https://clinicaltrials.gov/study/NCT05718323
-
-SUMMARY: Some extensive stage small cell lung cancers carry a marker called SLFN11. This study tests adding niraparib to anti PD-L1 maintenance therapy in these patients.
 
 ## NCT05718440
 Individualisation of Uronephrological Complications Risk Factors in Spinal Dysraphism
@@ -11588,15 +11563,6 @@ Link: https://clinicaltrials.gov/study/NCT05922202
 
 SUMMARY:
 
-## NCT05922462
-Effects of Increased Greek Yogurt Consumption on Circulating Markers of Bone Metabolism and Inflammation in Youth and Young Adult Athletes
-
-Intervention: : Greek yogurt — For 16 weeks, athletes will consume 2 servings/day of 175 g GY (0% MF, flavoured, 130 calories, 17 g protein, 225 g calcium; e.g., OIKOS High Protein GY)
-: Whey protein — For 16 weeks, athletes will consume 2 servings/day of 2/3 of a scoop of commercially available WP powder (flavoured, \~29 g, 120 calories, 19 g protein, 112.5 g calcium; e.g., PURE Whey Protein, Walmart)
-Link: https://clinicaltrials.gov/study/NCT05922462
-
-SUMMARY:
-
 ## NCT05922644
 The Safety and Efficacy of Short-term Cervical Spinal Cord Stimulation in Patients With Disorders of Consciousness After Intracerebral Hemorrhage: a Multicenter, Prospective, Randomized, Outcome-blind Interventional Study
 
@@ -15992,20 +15958,6 @@ Non-invasive or leftover samples or medical waste will be collected on top of th
 Link: https://clinicaltrials.gov/study/NCT06054854
 
 SUMMARY:
-
-## NCT06054906
-Neoadjuvant of Sintilimab Combined Weekly Metronomic Chemotherapy (PLOF) for Resectable Locally Advanced Gastric Cancer : a Phase Il Study
-
-Intervention: : sintilimab+metronomic PLOF — Drug: Sintilimab 200mg iv d1 Q3W, 2cycles
-
-Drug: Paclitaxel 60 mg/m2, d1, QW,6cycles
-
-Drug: Oxaliplatin 50 mg/m2, d1, QW, 6cycles
-
-Drug: 5-fluorouracil 425mg/m2 ,d1 ,QW, 6cycles
-Link: https://clinicaltrials.gov/study/NCT06054906
-
-SUMMARY: Locally advanced stomach cancer that can be removed is often treated before surgery. This study tests sintilimab with weekly metronomic chemotherapy.
 
 ## NCT06055010
 Improving Pancreatic Cancer Care by the Use of Computational Science and Technology

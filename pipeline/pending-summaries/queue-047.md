@@ -2324,16 +2324,6 @@ Link: https://clinicaltrials.gov/study/NCT06785181
 
 SUMMARY:
 
-## NCT06785207
-Rethinking Rigidity: Development of a 3D-Printed Scoliosis Brace With Varying Flexibility
-
-Intervention: : 3D-printed scoliosis brace — Scoliosis brace will be 3D printed using a Filament Innovations Icarus printer and the material CPX. There will be corrugations where extra strength is needed. The brace will be made using the same shape as the participant's current brace to minimize variables at play.
-
-According to Sec. 890.3490 of the Code of Federal Regulations Title 21, scoliosis braces are Class I devices, requiring only general controls. This device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter, subject to the limitations in § 890.9. The device is also exempt from the current good manufacturing practice requirements of the quality system regulation in part 820 of this chapter, with the exception of § 820.180, regarding general requirements concerning records and § 820.198, regarding complaint files.
-Link: https://clinicaltrials.gov/study/NCT06785207
-
-SUMMARY:
-
 ## NCT06785324
 Nutrition and Exercise to Optimize Muscle and Adiposity in Adults With ALL: NEOMA ALL Trial
 
@@ -3279,16 +3269,6 @@ Link: https://clinicaltrials.gov/study/NCT06797531
 
 SUMMARY:
 
-## NCT06797544
-The Clinical Effect of Intralesional Injection of Levofloxacin for the Management of Cutaneous Leishmaniasis: Single Arm Open-label Trial
-
-Intervention: : Levofloxacin 0.5% — Intralesional levofloxacin (5 mg/ml, 100 ml, Tavanic®, Sanofi, France) will be injected into each lesion based on its size (5 mg/cm2). The infiltration of intralesional dose will be given once weekly for up to 6 weeks. Treatment will be stopped in patients cured before 6 weeks of treatment, and patients were only asked to come for lesion assessment. A fine insulin needle will be used to infiltrate the lesion.
-
-The lesion will be thoroughly infiltrated with the drug solution until the base will be completely blanched. Depending on the lesion size, the amount of solution required ranged from 0.2 to 4.0 ml per lesion. No local anesthesia was added. The solutions were injected intralesionally and not subcutaneously.
-Link: https://clinicaltrials.gov/study/NCT06797544
-
-SUMMARY:
-
 ## NCT06797635
 An Open-label Randomized Phase 2 Study to Evaluate Safety and Efficacy of Patritumab Deruxtecan Plus Pembrolizumab Administered Either Before or After Carboplatin/Paclitaxel Plus Pembrolizumab Compared With Pembrolizumab in Combination With Chemotherapy Followed by Surgery and Adjuvant Pembrolizumab for High-Risk Early-Stage Triple-Negative or Hormone Receptor-Low Positive/Human Epidermal Growth Factor Receptor-2 Negative Breast Cancer (HERTHENA-Breast03)
 
@@ -3320,15 +3300,6 @@ Intervention: : SUPPORT workbook — The SUPPORT workbook contains a template fo
 
 Patients also will be given access to a custom programmed GPT trained on the SUPPORT workbook and given instructions on empathetic communication techniques.
 Link: https://clinicaltrials.gov/study/NCT06798311
-
-SUMMARY:
-
-## NCT06798402
-Effectiveness of Ciprofloxacin Intralesional Injection in the Treatment of Cutaneous Leishmaniasis Compared to Sodium Stibogluconate: a Parallel Groups Comparative Trial
-
-Intervention: : Ciprofloxacin (BAYO9867) — Intralesional ciprofloxacin (2 mg/ml, 100 ml, Ciproxin®, Bayer Schering pharma AG, Germany), each lesion was injected based on lesion size (2 mg/cm2).
-: sodium stibogluconate (Pentostam) — Intralesional sodium stibogluconate (100 mg/ml, 100 ml vial, Pentostam®, GlaxoSmithKline, UK), each lesion was injected based on lesion size (1 mg/cm2)
-Link: https://clinicaltrials.gov/study/NCT06798402
 
 SUMMARY:
 
@@ -4003,16 +3974,6 @@ A Phase 2, Randomized, Double-blind, Three-Arm, Placebo-controlled, Multicenter 
 Intervention: : BMS-986368 — Specified dose on specified days
 : Placebo — Specified dose on specified days
 Link: https://clinicaltrials.gov/study/NCT06808984
-
-SUMMARY:
-
-## NCT06809192
-Factorial Optimization Randomized Controlled Trial to Test The Effects of Cognitive Behavioral Therapy Components For Multiple Sclerosis Fatigue
-
-Intervention: : 4-session Relaxation Training — A 4-session telehealth Relaxation Training intervention for multiple sclerosis fatigue that is derived from evidence-based multicomponent CBT for multiple sclerosis fatigue. The intervention is based on the cognitive behavioral model of fatigue in multiple sclerosis. The intervention involves 4, 30-60-minute sessions including the following content a) education about fatigue in multiple sclerosis and the cognitive behavioral model of multiple sclerosis fatigue, b) treatment rationale, c) didactic and experiential training in relaxation techniques such as diaphragmatic breathing, progressive muscle relaxation, and autogenic relaxation, and d) goal setting and problem-solving barriers to integrate relaxation practices into daily routine.
-: 4-session Behavioral Activation — A 4-session telehealth Behavioral Activation intervention for multiple sclerosis fatigue that is derived from evidence-based multicomponent CBT for multiple sclerosis fatigue. The intervention is based on the cognitive behavioral model of fatigue in multiple sclerosis. The intervention involves 4, 30-60-minute sessions including the following content a) education about fatigue in multiple sclerosis, the cognitive behavioral model of multiple sclerosis fatigue, and self-monitoring activity and energy, b) treatment rationale, c) identification of values/priorities to guide activities, d) activity planning, e) goal setting and problem-solving barriers to engaging in activities.
-: 4-session Cognitive Therapy — A 4-session telehealth Cognitive Therapy intervention for multiple sclerosis fatigue that is derived from evidence-based multicomponent CBT for multiple sclerosis fatigue. The intervention is based on the cognitive behavioral model of fatigue in multiple sclerosis. The intervention involves 4, 30-60-minute sessions including the following content a) education about fatigue in multiple sclerosis, the cognitive behavioral model of multiple sclerosis fatigue, self-monitoring thoughts, and core beliefs, b) treatment rationale, c) labeling thoughts as helpful, unhelpful, or neutral, d) using distraction to cope with unhelpful thoughts, e) challenging and changing unhelpful thoughts, f) problem-solving barriers to coping with or changing unhelpful thoughts.
-Link: https://clinicaltrials.gov/study/NCT06809192
 
 SUMMARY:
 
@@ -5278,15 +5239,6 @@ Intervention: : Nitric Oxide Generation and Delivery System — The Nitric Oxide
 
 iNO devices with intelligent closed-loop offline function are required to meet the import and discharge standards. The initial concentration of NO withdrawal is 20ppm. In accordance with the withdrawal criteria outlined in the Chinese Guidelines, it is essential to conduct a comprehensive efficacy evaluation prior to initiating withdrawal. Furthermore, the process of inhaled nitric oxide (iNO) evacuation should commence only if specific conditions are satisfied.
 Link: https://clinicaltrials.gov/study/NCT06832163
-
-SUMMARY:
-
-## NCT06832202
-A Phase II Study of HLX22 (Recombinant Humanized Anti-HER2 Monoclonal Antibody Injection) in Combination With Trastuzumab Deruxtecan (T-DXd) in HER2-low, Hormone Receptor Positive Locally Advanced or Metastatic Breast Cancer Patients With Intolerable Adverse Reaction or Disease Progression on Standard of Care
-
-Intervention: : HLX22 — HLX22 15mg/kg Q3W
-: Trastuzumab Deruxtecan — Trastuzumab Deruxtecan 5.4mg/kg Q3W
-Link: https://clinicaltrials.gov/study/NCT06832202
 
 SUMMARY:
 
@@ -7180,15 +7132,6 @@ Use of Circadian Reset Technology to Alter REM Sleep and Appetitive Control Thro
 Intervention: : Circadian Reset Technology — Circadian reset technology is a software used on a VR headset in this intervention. The software is a passive viewing experience like a guided meditation that presents visual images.
 : VR Headset — The software used on a VR headset in this intervention is a passive viewing experience like a guided meditation that presents neutral images that mimics the sequence used in the CRT software.
 Link: https://clinicaltrials.gov/study/NCT06858774
-
-SUMMARY:
-
-## NCT06858813
-A Phase 1 First-in-Human Study Evaluating Safety, Pharmacokinetics and Efficacy of ABBV 324 in Adults With Hepatocellular Cancer or Squamous Cell Non-Small Cell Lung Cancer
-
-Intervention: : Lenvatinib — Oral Capsule
-: ABBV-324 — Intravenous (IV) Infusion
-Link: https://clinicaltrials.gov/study/NCT06858813
 
 SUMMARY:
 
@@ -11598,15 +11541,6 @@ Link: https://clinicaltrials.gov/study/NCT06927206
 
 SUMMARY:
 
-## NCT06927310
-A Multicenter, Randomized, Open-Label, Active-Controlled Phase III Clinical Study to Evaluate the Efficacy and Safety of Inpegsomatropin Injection, s.c Once a Week, Compared With Recombinant Human Growth Hormone (rhGH) Injection in Children With Idiopathic Short Stature (ISS).
-
-Intervention: : Inpegsomatropin Injection — Inpegsomatropin injection, 280 μg/kg/week, s.c., once weekly, for 52 consecutive weeks.
-: Recombinant Human Growth Hormone Injection — Recombinant Human Growth Hormone Injection, 350 μg/kg/week, s.c., divided into 7 doses, i.e., 50 μg/kg/day (0.15 IU/kg/day), once daily for 52 consecutive weeks.
-Link: https://clinicaltrials.gov/study/NCT06927310
-
-SUMMARY:
-
 ## NCT06927622
 Study on the Influence of Corona Virus Disease 2019 on Obstetric Outcome and Offspring Development
 
@@ -13633,17 +13567,6 @@ Link: https://clinicaltrials.gov/study/NCT06957886
 
 SUMMARY:
 
-## NCT06957912
-Effect of Transcutaneous Auricular Vagus Nerve Stimulation on Quality of Recovery After Major Noncardiac Surgery: A Randomized Trial.
-
-Intervention: : Transcutaneous auricular vagus nerve stimulation — Transcutaneous auricular vagus nerve stimulation is performed using earphone-shaped stimulators (tVNS501, Ruishenan Medical Device, Inc. JiangSu, China) on the left tragus areas of the outer ear for a total of 30 min. Using parameters we have identified through systematic review, electrical stimulation (pulse width: 200-300 μs; frequency: 25 Hz; duty cycles: 50%) is initiated at 200% perceptual threshold (PT) which means the minimum amount of electricity required to perceive electrical stimulation on the skin described as a pricking or tingling sensation. All conscious patients will be told they may or may not feel any sensation from the stimulation.
-
-The stimulation will be performed between 15:00 and 17:00 on the first day before surgery, at least 30 minutes before the start of surgery and between 08:00 and 10:00 on the first to third day after surgery.
-: Sham stimulation — Sham stimulation is performed using earphone-shaped stimulators (tVNS501, Ruishenan Medical Device, Inc. JiangSu, China) on the left tragus areas of the outer ear for a total of 30 min. Using parameters we have identified through systematic review, electrical stimulation (pulse width: 200-300 μs; frequency: 25 Hz; duty cycles: 50%) is initiated at 200% perceptual threshold (PT) which means the minimum amount of electricity required to perceive electrical stimulation on the skin described as a pricking or tingling sensation. And the current will be automatically switched off after 15 s. All conscious patients will be told they may or may not feel any sensation from the stimulation. The stimulation will be performed between 15:00 and 17:00 on the first day before surgery, at least 30 minutes before the start of surgery and between 08:00 and 10:00 on the first to third day after surgery.
-Link: https://clinicaltrials.gov/study/NCT06957912
-
-SUMMARY:
-
 ## NCT06958120
 Analgesic Efficacy of Bilateral Ultrasound Guided Superficial Parasternal Intercostal Plane Block Versus Erector Spinae Plane Block in Pediatric Patients Undergoing Corrective Cardiac Surgeries - A Randomized Controlled Study
 
@@ -15364,14 +15287,6 @@ Other Names:
 
 • Oral PD-L1 inhibitor
 Link: https://clinicaltrials.gov/study/NCT06978933
-
-SUMMARY:
-
-## NCT06978959
-Building Capacity for Youth Mental Wellness: Feasibility and Acceptability for a Mental Health Family Navigator Model for Foster Parents
-
-Intervention: : FN+ Intervention — Participants will attend 5 one-on-one sessions over the course of 5 weeks; they will meet with a family navigator over video conferencing software (e.g., Zoom). The purpose of each sessions are as follows: 1) Provide an overview of the program and help parents understand their perceptions of child behaviors, 2) Train parents to find, access, and overcome barriers to mental health services, 3) Build parent capacity in understanding how mental health treatment works and how to communicate with providers, 4) Help parents understand the common function of child behaviors, and 5) Train parents to find, evaluate, and use online mental health tools. Participants will complete measures of child symptoms, parent activation, barriers to treatment, and/or satisfaction with the program before the intervention, immediately after the intervention, and 3 months after completing the intervention.
-Link: https://clinicaltrials.gov/study/NCT06978959
 
 SUMMARY:
 

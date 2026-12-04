@@ -2325,15 +2325,6 @@ Link: https://clinicaltrials.gov/study/NCT05941052
 SUMMARY:
 
 
-## NCT07378709
-Blood-Based Biomarkers for Prediction and Monitoring of Response to TACE in Hepatocellular Carcinoma: A Pilot Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07378709
-
-SUMMARY:
-
-
 ## NCT04602325
 Systemic Biomarkers of Brain Injury From Hyperammonemia
 

@@ -752,15 +752,6 @@ Link: https://clinicaltrials.gov/study/NCT07034183
 SUMMARY:
 
 
-## NCT06657846
-Health-Related Quality of Life and Financial Toxicity in Patients With VEXAS Syndrome: An Italian GIMEMA Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06657846
-
-SUMMARY:
-
-
 ## NCT06737588
 The Addictive Diagnostic Value of Apparent Diffusion Coefficients to PI-RADS 3-5 of Biparametric Magnetic Resonance Imaging in the Diagnosis of Prostate Cancer
 
@@ -891,15 +882,6 @@ PK/PD Relationship of CAZ/AVI and FOS in the Treatment of Patients With Infectio
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06717594
-
-SUMMARY:
-
-
-## NCT06838845
-Prospective Observational Study Of Upadacitinib in Ulcerative Colitis in China
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06838845
 
 SUMMARY:
 
