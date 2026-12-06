@@ -101,24 +101,6 @@ Link: https://clinicaltrials.gov/study/NCT06600737
 SUMMARY:
 
 
-## NCT07335120
-A reaL-world Data and Sample coMpendium of frAil aNd/or Multiply treAted Patients With Large B-Cell Lymphoma
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07335120
-
-SUMMARY:
-
-
-## NCT07136753
-The IMpact of 3D Surface Imaging and Simulation on Shared Decision Making in Immediate Breast REconstruction And the Measurement of the EffectS of RadioTherapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07136753
-
-SUMMARY:
-
-
 ## NCT06644742
 The Natural History of Arrhythmogenic Cardiomyopathy With Pathogenic Plakophilin-2 Variants (PKP2-ACM): An Observational Cohort Study
 
@@ -209,15 +191,6 @@ Link: https://clinicaltrials.gov/study/NCT06809036
 SUMMARY:
 
 
-## NCT07345975
-Characterization of Opposition to Organ Donation at Strasbourg University Hospital in 2024-2025
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07345975
-
-SUMMARY:
-
-
 ## NCT06973226
 Evaluation of the Safety and Performance of the Neocement®: A Prospective Observational Study in Orthopaedic Area
 
@@ -281,15 +254,6 @@ Link: https://clinicaltrials.gov/study/NCT07446842
 SUMMARY:
 
 
-## NCT07116629
-A Community-Based Intervention To Address Health-Related Social Needs For Patients On LAI-PrEP
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07116629
-
-SUMMARY:
-
-
 ## NCT07486388
 Task-specific Maximal Strength and Motor Fatigability During Daily Activities of the Arms and Hands in Typically Developing Children
 
@@ -299,29 +263,11 @@ Link: https://clinicaltrials.gov/study/NCT07486388
 SUMMARY:
 
 
-## NCT07197736
-Deep Learning for Echo Analysis, Tracking, and Evaluation Prospective Evaluation (DELINEATE-Prospective)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07197736
-
-SUMMARY:
-
-
 ## NCT06965803
 Continuous Glucose Monitor (CGM) Discharge Program
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06965803
-
-SUMMARY:
-
-
-## NCT07349173
-Study of the Representation of Action Peripersonal Space in Participants With Unilateral Segmental Exclusion of the Upper Limb Compared to Asymptomatic Subjects
-
-Intervention: : Reachability Judgment Task in VR. — Participants wear an Oculus Quest 2 VR headset. They first perform a motor task to measure Real Reachable Distance (DMA-r). Then, they perform a perceptual task where they must judge, without moving, if a virtual object is reachable (DMA-p). The test evaluates different spatial planes (front, 45° right, 45° left) and heights (shoulder, navel).
-Link: https://clinicaltrials.gov/study/NCT07349173
 
 SUMMARY:
 
@@ -415,15 +361,6 @@ Link: https://clinicaltrials.gov/study/NCT06792773
 SUMMARY:
 
 
-## NCT07363291
-Standardized Implementation and Quality Assessment System for Confocal Enteroscopy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07363291
-
-SUMMARY:
-
-
 ## NCT07644611
 Sleep, Mental Fatigue, and Performance: Psychobiological Insights for Optimizing Learning in Physiotherapy and Psychology Students
 
@@ -438,17 +375,6 @@ Project 3/7; Increased Physical Activity for Body and Mind
 
 Intervention: : Exercise training — Session 1: Consist of high intensity interval training performed on spinning bikes. An exercise physiologist will supervise the participants to perform a light 10 min warm-up, followed by 4 min working periods (intervals) interspersed by 3 min active breaks. The intensity should be 85-95% of estimated peak heart rate, corresponding to approximately 16 on the Borg scale (17). There will be a maximum of 10 participants in each group, depending on how many patients who are recruited for each of the two inclusion periods.I In addition, participants are encouraged to participate in the physical education at school and encouraged to perform exercise during the weekend, either with their family or friends.
 Link: https://clinicaltrials.gov/study/NCT06659913
-
-SUMMARY:
-
-
-## NCT07041671
-Evaluation of Number of Particles Containing Viral RNA and Their Virus Infectivity in Exhaled Air From Participants With Upper Respiratory Tract Infection Symptoms, Before and After Use of One Dose With ColdZyme Mouth Spray
-
-Intervention: : ColdZyme — ColdZyme is a medical device classified as a Class III device, certified according to the European Medical Devices Regulation (2017/745/EU) (MDR). It has been CE-marked since 2013.
-
-ColdZyme is a mouth spray that protects against upper respiratory tract viruses causing common cold and flu-like symptoms. ColdZyme forms a protective moisturizing barrier on the mucous membrane of the oral cavity and throat. The viscous barrier catches the virus and thereby the contact between the virus and the epithelial cells are reduced and avoided, thus the barrier disables the viruses' ability to spread and multiply.
-Link: https://clinicaltrials.gov/study/NCT07041671
 
 SUMMARY:
 
@@ -562,15 +488,6 @@ Link: https://clinicaltrials.gov/study/NCT07444697
 SUMMARY:
 
 
-## NCT07295236
-Prospective Observational Study on Endo-vac Therapy for Esophago-jejunal Anastomotic Leak
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07295236
-
-SUMMARY:
-
-
 ## NCT06821880
 Developing a Patient-Reported Outcome (PRO) Screening Measure for Infections and Measuring Quality of Life in Hematological Patients With Secondary Immunodeficiency (SID) Across the Treatment Trajectory - The PRO SID Project
 
@@ -652,38 +569,11 @@ Link: https://clinicaltrials.gov/study/NCT06727370
 SUMMARY:
 
 
-## NCT07247669
-Proyecto "trIAje": evaluación y optimización Del Triaje telefónico Mediante Modelos de Inteligencia Artificial (IA) Para la detección de Demandas Por patología Tiempo-dependiente en el Centro Coordinador de Urgencias y Emergencias (CCUE).
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07247669
-
-SUMMARY:
-
-
-## NCT07334808
-Test-Retest Reliability of Grip Force Sense for Proprioception Assessment in Healthy Participants
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07334808
-
-SUMMARY:
-
-
 ## NCT06082687
 De-identified Human Tissue Project for Use with Translational, Biomedical Research At UCF College of Medicine and Burnett School of Biomedical Sciences
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06082687
-
-SUMMARY:
-
-
-## NCT07052435
-Pressure (Fractional Flow Reserve) and Flow (Vascular Flow Reserve) Measurements During Peripheral Arterial Interventions
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07052435
 
 SUMMARY:
 
@@ -792,15 +682,6 @@ Intelligent Segmentation Algorithm of Ultrasonic Image
 
 Intervention: : Ultrasonic imaging — Ultrasonic imaging
 Link: https://clinicaltrials.gov/study/NCT06646679
-
-SUMMARY:
-
-
-## NCT07225257
-RETURN: Recovery of Physical Function After Critical Illness In Older Adults
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07225257
 
 SUMMARY:
 
@@ -924,15 +805,6 @@ Registry of Chronic Subdural Hematoma
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06759428
-
-SUMMARY:
-
-
-## NCT07309978
-Assessment Of Difficult Airway Predictors: A Prospective Comparison Of Upper Airway Ultrasound And Conventional Anthropometric Measures
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07309978
 
 SUMMARY:
 

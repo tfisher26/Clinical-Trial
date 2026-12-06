@@ -266,15 +266,6 @@ Link: https://clinicaltrials.gov/study/NCT07499947
 SUMMARY:
 
 
-## NCT07349758
-DD-PrEP: Pharmacokinetic Evaluation of Single Dosing With Two F/TAF Tablets Among Healthy Volunteers
-
-Intervention: : tenofovir alafenamide [TAF] 50 mg/emtricitabine [FTC] 400mg — One-time dose of two F/TAF tablets
-Link: https://clinicaltrials.gov/study/NCT07349758
-
-SUMMARY:
-
-
 ## NCT06869252
 Autologous Adipose Cells Therapy
 
@@ -289,15 +280,6 @@ Multidimensional Omics and Functional Approaches to Improve Immunotherapy Effica
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07561190
-
-SUMMARY:
-
-
-## NCT07245082
-Cohort Study of Patients With Type 2 Diabetes
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07245082
 
 SUMMARY:
 
@@ -330,15 +312,6 @@ Link: https://clinicaltrials.gov/study/NCT06893458
 SUMMARY:
 
 
-## NCT07299565
-Analysis of Immunological and Pharmacological Aspects Regarding Infection Free Survival After Surgical Treatment of a Periprosthetic Knee Infection During Hospitalization: a Microdialysis Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07299565
-
-SUMMARY:
-
-
 ## NCT07503704
 PRIMROSE - A Prospective Study of the Genomic Landscape of Central Nervous System Disease Secondary to Breast Cancer Utilising Cell-free DNA Derived From Cerebrospinal Fluid (CSF)
 
@@ -367,38 +340,11 @@ Link: https://clinicaltrials.gov/study/NCT06804512
 SUMMARY:
 
 
-## NCT07188870
-Investigating the Prevalence and Associations of Autistic Traits, Feeding Difficulties, and Atypical Sensorimotor Integration in the Hungarian Early Childhood Population.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07188870
-
-SUMMARY:
-
-
-## NCT07293819
-Comprehensive Assessment of First Trimester Pregnancy Loss: Analyzing Its Impact and Biological Pathways to Develop Tailored Management Care Strategies (The FIRST-CARE Study)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07293819
-
-SUMMARY:
-
-
 ## NCT06401304
 Oncologic, Cosmetic and Patient Reported Outcomes in Value-Based Breast Surgery. A Multicentre, Cohort Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06401304
-
-SUMMARY:
-
-
-## NCT07181733
-Exploring B-Type Natriuretic Peptide (BNP) Evolution, From the Neonatal to Adolescent Period, as a Tool to Early Identify the Risk for Metabolic Syndrome (MetS) in a Former Preterm and Full Term Adolescent Population
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07181733
 
 SUMMARY:
 
@@ -475,50 +421,11 @@ Link: https://clinicaltrials.gov/study/NCT06073106
 SUMMARY:
 
 
-## NCT07223645
-Handgrip Training and Brain Blood Flow Regulation
-
-Intervention: : Handgrip Training — Handgrip training 3 days per week for 8 weeks
-Link: https://clinicaltrials.gov/study/NCT07223645
-
-SUMMARY:
-
-
-## NCT07377331
-Exploration of Structure Retrieval Practice to Support Caregivers' Knowledge Transfer
-
-Intervention: : Structured Retrieval Practice (SRP) — Participants will complete self-paced practice tests for the 4 categories assigned to the SRP intervention. Specifically, the practice test will consist of 24 total questions: 6 multiple-choice questions for each of the 4-categories - 3 questions on triggers and 3 questions on symptom management. Each question will have 1 correct answer and 3 incorrect lures. The vertical order of responses on the screen will be randomized per participant. Questions will be presented in a blocked fashion such that participants will answer all 6 questions in one category (e.g., anxiety), in a random order, before moving to the next (e.g., hallucinations). After each multiple-choice answer, participants will receive detailed, corrective feedback. They will self-pace their study of feedback. Participants will complete 3 practice retrieval blocks.
-Link: https://clinicaltrials.gov/study/NCT07377331
-
-SUMMARY:
-
-
 ## NCT06100328
 Characteristics of Cardiac Tumor and the Risk Stratification of Subsequent Adverse Events (UNIQUE): an Investigator-initiated, National, Multicenter, Retrospective-prospective, Cohort Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06100328
-
-SUMMARY:
-
-
-## NCT07343245
-A Phase 1 Clinical Trial to Evaluate the Safety and Pharmacokinetics Drug-Drug Interaction of DW4421 and 3 NSAIDs in Healthy Adult Volunteers
-
-Intervention: : DW4421 — QD
-: DW4421-N1 — BID
-: DW4421-N2 — BID
-: DW4421-N3 — QD
-Link: https://clinicaltrials.gov/study/NCT07343245
-
-SUMMARY:
-
-
-## NCT07144137
-A Non-Interventional Study Observing Short-Term Progression in Geographic Atrophy (GA) Secondary to Age-Related Macular Degeneration (AMD)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07144137
 
 SUMMARY:
 
@@ -604,17 +511,6 @@ Link: https://clinicaltrials.gov/study/NCT06960642
 SUMMARY:
 
 
-## NCT07094061
-Neurobehavioral Signatures of Sign- and Goal-Tracking in Emerging Adults: Translation of a Preclinical Model
-
-Intervention: : fMRI — Participants will have an MRI to scan participants brains and will wear skin conductance electrodes on the hand and fill out questionnaires. Scanning will take approximately 90 minutes. While lying in the scanner, participants will be asked to perform some tasks. The tasks will be presented to participants visually on a screen in the scanner and eye movements will also be tracked during some of these tasks. Participants will respond to stimuli with button presses that are recorded by computer.
-: Questionnaires and surveys — Participants will have multiple visits during this study and fill out various surveys at these visits.
-: Behavioral tasks and eye tracking — Participants will perform behavioral tasks while having eye-tracking hardware monitor participants eye movements. A video camera will be used to record eye movements during the behavioral tasks.
-Link: https://clinicaltrials.gov/study/NCT07094061
-
-SUMMARY:
-
-
 ## NCT07546760
 A Phase I, Multicentre, Single-Dose, Non-Randomised, Open-Label, Parallel-Group Study to Investigate the Effect of Hepatic Impairment on the Pharmacokinetics, Safety, and Tolerability of AZD9550 and AZD6234
 
@@ -643,38 +539,11 @@ Link: https://clinicaltrials.gov/study/NCT04851470
 SUMMARY:
 
 
-## NCT07116083
-Diagnostic Performance of µQFR for Residual Functional Stenosis in Bifurcation Lesions After Single-stenting Strategy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07116083
-
-SUMMARY:
-
-
 ## NCT06418698
 The Prediction of Intracranial Artery Calcification on Adverse Outcomes of Large Vessel Occlusive, Acute Ischemic Stroke Patients After Mechanical Thrombectomy: A Prospective Cohort, Observational Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06418698
-
-SUMMARY:
-
-
-## NCT07233941
-Neuropsychological Profile Characterization in Patients With Migraine: Cognitive Functioning and Psychological Variables
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07233941
-
-SUMMARY:
-
-
-## NCT07312266
-Questioning the Epidemiology of Asymptomatic TB
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07312266
 
 SUMMARY:
 
@@ -769,15 +638,6 @@ Link: https://clinicaltrials.gov/study/NCT04815525
 SUMMARY:
 
 
-## NCT07093125
-An Observational Study on Rehabilitation Practices in the ICU for Critically Ill Patients Undergoing Invasive Mechanical Ventilation - Report (REPOrt)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07093125
-
-SUMMARY:
-
-
 ## NCT05585593
 Registry and Biobank for Patients With Hypoparathyroidism Wuerzburg
 
@@ -850,15 +710,6 @@ Link: https://clinicaltrials.gov/study/NCT06468124
 SUMMARY:
 
 
-## NCT07293299
-Clinical Validation of the PneumoRator Respiratory Rate Sensor in a Perioperative Cohort
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07293299
-
-SUMMARY:
-
-
 ## NCT05965024
 Exploration on the Value of Molecular Residual Disease Based on Circulating Tumor DNA Detection in Predicting Recurrence of Resected Non-small Cell Lung Cancer
 
@@ -913,30 +764,12 @@ Link: https://clinicaltrials.gov/study/NCT06566612
 SUMMARY:
 
 
-## NCT07118540
-Evaluation of the Care Provided to Patients Who Underwent Bariatric Surgery and Were Lost to Follow-up 5 Years After Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07118540
-
-SUMMARY:
-
-
 ## NCT07417059
 The Influence of Female Sex Hormones on the Subjective and Cognitive Response to Cannabis
 
 Intervention: : Cannabis — Bedrobinol (13.5% THC) resulting in 300 μg/kg bodyweight THC, administered via a Storz and Bickel Mighty Medic vaporiser.
 : Knaster Hemp — Placebo will consist of knaster hemp, a freely sold aromatic herbal mixture for smoking. Participants will receive a dose of 50 mg of knaster hemp, administered via a Storz and Bickel Mighty Medic vaporiser.
 Link: https://clinicaltrials.gov/study/NCT07417059
-
-SUMMARY:
-
-
-## NCT07375355
-Explore the Effectiveness and Safety of Scemblix (Asciminib) for Newly Diagnosed CML-CP Patients in China Real World Setting (ASC4CN)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07375355
 
 SUMMARY:
 
@@ -968,15 +801,6 @@ Link: https://clinicaltrials.gov/study/NCT06746766
 SUMMARY:
 
 
-## NCT07047677
-Ex Vivo Evaluation of Experimental Radiolabeled Ligand Binding in Human Tissue Using Autohistoradiography HERO (Human Ex-vivo RadiOligand) Platform
-
-Intervention: : Early assessment of tissue uptake of experimental ligands — Ex vivo evaluation of the binding of experimental radiolabeled ligands on human tissue using autohistoradiography
-Link: https://clinicaltrials.gov/study/NCT07047677
-
-SUMMARY:
-
-
 ## NCT04992871
 Swiss Cerebral Palsy Registry
 
@@ -1004,39 +828,11 @@ Link: https://clinicaltrials.gov/study/NCT06680492
 SUMMARY:
 
 
-## NCT07344298
-Less is Better? Effectiveness of a Short Local Vibration Protocol on Neuromuscular Function
-
-Intervention: : Local vibration protocol — The vibrations will be delivered using the Vibramoov Physio device, positioned directly on the quadriceps muscle. The participant will be seated comfortably and will remain at rest throughout the session. The vibration settings will be set to an amplitude of 1 mm and a frequency of 100 Hz.
-Link: https://clinicaltrials.gov/study/NCT07344298
-
-SUMMARY:
-
-
 ## NCT07477821
 A Translational Approach to Characterize the Muscle-brain Interplay in Neurological Non-communicable Diseases. The M-Brain Project
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07477821
-
-SUMMARY:
-
-
-## NCT07120802
-Better4All Personalized Intervention Pilot Study
-
-Intervention: : BETTER4U Mobile App and Wearable Use (End-User Group) — Participants from the general population ("end-users") will use a smartwatch and the BETTER4U mobile app for 21 days. The app passively collects data (physical activity, sleep, eating behaviors, environment), while participants may self-report certain behaviors. The goal is to assess the usability, feasibility, and acceptability of the tools and to collect real-world behavioral data for refining AI models.
-: BETTER4U Intervention Platform Testing (Implementer Group) — Healthcare professionals and other potential implementers will test the BETTER4U Intervention Platform and mobile app for 7 days. They will assess system usability, complete synthetic case simulations, and provide daily feedback via Google Forms. They also wear the smartwatch and use the app for data validation purposes. The goal is to evaluate platform usability and collect ground-truth data for validating AI algorithm outputs.
-Link: https://clinicaltrials.gov/study/NCT07120802
-
-SUMMARY:
-
-
-## NCT07211139
-Head and Neck Advanced Research for Multi-Omics and Optimized Immunotherapy(HARMONI)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07211139
 
 SUMMARY:
 
@@ -1065,40 +861,6 @@ An Open-label, Single-sequence, Crossover Study Investigating the Influence of U
 Intervention: : UBT251 — Administered subcutaneously.
 : Cocktail (Warfarin/Caffeine/Midazolam) — Administered orally.
 Link: https://clinicaltrials.gov/study/NCT07710768
-
-SUMMARY:
-
-
-## NCT07049653
-A Non-Interventional Multi-Database Post-Authorisation Study to Assess Pregnancy-Related Safety Data From Women With SLE Exposed to Anifrolumab
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07049653
-
-SUMMARY:
-
-
-## NCT07049042
-Hypogonadotrophic Hypogonadism in Genetic Neurodevelopmental Conditions
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07049042
-
-SUMMARY:
-
-
-## NCT07179107
-Adequate Hydration and Health Outcomes
-
-Intervention: : Baseline - week 1 — Habitual fluid intake during week 1
-: Low Water Intake - week 2 — Low water intake as described by the protocol
-: Moderate Water Intake - week 3 — Moderate Water Intake - Week 3
-: Adequate Water Intake - week 4 — Adequate Water Intake - week 4
-: Washout - week 5 — Washout - week 5
-: Low fluid intake with non caloric sweeteners - Week 6 — Low fluid intake with non caloric sweeteners - Week 6
-: Moderate fluid intake with non caloric sweeteners - Week 7 — Moderate fluid intake with non caloric sweeteners - Week 7
-: Adequate fluid intake with non caloric sweeteners - Week 8 — Adequate fluid intake with non caloric sweeteners - Week 8
-Link: https://clinicaltrials.gov/study/NCT07179107
 
 SUMMARY:
 
@@ -1148,15 +910,6 @@ Link: https://clinicaltrials.gov/study/NCT07584265
 SUMMARY:
 
 
-## NCT07162662
-Modulation of Gut Microbiota by Oral Sialic Acid: A Mechanistic Study
-
-Intervention: : Oral Sialic acid — This study employs a before-after self-control trial design, recruiting 42 volunteers to take oral sialic acid and collecting fecal samples before and after the intervention.
-Link: https://clinicaltrials.gov/study/NCT07162662
-
-SUMMARY:
-
-
 ## NCT05384288
 Response to Influenza Vaccination in Pediatric Oncology Patients
 
@@ -1181,24 +934,6 @@ MIRAMACS, Multicenter Italian Study on RAdial Mechanically Assisted Circulatory 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07458074
-
-SUMMARY:
-
-
-## NCT07060209
-A Randomized, Open-label, Single Oral Dose Clinical Trial to Evaluate the Food Effect on the Pharmacokinetics of Pelubiprofen-Tramadol (DW-1021) Controlled Release Film Coated Tablet (Pelubiprofen 45mg / Tramadol 45.9mg) After Oral Administration in 14 Healthy Adult Vietnamese Male Subjects Under Fed and Fasting Conditions
-
-Intervention: : DW-1021 — A fixed-dose combination controlled release film-coated tablet containing pelubiprofen 45 mg and tramadol 45.9 mg (salt form), administered as a single oral dose under fasting and fed conditions in a two-period, two-sequence crossover design. Each subject receives the intervention once under each condition with a 14-day washout period.
-Link: https://clinicaltrials.gov/study/NCT07060209
-
-SUMMARY:
-
-
-## NCT07041307
-Microvascular Profiling of Nodules in the Thyroid Gland
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07041307
 
 SUMMARY:
 
@@ -1314,15 +1049,6 @@ Link: https://clinicaltrials.gov/study/NCT06730464
 SUMMARY:
 
 
-## NCT07186777
-Comparative Predictive Accuracy of EMTRAS, REMS, and GAP Scores for Mortality, Endotracheal Intubation, and Length of Hospitalization in Trauma Patients: The First Prospective Cohort Study From Iraq
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07186777
-
-SUMMARY:
-
-
 ## NCT06367413
 Effects of Whey Protein and N-acetylcysteine Co-ingestion on Skeletal Muscle Recovery Following Exercise-induced Muscle Damage.
 
@@ -1412,24 +1138,6 @@ Link: https://clinicaltrials.gov/study/NCT06582914
 SUMMARY:
 
 
-## NCT07372820
-METAB-HTX: Prospective, Longitudinal Cohort Study Evaluationg Cardiac and Systemic Metabolism After Heart Transplantation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07372820
-
-SUMMARY:
-
-
-## NCT07114458
-Delirium Incidence and Cognitive Trajectories in Isolated Older Patients in the Inpatient Setting
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07114458
-
-SUMMARY:
-
-
 ## NCT06945861
 Immunological Aspects of Thrombotic Thrombocytopenic Purpura (TTP): Characterisation of B and T Lymphocytes Specific for the ADAMTS13 Autoantigen and Therapeutic Implications
 
@@ -1449,15 +1157,6 @@ Intervention: : Drug A (Blinded Drug) — Participants will receive a double-bli
 : Suvorexant (20mg/day) — Double blind administration of suvorexant once per day during residential stay until discharge.
 : Placebo — Double blind administration of placebo once per day during residential stay until discharge.
 Link: https://clinicaltrials.gov/study/NCT05829655
-
-SUMMARY:
-
-
-## NCT07378631
-Association Between Clinical Classification and Prognosis in Chronic Radiation Enteropathy: A Prospective, Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07378631
 
 SUMMARY:
 
@@ -1547,15 +1246,6 @@ Link: https://clinicaltrials.gov/study/NCT05809284
 SUMMARY:
 
 
-## NCT07075471
-Real-World Patient Experience of Vimseltinib for the Treatment of Tenosynovial Giant Cell Tumor (MOVE)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07075471
-
-SUMMARY:
-
-
 ## NCT06737107
 Anatomical Segmentectomies for Early Stage Lung Cancer. A Multicenter Analysis of RATS, VATS and Open Approach
 
@@ -1570,15 +1260,6 @@ The Use of Residual De-identified Specimens and/or Samples From Patients for Cli
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06222164
-
-SUMMARY:
-
-
-## NCT07247773
-Turkish Validity and Reliability of CyberSickness in Virtual Reality Questionnaire
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07247773
 
 SUMMARY:
 
@@ -1933,15 +1614,6 @@ Link: https://clinicaltrials.gov/study/NCT05412823
 SUMMARY:
 
 
-## NCT07168941
-Evaluation and Refinement of KF-STRIDE Into the Interview!
-
-Intervention: : KF-STRIDE — KF Stride works to improve identification (awareness) of personal character strengths and 2) express them in a socially appropriate way during a job interview
-Link: https://clinicaltrials.gov/study/NCT07168941
-
-SUMMARY:
-
-
 ## NCT07755020
 Utilizing a Nitride-Based Raman Biochip for Assisting in Lung Cancer Diagnosis and Clinical Monitoring: A Prospective, Multicenter Clinical Study
 
@@ -1956,15 +1628,6 @@ Time Course of Adaptive Responses in Humans During a 16-day Hot and Cold Acclima
 
 Intervention: : 16-day hot and cold acclimation — Acclimation program will consist of 8 brief cold water immersions (CWI; 14°C 5 min) and 8 hot water immersions (HWI; 45°C 5 min). Heat and cold sessions will be performed on separate days (i.e., 1st day hot exposure, 2nd day cold exposure, 3rd day hot exposure, etc.).
 Link: https://clinicaltrials.gov/study/NCT06346639
-
-SUMMARY:
-
-
-## NCT07112937
-The Effect of Multimodal Treatment of Rectal Cancer on Circulating Tumor Cells: A Prospective, Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07112937
 
 SUMMARY:
 

@@ -83,15 +83,6 @@ Link: https://clinicaltrials.gov/study/NCT06505603
 SUMMARY:
 
 
-## NCT07346521
-Endoscopic Screening of Asymptomatic Patients for Helicobacter Pylori, Intestinal Metaplasia, and Barrett's Mucosa During Screening Colonoscopy - a Cross-sectional Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07346521
-
-SUMMARY:
-
-
 ## NCT05825131
 A Combination Retrospective and Prospective Natural History Study of Participants With Sanfilippo Syndrome Mucopolysaccharidosis Type IIIC (MPS IIIC)
 
@@ -173,15 +164,6 @@ Link: https://clinicaltrials.gov/study/NCT06527443
 SUMMARY:
 
 
-## NCT07302555
-Outcomes of Patients Over 75 Years of Age Who Consulted the Emergency Department for a Medical Problem, Depending on Their Direct Admission to a Medical Ward Versus Prior Hospitalization in the Short-Stay Unit (UHCD).
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07302555
-
-SUMMARY:
-
-
 ## NCT06787274
 Improving Health Equity by Understanding Preferences in Telehealth Abortion
 
@@ -209,15 +191,6 @@ Link: https://clinicaltrials.gov/study/NCT06832046
 SUMMARY:
 
 
-## NCT07109570
-Surface Electrical Myography, Oxygen Consumption (VO2), Effort, and Weaning in the Mechanically Ventilated Patient in the Intensive Care Unit (ICU): SERA-Effort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07109570
-
-SUMMARY:
-
-
 ## NCT07027475
 Prospective Clinical Registry of Acute Treatment and Long-term Assessment of Adults Meningitis
 
@@ -232,15 +205,6 @@ Evaluation of the Predictive Properties of the 6-Minute Stepper Test for Long-te
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06703359
-
-SUMMARY:
-
-
-## NCT07329140
-Outcomes of Robotic-Assisted Urological Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07329140
 
 SUMMARY:
 
@@ -286,15 +250,6 @@ Prospective and Multicentric Cohort Study of Severe and Very Severe Chronic Obst
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06724315
-
-SUMMARY:
-
-
-## NCT07300293
-Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07300293
 
 SUMMARY:
 

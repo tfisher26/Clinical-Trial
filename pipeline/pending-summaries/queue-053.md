@@ -128,15 +128,6 @@ Link: https://clinicaltrials.gov/study/NCT07094074
 
 SUMMARY:
 
-## NCT07152782
-Trastuzumab Deruxtecan With or Without Neratinib for HER2-positive Unresectable and/or Metastatic Breast Cancer With Brain Metastasis: A Multicenter, Randomized, Open Label, Phase II Trial (THUNDER Trial)
-
-Intervention: : Neratinib — Neratinib, as an irreversible pan-HER tyrosine kinase inhibitor (TKI), holds a unique position in the treatment of HER2-positive breast cancer. From a molecular perspective, Neratinib irreversibly binds to the intracellular kinase domains of HER1 (EGFR), HER2, and HER4 through covalent bonds, comprehensively blocking signal transduction of the HER family. This mechanism of action is markedly different from reversible TKIs such as lapatinib. Neratinib's irreversible binding characteristic allows for a more sustained inhibition of target activity, maintaining anti-tumor effects even after drug plasma concentrations have decreased. This feature is particularly important for HER2-positive breast cancer, which requires continuous suppression of proliferative signals.
-: Trastuzumab Deruxtecan — Trastuzumab deruxtecan (T-DXd) is an antibody-drug conjugate (ADC) composed of an anti-HER2 monoclonal antibody (trastuzumab), a cleavable linker, and a topoisomerase I inhibitor (an exatecan derivative). It targets and binds to HER2-positive tumor cells, internalizes, and releases cytotoxic drugs to induce DNA damage and apoptosis. It also has a "bystander effect" that can kill neighboring tumor cells with low HER2 expression, enhancing anti-tumor activity. T-DXd has shown significant efficacy in HER2-positive advanced breast cancer, with key clinical trials (such as DESTINY-Breast03) confirming that its progression-free survival (PFS) and overall survival (OS) are superior to traditional second-line treatments, with a median PFS reaching 28.8 months. Additionally, for HER2-low-expressing (IHC 1+ or 2+/ISH-) metastatic breast cancer (in the DESTINY-Breast04 study), T-DXd can extend PFS and OS, becoming the first targeted therapy to alter the survival outcomes of such patients
-Link: https://clinicaltrials.gov/study/NCT07152782
-
-SUMMARY:
-
 ## NCT07160686
 A Phase III, Multicentre, Double Blind, Placebo-Controlled, Randomised Clinical Trial of Apixaban THROMBOprophylaxiS TO Prevent Venous Thromboembolism in Ambulatory Lung Cancer Patients Undergoing Systemic Anticancer Treatment
 
@@ -344,14 +335,6 @@ Link: https://clinicaltrials.gov/study/NCT07061665
 
 SUMMARY:
 
-## NCT07095465
-52-Week, Phase 3, Open-Label Extension Study of ACP-204 in Adults With Lewy Body Dementia Psychosis (LBDP)
-
-Intervention: : ACP-204 — Provided as 1 capsule, to be taken orally once daily
-Link: https://clinicaltrials.gov/study/NCT07095465
-
-SUMMARY:
-
 ## NCT07115654
 A Prospective Single-Arm Clinical Trial of BCMA/CD3 BsAb Therapy for POEMS Syndrome
 
@@ -378,44 +361,6 @@ TeleYoga for Chronic Low Back Pain: A Quantitative and Qualitative Study
 Intervention: : Yoga — Physical Yoga postures
 : Mindfulness — breathing cues or meditation practice
 Link: https://clinicaltrials.gov/study/NCT07216417
-
-SUMMARY:
-
-## NCT07223333
-A First-in-Human, Randomized, Double-Blind, Placebo-Controlled, 2-Part Study of Single Ascending Doses in Healthy Volunteers and Multiple Ascending Doses in Subjects With Type 2 Diabetes to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of PATAS
-
-Intervention: : PATAS Trifluoroacetate — A drug targeting the interaction between the ALMS1 protein and alpha-PKC
-: Placebo — Excipient only formulation, without active compound
-Link: https://clinicaltrials.gov/study/NCT07223333
-
-SUMMARY:
-
-## NCT07282821
-Bempedoic Acid Therapy for Polycystic Kidney Disease (BEAT-PKD) Randomized Clinical Trial
-
-Intervention: : Bempedoic Acid 180 MG Oral Tablet — Over-encapsulated active study drug
-: Placebo Capsule(s) — Over-encapsulated placebo pill
-Link: https://clinicaltrials.gov/study/NCT07282821
-
-SUMMARY:
-
-## NCT07296874
-Acute Effects of Cannabis on Cognition and Affect
-
-Intervention: : THC 20mg — 20 mg THC delivered by vaporizing 0.17 g of 11.86% THC cannabis flower obtained from NIDA, using a Volcano vaporizer.
-: Placebo — Placebo obtained from NIDA and vaporized using a Volcano vaporizer.
-Link: https://clinicaltrials.gov/study/NCT07296874
-
-SUMMARY:
-
-## NCT07308171
-Nasal Airflow to Modulate Dyspnea in Tracheostomized Patients
-
-Intervention: : Baseline — patient ventilated through the tracheostomy with initial ventilator settings
-: Installation of high flow humidified air cannula — Installation of high flow humidified air cannula with inspired oxygen fraction (FiO2) 21%
-: Nasal air puffs — Nasal air puffs synchronized with the inspiratory time of the ventilator
-: propeller fan (FAN) — Stand-alone fan at the bedside directed toward the face of the patient
-Link: https://clinicaltrials.gov/study/NCT07308171
 
 SUMMARY:
 
@@ -621,68 +566,6 @@ Intervention: : Amivantamab and Recombinant Human Hyaluronidase — Given SC
 : Computed Tomography — Undergo CT scan
 : Magnetic Resonance Imaging — Undergo MRI
 Link: https://clinicaltrials.gov/study/NCT07042295
-
-SUMMARY:
-
-## NCT07142278
-A Phase 1 Study of the Safety and Tolerability of DUVAX, a Dual-Target Alzheimer's Vaccine (Amyloid-Beta and Tau), in Healthy Volunteers
-
-Intervention: : DUVAX 200 µg — Intramuscular injection of 200 µg DUVAX formulated with Adjuvant, administered at Weeks 0, 4, and 22
-: DUVAX 400 µg — Intramuscular injection of 400 µg DUVAX formulated with Adjuvant, administered at Weeks 0, 4, and 22
-: Placebo (Adjuvant only) — Intramuscular injection of placebo consisting of Adjuvant formulation in phosphate-buffered saline without active antigen, administered at Weeks 0, 4, and 22
-Link: https://clinicaltrials.gov/study/NCT07142278
-
-SUMMARY:
-
-## NCT07223905
-Motor-Cognitive Training for Motoric Cognitive Risk Syndrome
-
-Intervention: : Virtual Reality Treadmill Training — The Virtual Reality Treadmill Training (VRTT) group will complete 18 training sessions over six weeks (three 1-hour sessions per week). Participants will perform prescribed tasks designed to challenge motor, cognitive, and motor-cognitive functions within a VR environment projected onto a screen in front of the treadmill (Fig 1). The VRTT system includes a conventional treadmill with a harness suspension system, camera-based motion capture (Intel RealSense, Santa Clara, CA), and a computer-generated simulation (GaitBetter, Tel Aviv, Israel). The camera tracks the participant's feet movements, which are displayed within the VR environment, allowing participants to see their feet navigating obstacles, pathways, and narrow corridors. Each session will include three walking bouts interspersed with rest breaks, targeting at least 40 minutes of active motor-cognitive training.
-: Treadmill Training — Participants in the Treadmill Training (TT) intervention will follow a traditional TT program without feedback from the VR system. 70 The focus will be on increasing gait speed and distance, with no motor-cognitive training such as obstacle crossing or cognitive tasks while walking.
-Link: https://clinicaltrials.gov/study/NCT07223905
-
-SUMMARY:
-
-## NCT07333378
-Post-partum Retention of Vernix Caseosa for Primary Prevention of Atopic Dermatitis, Guarding Skin Integrity and Fostering a Healthy Microbiome.
-
-Intervention: : Retention of Vernix Caseosa After Birth — Retention of vernix caseosa on the newborn's skin after birth by avoiding early cleaning or bathing for ≥24 hours, allowing it to dry and absorb naturally.
-: Removal of Vernix Caseosa After Birth — Early removal of vernix caseosa from the newborn's skin within the first two hours after birth by washing the child with water and petroleum jelly or vegetable oil, as is standard practice in study hospitals.
-Link: https://clinicaltrials.gov/study/NCT07333378
-
-SUMMARY:
-
-## NCT07363148
-A Randomized, Double-blind, Placebo-controlled, Parallel Clinical Trial to Investigate the Safety and Efficacy of MB-1 on Metabolic Health in Overweight and Obese Adults
-
-Intervention: : MB-1 — Participants will be instructed to take two capsules every morning with a meal for the duration of the study starting on Day 1 until the day prior to their end of study visit.
-: Placebo — Participants will be instructed to take two capsules every morning with a meal for the duration of the study starting on Day 1 until the day prior to their end of study visit.
-Link: https://clinicaltrials.gov/study/NCT07363148
-
-SUMMARY:
-
-## NCT07363876
-The Efficacy of Ultrasonication in Combination With Corticosteroid Intraarticular Injection for Arthritis
-
-Intervention: : Therapeutic Ultrasound — Therapeutic Ultrasound (TUS) is a non-invasive treatment widely used in physical medicine and rehabilitation for musculoskeletal conditions. Since its introduction in the mid-20th century, TUS has gained popularity in clinical practice due to its ability to penetrate tissues, target treatment areas precisely, and exhibit minimal side effects. This study aims to investigate the mechanisms of action, clinical efficacy, and safety of therapeutic ultrasound in musculoskeletal therapy.
-: Intra-articular corticosteroid injection — Injection of triamcinolone (3-50 mg depending on joint size) into the affected joint. Administered once per participant.
-Link: https://clinicaltrials.gov/study/NCT07363876
-
-SUMMARY:
-
-## NCT07373587
-Preventing Hospital Associated Disability in Older Patients: Individualized Nutrition and Exercise Strategy, a Randomized Controlled Trial
-
-Intervention: : Exercise — The participants in the intervention group will recieve supervised exercise two times 30 minutes each day during hospitalization. The first exercise pass consists of resistance exercise, and can be performed supine in bed, sitting on the edge of the bed, and in a close-by exercise area, based on participants mobility level. The second exercise pass consists of mobility exercise, aiming to transfer the participant from supine in the bed to sitting position, transfer to chair, walking with or without walking aids or walking on stairs.
-Link: https://clinicaltrials.gov/study/NCT07373587
-
-SUMMARY:
-
-## NCT07383701
-Lactiplantibacillus Plantarum 299v Probiotic Probiotic Supplementation in Patients With Diabetic Macular Edema
-
-Intervention: : Lactobacillus plantarum 299v — Lactiplantibacillus Plantarum 299v Probiotic Supplementation, Twice Daily, for 4 Months
-Link: https://clinicaltrials.gov/study/NCT07383701
 
 SUMMARY:
 
@@ -968,116 +851,6 @@ Link: https://clinicaltrials.gov/study/NCT06956521
 
 SUMMARY:
 
-## NCT07075393
-Description of Renal Involvement in Wilson's Disease
-
-Intervention: : full renal workup — full renal workup (biology and echography)
-Link: https://clinicaltrials.gov/study/NCT07075393
-
-SUMMARY:
-
-## NCT07129109
-Assessing the Performance of 7-Day vs 1-Day Packaging for Small Quantity Lipid-Based Nutrient Supplements in Ghana (SQLNS:7Dv1D Comparison)
-
-Intervention: : small-quantity lipid-based nutrient supplements (SQ-LNS) — Small-quantity lipid-based nutrient supplements are delivered through routine growth monitoring and promotion services in two packaging formats: 1-day 20 g sachets (20DS) and 7-day 140 g resealable pouches (7DRP). Every caregiver receives both formats, one per month, in the order determined by their facility's randomized sequence. In each period the caregiver receives a 28-day supply totaling 560 g.
-Link: https://clinicaltrials.gov/study/NCT07129109
-
-SUMMARY:
-
-## NCT07146061
-Partial Cardiac Denervation to Prevent POAF After CABG: 3 Year Follow-up of pCAD-POAF Randomized Trial
-
-Intervention: : no other intervention — This is a observational study.
-Link: https://clinicaltrials.gov/study/NCT07146061
-
-SUMMARY:
-
-## NCT07166224
-The Effect of Regular Home Use of Dual-light Antibacterial Photodynamic Therapy (aPDT) or the Use of a Powered Toothbrush in Older Individuals With Periodontitis and Mild Cognitive Impairment: a Randomized Controlled Trial.
-
-Intervention: : Oral-B Powered toothbrush — Intervention Group B:
-
-Participants receive standardized oral hygiene instructions and use an Oral-B iO powered toothbrush during the test period.
-
-The Oral-B iO is an advanced powered toothbrush that combines oscillating-rotating and micro-vibrating bristle movements with real-time feedback technology. It is CE-marked for home use and designed to improve plaque removal and overall oral hygiene compared to manual toothbrushing. The device incorporates pressure sensors and guided brushing modes to support optimal brushing technique and patient adherence, which may contribute to improved periodontal outcomes.
-: Dual-Light aPDT Treatment - Lumoral — Intervention Group A:
-
-Participants receive standardized oral hygiene instructions and use only a manual toothbrush during the test period, with the addition of an adjunctive antimicrobial photodynamic therapy (aPDT) device (Lumoral®).
-
-The Lumoral® treatment device is a CE-marked antibacterial device intended for home use. It is designed to support the treatment and prevention of oral diseases caused by bacterial biofilms. The device functions by emitting light at a specific wavelength, which activates a CE-marked photosensitizing mouthrinse, Lumorinse®. This light-activated process enhances antibacterial efficacy, targeting pathogenic microorganisms in the oral cavity and supporting improved oral hygiene outcomes.
-Link: https://clinicaltrials.gov/study/NCT07166224
-
-SUMMARY:
-
-## NCT07166263
-Exploratory Study of NK510 Cell Therapy in the Treatment of Recurrent and Refractory Advanced Gastric Cancer and Colorectal Cancer
-
-Intervention: : NK510 — NK510 will be administered through intravenous infusion, once a week for a total of six times.
-: NK510 — NK510 will be administered through intraperitoneal perfusion on D1, D4, and D7 of the first week for a total of 3 times, with each 3-week cycle constituting a total of 2 cycles.
-Link: https://clinicaltrials.gov/study/NCT07166263
-
-SUMMARY:
-
-## NCT07204977
-Acamprosate in C9orf72 Hexanucleotide Repeat Expansion Amyotrophic Lateral Sclerosis (ACALS)
-
-Intervention: : Acamprosate calcium — tablet
-Link: https://clinicaltrials.gov/study/NCT07204977
-
-SUMMARY:
-
-## NCT07312942
-Effects of Adding a Controlled Breathing Protocol to a Therapeutic Exercise Program in Adults With Multiple Myeloma
-
-Intervention: : Controlled breathing exercise protocol + therapeutic exercise + initial education session — In addition to the therapeutic exercise protocol and the educational session on proper breathing, participants will perform a controlled breathing protocol at home twice daily, at least five days per week, throughout the 6-week study period, following the recommendations of the principal investigator. The goal is to integrate slow, gentle, diaphragmatic, nasal breathing into daily life.
-
-To promote adherence and ensure correct and consistent execution, participants will have access through the Web-App to two audio files containing guided breathing instructions and visualization exercises. These recordings were specifically developed for this project by a physiotherapist with more than 20 years of experience in respiratory control-based interventions, and were reviewed and approved by the entire research team.
-: Therapeutic exercise + initial education session — In addition to the therapeutic exercise protocol and the educational session on proper breathing, participants will perform:
-
--Three weekly sessions of mobility and muscle-strengthening exercises (two on-site and one home-based) for 6 weeks. The on-site sessions will last between 30 and 40 minutes and will take place at the Rehabilitation Department of Hospital 12 de Octubre in Madrid (a total of 12 on-site sessions-two per week). The home-based exercise program will consist of completing, once per week during the 6-week intervention, a structured session that replicates the logic and technique of the on-site program.
-
-A maximum of four absences from the on-site therapeutic exercise program will be allowed, and on those occasions the patient must register via the web application that they completed the prescribed home-based program.
-
--Walk a minimum of 7,000 steps/day or 50 minutes/day, three days per week.
-Link: https://clinicaltrials.gov/study/NCT07312942
-
-SUMMARY:
-
-## NCT07313683
-Lumbopelvic Stabilization Exercises vs. Hypopressive Exercises for Postpartum Recovery: A Randomized Clinical Trial
-
-Intervention: : Therapeutic Education (TE) — The participants will receive Therapeutic Education supported by audiovisual materials covering abdominopelvic anatomy and physiology, common dysfunctions, risk factors, and protective strategies, delivered through 4 face-to-face sessions of 20 minutes over the 8-week intervention period.
-: Pelvic Floor Exercises (PFMT) — The participants will attend 8 weekly 45-minute sessions (4 in person at the Research Group laboratory and 4 online via Physitrack®). They will undergo Pelvic Floor Muscle Training guided intravaginally using manometry biofeedback to improve proprioception, strength, endurance, and relaxation, and will perform the exercises at home at least four times per week.
-: Lumbopelvic Stabilization Exercises (LSE) — Participants will attend 8 weekly 45-minute sessions (4 in person at the Research Group laboratory and 4 online via Physitrack®). They will perform lumbopelvic stabilization exercises guided by transabdominal ultrasound to ensure correct activation of trunk stabilizing muscles, primarily the transversus abdominis and pelvic floor muscles. Exercises will emphasize coordination of the lumbar multifidus, transversus abdominis, and pelvic floor across different positions, progressing to dynamic tasks involving additional lumbopelvic muscles, light weight lifting, and controlled impact activities such as jump squats. Participants perform the exercises at home at least four times per week.
-: Hypopressive Exercises (HE) — Participants will attend 8 weekly 45-minute sessions (4 in person at the Research Group laboratory and 4 online via Physitrack®). They will perform hypopressive exercises under transabdominal ultrasound guidance following the Caufriez method, without voluntary abdominal or pelvic floor contraction, and will perform the exercises at home at least four times per week.
-Link: https://clinicaltrials.gov/study/NCT07313683
-
-SUMMARY:
-
-## NCT07332143
-The Safety and Acceptability of Psilocybin With Support and With Massed Prolonged Exposure Therapy for PTSD
-
-Intervention: : psilocybin — 25 mg
-: Supportive Therapy — Treatment includes non-directive psychological support across the preparatory, dosing, and integration sessions. Preparatory sessions include psychoeducation regarding psilocybin's subjective effects and establish strategies for psilocybin related support, including boundaries around physical touch. Therapists encourage setting intention for dosing day, and practicing experiential exercises. Integration sessions include processing the participant's experience of their psilocybin administration session. Therapists will support participants in identifying activities for ongoing integration outside of sessions. The standard care for supportive therapy will be modeled in this study.
-: Prolonged Exposure Therapy — Prolonged Exposure (PE) Therapy will be conducted for 10 sessions. They will consist of repeated exposures to trauma memories (imaginal exposure) consistent with the manualized protocol for massed exposure therapy. Also consistent with this treatment manual, participants will listen to imaginal exposures and conduct in real life exposures outside of PE sessions for "homework". The standard care for PE therapy will be modeled in this study.
-Link: https://clinicaltrials.gov/study/NCT07332143
-
-SUMMARY:
-
-## NCT07376733
-Efficacy of a Controlled Breathing and Therapeutic Exercise Program on Cardiorespiratory Variables in Patients With Multiple Myeloma
-
-Intervention: : Controlled breathing exercise protocol + therapeutic exercise + initial education session — In addition to the therapeutic exercise protocol and the educational session on proper breathing, participants will perform a controlled breathing protocol at home twice daily, at least five days per week, throughout the 6-week study period, following the recommendations of the principal investigator. The goal is to integrate slow, gentle, diaphragmatic, nasal breathing into daily life. Additionally, within this same group, two in-person controlled breathing training sessions, each lasting 5 minutes, will be conducted at the hospital to promote correct execution of the technique, one at the beginning of the intervention and another at its completion.
-
-To promote adherence and ensure correct and consistent execution, participants will have access through the Web-App to two audio files containing guided breathing instructions and visualization exercises. These recordings were specifically developed for this project by a physiotherapist with more than 20 years of experience.
-: Therapeutic exercise + initial education session — In addition to the educational session on proper breathing, participants will perform:
-
-* Three weekly sessions of mobility and muscle-strengthening exercises (two on-site and one home-based) for 6 weeks. The on-site sessions will last between 30 and 40 minutes and will take place at the Rehabilitation Department of Hospital 12 de Octubre in Madrid (a total of 12 on-site sessions-two per week). The home-based exercise program will consist of completing, once per week during the 6-week intervention, a structured session that replicates the logic and technique of the on-site program. A maximum of four absences from the on-site therapeutic exercise program will be allowed, and on those occasions the patient must register via the web application that they completed the prescribed home-based program.
-* Walk a minimum of 7,000 steps/day or 50 minutes/day, three days per week.
-Link: https://clinicaltrials.gov/study/NCT07376733
-
-SUMMARY:
-
 ## NCT07469306
 Prospective, Randomized, Phase II Trial of Modified Short-Course Radiotherapy Plus CAPOX and Tislelizumab Versus Long-Course Chemoradiotherapy Plus Tislelizumab for Locally Advanced Rectal Cancer
 
@@ -1286,110 +1059,6 @@ Intervention: : Group ultra-brief transdiagnostic cognitive-behavioral therapy �
 : Individual ultra-brief transdiagnostic cognitive-behavioral therapy — Participants assigned to the individual treatment will receive the same four-session ultra-brief transdiagnostic cognitive-behavioral treatment as the group format, adapted for individual delivery. Sessions last approximately 60 minutes, and are held weekly or every two weeks. The intervention includes psychoeducation, emotion regulation, behavioral activation, and problem-solving. The individual format allows therapeutic content, examples, and exercises to be tailored to each participant's specific difficulties, symptoms, and personal goals. It also allows for personalised feedback and greater emphasis on the therapeutic relationship while maintaining the structured and transdiagnostic nature of the intervention. Participants receive the same printed workbook and may complete optional between-session activities to support the application of therapeutic skills in daily life.
 : Group relaxation — This intervention consists of a four-session group-based progressive muscle relaxation program based on Jacobson's relaxation technique. Sessions are delivered in person by trained psychologists, last approximately 90 minutes, and are held weekly. Each session combines brief psychoeducation, guided relaxation practice, discussion of participants' experiences, and instructions for home practice. Session 1 introduces relaxation techniques and trains four muscle groups of the upper extremities. Session 2 reviews previous practice and introduces six muscle groups involving the head, neck, and trunk. Session 3 reviews previous exercises and trains six muscle groups of the lower extremities. Session 4 reviews home practice and includes a complete relaxation exercise involving all 16 muscle groups. Participants are encouraged to practise the techniques between sessions and after completion of the program.
 Link: https://clinicaltrials.gov/study/NCT06909669
-
-SUMMARY:
-
-## NCT07064291
-Améliorer l'Estime de Soi Des Patients Atteints de sclérose en Plaques : Test d'efficacité de la Technique d'Association Lexicale
-
-Intervention: : The Lexical Association Technique (LAT) — The Lexical Association Technique (LAT) was developed by Niveau, New, and Beaudoin in 2021 (Niveau et al., 2022). It is grounded in principles of memory functioning described in the cognitive psychology literature, particularly the theoretical framework of the Self-Memory System proposed by Conway (2000, 2005).
-
-The technique aims to enhance self-esteem by strengthening associative links between the self and positively valenced concepts stored in memory. To achieve this, it relies on the repeated mental visualization of positive autobiographical episodes paired with positive self-referential linguistic statements.
-
-The effectiveness of this technique in increasing self-esteem has been demonstrated and replicated across three studies, conducted with distinct samples: two involving healthy participants and one involving a clinical sample of individuals with a chronic illness (Niveau et al., 2022, 2023).
-: Placebo of the Lexical Association Technique — The active control condition is based on the same procedural structure as the Lexical Association Technique (LAT), but without the core therapeutic component - the self-referential content. Participants in the control group are exposed to a series of positive statements, similar in form and valence to those used in the LAT, but referring to others (e.g., generic social roles or entities such as teachers, pharmacists, or animals) rather than the self.
-
-Like in the LAT condition, participants are asked to generate mental imagery based on each statement, visualizing a corresponding positive episodic event. This ensures that the control task involves the same cognitive mechanisms (episodic memory retrieval, positive visualization, and sustained attention), while excluding the specific associative link to the self that constitutes the active ingredient of the intervention.
-
-This control condition was designed to match the LAT in terms of structure, cognitive demand, and duration, and has be
-Link: https://clinicaltrials.gov/study/NCT07064291
-
-SUMMARY:
-
-## NCT07109466
-Targeting the Hip Abductors to Reduce Falls in Older Veterans Through A Virtual Multimodal Balance Intervention
-
-Intervention: : Mulit-modality Balance Intervention — Participants will attend a virtual group balance class that focuses on movement and obstacle negotiation 3 times per week for 3-months
-: Gerofit — Participation in a virtual wellness program that consists of a warm up, aerobic training, and general strength training 3-times per week for up to 12 months
-Link: https://clinicaltrials.gov/study/NCT07109466
-
-SUMMARY:
-
-## NCT07114471
-Exploring the Anxieties and Health Information Needs of Women in the First Trimester to Inform mHealth Solutions for Antenatal Care
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07114471
-
-SUMMARY:
-
-## NCT07122518
-A Post-Approval Evaluation of the PALMAZ MULLINS XD™ Pulmonary Stent in the Treatment of Pulmonary Artery Stenosis (REALPASS)
-
-Intervention: : PALMAZ MULLINS XD™ Pulmonary Stent — The PALMAZ MULLINS XD™ Pulmonary Stent is indicated for the non-emergency treatment of pulmonary artery stenosis in pediatric patients who are at least 10kg in weight with two ventricle anatomy. The PALMAZ MULLINS XD™ Pulmonary Stent is a balloon-expandable, laser cut stent made from 316L stainless steel tubing. The stent is supplied unmounted and in five (5) nominal unexpanded lengths: 19 mm, 25 mm, 29 mm, 39 mm, and 59 mm.
-Link: https://clinicaltrials.gov/study/NCT07122518
-
-SUMMARY:
-
-## NCT07148843
-Cannabidiol as an Adjunct Treatment for Alcohol Withdrawal and Craving
-
-Intervention: : Cannabidiol (CBD) — Cannabidiol
-: Placebo — placebo
-Link: https://clinicaltrials.gov/study/NCT07148843
-
-SUMMARY:
-
-## NCT07244978
-A Prospective, Single-arm, Single-center, Exploratory Study of the Safety and Efficacy of Ivonescimab（AK112） Combined With Chemotherapy in Patients With Resectable Esophageal Squamous Cell Carcinoma
-
-Intervention: : Ivonescimab（AK112), Albumin paclitaxel, carboplatin AUC=5, neoadjuvant therapy — Ivonescimab（AK112) 20mg/kg, IV, Day 1; Albumin paclitaxel 260mg/m2, Day 1; carboplatin AUC=5, Day 1; Preoperative neoadjuvant therapy for 3 cycles, one cycle every 21 days.
-: Esophagectomy — Prior to each surgical procedure, the department engaged in comprehensive discussions and deliberations to ascertain and establish the most suitable course of action. Minimally invasive Ivor-Lewis (intrathoracic anastomosis) or McKeown (neck anastomosis) esophagectomy, including two field extensive lymphadenectomies, was performed according to the tumor location. The resection length should be at least 5cm from the tumor origin according to prechemotherapy by endoscopy.
-
-The surgeries will be performed by surgeons with rich experience. Minimally invasive esophagectomy, can be performed using the da Vinci surgical robot, thoracoscope, or laparoscope, or by using an open approach, as judged appropriate by the surgeon.
-: Sample — Blood, Tumour will be Collected from participant. Fate of sample is Destruction after use.
-
-5 ml of peripheral blood was collected the day before each of the immunotherapy sessions and after surgery.
-
-Tumour sample will be collected before neoadjuvant therapy and during surgery.
-Link: https://clinicaltrials.gov/study/NCT07244978
-
-SUMMARY:
-
-## NCT07297745
-Trial of Aldosterone-hybrid SteRoid for Guiding curablE Treatment of Primary Aldosteronism (TARGET-PA)
-
-Intervention: : Hybrid hormones — Participants will have a baseline blood sample taken so the investigators can measure the adrenal steroid biomarkers 18-oxocortisol, 18-hydroxylcortisol and other steroids.
-
-The collected plasma or serum will then be analyzed in the laboratory using validated methods, such as liquid chromatography-tandem mass spectrometry (LC-MS/MS), to determine the levels of these biomarkers.
-Link: https://clinicaltrials.gov/study/NCT07297745
-
-SUMMARY:
-
-## NCT07316153
-An Internet of Things Automated Cognitive Behavioral Therapy for Insomnia That Improves Cognition in Older Adults
-
-Intervention: : SleepSpaceRx CBT-I-IoT-AI — What distinguishes this condition is increased customization of the CBT-I content and increased usage of the Internet of Things (IoT) devices used to promote CBT-I directives.
-: SleepEZ CBTi — This condition includes interactive videos about CBT-I and leverages some IoT interventions.
-: Sleep Hygiene IoT — This intervention includes intractive videos regarding sleep hygiene, a component of CBT-I and leverages some IoT interventions.
-Link: https://clinicaltrials.gov/study/NCT07316153
-
-SUMMARY:
-
-## NCT07325474
-Development & Implementation of Culturally Sensitive Safety Planning to Reduce Suicide Risk in Adolescents Seeking Care in Rural Emergency Departments
-
-Intervention: : Plan & Protect safety planning intervention — Plan and Protect (P\&P) is a tablet-based, family-centered quality improvement program targeted to rural Northern New England that combines a youth-facing safety-planning module with a caregiver-facing home safety decision aid and youth safety information. The goal is to help adolescents and their caregivers develop concrete, culturally-sensitive safety plans during emergency department visits.
-: Care as usual — Adolescents and caregivers will receive treatment as usual at the Emergency Department.
-Link: https://clinicaltrials.gov/study/NCT07325474
-
-SUMMARY:
-
-## NCT07355413
-Frailty, Geriatric Syndromes and Care Pathways of Older Adults Living With HIV in West Africa
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07355413
 
 SUMMARY:
 

@@ -347,15 +347,6 @@ Link: https://clinicaltrials.gov/study/NCT05030805
 SUMMARY:
 
 
-## NCT07174219
-Clinical-instrumental Evaluation and Assessment of Return to Sports Activity in Patients Surgically Treated for Isolated "Stener-like" Lesions of the Medial Collateral Ligament (MCL) or in the Context of Multiligament Injuries and Articular Fractures
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07174219
-
-SUMMARY:
-
-
 ## NCT05835739
 InheriteD brEast caNcer iTalian regIsTrY A Retrospective-prospective Observational Cohort Study to Evaluate Cancer Prevention Strategies in Women With a Deleterious Mutation in BRCA1-2
 
@@ -399,16 +390,6 @@ Risk and Social Feedback in Adolescents With Nonsuicidal Self-Injury
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05981677
-
-SUMMARY:
-
-
-## NCT07093580
-Phase 1 Study of a Long-acting Injectable S-892216 in Healthy Adult Participants
-
-Intervention: : S-892216-LAI — S-892216-LAI injection will be administered per schedule specified in the arm description.
-: Placebo — Physiological saline will be administered per schedule specified in the arm description.
-Link: https://clinicaltrials.gov/study/NCT07093580
 
 SUMMARY:
 
@@ -909,15 +890,6 @@ Link: https://clinicaltrials.gov/study/NCT06908746
 SUMMARY:
 
 
-## NCT07205666
-The Eplontersen Pregnancy and Lactation Outcomes Study (EPPRO): A Descriptive Safety Study of Pregnant and Lactating Individuals and Their Offspring Exposed to Eplontersen
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07205666
-
-SUMMARY:
-
-
 ## NCT07607340
 Unloaded Minds - How Prolonged Unloading Shapes Human Performance in Lunar Gravity
 
@@ -962,16 +934,6 @@ Intervention: : Placebo — 0.5mL of placebo (normal saline) will be administere
 : VAX-A1 Mid — 0.5mL of the mid dose VAX-A1 will be administered into the deltoid muscle
 : VAX-A1 High — 0.5mL of the high dose VAX-A1 will be administered into the deltoid muscle
 Link: https://clinicaltrials.gov/study/NCT07616934
-
-SUMMARY:
-
-
-## NCT07185828
-Informing Low-acuity Emergency Department Patients of Non-emergent Healthcare Resources Following Discharge to Decrease Emergency Department Utilization (2)
-
-Intervention: : Contact your PCP — Text messages will be sent and discharge paperwork will be modified to encourage contacting a primary care provider.
-: Use Intelligent Triage — Text messages will be sent and discharge paperwork will be modified to encourage using Intelligent Triage.
-Link: https://clinicaltrials.gov/study/NCT07185828
 
 SUMMARY:
 
@@ -1091,27 +1053,6 @@ SCreening fOr Malnutrition and Obesity in Patients With COVID-19 and Other Disea
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06626360
-
-SUMMARY:
-
-
-## NCT07224334
-Alpha to Beta Cell Communication in Health and Disease
-
-Intervention: : Exendin-9 is a 30 amino acid peptide that is an established competitive antagonist of the GLP-1 receptor. Subjects will receive exendin-9 by intravenous infusion at a rate of 600 pmol/kg/min — Subjects in Aim 2A will receive exendin-9 on both experimental days and dexamethasone for one week before their second experimental day.
-
-Subjects in Aim 2B will receive exendin-9 on one of their two experimental days.
-: Dexamethasone — Dexamethasone 6 mg daily
-Link: https://clinicaltrials.gov/study/NCT07224334
-
-SUMMARY:
-
-
-## NCT07180693
-Breast Cancer RElapsed in Patients Treated With Adjuvant CDK4/6 Inhibitors: Evaluation in the Real-world Setting
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07180693
 
 SUMMARY:
 
@@ -1251,15 +1192,6 @@ Intervention: : LevelMind@JC Mental Wellness Youth Hubs — Mental Wellness Yout
 : General Practitioner — Services provided by genersl practitioner
 : Hub Casework — Services provided during hub casework sessions
 Link: https://clinicaltrials.gov/study/NCT06868303
-
-SUMMARY:
-
-
-## NCT07207330
-Stroke Code: an Observational Cross-sectional Trial in Hospitals From Villavicencio, Colombia
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07207330
 
 SUMMARY:
 
@@ -1440,24 +1372,6 @@ Link: https://clinicaltrials.gov/study/NCT06580210
 SUMMARY:
 
 
-## NCT07109739
-Dose-Response Effects of Inspiratory Muscle Strength Training on Blood Pressure and Vascular Function
-
-Intervention: : POWERbreathe K5 — The POWERbreathe K5 is portable, battery-powered, and commercially available. No modifications to the FDA-approved design are being made. Its use in this study is consistent with prior published human research and does not constitute a significant deviation from labeled use in terms of safety or function.
-Link: https://clinicaltrials.gov/study/NCT07109739
-
-SUMMARY:
-
-
-## NCT07305077
-One-Minute Preceptor to Improve Bedside Teaching: a Cluster Randomized Trial in Residents
-
-Intervention: : One-Minute Preceptor (OMP) — Faculty development workshop (90 min), pocket card, coaching, audit with OMP 5-step fidelity checklist.
-Link: https://clinicaltrials.gov/study/NCT07305077
-
-SUMMARY:
-
-
 ## NCT06780917
 Validating the On-line Creyos Cognitive Assessment Platform in Older Adults With Major Depressive Disorder or Mild Cognitive Impairment
 
@@ -1467,29 +1381,11 @@ Link: https://clinicaltrials.gov/study/NCT06780917
 SUMMARY:
 
 
-## NCT07275983
-Total Knee Replacement Under Spinal Anesthesia, Comparison of Postoperative Recovery Versus General Anesthesia: A Retrospective Single-Center Observational Comparative Superiority Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07275983
-
-SUMMARY:
-
-
 ## NCT05673681
 Registro de Melanoma de la AEDV
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05673681
-
-SUMMARY:
-
-
-## NCT07292857
-Comparing and Predicting the Risk of Respiratory Tract Infection (RTI) Among Post-menopausal Women on or Without Hormone Replacement Therapy (HRT): an Observational Cohort Study (Meno_Flu)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07292857
 
 SUMMARY:
 
@@ -1552,18 +1448,6 @@ Link: https://clinicaltrials.gov/study/NCT06872762
 SUMMARY:
 
 
-## NCT07083388
-An Open-label, Randomized, Fasting, Single-dose, 2-sequence, 2-period Crossover Study to Evaluate the Pharmacokinetics and Safety Between Single Oral Administration of "BR3006" and Co-administration of "BR3006A", "BR3006B" and "BR3006C" in Healthy Adult Volunteers
-
-Intervention: : Dapagliflozin 10 mg/Pioglitazone 30 mg/Metformin HCl 1000 mg — Orally administered once per day
-: Dapagliflozin 10 mg — Orally administered once per day
-: Pioglitazone 30 mg — Orally administered once per day
-: Metformin HCl 1000 mg — Orally administered once per day
-Link: https://clinicaltrials.gov/study/NCT07083388
-
-SUMMARY:
-
-
 ## NCT05866874
 Continuous Monitoring of Vital Signs for Improved Phenotyping of Perioperative Myocardial Infarction/Injury After Noncardiac Surgery in High Risk Patients: PMI-VITAL
 
@@ -1590,15 +1474,6 @@ Intervention: : Vitamin A — 1,000 μg retinyl palmitate twice a day for 6 mont
 : Nicotinamide — 500 mg NAM twice a day for 6 months
 : Other: Placebo — Identical placebo pills twice a day
 Link: https://clinicaltrials.gov/study/NCT05702398
-
-SUMMARY:
-
-
-## NCT07299500
-Retrospective Descriptive Study of a Cohort of Non-HIV Immunocompromised Patients With Toxoplasmosis at the Strasbourg University Hospital From 2010 to 2023
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07299500
 
 SUMMARY:
 
@@ -1707,25 +1582,6 @@ Link: https://clinicaltrials.gov/study/NCT07010887
 SUMMARY:
 
 
-## NCT07237087
-Effects of Heat Application and Percussion Therapy on Masseter Muscle Stiffness Measured With Ultrasound Shear Wave Elastography
-
-Intervention: : massage gun — The massage gun used in this study will be equipped with a soft attachment designed for use on the face, ensuring safe and comfortable application to the masseter muscle.
-: heat treatment — The heat treatment will be applied for 20min.
-Link: https://clinicaltrials.gov/study/NCT07237087
-
-SUMMARY:
-
-
-## NCT07217756
-Influence of Body Mass Index on Gingival Health, White Spot Lesions, Whole Salivary Proinflammatory Cytokine and Adipokine Profile and Candida and Streptococcus Mutans Carriage Among Adolescents Undergoing Fixed Orthodontic Therapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07217756
-
-SUMMARY:
-
-
 ## NCT06966557
 Treatment of Chronic Temporomandibular Pain With Peripheral Nerve Block
 
@@ -1749,16 +1605,6 @@ European Cystinosis Cohort
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05901077
-
-SUMMARY:
-
-
-## NCT07114614
-Fatty Acid Binding Proteins and Markers of Cellular Senescence in Cancer Survivors
-
-Intervention: : Specimen #1 — Specimen 1 will be collected in a 10 ml SST (serum separator tube).
-: Specimen #2 — Specimen #2 will be collected in a 10 ml SST (serum separator tube)
-Link: https://clinicaltrials.gov/study/NCT07114614
 
 SUMMARY:
 
@@ -1793,18 +1639,6 @@ Oropharynx (OPX) Biomarker Trial
 
 Intervention: : Non-Interventional Study — Non-interventional study
 Link: https://clinicaltrials.gov/study/NCT06356272
-
-SUMMARY:
-
-
-## NCT07356713
-A Phase 1, Randomized, Double-blind, Placebo-controlled, Single and Multiple Ascending Dose Trial of Exl-111 in Healthy Participants
-
-Intervention: : Exl-111 (SAD) — Exl-111 is administered by subcutaneous injection in a single dose.
-: Exl-111 (MAD) — Exl-111 is administered by subcutaneous injection in ascending dose levels.
-: Placebo — A placebo matched in appearance and route of administration to Exl-111 is given by subcutaneous injection
-: Omalizumab — Omalizumab is administered by subcutaneous injection
-Link: https://clinicaltrials.gov/study/NCT07356713
 
 SUMMARY:
 
@@ -1867,16 +1701,6 @@ Intervention: : Oxytocin nasal spray — Syntocinon nose spray is usually applie
 : Animal-Assisted Intervention — The dogs involved in the study are trained and used to work with different people in animal-assisted interventions. The dog will be familiarized with the room and the material as well as the staff of the study. The dog will be specifically trained for this study. The dog will be involved for a maximum of 3 sessions per day (approx. 20 minutes in total) and 2 days per week.
 : Placebo — The placebo nose spray contains a saltwater solution and will be applied like the Syntocinon nose spray containing oxytocin.
 Link: https://clinicaltrials.gov/study/NCT06248710
-
-SUMMARY:
-
-
-## NCT07110688
-Novel Multimodal Neural, Physiological, and Behavioral Sensing and Machine Learning for Mental States
-
-Intervention: : Virtual human social interaction — The participants will perform a social interaction with the virtual human agent platform to assess mental states.
-: Cold pressor test — Healthy participants will immerse one hand in cold water for less than 3 minutes, while physiological data will be collected by the new wearable sensor from the other hand.
-Link: https://clinicaltrials.gov/study/NCT07110688
 
 SUMMARY:
 

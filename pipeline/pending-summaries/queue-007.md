@@ -38,15 +38,6 @@ Link: https://clinicaltrials.gov/study/NCT05876416
 SUMMARY:
 
 
-## NCT07319013
-HYPER-AI-SCAN: HYPER-acute AI-assisted Sonographic Cerebral Hemorrhage Assessment Network
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07319013
-
-SUMMARY:
-
-
 ## NCT04907396
 International Weight Control Registry
 
@@ -137,15 +128,6 @@ Link: https://clinicaltrials.gov/study/NCT07448090
 SUMMARY:
 
 
-## NCT07293858
-Optical Coherence Tomography: Prognostic Value and Artificial Intelligence
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07293858
-
-SUMMARY:
-
-
 ## NCT05131750
 A Prospective Study of Residual Inflammatory Risk and the Impact on Clinical Outcomes in Patients Undergoing Percutaneous Coronary Interventions
 
@@ -160,15 +142,6 @@ Study of Lipid Profile in Diabetic and Non Diabetic Chronic Kidney Disease Patie
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06802978
-
-SUMMARY:
-
-
-## NCT07280143
-The Development of MASLD Among Survivors of Breast or Colorectal Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07280143
 
 SUMMARY:
 
@@ -196,24 +169,6 @@ A National Registry on Clinical Manifestations, Genetics, Interventions, and Out
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05289245
-
-SUMMARY:
-
-
-## NCT07381959
-Biomarkörer för hjärnskada Hos Barn Med hjärntumör
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07381959
-
-SUMMARY:
-
-
-## NCT07196033
-Asian Gynecological Brachytherapy Registry in Cervical Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07196033
 
 SUMMARY:
 
@@ -322,29 +277,11 @@ Link: https://clinicaltrials.gov/study/NCT07031843
 SUMMARY:
 
 
-## NCT07334743
-Identifying Biomarkers in ALS Patients Using Neuronal Derived Extracellular Vesicles
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07334743
-
-SUMMARY:
-
-
 ## NCT06833957
 PReparing for OptimalPhase III/IV maTErnal Group B StreptococCal Vaccine Trials in Africa (PROTECT)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06833957
-
-SUMMARY:
-
-
-## NCT07056504
-Active Rehabilitation Training System for Motor and Cognitive Function Technologies and Systems for Assessing Human Energy Metabolism and Nutritional Rehabilitation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07056504
 
 SUMMARY:
 
@@ -358,15 +295,6 @@ Link: https://clinicaltrials.gov/study/NCT06162247
 SUMMARY:
 
 
-## NCT07214350
-Sex Differences in Barriers and Participation in Physical Activity During and Following Cardiac Rehabilitation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07214350
-
-SUMMARY:
-
-
 ## NCT06775496
 Life-threatening Infection in Humans: from Epidemiological Analysis to Molecular Genetics
 
@@ -376,29 +304,11 @@ Link: https://clinicaltrials.gov/study/NCT06775496
 SUMMARY:
 
 
-## NCT07189494
-ENSEMBLE: European Newborn Study: Early Markers for a Better LifE
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07189494
-
-SUMMARY:
-
-
 ## NCT06966713
 Prediction and Prevention of Intracranial Hypertension and Tissue Hypoxia in Severe Traumatic Brain Injury
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06966713
-
-SUMMARY:
-
-
-## NCT07137052
-A Prospective Multi-center Clinical Study on Precise Guidance of Adaptive Radiotherapy for Nasopharyngeal Carcinoma by Multi-dimensional Molecular Imaging
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07137052
 
 SUMMARY:
 
@@ -426,25 +336,6 @@ Preclinic Evaluation of a Vitamin D Analog in Vitamin D 24-hydroxylase Deficienc
 
 Intervention: : skin biopsy — A skin biopsy to cultivate fibroblasts.
 Link: https://clinicaltrials.gov/study/NCT04987073
-
-SUMMARY:
-
-
-## NCT07144176
-An Open-label, Randomized, Fasting, Single-dose, Two-treatment, Two-period, Crossover, Phase 1 Clinical Trial to Compare and Evaluate the Pharmacokinetics and Safety of "DWJ1511" and "DWC202501" in Healthy Adult Volunteers
-
-Intervention: : DWJ1511 — Test drug: DWJ1511
-: DWC202501 — Comparator: DWC202501
-Link: https://clinicaltrials.gov/study/NCT07144176
-
-SUMMARY:
-
-
-## NCT07201025
-Imaging Assessments of ARPKD Kidney Disease Progression
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07201025
 
 SUMMARY:
 
@@ -585,15 +476,6 @@ Link: https://clinicaltrials.gov/study/NCT04751760
 SUMMARY:
 
 
-## NCT07179029
-Anesthesia Induced Myocardial Injury in Non-cardiac Surgery (AIMY)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07179029
-
-SUMMARY:
-
-
 ## NCT06732726
 Assessment of the Padua Prediction Score for Venous Thromboembolism Risk Stratification in Thoracic Surgery Patients: Insights From a Single-Center Cohort Study in Iraq
 
@@ -635,15 +517,6 @@ The Frequency of Peripheral Arterial Disease in Patients with Deep Vein Thrombos
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06806540
-
-SUMMARY:
-
-
-## NCT07342920
-Study of the Prevalence of Active/Passive Smoking and Vaping Among Patients With Cystic Fibrosis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07342920
 
 SUMMARY:
 
@@ -729,24 +602,6 @@ Link: https://clinicaltrials.gov/study/NCT06885190
 SUMMARY:
 
 
-## NCT07241325
-A Cross-Sectional Observational Study to Evaluate Psychological Well-Being, Depression, and Health-Related Quality of Life and Their Demographic and Clinical Correlates in Adults With Type 2 Diabetes Attending an Outpatient Metabolic Clinic
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07241325
-
-SUMMARY:
-
-
-## NCT07055152
-Retinal OCTA for Microvascular Dysfunction Evaluation and Outcome Prediction in MINOCA Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07055152
-
-SUMMARY:
-
-
 ## NCT06774755
 Reconstructions of Chest Wall Defects: a Retrospective Study
 
@@ -819,15 +674,6 @@ Link: https://clinicaltrials.gov/study/NCT07007585
 SUMMARY:
 
 
-## NCT07058961
-Study of the Intestinal Microbiota of Patients Admitted to Intensive Care for Severe Brain Injury.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07058961
-
-SUMMARY:
-
-
 ## NCT05204017
 Comprehensive Analysis Platform To Understand, Remedy and Eliminate ALS
 
@@ -873,15 +719,6 @@ Link: https://clinicaltrials.gov/study/NCT05836922
 SUMMARY:
 
 
-## NCT07329985
-THE EFFECT OF FEAR OF HYPOGLYCEMIA ON DIET AND MEDICATION ADHERENCE IN PATIENTS WITH DIABETES
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07329985
-
-SUMMARY:
-
-
 ## NCT07570147
 A First in Human, Single Ascending Dose Study of ABBV-1451 to Evaluate the Pharmacokinetics, Immunogenicity, Safety, and Tolerability in Healthy Subjects and in Japanese and Han Chinese Healthy Subjects
 
@@ -908,24 +745,6 @@ Assessment of the Alignment of the Atlas and Surrounding Tissues in Chronic Whip
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06413667
-
-SUMMARY:
-
-
-## NCT07243821
-Cohort Studies on Metabolic Syndrome and Prediabetes
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07243821
-
-SUMMARY:
-
-
-## NCT07157449
-Identifying Electrocardiographic Markers on a Standard 12-lead ECG to Determine Which Patients Are Eligible for the Implantation of a Subcutaneous Defibrillator.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07157449
 
 SUMMARY:
 
@@ -957,38 +776,11 @@ Link: https://clinicaltrials.gov/study/NCT07498686
 SUMMARY:
 
 
-## NCT07073079
-Second-line Advanced Therapy in Crohn's Disease: Real-life Effectiveness and Resolution of First-line Suboptimal Control Indicators (CROHNOS - CROHN Therapy Observational Study)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07073079
-
-SUMMARY:
-
-
 ## NCT06953167
 Cognitive Health in Ageing Register: Investigational and Observational Trial Studies in Dementia Research (CHARIOT): Prospective Readiness Cohort (PRO) Longitudinal Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06953167
-
-SUMMARY:
-
-
-## NCT07265999
-Severity Factors of Dermatomyositis in the Caribbean Population - DM-ANTILLES
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07265999
-
-SUMMARY:
-
-
-## NCT07120516
-Co-creating School Community Intervention Program on Physical Activity to Increase Health Equity in Children and Adolescents
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07120516
 
 SUMMARY:
 
@@ -1016,15 +808,6 @@ Creation of a Biocollection of Patients With Acute Myeloid Leukemia (AML) or Lym
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06681363
-
-SUMMARY:
-
-
-## NCT07272213
-Evaluation of the Effects of Thyroid-Stimulating Hormone (TSH) Levels in Pregnancy on Depression, Anxiety, and Sexual Function
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07272213
 
 SUMMARY:
 
@@ -1079,15 +862,6 @@ Non-invasive Imaging for In-vivo Quantification of Skin Composition and Structur
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06976073
-
-SUMMARY:
-
-
-## NCT07125859
-Prevalence of Preoperative Malnutrition and Changes in Nutritional Status Following Preoperative Nutrition Education in Surgical Patients Attending a Preoperative Clinic
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07125859
 
 SUMMARY:
 

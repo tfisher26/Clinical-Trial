@@ -2,15 +2,6 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT07161271
-Retrospective Cohort Study of Low-Flow Extracorporeal Carbon Dioxide Removal (ECCO2R) System: Evaluating Efficacy and Safety
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07161271
-
-SUMMARY:
-
-
 ## NCT07767162
 Pharmacokinetic (PK) Study of Phytochemicals in Whole Grains (WGs)- Corn
 
@@ -50,41 +41,11 @@ Link: https://clinicaltrials.gov/study/NCT05419726
 SUMMARY:
 
 
-## NCT07272811
-Neurocognitive Assessment Platform 4 Alzheimer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07272811
-
-SUMMARY:
-
-
-## NCT07293559
-Understanding Practices of Lactation and Infant Feeding Together With Women With HIV in the United States
-
-Intervention: : No intervention provided in this study — None; No intervention provided in this study
-Link: https://clinicaltrials.gov/study/NCT07293559
-
-SUMMARY:
-
-
 ## NCT06701110
 Pharmacokinetics and Mass Balance Study of WX-081 (Sudapyridine) in Healthy Chinese Volunteers
 
 Intervention: : [U-14C] WX-081 — A single oral dose of approximately 450 mg (100 μCi) of \[U-14C\] WX-081 will be administered to healthy male volunteers. The study will involve pharmacokinetic assessments, including metabolism, mass balance, and excretion pathways, through the collection of biological samples such as blood, plasma, urine, and feces.
 Link: https://clinicaltrials.gov/study/NCT06701110
-
-SUMMARY:
-
-
-## NCT07168226
-A Multi-center, Randomized, Phase 2 Clinical Trial to Exploratively Evaluate the Efficacy and Safety of ASCA101 for the Treatment of Cachexia in Patients With Solid Tumor
-
-Intervention: : Active Comparator — Megace F suspension 625mg(5mL), intake daily for 12weeks
-: ASCA101 24.32mg/kg — ASCA101 Inj. 24.32mg/kg, twice a week for 12 weeks
-: ASCA101 32.43mg/kg — ASCA101 Inj. 32.43mg/kg, twice a week for 12 weeks
-: Placebo — 0.9% normal saline injection
-Link: https://clinicaltrials.gov/study/NCT07168226
 
 SUMMARY:
 
@@ -169,15 +130,6 @@ Link: https://clinicaltrials.gov/study/NCT06531863
 SUMMARY:
 
 
-## NCT07204288
-Lumbar & Sacroiliac Fusion Study: Multi-Center Prospective Radiographic Study on Subjects Previously Implanted With Spinal Simplicity Lumbar and/or Sacroiliac Fusion Device(s)
-
-Intervention: : Cat Scan, if applicable — CT imaging is being used to assess fusion in participants with previously implanted devices that were not explanted.
-Link: https://clinicaltrials.gov/study/NCT07204288
-
-SUMMARY:
-
-
 ## NCT04604522
 Evaluating Clonogenic Epithelial Cell Populations in Patients With Bronchiolitis Obliterans Syndrome
 
@@ -210,15 +162,6 @@ Intervention: : 3000K Reading lamp — Reading lamp with custom-made circuitry t
 : 4500K Reading lamp — Reading lamp with custom-made circuitry to emit light of 4500K colour temperature
 : 6500K Reading lamp — Reading lamp with custom-made circuitry to emit light of 6500K colour temperature
 Link: https://clinicaltrials.gov/study/NCT05733182
-
-SUMMARY:
-
-
-## NCT07087171
-Assessing the Impact of an Artificial Intelligence-Machine Learning Model on Patient Engagement in Medically Assisted Reproduction
-
-Intervention: : Artificial intelligence-Machine learning report with accurate personalized probabilities of having a live birth rate — Patients included in the prospective arm will receive the Univfy® PreIVF Report with their accurate personalized probabilities of having a live birth rate (Univfy®) together with a medical explanation by their physician
-Link: https://clinicaltrials.gov/study/NCT07087171
 
 SUMMARY:
 
@@ -311,15 +254,6 @@ Contribution of the Kinematic Theory in the Early Differential Diagnosis of the 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06161636
-
-SUMMARY:
-
-
-## NCT07281599
-Evaluation of the Q-Pad hrHPV Test System for Identifying Precancer
-
-Intervention: : Q-Pad hrHPV Test System — Participants will receive a mailed Q-Pad Kit, which includes two Q-Pads (menstrual pads with removable collection strips called Q-Strips), a Q-Strip Container with desiccant for storing and shipping the strips, and a prepaid return mailer. During the menstrual cycle after their colposcopy visit, participants will follow the Instructions for Use to passively collect menstrual blood with the Q-Pads, then remove the Q-Strips and place them in the Q-Strip Container for mailing to the central laboratory for hrHPV testing. At the colposcopy visit, the clinician will also collect a cervical sample in ThinPrep liquid-based cytology medium for hrHPV testing, which will serve as the comparator specimen.
-Link: https://clinicaltrials.gov/study/NCT07281599
 
 SUMMARY:
 
@@ -422,15 +356,6 @@ Link: https://clinicaltrials.gov/study/NCT06887699
 SUMMARY:
 
 
-## NCT07339709
-Intraperitoneal Pressure Measurements Survey in Pediatric Centers
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07339709
-
-SUMMARY:
-
-
 ## NCT06315595
 Improvements in Dynamic Contrast-Enhanced MR Angiography and Perfusion and Non-Contrast MRI
 
@@ -509,15 +434,6 @@ Assessing the Association Between H. Pylori Persistence and the Severity of Insu
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07501858
-
-SUMMARY:
-
-
-## NCT07134985
-Pediatric Patients Who Leave the Emergency Department Without Treatment
-
-Intervention: : No intervention — No intervention
-Link: https://clinicaltrials.gov/study/NCT07134985
 
 SUMMARY:
 
@@ -602,15 +518,6 @@ Link: https://clinicaltrials.gov/study/NCT07820397
 SUMMARY:
 
 
-## NCT07066813
-T-Staging Strategies and Their Prognostic and Therapeutic Significance in Lung Cancer With Cystic Airspaces: A Retrospective Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07066813
-
-SUMMARY:
-
-
 ## NCT04707794
 The Incidence, Risk Factors and Outcome of Postoperative Delirium in Elderly Patients Undergoing Non-cardiac Surgery: a Prospective Observational Study
 
@@ -662,15 +569,6 @@ Inspiratory Effort Assessed Through Nasal Pressure Measurement in Patients With 
 
 Intervention: : Nasal pressure assessment — Once the patient is enrolled nasal pressure will be measured through a dedicated pressure line located at the nostril entrance and connected to a dedicated pressure transducer (OptiVentTM, SIDAM, Mirandola, Italy). Measured nasal pressure will be the result of the variation between inspiratory and expiratory pressure (DeltaPnose).
 Link: https://clinicaltrials.gov/study/NCT05310669
-
-SUMMARY:
-
-
-## NCT07298265
-Comparison of a Physician-Based Versus Questionnaire-Based Approach to Identify Patients With a High Probability of Psoriatic Arthritis Among Patients With Psoriasis: A Prospective Multicenter Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07298265
 
 SUMMARY:
 
@@ -765,15 +663,6 @@ A Pilot Study of 18F-DCFPyL-PSMA PET in Patients Receiving 177Lu-Vipivotide Tetr
 
 Intervention: : 18F-DCFPyl — Fluorine-labeled small molecule, via intravenous infusion per protocol.
 Link: https://clinicaltrials.gov/study/NCT06099093
-
-SUMMARY:
-
-
-## NCT07192393
-Quantifying the Household Impact on Patient-Reported Outcomes and Costs Associated With the Care of Preterm Babies With and Without Necrotising Enterocolitis (NEC): A Study Alongside the Withholding Enteral Feeds Around Blood Transfusion (WHEAT) Trial
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07192393
 
 SUMMARY:
 
@@ -881,24 +770,6 @@ Link: https://clinicaltrials.gov/study/NCT05955859
 SUMMARY:
 
 
-## NCT07081009
-Evaluation of the Incidence and Risk Factors of Myocardial Injury After Noncardiac Surgery (MINS) in Lumbar Surgery Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07081009
-
-SUMMARY:
-
-
-## NCT07256340
-Measuring Total Energy Expenditure in Critically Ill Patients Using the Doubly Labelled Water Method
-
-Intervention: : DLW-based energy assessment — Measuring TEE in IC patients with DLW
-Link: https://clinicaltrials.gov/study/NCT07256340
-
-SUMMARY:
-
-
 ## NCT06928103
 Comparison of the Acute Effects of Different Warm-up Protocols on Shoulder Mobility, Muscle Stiffness, Muscle Power Performance, Shoulder Functional Ability and Shoulder Endurance in Overhead Athletes With Posterior Shoulder Tightness
 
@@ -915,37 +786,6 @@ Developing a Pipeline to Employ RNA-Seq as a Complementary Diagnostic Tool in Ra
 
 Intervention: : Skin biopsy — A punch biopsy is a 15-minute low-risk procedure performed through a sterile circular blade (usually 3-4 mm) under local anesthesia. Briefly, the instrument is rotated down through the forearm epidermis and dermis perpendicular to its physiological lines of relaxation and into the subcutaneous fat, by producing a cylindrical core. Punch biopsy site can be closed with a single suture and generally produce only a minimal scar.
 Link: https://clinicaltrials.gov/study/NCT05996731
-
-SUMMARY:
-
-
-## NCT07056790
-Research on the Application of 68Ga-PSMA-CYC PET Imaging in the Diagnosis, Staging, and Restaging of Prostate Cancer
-
-Intervention: : 68Ga-PSMA-CYC — Each prostate cancer patient underwent a 68Ga-PSMA-CYC (3-4 mCi) PET/CT scan, as well as a 68Ga-PSMA-617 (3-4 mCi) or 68Ga-PSMA-11 (3-4 mCi) PET/CT scan, with the time interval between the two scans not exceeding one week.
-: CYC — The dose will be 3-4mCi given intravenously.
-Link: https://clinicaltrials.gov/study/NCT07056790
-
-SUMMARY:
-
-
-## NCT07213297
-Comprehensive Program for Hereditary Transthyretin Amyloidosis
-
-Intervention: : clinical assessments and complementary examinations — Evaluation Plan
-
-Comprehensive Examination: Complete medical history and physical examination of all body systems, including height and weight measurements.
-
-Clinical Parameters: Pulse/heart rate, respiratory rate, and SpO2 will be monitored. The NYHA classification will be used to assess heart failure if applicable.
-
-Neurological Examination: Includes motor strength testing, sensory testing (pinprick, light touch, temperature, proprioception), deep tendon reflexes, and gait assessment.
-
-Electrocardiogram (ECG): A 12-lead ECG will be performed with the subject at rest for at least 5 minutes in a supine position.
-
-24-hour Holter Monitoring: Conducted in cases of suspected arrhythmias or echocardiographic findings indicating arrhythmias.
-
-Color Dosments and complementary examinations
-Link: https://clinicaltrials.gov/study/NCT07213297
 
 SUMMARY:
 
@@ -1017,15 +857,6 @@ Link: https://clinicaltrials.gov/study/NCT06147960
 SUMMARY:
 
 
-## NCT07298720
-Assessing Fluid-responsiveness Using Non-invasive Hybrid Diffuse Optics on Peripheral Muscle
-
-Intervention: : Passive Leg Raising maneuver — The PLR will be performed using automatic bed adjustment: Starting from a semi-recumbent position, the lower limbs will be elevated to a 45° angle while the trunk will be moved from semi-recumbent to supine. After three minutes, subjects will be returned to the initial semi-recumbent position.
-Link: https://clinicaltrials.gov/study/NCT07298720
-
-SUMMARY:
-
-
 ## NCT06476171
 Validation of Hematological Indices as Prognostic Markers of Inflammatory Complications and Multiple Organ Dysfunction in Cardiac Surgery Patients.
 
@@ -1044,24 +875,6 @@ Link: https://clinicaltrials.gov/study/NCT06571240
 SUMMARY:
 
 
-## NCT07320040
-Evaluation of Emotion-related Salivary Molecular Biomarkers Following Olfactory Stimuli
-
-Intervention: : Identication and measurement of a molecular biomarkers signature — Levels of the biomarkers of interest (DHEA, pg/mL; Oxytocin, pg/mL; Cortisol, pg/mL; Alpha Amylase, U/mL) will be measured in the saliva of participating subjects by enzymatic assay methods or ELISA-type methods performed using commercial kits.
-Link: https://clinicaltrials.gov/study/NCT07320040
-
-SUMMARY:
-
-
-## NCT07335692
-Dynamical Electrophysiology and Neuropathology in Lewy's Bodies Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07335692
-
-SUMMARY:
-
-
 ## NCT06341062
 The Application of Contrast-enhanced Ultrasound in Acute Kidney Injury in Intensive Care Unit
 
@@ -1076,24 +889,6 @@ Harnessing Macrophage Lysosomal Lipid Metabolism in Obesity-Associated Diseases
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06571474
-
-SUMMARY:
-
-
-## NCT07305207
-A Double-blinded, Phase 1 Clinical Trial to Establish an RG-A/Texas/71/2017 (H3N2) Influenza Controlled Human Infection Model (CHIM) That Safely and Reproducibly Induces Symptomatic Influenza Virus Infection in Healthy Adults 18-45 Years of Age After Intranasal Challenge
-
-Intervention: : Intranasal inoculation of RG-A/Texas/71/2017 (H3N2) influenza in each naris on Day 1 of the study. — Participants will be inoculated intranasally with a single dose of the A/H3N2 challenge virus or placebo
-Link: https://clinicaltrials.gov/study/NCT07305207
-
-SUMMARY:
-
-
-## NCT07356076
-The Use of Electrical Impedance Tomography (EIT) in Pulmonary Diseases
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07356076
 
 SUMMARY:
 
@@ -1152,30 +947,11 @@ Link: https://clinicaltrials.gov/study/NCT07470749
 SUMMARY:
 
 
-## NCT07370389
-The Analgesic Efficacy and Safety of Oral Medications (Tulodsesvenlafaxine) in Patients With Herpes Zoster
-
-Intervention: : Conventional therapy group — In the conventional therapy group, treatments will include NSAIDs, opioids, antiviral drugs and so on.
-: Tulodesvenlafaxine combined conventional therapy — In the tulodesvenlafaxine combined conventional therapy group, tulodesvenlafaxine will be initiated at 40 mg daily. The maximum recommended dose is 160 mg daily. In addition, the group will contain conventional treatment for HZ, except tulodesvenlafaxine, including NSAIDs, opioids, antiviral drugs and so on.
-Link: https://clinicaltrials.gov/study/NCT07370389
-
-SUMMARY:
-
-
 ## NCT07636044
 Reduced Cell-mediated Immune Response to 2 Doses of an Adjuvanted Herpes Zoster Subunit Vaccine in Patients With Systemic Lupus Erythematosus
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07636044
-
-SUMMARY:
-
-
-## NCT07221864
-Decoding Emotional Dynamics Driving Mood Instability in Bipolar Disorder
-
-Intervention: : Think and Regulate Affective State Task — Participants complete the Think and Regulate Affective States Task (TReAT) during fMRI scanning. This task presents brief cues of participants' own autobiographical memories, four positive and four negative, to evoke corresponding emotional states. While viewing these cues, participants alternate between thinking about the memory, rating emotional valence and arousal, and practicing positive emotion amplification strategies. Each session includes multiple blocks of "Think," "Rate," "Regulate," "Attention," and "Rest" periods. Physiological measures (heart rate and respiration) are recorded concurrently. The task is designed to decode emotional states from fMRI data and evaluate the neural impact of positive emotion regulation in bipolar disorder compared to healthy controls.
-Link: https://clinicaltrials.gov/study/NCT07221864
 
 SUMMARY:
 
@@ -1197,25 +973,6 @@ Chronic Postsurgical Pain in Cerebral Palsy
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05764681
-
-SUMMARY:
-
-
-## NCT07168382
-AI-Based Personalized Health and Self-Care: Investigating A Mobile Virtual Assistant to Address Health-Related Social Needs
-
-Intervention: : DAPHNE Chatbot Intervention — The DAPHNE intervention consists of a conversational, AI-powered chatbot designed to identify and address health-related social needs (HRSNs) among caregivers of pediatric patients. Delivered via a secure mobile and web-based application, the chatbot facilitates natural language interactions to assess needs, generate personalized resource recommendations, and support real-time navigation to community-based services. Participants assigned to the intervention arm will have continuous access to the chatbot over a six-month period, including automated nudges, tailored prompts, and context-aware suggestions. The intervention is non-invasive and participant-driven.
-: Standard HRSN Screening and Referral (Usual Care) — Participants randomized to the control group will receive the standard-of-care HRSN screening and referral services as currently implemented in Nationwide Children's Hospital Primary Care Clinics. These services include in-clinic social needs assessments conducted during routine visits and referrals to internal or external resources, such as social work or care coordination teams. Participants in this group will not receive access to the DAPHNE chatbot.
-Link: https://clinicaltrials.gov/study/NCT07168382
-
-SUMMARY:
-
-
-## NCT07347587
-Study on the Accuracy of Determining the Responsible Vessel in Medium Vessel Occlusive Stroke Based on Multi-type CT Evaluation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07347587
 
 SUMMARY:
 
@@ -1253,17 +1010,6 @@ A Real-World Retrospective Observational Study Characterizing Patients With Stag
 
 Intervention: : Teplizumab — This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.
 Link: https://clinicaltrials.gov/study/NCT07457580
-
-SUMMARY:
-
-
-## NCT07309471
-Pharmacokinetics of Didehydro-LSD (DDH-LSD) Compared With LSD
-
-Intervention: : DDH-LSD — Single oral dose of DDH-LSD at the dose determined in Substudy 1. Participants are monitored for 13 hours for pharmacokinetics, subjective effects, autonomic responses, and safety parameters.
-: LSD — Single oral dose of 0.1 mg LSD. Participants are monitored for 13 hours for pharmacokinetics, subjective effects, autonomic responses, and safety parameters.
-: Placebo — Single oral administration of placebo. Participants are monitored for 13 hours under identical conditions to control for expectancy and procedural effects.
-Link: https://clinicaltrials.gov/study/NCT07309471
 
 SUMMARY:
 
@@ -1386,20 +1132,6 @@ Link: https://clinicaltrials.gov/study/NCT05752604
 SUMMARY:
 
 
-## NCT07129070
-Just-in-Time Training for Youth Mentors: A Strategy for Implementing Evidence-Based Preventive Interventions for Youth in Rural Communities
-
-Intervention: : Interpersonal Psychotherapy-Adolescent Skills Training via Just-In-Time Training (JITT) implementation strategy — IPT-AST is a group-based EBP that aims to prevent depression and support emotional well-being by helping youth develop skills to foster healthy relationships. Youth learn about the links between feelings and interpersonal interactions, and they learn communication strategies and interpersonal problem-solving skills that they can apply to their relationships.
-
-JITT-EBP integrates (a) self-directed, on-demand, online training modules for mentors and mentor supervisors, (b) synchronous evidence-based supervision strategies, and (c) an apprenticeship delivery model in which EBPs are co-led by an experienced mentor and a novice mentor, providing opportunity for in-the-moment training and support.
-: Interpersonal Psychotherapy-Adolescent Skills Training (IPT-AST) implemented via usual training — IPT-AST is a group-based EBP that aims to prevent depression and support emotional well-being by helping youth develop skills to foster healthy relationships. Youth learn about the links between feelings and interpersonal interactions, and they learn communication strategies and interpersonal problem-solving skills that they can apply to their relationships.
-
-Usual training involves (a) a one-day virtual training conducted by an IPT-AST expert prior to the beginning of the intervention, and (b) synchronous evidence-based supervision strategies.
-Link: https://clinicaltrials.gov/study/NCT07129070
-
-SUMMARY:
-
-
 ## NCT05865470
 Sex- and AGE-dependent Effects of Smoked and Oral Delta-9-THC
 
@@ -1494,15 +1226,6 @@ Link: https://clinicaltrials.gov/study/NCT04704271
 SUMMARY:
 
 
-## NCT07155083
-A Descriptive Survey Study on Firearm Safety Practices, Attitudes, and Perceptions
-
-Intervention: : Survey using a questionnaire. — REDCap Survey
-Link: https://clinicaltrials.gov/study/NCT07155083
-
-SUMMARY:
-
-
 ## NCT06450301
 Is Thin Endometrial Lining Associated with Senescent Endometrial Cells
 
@@ -1523,26 +1246,6 @@ Link: https://clinicaltrials.gov/study/NCT06355336
 SUMMARY:
 
 
-## NCT07132645
-An Exploratory Study of [68Ga]Ga-Fibroblast Activation Protein Inhibitor 4 ([68Ga]Ga-FAPI-04) in Patients With High-Grade Neuroendocrine Neoplasms
-
-Intervention: : Computed Tomography — Undergo CT scan
-: Gallium Ga 68-DOTA-FAPI-04 — Given IV
-: Positron Emission Tomography — Undergo PET scan
-Link: https://clinicaltrials.gov/study/NCT07132645
-
-SUMMARY:
-
-
-## NCT07374601
-The Predictive Value of Super-resolution Ultrasound Microvascular Imaging for the Prognosis of Peripheral Artery Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07374601
-
-SUMMARY:
-
-
 ## NCT07439965
 Investigation of Protein Heterogeneity in Extracellular Vesicles Derived From Different Human Blood Circulatory Regions
 
@@ -1557,15 +1260,6 @@ A Longitudinal Multi-Center Molecular Biomarker Discovery Registry for Patients 
 
 Intervention: : None - Observational Study — There are no interventions in this observational study.
 Link: https://clinicaltrials.gov/study/NCT07154823
-
-SUMMARY:
-
-
-## NCT07118280
-Saliva Composition in Oculo-Pharyngeal Muscular Dystrophy (OPMD)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07118280
 
 SUMMARY:
 
@@ -1749,28 +1443,6 @@ Link: https://clinicaltrials.gov/study/NCT06888141
 SUMMARY:
 
 
-## NCT07288034
-Immunotherapy Biomarker Collection for Metastatic NSCLC to Inform Adaptive Personalized Models Targeting Resistance (IMMUNO-BIOMAP)
-
-Intervention: : Adagrasib — Given PO
-: Anti-PD-L1 Monoclonal Antibody — Given PD-L1-based immunotherapy
-: Anti-PD1 Monoclonal Antibody — Given PD1-based immunotherapy
-: Bevacizumab — Given IV
-: Biopsy Procedure — Undergo tumor biopsy
-: Biospecimen Collection — Undergo blood, CSF, ascites and pleural fluid sample collection
-: Chemotherapy — Given chemotherapy
-: Computed Tomography — Undergo CT
-: Durvalumab — Given IV
-: Magnetic Resonance Imaging — Undergo PET
-: Monitoring — Undergo monitoring
-: Positron Emission Tomography — Undergo PET
-: Surveillance — Undergo close surveillance
-: Tremelimumab — Given IV
-Link: https://clinicaltrials.gov/study/NCT07288034
-
-SUMMARY:
-
-
 ## NCT05550194
 VZV in the Enteric Nervous System: Pathogenesis and Consequences
 
@@ -1808,15 +1480,6 @@ Link: https://clinicaltrials.gov/study/NCT06781034
 SUMMARY:
 
 
-## NCT07110311
-Effects of Pet Cats on Nasal and Intestinal Microorganisms in Patients With Allergic Rhinitis Who Are Allergic to Cat Allergen
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07110311
-
-SUMMARY:
-
-
 ## NCT07009405
 Continuous Monitoring of Intravenous Site Events With a Wireless Thermal Measurement Device During Outpatient Infusion Procedures
 
@@ -1831,15 +1494,6 @@ Multimodal Prediction of Seizure Recurrence After Unprovoked First Seizure to Gu
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05724719
-
-SUMMARY:
-
-
-## NCT07292532
-Out-of-hospital Cardiorespiratory Arrest and Learning Cardiopulmonary Resuscitation in the School Setting: Evidence Synthesis
-
-Intervention: : Cardiopulmonary Resuscitation Teaching Intervention in Children — Comparation of two type of Cardiopulmonary Resuscitation Teaching Intervention in Children: traditional teaching vs video with puzzle.
-Link: https://clinicaltrials.gov/study/NCT07292532
 
 SUMMARY:
 
@@ -1881,18 +1535,6 @@ Link: https://clinicaltrials.gov/study/NCT06855342
 SUMMARY:
 
 
-## NCT07346092
-Health Perceptions and Social Behaviors in Young Adults
-
-Intervention: : Preventive Intervention — View social norm-based ONP messages
-: Preventive Intervention — View static visual ONP risk messages
-: Preventive Intervention — View dynamic visual ONP risk messages
-: Survey Administration — Ancillary studies
-Link: https://clinicaltrials.gov/study/NCT07346092
-
-SUMMARY:
-
-
 ## NCT05692973
 The Role of Knowledge Retrieval in Inference-making Among Struggling Readers
 
@@ -1920,15 +1562,6 @@ Dolutegravir Pharmacokinetics During Weekly Rifapentine/Isoniazid for TB Prevent
 Intervention: : Rifapentine — Children 2-11 years received standard HIV treatment and 3HP (RPT/INH weekly for 12 weeks) for TB prevention. Children \<2 years receive standard HIV treatment, a single-dose of extrapolated weekly RPT/INH, followed by standard INH prophylaxis. Safety and pharmacokinetics will be evaluated.
 : Dolutegravir — All children in this study are living with HIV and thus dolutegravir is a standard part of treatment; in this study we will collect blood samples to measure dolutegravir levels during combination treatment with rifapentine/isoniazid treatment for TB prevention
 Link: https://clinicaltrials.gov/study/NCT06281834
-
-SUMMARY:
-
-
-## NCT07044505
-Exploring the Molecular and Cellular Composition of Uterine Lavage Specimens Collected at the Time of Gynecologic Surgery.
-
-Intervention: : Uterine Lavage — Saline is introduced into the uterine cavity and retrieved during surgery to collect cells and fluid for downstream molecular and cellular analyses.
-Link: https://clinicaltrials.gov/study/NCT07044505
 
 SUMMARY:
 
@@ -2069,15 +1702,6 @@ Prospective Cohort for Early Detection of Liver Cancer
 
 Intervention: : Blood and Urine samples — The samples will be used to identify a range of tests (including genetic, protein and other biomarkers), which along with the clinical data will hopefully identify those most at risk of developing HCC, and to identify HCC at the earliest possible time points.
 Link: https://clinicaltrials.gov/study/NCT05541601
-
-SUMMARY:
-
-
-## NCT07224412
-Utilizing Digital Health Approaches to Promote Early Childhood Healthy Eating and Activity Behaviors
-
-Intervention: : KnowHow Program — The KnowHow intervention is a 10-week program that provides parent education on the topics of mindful parenting, healthy eating, and physical literacy. The intervention consists of three components: 1) a custom mobile application (app), 2) virtual group discussions, and 3) child-centered support materials mailed to participating families. (1) The KnowHow app will provide parent education using a variety of modalities The 'know' will provide parents with the core information on mindful parenting, healthy eating, and physical literacy, and the 'how' will give strategies to incorporate the information into daily routines and activities. To facilitate the transition from the 'know' to 'how', the app will have a 'Kid Zone' with content to engage in activities with the preschooler. KnowHow app content will be divided into five modules that include A) lessons (text, audio, video), B) activities, and C) assessments. (2) During the 10-week intervention, participants will also meet via Zoom for
-Link: https://clinicaltrials.gov/study/NCT07224412
 
 SUMMARY:
 

@@ -104,16 +104,6 @@ Link: https://clinicaltrials.gov/study/NCT07494214
 SUMMARY:
 
 
-## NCT07369596
-Impact of Chemotherapy Dose Reductions on Survival Outcomes Among Older NSCLC Patients Without Actionable Mutations: A Retrospective Cohort Study.
-
-Intervention: : Progression free survival — PFS
-: Overall survival — OS
-Link: https://clinicaltrials.gov/study/NCT07369596
-
-SUMMARY:
-
-
 ## NCT06639113
 Evaluation of the Safety of a Change of Practice in the Administration of Oral Medication During Hospitalisation: From Administration by the Nurse to Supervision of Self-administration of Medication in the Locomotor and Polyvalent Rehabilitation Department of the Valenciennes Hospital Centre.
 
@@ -128,15 +118,6 @@ Investigation of the Effects of Testosterone and Estrogen on Eating Behavior, Me
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04838249
-
-SUMMARY:
-
-
-## NCT07209423
-Shoulder Strength in Light of Retroversion and Biological Age in Baseball Players
-
-Intervention: : Strength and Range of Motion — Shoulder external rotation and internal rotation strength will be measured with a dynamometer at the end range, as well as at retroverted shoulder neutral and zero degrees for three times. Grip strength will also be measured three times using the dynamometer after the shoulder strength assessments.
-Link: https://clinicaltrials.gov/study/NCT07209423
 
 SUMMARY:
 
@@ -355,15 +336,6 @@ Link: https://clinicaltrials.gov/study/NCT05938101
 SUMMARY:
 
 
-## NCT07322276
-Effects of Exercise Timing and Physical Activity Level on Sleep Quality and Body Temperature
-
-Intervention: : Aerobic Exercise — The exercise consists of running on a treadmill at 90% of maximum aerobic speed (MAS) for 30 minutes, followed by 12% increments every 5 minutes, until exhaustion (a "time-to-exhaustion" type of exercise).
-Link: https://clinicaltrials.gov/study/NCT07322276
-
-SUMMARY:
-
-
 ## NCT06057181
 Helix Research Network
 
@@ -472,31 +444,11 @@ Link: https://clinicaltrials.gov/study/NCT07011979
 SUMMARY:
 
 
-## NCT07249775
-AI-Driven Early Detection of Cachexia in Pancreatic Cancer and Feasibility of Diet and Exercise Interventions
-
-Intervention: : Baseline Lifestyle and Symptom Assessment — Dietary questionnaire (VioScreen), symptom and QoL surveys (ESAS-r, FAACT, PROMIS PF, PG-SGA), physical activity survey (Modified GLTEQ), functional fitness tests, DEXA scans, blood draws.
-: Extended Lifestyle Monitoring — Wearable monitoring (Fitbit) and diet/physical activity preference survey at 9 months.
-: Feasibility Survey — One-time structured survey assessing integration of diet and exercise interventions into clinical workflow.
-Link: https://clinicaltrials.gov/study/NCT07249775
-
-SUMMARY:
-
-
 ## NCT07549841
 Exploratory Study Evaluating the Relevance of [68Ga]Ga-FAPI-46 for Staging and Identifying Progressing Patients With Transthyretin Cardiac Amyloidosis
 
 Intervention: : [68Ga]Ga-FAPI-46 — \[68Ga\]Ga-FAPI-46 PET acquisition at approximatively 40 min after the injection over 20-45 minutes. The PET imaging will be associated with either MRI or CT at the investigator's discretion.
 Link: https://clinicaltrials.gov/study/NCT07549841
-
-SUMMARY:
-
-
-## NCT07275190
-The Use of Machine Learning Techniques for the Differential Diagnosis Between Eosinophilic Granulomatosis With Polyangiitis and Hypereosinophilic Syndrome
-
-Intervention: : Blood draw for the laboratory assessment — Blood draw for the laboratory assessment
-Link: https://clinicaltrials.gov/study/NCT07275190
 
 SUMMARY:
 

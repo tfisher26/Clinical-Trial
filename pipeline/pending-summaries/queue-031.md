@@ -135,16 +135,6 @@ Link: https://clinicaltrials.gov/study/NCT07474467
 SUMMARY:
 
 
-## NCT07251140
-Novel Acoustic Biopatch for the Investigation of Dysphagia
-
-Intervention: : Microphone device — * An investigational nanomembrane patch, which is a thin film, is designed to collect acoustics while swallowing.
-* The Microphone is also placed between the thyroid and cricoid cartilages to record swallowing acoustics.
-Link: https://clinicaltrials.gov/study/NCT07251140
-
-SUMMARY:
-
-
 ## NCT06759324
 Randomized Controlled Pilot Clinical Study Including Kombucha in the Diet of Individuals with Overweight and Class 1 Obesity: Comparative Assessment Between Live and Pasteurized Kombucha and Its Effects on Gut Microbiota, Metabolic Parameters, and Liver Function [FUSILLI Project -H2020]
 
@@ -161,15 +151,6 @@ Artificial Intelligence-guided Prognostication and Cranial Radiotherapy Optimiza
 
 Intervention: : third-generation EGFR TKIs (Almonertinib/Furmonertinib/Osimertinib) — EGFR-mutated NSCLC patients with brain metastases who met the inclusion and exclusion criteria, would receive first-line third-generation EGFR-TKI treatment (monotherapy or combined with upfront cranial radiotherapy)
 Link: https://clinicaltrials.gov/study/NCT06604689
-
-SUMMARY:
-
-
-## NCT07310472
-Administration of the Nasal Influenza Vaccine to Children in Daycare or at a Healthcare Facility
-
-Intervention: : Possibility to get live attenuated nasal influenza vaccine at daycare — The intervention is the possibility to get influenza vaccine in the daycare, in comparison to routine practice of getting influenza vaccine in a healthcare setting.
-Link: https://clinicaltrials.gov/study/NCT07310472
 
 SUMMARY:
 
@@ -206,15 +187,6 @@ Link: https://clinicaltrials.gov/study/NCT06051201
 SUMMARY:
 
 
-## NCT07263113
-Evaluation of the Association Between the Effects of Generalized Stage 3 and 4 Periodontitis on Arterial Stiffness and Cardiovascular Risk: the PAROCAR Study
-
-Intervention: : Periodontal examination and pulse wave velocity — Clinical oral examination (plaque index, bleeding on probing, probing depth, clinical attachment loss), lipid profile measurement, anthropometric and hemodynamic assessments (BMI, blood pressure, pulse wave velocity).
-Link: https://clinicaltrials.gov/study/NCT07263113
-
-SUMMARY:
-
-
 ## NCT05720507
 Cafe Move: A Novel Program for Prevention of Age-Related Physical Frailty
 
@@ -229,15 +201,6 @@ Neuroimmune Mechanisms Underlying Electroacupuncture Effect on Vascular Function
 
 Intervention: : electroacupuncture — acupuncture needling and stimulation are applied for 30 min
 Link: https://clinicaltrials.gov/study/NCT05530512
-
-SUMMARY:
-
-
-## NCT07160270
-Neuropathy in Waldenström's Macroglobulinemia: Pathophysiology, Prognosis and Treatment
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07160270
 
 SUMMARY:
 
@@ -286,15 +249,6 @@ Link: https://clinicaltrials.gov/study/NCT04945330
 SUMMARY:
 
 
-## NCT07354672
-Pathogen-Reduced Platelet Concentrates: Experience In Routine Practice In Germany
-
-Intervention: : Pathogen-Reduced Platelet Concentrates — Pathogen-reduced platelet concentrates which were either produced from 4, 5 or 8 buffy coats from whole blood donations or which were collected by apheresis.
-Link: https://clinicaltrials.gov/study/NCT07354672
-
-SUMMARY:
-
-
 ## NCT07406867
 Diagnostic Accuracy of Oral Images, Orthopantomographs (OPGs), Biomarkers and Self-Reported Questionnaires vs. Clinical Assessment for Detecting Periodontal Health and Disease: a Multi-center Diagnostic Study
 
@@ -304,29 +258,11 @@ Link: https://clinicaltrials.gov/study/NCT07406867
 SUMMARY:
 
 
-## NCT07350785
-The Role of Monocyte Distribution Width (MDW) and Other Inflammatory Biomarkers in the Prediction of Mortality and Morbidity in Patients With Hip Fracture
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07350785
-
-SUMMARY:
-
-
 ## NCT06540287
 An Observational Study of Aging Biomarkers in Older Elite Athletes Compared to Non-exercising Healthy Older Adults.
 
 Intervention: : Observational — No intervention
 Link: https://clinicaltrials.gov/study/NCT06540287
-
-SUMMARY:
-
-
-## NCT07126912
-A Single-arm, Before- After Clinical Study to Evaluate the Safety and Efficacy of Alcarisa Hyaluronic Acid Filler (Espad Pharmed Co.) for Restoration of Mid-face Volume
-
-Intervention: : Alcarisa (hyaluronic acid filler) — A single injection of Alcarisa filler with a maximum dose of 2 to 4 cc , was administered in the zygomaticomalar area, and if deemed appropriate by the physician, also in the anteromedial cheek and submalar areas on each side of the face.
-Link: https://clinicaltrials.gov/study/NCT07126912
 
 SUMMARY:
 
@@ -418,15 +354,6 @@ Link: https://clinicaltrials.gov/study/NCT05772611
 SUMMARY:
 
 
-## NCT07294014
-Investigation of Medial Longitudinal Arch and Foot Function in Patients With Lipedema: A Cross-Sectional Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07294014
-
-SUMMARY:
-
-
 ## NCT07666204
 Using Sensorimotor Reorganization Following Upper Limb Amputation to Improve Prosthetic Control
 
@@ -438,15 +365,6 @@ Intervention: : Caracterisation — The objective of this phase is to identify, 
 : motor compensations — The objective of this phase is to characterize and quantify the compensatory movements associated with the use of a conventional myoelectric upper limb prosthesis. The participant will perform the manipulation tasks defined in the SHAP method, as well as the clothespin displacement test.
 : Use of motor reorganization and compensation — The objective of this phase is to evaluate the performance of a prosthesis control method based on the compensatory movements associated with the use of an upper limb prosthesis. During this phase, participants will not use their personal prostheses but rather an experimental prosthesis developed by the investigators specifically for this study. The experimental prosthesis will be programmed to implement the control method based on compensatory movements, which is the focus of this evaluation.
 Link: https://clinicaltrials.gov/study/NCT07666204
-
-SUMMARY:
-
-
-## NCT07249749
-Factors Associated With Mortality in the Intensive Care Unit From the Orinoco Region. An Observational Trial
-
-Intervention: : Exposure factors — Evaluation of factors associated with mortality
-Link: https://clinicaltrials.gov/study/NCT07249749
 
 SUMMARY:
 
@@ -492,26 +410,6 @@ Link: https://clinicaltrials.gov/study/NCT06227338
 SUMMARY:
 
 
-## NCT07282158
-Adaptation of Helping Ovarian Cancer Patients Cope (HOPE) for Clinician Burnout (HOPE-C)
-
-Intervention: : Behavioral Intervention — Complete HOPE-C sessions
-: Interview — Complete interview
-: Survey Administration — Ancillary studies
-Link: https://clinicaltrials.gov/study/NCT07282158
-
-SUMMARY:
-
-
-## NCT07308639
-DATA-INSIGHT: Data Analysis for Treatment Assessment and Evaluation of New Sources for Evidence Generation in German Healthcare System
-
-Intervention: : anti-VEGF medication — according to local label and treating physician
-Link: https://clinicaltrials.gov/study/NCT07308639
-
-SUMMARY:
-
-
 ## NCT06735664
 A Phase I Study of Covalent BTK Inhibitor Zanubrutinib in Combination With a CD3-CD20 Bispecific Antibody Odronextamab in Patients With Richter's Transformation
 
@@ -548,31 +446,11 @@ Link: https://clinicaltrials.gov/study/NCT04982562
 SUMMARY:
 
 
-## NCT07278271
-Toma de Decisiones en la Admisión Hospitalaria al Parto Con Ecografía Transperineal vs. Tacto Vaginal: Estudio Aleatorizado Controlado
-
-Intervention: : Transperineal Ultrasound — Transperineal ultrasound will be performed to assess cervical dilatation, angle of progression, fetal head position, and head-perineum distance. Admission decisions will be made based on predefined sonographic thresholds.
-: Vaginal Examination — Standard digital vaginal examination will be conducted to assess cervical dilatation. Admission decisions will follow institutional protocol (≥4 cm dilation with regular contractions).
-Link: https://clinicaltrials.gov/study/NCT07278271
-
-SUMMARY:
-
-
 ## NCT05902416
 Clinical Registration Study of Haploidentical Stem Cell Transplantation for Elderly Patients With Acute Leukemia or Myelodysplastic Syndrome
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05902416
-
-SUMMARY:
-
-
-## NCT07366684
-Investigation of Clinical Characteristics, Frailty, and Predictors of In-Hospital and Six-Month Prognosis in Hospitalized Patients Aged 75 Years and Older With Acute Coronary Syndrome
-
-Intervention: : Percutaneous Coronary Intervention (PCI) — Patients receiving PCI as part of routine clinical care
-: Conservative Medical Therapy — Patients treated conservatively with guideline-directed medical therapy as part of routine care
-Link: https://clinicaltrials.gov/study/NCT07366684
 
 SUMMARY:
 
@@ -706,15 +584,6 @@ During the visit phase (20 min), the caregiver will greet the patient in a custo
 
 Following the visit, caregivers will be given the opportunity to share observations, comments, and feedback regarding the intervention experience.
 Link: https://clinicaltrials.gov/study/NCT07761364
-
-SUMMARY:
-
-
-## NCT07221903
-The Lateral, Anterior, Medial (LAM) Femoral Cutaneous Block: A Case Series Harborview Medical Center, Seattle, WA
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07221903
 
 SUMMARY:
 
@@ -859,36 +728,6 @@ Link: https://clinicaltrials.gov/study/NCT06892964
 SUMMARY:
 
 
-## NCT07071064
-Mississippi Community Engagement Alliance (MS CEAL): Fostering Community Solutions
-
-Intervention: : Food Box + Nutrition Classes — The Nutrition Security Intervention is a 12-month project enrolling 400 adults across four sites. Participants will receive the intervention for 6 months, with a 9-month and 12-month in person follow-up. Individuals receiving this intervention will receive bi-weekly food boxes, containing 15-20 pounds of fresh produce, grains, and legumes. They will also participate in a bi-weekly nutrition class, led by a Registered Dietician.
-: Food Box Only — The intervention is a 12-month project enrolling 400 adults across four partner sites. Participants will receive the intervention for 6 months, with a 9-month and 12-month in person follow-up. In this intervention, participants will receive a bi-weekly food box only (no nutrition education) during the intervention period. They will have the opportunity to participate in the educational component after the completion of the intervention period.
-Link: https://clinicaltrials.gov/study/NCT07071064
-
-SUMMARY:
-
-
-## NCT07149064
-A Randomized, Triple-blind, Placebo Controlled, Parallel Clinical Trial to Investigate the Efficacy and Safety of Chronic Exposure to Nextida GC-B on Glycemic Control in Adults With Normoglycemia or Prediabetes
-
-Intervention: : Nextida GC-B — One liquid shot contains 5 g of collagen hydrolysate.
-: Placebo — One liquid shot contains non-active ingredients in Nextida GC-B (water, Erythritol, Citric Acid, DL-Malic Acid, Natural Apples Flavor, Steviol Glycosides).
-Link: https://clinicaltrials.gov/study/NCT07149064
-
-SUMMARY:
-
-
-## NCT07179432
-Effectiveness of Facial Mask Non-Invasive Ventilation in Adults Under General Anesthesia: Two-Hand C-E vs V-E Techniques. A Double-Blind Randomized Trial
-
-Intervention: : V-E facial mask ventilation maneuver — The V-E maneuver is achieved by placing the thumbs and thenar eminence of each hand on the sides of the mask, creating a "V" shape, while the rest of the fingers perform a jaw thrust described as an "E" shape. This will be performed after anesthetic induction when the patient is unconscious and apneic. The C-E maneuver is achieved by placing the thumb and index finger of each hand on the mask in a "C" shape, while the third, fourth, and fifth fingers of both hands perform a jaw thrust towards the mask in an "E" shape. This will also be performed after anesthetic induction when the patient is unconscious and apneic.
-: C-E facial mask ventilation maneuver — The C-E maneuver is achieved by placing the thumb and index finger of each hand on the mask in a "C" shape, while the third, fourth, and fifth fingers of both hands perform a jaw thrust towards the mask in an "E" shape. This will also be performed after anesthetic induction when the patient is unconscious and apneic.
-Link: https://clinicaltrials.gov/study/NCT07179432
-
-SUMMARY:
-
-
 ## NCT07521111
 Study on the Predictive Value of Gastrointestinal Blood Flow for Enteral Nutrition Intolerance in Critically Ill Patients
 
@@ -910,15 +749,6 @@ Session 2 will be a dynamometer-based evaluation of passive ankle stiffness and 
 : Plantar Pressure Biofeedback Gait Training — Participants will complete a 3-dimensional gait evaluation prior to training, after a 6-minute control bout without biofeedback, and following three 6-minute biofeedback training bouts (total 18-minutes). Individualized biofeedback targets will be calculated from each participant's immediate biofeedback session to best minimize plantar pressure whilst maintaining or enhancing propulsion. Audio-visual biofeedback is provided using a screen placed in front of the treadmill and a speaker. For plantar pressure biofeedback, a visual display of a foot with a colored heat map represents the current plantar pressure, in addition to bar graphs representing real-time movement of plantar pressure in specific areas of the foot. A target is provided using the heat map colors of red and target line on the bar graph. Participants are informed that the target is a measurement of the pressure under their foot, and their goal is to decrease pressure to achieve their target.
 : Propulsion Biofeedback Gait Training — Participants will complete a 3-dimensional gait evaluation prior to training, after a 6-minute control bout without biofeedback, and following three 6-minute biofeedback training bouts (total 18-minutes). Individualized biofeedback targets will be calculated from each participant's immediate biofeedback session to best minimize plantar pressure whilst maintaining or enhancing propulsion. Audio-visual biofeedback is provided using a screen placed in front of the treadmill and a speaker. For propulsion biofeedback, a visual display with a marker represents the current propulsion (peak AGRF) and a target provided to modulate propulsion. Participants are informed that the marker is a measurement of how hard they are pushing the ground backward, and their goal is to push-off more to achieve their target.
 Link: https://clinicaltrials.gov/study/NCT05965336
-
-SUMMARY:
-
-
-## NCT07127965
-Exercise Adherence and Cognitive Decline: A Goal-setting and Exercise Intensity Intervention Collaboratively Developed With the Black Community
-
-Intervention: : Goal Setting and Exercise Intensity Intervention — Participants' goal-setting and exercise intensity are manipulated based on group assignment.
-Link: https://clinicaltrials.gov/study/NCT07127965
 
 SUMMARY:
 
@@ -1037,15 +867,6 @@ Link: https://clinicaltrials.gov/study/NCT06371404
 SUMMARY:
 
 
-## NCT07330830
-Study of PNPLA3 Genetic Polymorphisms in Patients With Non-Alcoholic Fatty Liver Disease in an Ultramarine Population
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07330830
-
-SUMMARY:
-
-
 ## NCT06424392
 Respiratory and Psychological Impact of Elective Surgery of Congenital Lung Malformations
 
@@ -1114,15 +935,6 @@ Link: https://clinicaltrials.gov/study/NCT07774507
 SUMMARY:
 
 
-## NCT07083492
-Point-of-care Transcutaneous Longitudinal Non-invasive Detection of Iron Deficiency in Obstetrics (PICCOLINO-Trial)
-
-Intervention: : non-invasive measurement of zink protoporphyrin — validation of non-invasive measurement of zink protoporphyrin
-Link: https://clinicaltrials.gov/study/NCT07083492
-
-SUMMARY:
-
-
 ## NCT05579548
 A Global, Multicenter Study to Assess Maternal, Fetal and Infant Outcomes of Exposure to Palynziq® (Pegvaliase) During Pregnancy and Breastfeeding
 
@@ -1137,15 +949,6 @@ ENPP1/cGAS (EG) and FAP Expression Profiles in Solid Tumors: An Immunohistochemi
 
 Intervention: : IHC analysis for ENPP1, cGAS, and FAP expression — No experimental therapeutic intervention or drug treatment will be administered to the participants
 Link: https://clinicaltrials.gov/study/NCT07808164
-
-SUMMARY:
-
-
-## NCT07121517
-"Airway Complications in Pediatric Patients With Tracheostomies: To What Extent Can Symptoms Identified by Caregivers or Pediatricians Serve as Predictors for Airway Complications Confirmed Through Surveillance Endoscopy?"
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07121517
 
 SUMMARY:
 
@@ -1212,18 +1015,6 @@ Study of Low-intensity Focused Ultrasound Effects on Heat Evoked fMRI Signals
 
 Intervention: : Neuromodulation with low-intensity focused ultrasound — Application of LIFU to induce temporary neuromodulation, effects tested with resting state and heat evoked (QST) fMRI signals
 Link: https://clinicaltrials.gov/study/NCT05303415
-
-SUMMARY:
-
-
-## NCT07044596
-Non-invasive Stimulation of the Glymphatic System for Slowing Cognitive Decline
-
-Intervention: : Functional near-infrared spectroscopy (fNIRS) — fNIRS is a non-invasive imaging technique which takes advantage of the light scattering and absorption differences between oxygenated (HbO) and de-oxygenated hemoglobin (HbDO) to characterize changes in cerebral hemodynamics in response to a given task or stimulus.
-: V1 stimulation electrodes — The V1 electrodes will be placed on the forehead with some gel and held in place with a headband or cap (a conductive adhesive gel may be placed under the electrodes to help with stimulation). Participants will receive short electrical stimulations through these electrodes that will differ in intensity.
-: Magnetic Resonance Imaging (MRI) — Participants will undergo 2 90-minute MRI sessions
-: MAGNUS scanner — Simultaneous Coherent-Incoherent Motion Imaging (SCIMI) available on the MAGNUS scanner will be used to perform quality control and optimization in healthy volunteers, to better resolve and visualize slow CSF flows within the brain.
-Link: https://clinicaltrials.gov/study/NCT07044596
 
 SUMMARY:
 

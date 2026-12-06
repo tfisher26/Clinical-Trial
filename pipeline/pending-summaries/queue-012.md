@@ -56,24 +56,6 @@ Link: https://clinicaltrials.gov/study/NCT06286761
 SUMMARY:
 
 
-## NCT07125079
-Blood-based Biomarkers of Acute Lung Injury/Acute Respiratory Distress Syndrome
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07125079
-
-SUMMARY:
-
-
-## NCT07179497
-Evaluation of the Safety and Performance of the Neobone®: A Prospective Observational Study in Dental Area
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07179497
-
-SUMMARY:
-
-
 ## NCT07487961
 Studio Osservazionale Prospettico Multicentrico nazionAle Nel Sesso Femminile peR la valutaziOne Del DIametro Dell'aorTa addominalE - A National, Multicenter, Prospective Observational Study in Females to Assess Abdominal Aortic Diameter
 
@@ -138,15 +120,6 @@ Link: https://clinicaltrials.gov/study/NCT06628531
 SUMMARY:
 
 
-## NCT07333131
-Identification of Iatrogenic Drug Events Upon Admission to the Adult Emergency Departments
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07333131
-
-SUMMARY:
-
-
 ## NCT07483853
 Reliability and Validation of the WB-MRI Radiological Score in CRMO: Retrospective Observational Study in Paediatric Patients
 
@@ -161,15 +134,6 @@ Prospective Multicentre Longitudinal Study to Evaluate the Safety and Clinical R
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05569161
-
-SUMMARY:
-
-
-## NCT07314268
-ATTR Amyloid Cardiomyopathy: Characterization of Extracellular Vesicles as Potential Disease Stratifiers and Prognostic Biomarkers
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07314268
 
 SUMMARY:
 
@@ -206,15 +170,6 @@ Diagnostic Value of 68Ga-Pentixafor PET/CT in Adrenal Tumors With Aldosterone an
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07605156
-
-SUMMARY:
-
-
-## NCT07279883
-Length of Hospital Stay and Postoperative Analgesic Requirements After Introduction of a Specific Maxillary Nerve Block in Children Undergoing Cleft Palate Surgery: a Before-and-after Chart Review Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07279883
 
 SUMMARY:
 
@@ -265,24 +220,6 @@ Link: https://clinicaltrials.gov/study/NCT06476470
 SUMMARY:
 
 
-## NCT07040735
-The Effect of Low-Flow Anesthesia on Hemodynamics in Open-Heart Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07040735
-
-SUMMARY:
-
-
-## NCT07229027
-Global Overweight and oBesE (GLOBE) Patient Registry, Development and Implementation of Disease-specific: Severity, Quality of Life and Cost Instruments.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07229027
-
-SUMMARY:
-
-
 ## NCT06472349
 Structure and Function of the Upper Trapezius and Its Role in Chronic Shoulder Pain: an Investigation of Kinematics, Morphology, Muscle Quality and Activation Distribution
 
@@ -297,15 +234,6 @@ A Prospective Assessment of the Perioperative Parameter and Treatment Outcomes o
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05297331
-
-SUMMARY:
-
-
-## NCT07224906
-Observational Study of the HemoCept Device During Right Heart Catheterization at Boulder Heart
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07224906
 
 SUMMARY:
 
@@ -346,29 +274,11 @@ Link: https://clinicaltrials.gov/study/NCT04855396
 SUMMARY:
 
 
-## NCT07205874
-Early Diagnosis of Primary Biliary Cholangitis (PBC) in Patients With Positive Anti-Mitochondrial Antibodies (AMA) and Normal Alkaline Phosphatase (ALP)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07205874
-
-SUMMARY:
-
-
 ## NCT07500688
 Empowering Nursing Newcomers
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07500688
-
-SUMMARY:
-
-
-## NCT07190573
-Head and Neck Cancer Omics-integrated Precision mEdicine (HOPE)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07190573
 
 SUMMARY:
 
@@ -467,15 +377,6 @@ Link: https://clinicaltrials.gov/study/NCT07024875
 SUMMARY:
 
 
-## NCT07243002
-Real-world Evaluation of Patient Outcomes and Experiences With Ribociclib Early Adopters: A Hybrid Study With Prospective Patient-reported Outcomes and Retrospective Clinical Chart Review.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07243002
-
-SUMMARY:
-
-
 ## NCT06952673
 Study on the 'Seismocardiography-Electrocardiography' Coupling Dynamics and Its Exercise-load Reactivity Model in Healthy Individuals
 
@@ -503,30 +404,11 @@ Link: https://clinicaltrials.gov/study/NCT07021118
 SUMMARY:
 
 
-## NCT07377188
-Pregnancy and Inflammatory Bowel Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07377188
-
-SUMMARY:
-
-
 ## NCT05801471
 An Observational Prospective Longitudinal Study for the Clinical Evaluation of Visual Field Change in Glaucoma. An Assessment of Different Models of Progression
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05801471
-
-SUMMARY:
-
-
-## NCT07051603
-A Phase 1, Randomized, Double-Blind Placebo-Controlled Single and Multiple Dose Study Plus Food Effect Study to Assess the Safety, Pharmacokinetics and Pharmacodynamics of SAL0140 in Healthy Chinese Subjects
-
-Intervention: : SAL0140 — In this part, SAL0140 tablets will be administered as a single or multiple oral dose.
-: SAL0140 placebo — In this part, SAL0140 placebo tablets will be administered as a single or multiple oral dose.
-Link: https://clinicaltrials.gov/study/NCT07051603
 
 SUMMARY:
 
@@ -660,15 +542,6 @@ Link: https://clinicaltrials.gov/study/NCT06682819
 SUMMARY:
 
 
-## NCT07234955
-Evaluation Of The Efficacy And Safety Of Minimally Invasive Surgery In Patients With Spontaneous Deep Intracerebral Hemorrhage
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07234955
-
-SUMMARY:
-
-
 ## NCT06645977
 Prospective Observational Study of Patients With Interstitial Lung Disease (RESPIRARE)
 
@@ -788,29 +661,11 @@ Link: https://clinicaltrials.gov/study/NCT06833606
 SUMMARY:
 
 
-## NCT07360470
-Anatomical Assessment of Orbital Contents on Imaging
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07360470
-
-SUMMARY:
-
-
 ## NCT05865093
 Early Visual Functions in Patients at Risk of Developing Cerebral Visual Impairment. A Pilot Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05865093
-
-SUMMARY:
-
-
-## NCT07278388
-Motivated Decision-Making and Performance
-
-Intervention: : Physical Fatigue — Participants will perform a physically demanding task (grip force exertion task) repeatedly to induce physical fatigue.
-Link: https://clinicaltrials.gov/study/NCT07278388
 
 SUMMARY:
 
@@ -940,15 +795,6 @@ Link: https://clinicaltrials.gov/study/NCT06950892
 SUMMARY:
 
 
-## NCT07249086
-Cohort of Nursing Homes (CNH)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07249086
-
-SUMMARY:
-
-
 ## NCT06551090
 Developing the Context-Aware Multimodal Ecological Research and Assessment (CAMERA) Platform for Continuous Measurement and Prediction of Anxiety and Memory State
 
@@ -1042,22 +888,6 @@ Link: https://clinicaltrials.gov/study/NCT07389486
 SUMMARY:
 
 
-## NCT07267026
-A Phase 1, Randomized, Double-Blind, Placebo-Controlled, First-In-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single and Multiple Ascending Oral Doses of SK-09 in Healthy Adult Participants
-
-Intervention: : SK-09 — SAD:Dose groups of 20 mg, 50 mg, 100 mg, 200 mg, 400 mg, and 500 mg were given.
-
-MAD：Dose groups (low100 mg BID, 200 mg BID, and 500mg QD or 300mg BID/medium/high, based on Part 1 SAD results) will be given.
-
-FE：Dose group (150mg) was given.
-: Placebo — SAD：Dose groups of 20 mg, 50 mg, 100 mg, 200 mg, 400 mg, and 500 mg were given.
-
-MAD：Dose groups (low100 mg BID, 200 mg BID, and 500mg QD or 300mg BID/medium/high, based on Part 1 SAD results) were given.
-Link: https://clinicaltrials.gov/study/NCT07267026
-
-SUMMARY:
-
-
 ## NCT07401797
 Specimens for Lung Cancer Panel Design
 
@@ -1108,15 +938,6 @@ Testicular Evaluation of Azoospermia Using Micro-Ultrasound
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06941922
-
-SUMMARY:
-
-
-## NCT07221318
-Evaluating the Physiological and Psychological Impact of Low-Frequency Vibration Therapy: A Longitudinal Randomized Clinical Trial
-
-Intervention: : Low-frequency whole-body vibration mat — A noninvasive, horizontal mat that delivers low-frequency mechanical vibration (≈5-16 Hz; peak-to-peak amplitude ≤0.5 mm) while participants lie supine. The active arm uses the mat at home 15 min per session, 3-4 days/week for 3 weeks, preferably in the evening (2-3 h before bedtime). On intervention days, participants record HRV during the 15-min session and complete two additional 15-min HRV recordings (immediately before bedtime and after waking) to index short-term autonomic recovery. Brief affect check-ins (valence, arousal) and logs of caffeine/alcohol, exercise, and medications are completed on those days. Pre- and post-program lab visits include questionnaires plus resting HRV and EEG. The control arm follows the identical schedule without vibration. The device provides no heat or electrical stimulation.
-Link: https://clinicaltrials.gov/study/NCT07221318
 
 SUMMARY:
 
@@ -1202,18 +1023,6 @@ Link: https://clinicaltrials.gov/study/NCT06803979
 SUMMARY:
 
 
-## NCT07289776
-A Randomized, Single-center, Double-blind, Placebo-controlled, First-in-human Trial With Single and Multiple Ascending Doses to Determine Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of GRT7041 in Healthy Participants.
-
-Intervention: : GRT7041 SAD — Single ascending doses
-: Placebo — Placebo to match GRT7041 dose strength
-: Midazolam — Solution
-: GRT7041 MAD — Multiple ascending doses
-Link: https://clinicaltrials.gov/study/NCT07289776
-
-SUMMARY:
-
-
 ## NCT07584291
 Multi-Omics Analysis of Liquid Biopsy and Development of Clinical Biomarkers in Melanoma: A Prospective Cohort Study
 
@@ -1228,15 +1037,6 @@ Pilot Assessment to Find Evidence of Gastric Motility Abnormalities in Eosinophi
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05229432
-
-SUMMARY:
-
-
-## NCT07304115
-Noise Associated With a Mechanical Heart Valve Prosthesis: Does the Memory of Preoperative Information Have an Influence on Postoperative Quality of Life?
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07304115
 
 SUMMARY:
 
@@ -1268,15 +1068,6 @@ Link: https://clinicaltrials.gov/study/NCT06816160
 SUMMARY:
 
 
-## NCT07135960
-Breast Cancer BRAs Study (Breast Cancer Biomechanics of Radiotherapy And Surgery): The Effects of Breast Surgery and Radiotherapy on the Breast Biomechanics and Breast Support Requirements of Women Treated for Breast Cancer.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07135960
-
-SUMMARY:
-
-
 ## NCT04959734
 Impact of Covid-19 on Respiratory Syncytial Virus Seasonality and Disease Severity in UK Children (BronchStart)
 
@@ -1304,30 +1095,12 @@ Link: https://clinicaltrials.gov/study/NCT07762573
 SUMMARY:
 
 
-## NCT07072026
-Feasibility of Endovascular Recanalization for Symptomatic Chronic Intradural Large Vessel Occlusions - Re-CHILL Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07072026
-
-SUMMARY:
-
-
 ## NCT07002411
 Hospitality Oriented Service Perception Evolution With Robots (HOSPER)
 
 Intervention: : Innovative hospital reception service with social robot NAO — The robot NAO welcomes the user and asks how it can assist them. At this point, the user responds, and the robot, in turn, replies in two possible ways: If it has not understood the request, it prompts the user to rephrase it, and the process returns to the previous point. If it has understood the request, it explains the route the user needs to follow. Once the interaction has been successful or two consecutive attempts have failed, the robot asks the user if the necessary information has been provided. If yes, the robot dismisses the user. If no, the interaction resumes from the point where the robot asks for the department to reach or the exam to take.
 : Innovative hospital reception service with social robot PEPPER — The robot PEPPER welcomes the user and asks how it can assist them, stating the following phrase: "Good morning and welcome to INRCA. I am PEPPER and I am here to provide directions to help you reach your desired location within the hospital. Which department do you need to reach or which exam do you need to take? " At this point, the user responds, and the robot, in turn, replies in two possible ways: If it has not understood the request, it prompts the user to rephrase it, and the process returns to the previous point. If it has understood the request, it explains the route the user needs to follow. Once the interaction has been successful or two consecutive attempts have failed, the robot asks the user if the necessary information has been provided. If yes, the robot dismisses the user as follows: "Thank you for your participation. Have a good day." If no, the interaction resumes from the point where the robot asks for the department to reach or the exam to take.
 Link: https://clinicaltrials.gov/study/NCT07002411
-
-SUMMARY:
-
-
-## NCT07063524
-Principle Investigator
-
-Intervention: : Electrical stimulation — Electrical stimulation with controlled heat during the intervention
-Link: https://clinicaltrials.gov/study/NCT07063524
 
 SUMMARY:
 
@@ -1413,15 +1186,6 @@ Link: https://clinicaltrials.gov/study/NCT06622317
 SUMMARY:
 
 
-## NCT07040488
-Study of Infrared Thermography in Diabetic Foot in Guadeloupe (ETPDG)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07040488
-
-SUMMARY:
-
-
 ## NCT07002996
 Spatial Memory Training and Cognitive Function
 
@@ -1456,16 +1220,6 @@ PROspective Renal Cancer Cohort (PRO-RCC)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05326620
-
-SUMMARY:
-
-
-## NCT07301203
-A Phase I Study to Evaluate the Safety, Tolerability, and Pharmacokinetic Characteristics of Single and Multiple Doses of CPD704 Inhalation Suspension in Healthy Chinese Adult Subjects.
-
-Intervention: : CPD704 Inhalation Suspension — This trial employs standard jet nebulizers (air-compression nebulizers) for oral inhalation administration。
-: CPD704 placebo — The placebo is administered via standard jet nebulizer (air-compression nebulizer) for oral inhalation
-Link: https://clinicaltrials.gov/study/NCT07301203
 
 SUMMARY:
 

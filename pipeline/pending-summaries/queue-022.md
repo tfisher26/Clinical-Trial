@@ -40,15 +40,6 @@ Link: https://clinicaltrials.gov/study/NCT06990997
 SUMMARY:
 
 
-## NCT07351786
-Impact of the New Generation Anti-diabetic Drugs on Diabetic Retinopathy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07351786
-
-SUMMARY:
-
-
 ## NCT06263920
 A Prospective Population-based Longitudinal Observational Cohort Study of Late-onset Epilepsy, and Subsequent Stroke and Dementia.
 
@@ -73,15 +64,6 @@ Identification of the Metabolic Signature of Atrial Fibrillation for Personalize
 Intervention: : FA ablation — Ablation of the FA
 : Lab test — Blood collection
 Link: https://clinicaltrials.gov/study/NCT06735001
-
-SUMMARY:
-
-
-## NCT07352527
-New Clinical Decision Support Score Based on Steroid Hormone Profiling in the Diagnosis of Adrenal Adenomas With Moderate Autonomous Cortisol Secretion or MACS
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07352527
 
 SUMMARY:
 
@@ -119,41 +101,11 @@ Link: https://clinicaltrials.gov/study/NCT07556601
 SUMMARY:
 
 
-## NCT07368244
-Turkish Translation and Content Validity of the Nottwil Environmental Factors Inventory (NEFI) in Persons With Spinal Cord Injury
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07368244
-
-SUMMARY:
-
-
-## NCT07354048
-Impact Of Thyroid Dysfunction on Liver Function Tests In Sohag University Hospital
-
-Intervention: : Control group — Healthy people
-: Patients with hypothyroidism or hyperthyroidism that are controlled on treatment — This group includes patients with hypothyroidism or hyperthyroidism that are controlled on treatment
-: Patients with hypothyroidism or hyperthyroidism that are not controlled on treatment — This group includes patients with hypothyroidism or hyperthyroidism that are not controlled on treatment
-: Patients with hypothyroidism or hyperthyroidism that are firstly discovered — This group includes patients with hypothyroidism or hyperthyroidism that are firstly discovered
-Link: https://clinicaltrials.gov/study/NCT07354048
-
-SUMMARY:
-
-
 ## NCT07559006
 Effects of Hemiplegic Shoulder Pain on Body Structure and Activity in Patients With Stroke
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07559006
-
-SUMMARY:
-
-
-## NCT07354295
-Multimodal AI-based Therapy Response Prediction and Risk Stratification for Esophageal Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07354295
 
 SUMMARY:
 
@@ -271,39 +223,11 @@ Link: https://clinicaltrials.gov/study/NCT07566390
 SUMMARY:
 
 
-## NCT07356050
-Verifying Antibodies After Live Immunization Delivery (VALID): a Study of Measles Vaccine Immunogenicity in Children With Sickle Cell Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07356050
-
-SUMMARY:
-
-
-## NCT07356115
-Evaluation of the Association Between PainDETECT Scores, Pain Localization, and Diagnosis in a Musculoskeletal and Sports Medicine Outpatient Population
-
-Intervention: : No Interventions — This is an observational retrospective study. No interventions are assigned to participants.
-Link: https://clinicaltrials.gov/study/NCT07356115
-
-SUMMARY:
-
-
 ## NCT07570459
 Investigation of Tremor in Patients With Charcot-Marie-Tooth Neuropathy
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07570459
-
-SUMMARY:
-
-
-## NCT07356557
-Evaluation of Therapeutic Adherence Among Patients Followed in the Department of Hereditary Metabolic Diseases at Necker Hospital
-
-Intervention: : Questionnaire — A pseudonymized questionnaire assessing treatment adherence, understanding of the illness, knowledge of medications, and the number of oral medications taken is given to patients and/or their parents during a follow-up visit, whether in a consultation, day hospital, or conventional hospitalization. It is completed by parents and children aged 7 and older, as well as by adolescents and young adults. The responses will not be disclosed to the physicians in the department.
-: Calculation of the metabolic balance score — For patients with urea cycle deficiency, a metabolic balance score will be calculated independently from retrospective data from the medical record, in the last two years preceding the completion of the questionnaire.
-Link: https://clinicaltrials.gov/study/NCT07356557
 
 SUMMARY:
 
@@ -346,15 +270,6 @@ Link: https://clinicaltrials.gov/study/NCT06976619
 SUMMARY:
 
 
-## NCT07357311
-Fear of Cancer Recurrence: Prevalence, Lived Experience and Satisfaction of Supportive Care Needs in the Hospital Care Pathway. A Mixed Method Study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07357311
-
-SUMMARY:
-
-
 ## NCT05424692
 Vitro 3D Drug Sensitivity Detection of Micro Tumor (PTC) Combined with Tumor Whole Exon (WES) Sequencing Technology to Guide Postoperative Adjuvant Treatment Strategy and Prognosis of Colorectal Cancer
 
@@ -382,40 +297,11 @@ Link: https://clinicaltrials.gov/study/NCT07000916
 SUMMARY:
 
 
-## NCT07357428
-Connect-One: Early Feasibility Study of Connexus® Brain-Computer Interface (BCI) to Provide Human Connection Through Communication
-
-Intervention: : Connexus Brain-Computer Interface — The Connexus Brain Computer Interface is an implantable brain-computer interface.
-Link: https://clinicaltrials.gov/study/NCT07357428
-
-SUMMARY:
-
-
-## NCT07358026
-EARLY-PREG: A Preconception, Longitudinal, Bidirectional, and Counterfactual Cohort Study of Women Seeking Pregnancy, Designed to Investigate Maternal-Embryonic Molecular Interactions During the Peri-implantation Window
-
-Intervention: : EMBRYO EXPOSURE — The counterfactual design of EARLY-PREG enables the comparison of the systemic and localised physiological effects associated with embryo appearance and implantation in an individual (the factual) against the physiological state of the same individual without experiencing pregnancy (the counterfactual).
-Link: https://clinicaltrials.gov/study/NCT07358026
-
-SUMMARY:
-
-
 ## NCT07597434
 Understanding of the Perception, Risk Behaviour, and Attitudes Related to Non-communicable Disease Among Adolescents and Young Adults: An Exploratory Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07597434
-
-SUMMARY:
-
-
-## NCT07358156
-A Randomised, Double-blind, Three-arm, Parallel Group, Single Dose, Phase 1 Study to Compare the Pharmacokinetics, Pharmacodynamic, Immunogenicity, and Safety of CKD-706 With US-Dupixent®, and EU-Dupixent® in Healthy Adult Participants.
-
-Intervention: : CKD-706 — One subcutaneous dose of CKD-706 in pre-filled syringe, 300 mg/2mL
-: US-Dupixent — One subcutaneous dose of US-Dupixent in pre-filled syringe, 300 mg/2mL
-: EU-Dupixent — One subcutaneous dose of EU-Dupixent in pre-filled syringe, 300 mg/2mL
-Link: https://clinicaltrials.gov/study/NCT07358156
 
 SUMMARY:
 
@@ -429,38 +315,11 @@ Link: https://clinicaltrials.gov/study/NCT06830538
 SUMMARY:
 
 
-## NCT07358546
-A Phase 1, Open-label, Single-dose Study to Evaluate the Pharmacokinetics and Safety of Efimosfermin Alfa in Adults With Varying Degrees of Hepatic Impairment Due to Steatotic Liver Disease
-
-Intervention: : Efimosfermin alfa — Efimosfermin alfa to be administrated subcutaneously
-Link: https://clinicaltrials.gov/study/NCT07358546
-
-SUMMARY:
-
-
-## NCT07358910
-Risk Assessment of Community Spread of Multiple Endemic Infectious Diseases in a One Health Perspective
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07358910
-
-SUMMARY:
-
-
 ## NCT07578090
 A Regional Integrated Care Innovation Program for Cardiometabolic Health, Pulmonary-Circulatory Disease Management, and Elderly Support
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07578090
-
-SUMMARY:
-
-
-## NCT07359183
-Long Term Outcomes Associated With Attainment of Remission Following Oral Immunotherapy to Peanut, Egg and Cow's Milk (LPEM Study)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07359183
 
 SUMMARY:
 
@@ -501,16 +360,6 @@ Link: https://clinicaltrials.gov/study/NCT07580014
 SUMMARY:
 
 
-## NCT07347678
-A Phase 1a, Randomized, Placebo-Controlled, Single Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RN5681 in Healthy Volunteers
-
-Intervention: : RN5681 — Investigational Product
-: Placebo control — 0.9% normal saline SC injection
-Link: https://clinicaltrials.gov/study/NCT07347678
-
-SUMMARY:
-
-
 ## NCT06906432
 Multimodal Omics and Imaging Study on the Mechanisms of Brain-heart Injury in Patients With Intracranial Hemorrhage
 
@@ -525,17 +374,6 @@ This Study Investigates the Role of Strain Elastography in Assessing Paraurethra
 
 Intervention: : Strain Elastography — Strain elastography (SE) is a parametric imaging modality that assesses tissue deformation in response to externally applied pressure, providing qualitative and semi-quantitative information on tissue elasticity and mechanical properties. Unlike conventional 2D ultrasound, SE enables the objective evaluation of paraurethral tissue stiffness, which may play a role in the pathophysiology of stress urinary incontinence (SUI). SE will be performed on three predefined paraurethral regions to assess pelvic floor elasticity and biomechanical characteristics. A standardized protocol will be implemented to ensure high reproducibility, with controlled probe compression and precisely defined regions of interest. SE may improve the diagnostic accuracy and therapeutic decision-making for SUI by identifying differences in tissue compliance among affected women.
 Link: https://clinicaltrials.gov/study/NCT06933407
-
-SUMMARY:
-
-
-## NCT07359651
-Factors Associated With In-hospital Mortality in Necrotizing Soft Tissue Infections. A Multicenter Retrospective Cohort Study. FATAL-NSTI Study (Factors Associated With In-hospital mortALity in NSTI).
-
-Intervention: : No Intervention: Observational Cohort — No experimental intervention, treatment assignment, or change in clinical management is performed as part of the study.
-
-All patients receive standard medical and surgical care according to local institutional protocols and current clinical practice guidelines. Diagnostic and therapeutic decisions are made solely by the treating clinical teams and are not influenced by participation in the study.
-Link: https://clinicaltrials.gov/study/NCT07359651
 
 SUMMARY:
 
@@ -582,24 +420,6 @@ Link: https://clinicaltrials.gov/study/NCT07585149
 SUMMARY:
 
 
-## NCT07360938
-Drug Interaction Potential of Pro-Inflammatory Conditions
-
-Intervention: : None (Observational) — This observational study will not involve any interventions. Instead, the study will collect blood samples at one or multiple time points.
-Link: https://clinicaltrials.gov/study/NCT07360938
-
-SUMMARY:
-
-
-## NCT07361536
-Cardiovascular Structure and Function in Mucopolysaccharidosis Types I and IVA
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07361536
-
-SUMMARY:
-
-
 ## NCT07586137
 SysteMic vAsculitis pRognosis and ouTcome
 
@@ -614,17 +434,6 @@ Ambulatory Respiratory Tract Infection Survey, Burden of Respiratory Syncitial V
 
 Intervention: : nasopharyngeal samples — rapid antigen test for Sars Cov-2, influenza and RSV.
 Link: https://clinicaltrials.gov/study/NCT04743609
-
-SUMMARY:
-
-
-## NCT07361887
-Deciphering the Effect of Moderate Wine Consumption on Healthy Aging Through Postprandial Extracellular Vesicles
-
-Intervention: : White Wine — Chardonnay, 4 mL/kg body weight
-: Red Wine — Cabernet Sauvignon, 4 mL/kg body weight
-: Water — Still water, 4 mL/kg body weight
-Link: https://clinicaltrials.gov/study/NCT07361887
 
 SUMMARY:
 
@@ -665,18 +474,6 @@ Link: https://clinicaltrials.gov/study/NCT07497867
 SUMMARY:
 
 
-## NCT07363395
-A Phase 1, First-in-human, Randomized, Double-blind, Placebo-controlled, Single and Multiple Ascending Dose Study to Assess the Safety, Tolerability, and Pharmacokinetics of ASCT-83 Subcutaneous Injection in Healthy Adults
-
-Intervention: : ASCT-83 — ASCT-83 is a 23-amino acid, macrocyclic peptide with a molecular weight of approximately 3 kilodaltons under development for the treatment of neuropathic pain (NeP).
-
-ASCT-83 25 mg/mL sterile solution for injection consists of 25 mg of ASCT-83 drug substance dissolved in 1 mL of histidine buffer. The product also contains mannitol to adjust the osmolarity of the final product. The product is stored at -20°C prior to dilution to achieve the target dose.
-: Placebo — Placebo solution contaninig the same histidine buffer and mannitol concentrations as ASCT-83, with polyoxyl 35 castor oil (0.1% w/v) added to match the appearance of the active solution.
-Link: https://clinicaltrials.gov/study/NCT07363395
-
-SUMMARY:
-
-
 ## NCT05004714
 Implementation of a Multilevel Program to Reduce Asthma Symptoms in Urban Preschoolers
 
@@ -686,39 +483,11 @@ Link: https://clinicaltrials.gov/study/NCT05004714
 SUMMARY:
 
 
-## NCT07272928
-Comparison of the Resection Site Order in Simultaneous Approach of Colorectal Liver Metastasis. An International Multicentric Retrospective Trial.
-
-Intervention: : Data collection — Data collection to assess whether the order of resection of the site in a simultaneous approach (liver first vs. colon first) in colorectal cancer with liver metastases affects overall postoperative morbidity.
-Link: https://clinicaltrials.gov/study/NCT07272928
-
-SUMMARY:
-
-
 ## NCT04924998
 Clinical Study Protocol for the Treatment of Immunoglobulin Light Chain Amyloidosis Cardiomyopathy
 
 Intervention: : current treatment of AL-CM — current treatment of AL-CM
 Link: https://clinicaltrials.gov/study/NCT04924998
-
-SUMMARY:
-
-
-## NCT07363824
-A Study on the Correlation Between Tear Iron Levels and the Severity of Dry Eye Disease.
-
-Intervention: : Diagnostic tear fluid collection and ocular surface evaluation — This is an observational study; no therapeutic intervention is administered. All participants undergo a single, standardized study visit that includes:
-
-Tear Fluid Collection: Tear samples are collected using sterile Schirmer test strips (without anesthesia) placed in the lower conjunctival sac for 5 minutes.
-
-Comprehensive Ocular Surface Evaluation:
-
-Symptom Assessment: Completion of the Ocular Surface Disease Index (OSDI) questionnaire.
-
-Clinical Tests: Measurement of fluorescein tear film breakup time (FBUT), corneal fluorescein staining (CFS) scoring, and Schirmer I test.
-
-The collected tear samples are subsequently analyzed for iron concentration. All procedures are diagnostic and evaluative in nature.
-Link: https://clinicaltrials.gov/study/NCT07363824
 
 SUMMARY:
 
@@ -852,17 +621,6 @@ Link: https://clinicaltrials.gov/study/NCT07603622
 SUMMARY:
 
 
-## NCT07240597
-Acute Effects of Different Potentiation Protocols During Warm-Up in Competitive Young Swimmers: A Randomized Crossover Trial
-
-Intervention: : Squats with resistance band — The elastic band squat protocol consisted of four sets of four repetitions with two minutes of recovery between sets (estimated total time: 9 minutes). Participants in a standing position should take one of the four elastic resistance bands (GymBeam), anchor it under their feet, and under each shoulder.
-: Vertical jump after dropping from a box — A box for plyometric training (Yes4All) will be used in its 45 cm height section. The protocol consists of three sets of four repetitions. Fifteen seconds of recovery time will be allowed to reposition above the box, and three minutes of recovery time between sets (estimated total time: 10 minutes). Participants will be encouraged to reach maximum height with each jump, without bending their knees during the flight phase.
-: Combination BS + DJ — A combination of squats with an elastic band and vertical plyometric jump after dropping from a box. The protocols are the same as those described in the other interventions (total estimated time: 19 minutes).
-Link: https://clinicaltrials.gov/study/NCT07240597
-
-SUMMARY:
-
-
 ## NCT06925893
 Lutein by Scleral Iontophoresis in Patients With Stage 3 Age-Related Macular Degeneration
 
@@ -910,15 +668,6 @@ Link: https://clinicaltrials.gov/study/NCT07570121
 SUMMARY:
 
 
-## NCT07367789
-Prediction of Patient-reported Outcome Measure and Performance-based Measure After Total Knee Arthroplasty Using Instrumented Insoles and Deep Neural Networks
-
-Intervention: : Instrumented Insole Gait Assessment — Participants undergo gait assessment using an instrumented insole system during the Timed Up and Go Test. The device is used solely for data collection and does not provide therapeutic intervention.
-Link: https://clinicaltrials.gov/study/NCT07367789
-
-SUMMARY:
-
-
 ## NCT06780826
 A Simulated RCT Study on the Efficacy of Atezolizumab Combined with Chemotherapy Versus Placebo Combined with Chemotherapy in Small Cell Lung Cancer
 
@@ -926,15 +675,6 @@ Intervention: : Atezolizumab — Atezolizumab, 1200 mg intravenous infusion, 21 
 : Etoposide — Etoposide,intravenous infusion, 100mg/m,21 days per cycle
 : Carboplatin — carboplatin,intravenous infusion, AUC=5, 21 days per cycle.
 Link: https://clinicaltrials.gov/study/NCT06780826
-
-SUMMARY:
-
-
-## NCT07367828
-Feasibility and Validity of Frailty Screening Tools as a Measure of Postoperative Outcomes in Older Patients Undergoing Elective Surgery
-
-Intervention: : Intermediate/major elective surgery — Any intermediate/major elective surgery at Landspítali -The National University Hospital in Iceland
-Link: https://clinicaltrials.gov/study/NCT07367828
 
 SUMMARY:
 
@@ -957,69 +697,11 @@ Link: https://clinicaltrials.gov/study/NCT07445516
 SUMMARY:
 
 
-## NCT07349927
-Impact of Parental Training in Endocrine Disruptors on the Excretion of Urinary Biomarkers of Exposure: a Randomised Controlled Pilot Study With Two Parallel Arms
-
-Intervention: : Training — Short 4-minute information video on EDs (the investigator present on site during the visit will provide additional information and answer any questions families may have) and a printed brochure (including a list of simple actions to take and reference websites to consult).
-: Questionnaires — Knowledge and representation questionnaires around EDs Exposure questionnaires Behavior questionnaire HLS-EU16 questionnaire Satisfaction questionnaire
-: Urinary dosage — Urinary phtalates dosage
-Link: https://clinicaltrials.gov/study/NCT07349927
-
-SUMMARY:
-
-
-## NCT07368842
-Scalp Hair Metabolomics as a Novel Biomarker of Poor Metabolic Health in Individuals With Severe Obesity
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07368842
-
-SUMMARY:
-
-
-## NCT07111884
-National, Observational, Non-interventional, Retro- and Prospective Clinical Multiple Myeloma Registry GMMG
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07111884
-
-SUMMARY:
-
-
 ## NCT07614490
 Clinical Study to Collect and Analyze Dental Plaque and Oral Health Measures in a Population With High Plaque/Low Gingivitis and High Plaque/High Gingivitis
 
 Intervention: : sodium monofluorophosphate toothpaste — All subjects will receive the same treatment for standardization
 Link: https://clinicaltrials.gov/study/NCT07614490
-
-SUMMARY:
-
-
-## NCT07369193
-Immersive AOT: Multisensory Stimulation and Neurophysiological Correlates - A Pilot Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07369193
-
-SUMMARY:
-
-
-## NCT07246408
-Intermittent Cottonseed Oil Consumption on Cardiovascular Disease Risk Reduction
-
-Intervention: : CSO-30 — Participants are provided a breakfast shake and snack to consume 3 times per week that meets 30% of participant's daily estimated energy needs as cottonseed oil for 56 days.
-: CSO-20 — Participants are provided a breakfast shake and snack to consume 3 times per week that meets 20% of participant's daily estimated energy needs as cottonseed oil for 56 days.
-: Control — Participants are provided a breakfast shake and snack to consume 3 times per week that does not contain cottonseed oil, but does contain thickened water for blinding purposes, for 56 days.
-Link: https://clinicaltrials.gov/study/NCT07246408
-
-SUMMARY:
-
-
-## NCT07275658
-Timing and Dose of Fluid Deresuscitation in Critically Ill Patients: a Prospective Observational Multicenter Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07275658
 
 SUMMARY:
 
@@ -1061,24 +743,6 @@ Link: https://clinicaltrials.gov/study/NCT06263712
 SUMMARY:
 
 
-## NCT07370077
-Research on Precise Early Screening and Diagnosis of Pulmonary Nodules Based on a Novel Multidimensional Non-invasive Approach
-
-Intervention: : Employing multi-omics diagnostic approaches to enhance diagnostic efficacy — The study will first systematically evaluate the efficacy and accessibility of metabolomics and radiomics in the early screening and diagnosis of lung cancer through retrospective data analysis of prospective databases and prospective cohort validation. Based on large-scale detection data, a novel multidimensional early-stage lung cancer screening system will be established. This system will employ metabolomics as the initial screening method, supplemented by multi-omics approaches including radiomics, cfDNA methylation fragment detection, TCR detection, and metabolomics for differential diagnosis and confirmation.
-Link: https://clinicaltrials.gov/study/NCT07370077
-
-SUMMARY:
-
-
-## NCT07173881
-Effect of Consumption of a Dairy Product Designed for Pregnant and Lactating Women on the Composition of Human Milk. A Quasi-experimental Study in a Vulnerable Population
-
-Intervention: : Fortified powder milk — Super 1.000 Mamá It's made up of milk with added vegetable oils, fish oil, carbohydrates from corn, prebiotic fiber (inulin), vitamins, and minerals, with specifically defined proportions. It has medium energy content, is balanced in protein, fats, and carbohydrates, and provides a significant content of both polyunsaturated fatty acids, such as omega-6, and omega-3, and the added docosahexaenoic acid, as recommended by international organizations. The reconstituted 200 ml serving delivers between 20 and 40% of the Daily Reference Intake in critical nutrients for this particular group of people, which include minerals such as calcium, iron, zinc, iodine, and vitamins such as A, D, C, B12 and folic acid. The rest of the vitamins, and minerals are also at the same level, allowing those who consume it to incorporate a large amount of nutrients regularly. Addvance SA, an SME dairy company from the Province of Santa Fe, will carry out the production of this milk.
-Link: https://clinicaltrials.gov/study/NCT07173881
-
-SUMMARY:
-
-
 ## NCT06386107
 Association Between Thrombin Generation Parameters and the Risk of Bleeding in Patients Treated With Anticoagulants for Cancer Associated Thrombosis (CAT) (a Multicenter Study)
 
@@ -1093,15 +757,6 @@ ListenFuture-Listening for Their Future: The Complex Associations Between Hearin
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07416292
-
-SUMMARY:
-
-
-## NCT07372170
-Real-world Observational Study to Evaluate the Effectiveness and Safety of Direct Oral Anticoagulants Compared With Vitamin K Antagonists for Secondary Thrombosis Prevention in Low-risk Thrombotic Antiphospholipid Syndrome Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07372170
 
 SUMMARY:
 
@@ -1212,15 +867,6 @@ Hemorrhage Elimination During Lumbar Puncture Using Ultrasound Measurements (HEL
 
 Intervention: : ultrasound contrast — Ultrasound of spinal canal without contrast. We included the term "ultrasound contrast" because the choices were limited.
 Link: https://clinicaltrials.gov/study/NCT07612644
-
-SUMMARY:
-
-
-## NCT07171151
-Measurement of MMP-8, MMP-9, RANKL, MIP-1alpha in Biopsy Samples From Odontogenic Cyst Patients
-
-Intervention: : cyst fluid examination — Participants will not undergo any procedures outside of the routine for the study. The cyst fluid obtained during the puncture will be collected in a tube and centrifuged at 3000 rpm for 20 minutes at 4 degrees Celsius. The Eppendorf tubes will be stored at -80 °C until the clear liquid remaining above is taken and examined, without removing the particles that have settled at the bottom of the tube. The biochemical parameters of the cyst fluid obtained from the study participants will be analyzed using the ELISA method. MMP-8, MMP-9, RANKL, and MIP1alpha will be analyzed using commercially available ELISA kits, following the manufacturer's instructions.
-Link: https://clinicaltrials.gov/study/NCT07171151
 
 SUMMARY:
 
@@ -1349,15 +995,6 @@ Link: https://clinicaltrials.gov/study/NCT06966271
 SUMMARY:
 
 
-## NCT07374263
-Do 'Known' QT-prolonging Medications Cause Major Adverse Cardiac Events in Hospitalized Adults? The QTP-MACE Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07374263
-
-SUMMARY:
-
-
 ## NCT05337891
 Sensitivity of Repetitive Nerve Stimulation Performed in the Evening vs in the Morning and With Single vs Repeated Effort in Myasthenia Gravis
 
@@ -1386,15 +1023,6 @@ Intervention: : ERP Testing — * Attention \& Concentration:
 * Flanker Task:
 * Hayling Test:
 Link: https://clinicaltrials.gov/study/NCT05474066
-
-SUMMARY:
-
-
-## NCT07263711
-A Prospective Real-World Study of Pathology Artificial Intelligence for Predicting Molecular Alterations in Gliomas
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07263711
 
 SUMMARY:
 
@@ -1431,15 +1059,6 @@ Banca Dati Nazionale Metastasi Ossee
 
 Intervention: : Registration in a database — All patients with bone metastasis enrolled at the centre will be entered into the database and followed until death or interruption of follow-up for any another cause
 Link: https://clinicaltrials.gov/study/NCT06367491
-
-SUMMARY:
-
-
-## NCT07240610
-Observational Study on the Abscopal Efect by Ultra-hypofractionated Radiation Therapyin Combination With Immune Checkpoint Inhibiters for Metastatic Renal Cell Carcinoma
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07240610
 
 SUMMARY:
 
@@ -1757,15 +1376,6 @@ Link: https://clinicaltrials.gov/study/NCT07588178
 SUMMARY:
 
 
-## NCT07251673
-Longitudinal Study of Phenotypic and Developmental Severity in Patients With Dravet Syndrome With SCN1A Gene Mutation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07251673
-
-SUMMARY:
-
-
 ## NCT06829095
 Personalized Nutrition Counseling to Improve the Nutritional Status of Esophageal Cancer or Head and Neck Cancer Patients Undergoing Concurrent Chemoradiotherapy
 
@@ -1796,15 +1406,6 @@ Intervention: : Oocyte Pick Up - Out of Study — Aspiration of follicles. searc
 : OPU - Study Group — Measure the size of the follicle and aspirate only one follicle and flush. The needle before moving to the second ovary. Oocyte included in the study will be cultured separately (each ovary separately too).
 : Denudation - Study Group — Oocyte included in the study will be denuded separately. Maturational stages are recorded per follicle.
 Link: https://clinicaltrials.gov/study/NCT05837325
-
-SUMMARY:
-
-
-## NCT07341009
-Evaluation of a Neuropsychological Tool to Assess Temporal Processing Abilities in Alzheimer's Disease
-
-Intervention: : Chronos battery — Patients will perform the battery during a neuropsychological assessment
-Link: https://clinicaltrials.gov/study/NCT07341009
 
 SUMMARY:
 
@@ -1861,24 +1462,6 @@ Therapeutic Drug Monitoring for Biological Therapy in Pediatric Inflammatory Bow
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06954311
-
-SUMMARY:
-
-
-## NCT07343960
-A Phase I, Single-dose, Non-randomized, Open-label, Parallel Group Study to Assess the Pharmacokinetics and Safety of Capivasertib in Participants With Moderate Hepatic Impairment
-
-Intervention: : Capivasertib — Capivasertib will be administered orally
-Link: https://clinicaltrials.gov/study/NCT07343960
-
-SUMMARY:
-
-
-## NCT07167771
-LONGITUDINAL FOLLOW-UP STUDY TO DETERMINE THE PREDICTIVE ABILITY OF A PANEL OF BIOMARKERS IN SALIVA IN HEALTHY AND PERIODONTALLY AFFECTED PATIENTS
-
-Intervention: : No intervention — There is not intervention in these patients, appart from their normal dental check-up visits.
-Link: https://clinicaltrials.gov/study/NCT07167771
 
 SUMMARY:
 
@@ -2075,15 +1658,6 @@ Link: https://clinicaltrials.gov/study/NCT06534645
 SUMMARY:
 
 
-## NCT07205523
-High-Altitude Hematology Observation-Stem Cell Transplantation (HALO-SCT): A Prospective Real-World Cohort Study in the Qinghai-Tibet Plateau
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07205523
-
-SUMMARY:
-
-
 ## NCT06321822
 Characterization of Patients With Epilepsy With an Integrated Approach of Clinical, Neurophysiological, Neuroradiological, Neuropsychological and Laboratory (Exome) Methods for Personalized Medicine
 
@@ -2188,24 +1762,6 @@ Link: https://clinicaltrials.gov/study/NCT06464159
 SUMMARY:
 
 
-## NCT07342075
-Real-world Patient Registry Study of Cerebral Small Vessel Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07342075
-
-SUMMARY:
-
-
-## NCT07132333
-The Molecular Inflammation Board at the Centers for Personalized Medicine at the University Hospitals of Freiburg, Heidelberg, Tübingen and Ulm - A Multicenter Prospective Observational Study
-
-Intervention: : Biologic Agent — Intervention with biologic agents
-Link: https://clinicaltrials.gov/study/NCT07132333
-
-SUMMARY:
-
-
 ## NCT06893133
 Personalized ctDNA-MRD in Recurrence Monitoring for Gastric Cancer Patients Undergoing Perioperative Treatment Combined With Curative Surgical Resection
 
@@ -2220,46 +1776,6 @@ BRUGADA-ANAESTHESIA Registry: Prospective Multicentre Observational Registry of 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07655102
-
-SUMMARY:
-
-
-## NCT07238205
-The Effect of Mixed Reality Application in Teaching Cervical Effacement and Dilatation on Cognitive Load, Sense of Presence, and Midwifery Professional Perception
-
-Intervention: : mixed reality education — Students will participate in a mixed reality (MR)-based training program.
-
-The program is designed to teach cervical effacement and dilation assessment.
-
-During the training, students will interact with three-dimensional virtual cervical models.
-
-They will be able to practice repeatedly in a safe, error-free environment to enhance their clinical skills.
-
-After completing MR training, students will perform vaginal examinations on 10 virtual patient scenarios.
-
-The accuracy of each assessment will be automatically evaluated by the system.
-
-Following MR training, students will conduct vaginal examinations on five pregnant women under researcher supervision in a real clinical setting.
-
-The following scales will be administered to participants:
-
-Cognitive Load Scale
-
-Sense of Presence Scale
-
-Midwifery Professional Perception Scale
-
-These measures will be used to determine the cognitive and professional effects of MR-based learning.
-: Standard Education Group — Students in the control group will receive traditional theoretical instruction.
-
-The training content will cover the principles of cervical effacement and dilation assessment.
-
-After completing the theoretical training, students will complete the Cognitive Load Scale and the Midwifery Professional Perception Scale.
-
-Under researcher supervision, students will perform vaginal examinations on five pregnant women to assess cervical effacement and dilation.
-
-These evaluations will be used to examine the effects of traditional training on students' cognitive load, professional perception, and practical assessment skills.
-Link: https://clinicaltrials.gov/study/NCT07238205
 
 SUMMARY:
 
@@ -2307,24 +1823,6 @@ The Co-Production and Evaluation of the Computerised Cognitive Assessment for Pr
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07598617
-
-SUMMARY:
-
-
-## NCT07239232
-Assessment Of Knee Joint Position Sense And Dynamic Balance IN Female With Primary Dysmenorrhea
-
-Intervention: : No intervention — No intervention
-Link: https://clinicaltrials.gov/study/NCT07239232
-
-SUMMARY:
-
-
-## NCT07282093
-An Open-Label, Phase 1 Study to Investigate the Effect of Hepatic Impairment on the Pharmacokinetics of Olverembatinib
-
-Intervention: : Olverembatinib 20mg — orally after meal, single dose
-Link: https://clinicaltrials.gov/study/NCT07282093
 
 SUMMARY:
 
@@ -2404,16 +1902,6 @@ Link: https://clinicaltrials.gov/study/NCT06856148
 SUMMARY:
 
 
-## NCT07248865
-A Phase 1, Randomized, Double-Blind, Placebo-Controlled, Single-Ascending-Dose (SAD) and Multiple-Ascending-Dose (MAD) Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Subcutaneous Injection(s) of CLYM116 in Normal Healthy Volunteers
-
-Intervention: : CLYM116 — CLYM116 to be administered by SC injection
-: Placebo — Placebo solution to be administered at a matching volume by SC injection
-Link: https://clinicaltrials.gov/study/NCT07248865
-
-SUMMARY:
-
-
 ## NCT05293769
 Reliability of a Food Frequency Questionnaire in the Assessment of Dietary Intake Including FODMAPs (Fermentable Oligosaccharides, Disaccharides, Monosaccharides and Polyols) in Different Populations, and Relationship With IBS (Inflammatory Bowel Syndrome) Symptoms and the Degree of Self-assessed Physical Activity
 
@@ -2438,15 +1926,6 @@ CPRIT: Optimizing Surgical and Rehabilitation Treatment of Pelvic Sarcomas Using
 Intervention: : Functional Assessment — Undergo walking function assessment with optical motion capture
 : X-Ray Imaging — Undergo bi-plane dynamic X-ray imaging
 Link: https://clinicaltrials.gov/study/NCT05054335
-
-SUMMARY:
-
-
-## NCT07361861
-The Effects of Hyperbaric Oxygen Therapy at Intermediate Pressure (1.75 ATA) on VO₂ Max and Inflammatory Cytokine Profiles
-
-Intervention: : Hyperbaric Oxygen Therapy — 24 Hyperbaric Oxygen Therapy, each lasting 100 minutes, 3 times a week for 8 weeks.
-Link: https://clinicaltrials.gov/study/NCT07361861
 
 SUMMARY:
 
@@ -2551,16 +2030,6 @@ A Randomized, Double-Blind, Placebo-Controlled, Dose Escalation Study of TRX-100
 Intervention: : TRX-100 — TRX-100 will be administered as a single oral dose on Day 1 with approximately 240 mL of noncarbonated room-temperature water. Active treatment is administered as 240 mg tablets in Cohort A, 480 mg tablets in Cohorts B and C, and 480 mg capsules in Cohort D. Study drug must be swallowed whole and must not be chewed, divided, dissolved, or crushed.
 : Placebo — Matching tablet or capsule placebo will be administered as a single oral dose on Day 1 under the same meal and administration conditions as the corresponding active-treatment cohort.
 Link: https://clinicaltrials.gov/study/NCT07526506
-
-SUMMARY:
-
-
-## NCT07205458
-The Effect of Web-Based Breastfeeding Education Based on the Information-Motivation-Behavioral Skills Model on Fathers' Breastfeeding Support.( First-Time Fathers.)
-
-Intervention: : IMB Model Web-Based Breastfeeding Education Program — A structured, model-based online education program designed to increase fathers' knowledge about breastfeeding through interactive lessons, videos, and resources. Fathers will be informed about breastfeeding during the postpartum period. The breastfeeding knowledge test will be completed two weeks after baseline data collection, and motivational interviews will be planned according to fathers' needs.
-: Motivational interview sessions, Breastfeeding self efficiay,Behavioral Skills — Motivational interview sessions aimed to strengthen fathers' motivation for breastfeeding and improve supportive behaviors. These sessions will begin between postpartum days 13-17 after the information phase is complete. The number of sessions will be based on fathers' needs (minimum of two and up to four). Each session's duration will follow the Turkish Ministry of Health's Postpartum Care Guide (2018). The second session will occur between postpartum days 21-30. After the motivational interviews are completed, fathers will have received information and motivation according to the Information-Motivation-Behavioral Skills (IMB) Model. Education and interview sessions will continue until postpartum day 42, shaped according to fathers' needs. At the end of all trainings, fathers are expected to have developed the skills to support mothers during breastfeeding and to have gained self-efficacy in the breastfeeding process
-Link: https://clinicaltrials.gov/study/NCT07205458
 
 SUMMARY:
 
@@ -2756,24 +2225,6 @@ Link: https://clinicaltrials.gov/study/NCT06613165
 SUMMARY:
 
 
-## NCT07300163
-Foot Temperature and Diabetic Foot Ulcer Risk: Using the FeetSee Device to Generate a Unique Foot Temperature Dataset.
-
-Intervention: : FeetSee thermal camera — The FeetSee Device consists of: (1) a smartphone/tablet-connected thermal imaging camera, (2) a mobile application installed on the participant's own mobile device, and (3) a stand to hold the device in a fixed position for imaging. Participants are instructed to take at least one bilateral plantar thermal and optical image of their feet per day at home over 6-9 months. Images are securely uploaded to cloud storage. The device is used for thermal image collection and is not a replacement for standard diabetic foot self-examination and routine clinical foot care; no treatment decisions are mandated by the study protocol.
-Link: https://clinicaltrials.gov/study/NCT07300163
-
-SUMMARY:
-
-
-## NCT07199530
-Association Between Elevated Plasma D-dimer in Adult Community-acquired Pneumonia Patients and Severity of Inflammatory Response and Survival
-
-Intervention: : Blood Product — blood sample for D-dimer
-Link: https://clinicaltrials.gov/study/NCT07199530
-
-SUMMARY:
-
-
 ## NCT06715371
 Reassessing Normative Cardiac Chamber Measurements: A Comparative Study of TTE and TEE Under General Anesthesia.
 
@@ -2796,36 +2247,6 @@ The cognitive exercise will concise of multiple types of cognitive tasks to trai
 
 At the end, older adults play games in which they use balancing movements and cognitive tasks to gain scores for their team.
 Link: https://clinicaltrials.gov/study/NCT06664229
-
-SUMMARY:
-
-
-## NCT07291609
-Microplastics and Nanoplastics in Patients With Chronic Coronary Syndromes
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07291609
-
-SUMMARY:
-
-
-## NCT07241299
-Understanding Chronic Treatments by Patients Over 65 Years of Age
-
-Intervention: : data collection — Data collection
-Link: https://clinicaltrials.gov/study/NCT07241299
-
-SUMMARY:
-
-
-## NCT07203469
-Where Wild Things Grow: Immediate and Long-term Impact of Nature- and Activity-based Group Interventions for Neurodivergent Children and Youth in School, Health Care and Leisure Settings in Agder
-
-Intervention: : Universal approach — In this intervention, the whole class participates in a 12-week nature-based experiential education program
-: Selective approach — In this intervention, an intentional group of pupils with an identified need is recruited from different classes within the same school to participate in a 12-week nature-based experiential education program
-: Outdoor therapy — This intervention is a 10-week outdoor therapy group treatment that takes place in nearby nature
-: Climbing therapy — This intervention is a 10-week climbing therapy group treatment that takes place indoors in a climbing hall
-Link: https://clinicaltrials.gov/study/NCT07203469
 
 SUMMARY:
 

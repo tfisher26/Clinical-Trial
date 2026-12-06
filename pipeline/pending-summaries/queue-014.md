@@ -59,15 +59,6 @@ Link: https://clinicaltrials.gov/study/NCT05237973
 SUMMARY:
 
 
-## NCT07118436
-Liquid Biopsy as a Biomarker in Patients Treated With PSMA Radioligand Therapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07118436
-
-SUMMARY:
-
-
 ## NCT06929455
 Using Bitter Taste Receptor Blockers to Improve the Palatability of Pediatric Medicines: Trained Human Sensory Panels
 
@@ -96,48 +87,12 @@ Link: https://clinicaltrials.gov/study/NCT07508319
 SUMMARY:
 
 
-## NCT07339722
-A Phase 1, Randomized, Investigator- and Participant-Blinded, Placebo-Controlled, Single- and Multiple-Ascending Dose Study to Characterize the Safety, Tolerability, and Pharmacokinetics of LY4515100 in Healthy Participants and an Open-Label Study to Evaluate the Effect of Itraconazole on the Pharmacokinetics, Safety, and Tolerability of LY4515100 and of LY4515100 on the Pharmacokinetics of CYP and Transporter Substrates in Healthy Participants
-
-Intervention: : LY4515100 via SAD — given orally
-: LY4515100 via MAD — given orally
-: LY4515100 — given orally
-: Itraconazole — given orally
-: Caffeine — given orally
-: Digoxin — given orally
-: Iohexol — given IV
-: Metformin — given orally
-: Rosuvastatin — given orally
-: Placebo — given orally
-Link: https://clinicaltrials.gov/study/NCT07339722
-
-SUMMARY:
-
-
-## NCT07048535
-CAR T-cell Long-Term Follow-Up, Quality of Life and Adverse Reactions
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07048535
-
-SUMMARY:
-
-
 ## NCT06895837
 Acute Effect of Exercise on Appetite, Appetite-Regulatory Hormones, and Energy Intake During Energy Restriction in Healthy Men
 
 Intervention: : Severe-energy restriction — The participants will receive only 25% of their estimated energy needs.
 : Severe-energy restriction with exercise — The participants will run on the treadmill for 30 minutes and receive 25% of their estimated energy needs.
 Link: https://clinicaltrials.gov/study/NCT06895837
-
-SUMMARY:
-
-
-## NCT07241195
-Study on the Construction of Disease Cohort for Fatty Liver in the Elderly and Its Prevention and Treatment Strategies
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07241195
 
 SUMMARY:
 
@@ -187,24 +142,6 @@ Link: https://clinicaltrials.gov/study/NCT07624019
 SUMMARY:
 
 
-## NCT07251712
-A Phase I Open-label Trial in Healthy Volunteers to Evaluate the Exposure of Aramchol From Two Different Single Doses of an Aramchol Meglumine Tablet
-
-Intervention: : Aramchol — Aramchol tablet at 2 different single doses
-Link: https://clinicaltrials.gov/study/NCT07251712
-
-SUMMARY:
-
-
-## NCT07180758
-Prediction of Attention Deficit Hyperactivity Disorder (ADHD) in Middle School Children Using Machine Learning With Pedobarographic Data
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07180758
-
-SUMMARY:
-
-
 ## NCT06208527
 The NADage Study: a Randomized Double-blind Trial of NAD Replenishment Therapy on Aging
 
@@ -229,15 +166,6 @@ The Association Between Venous Excess Ultrasound, the Lung Ultrasound Score and 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06585722
-
-SUMMARY:
-
-
-## NCT07084571
-Feasibility of Serial Multisite Image-Guided Biopsy To Study Breast Cancer Evolution
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07084571
 
 SUMMARY:
 

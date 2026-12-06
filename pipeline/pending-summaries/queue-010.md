@@ -121,15 +121,6 @@ Link: https://clinicaltrials.gov/study/NCT07775872
 SUMMARY:
 
 
-## NCT07093502
-Establishment of a Classification System and Postoperative Risk Warning Model for Patients Undergoing Bariatric Metabolic Surgery for Severe Obesity
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07093502
-
-SUMMARY:
-
-
 ## NCT07694843
 A Phase I Clinical Trial to Evaluate the Pharmacokinetic and Safety of Ammoxetine Hydrochloride Enteric-Coated Tablets in Participants With Mild Hepatic Impairment (Child-Pugh Class A), Moderate Hepatic Impairment (Child-Pugh Class B), and Normal Liver Function
 
@@ -267,15 +258,6 @@ Link: https://clinicaltrials.gov/study/NCT06714630
 SUMMARY:
 
 
-## NCT07240207
-Dissecting Tumour MicroenvirOnment in Solid Paediatric Tumour to Improve Adoptive Cell Therapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07240207
-
-SUMMARY:
-
-
 ## NCT05074316
 A Prospective Registry Study on Biological Disease Profile, Intervention Type and Clinical Outcome in Patients With Myeloid Neoplasms
 
@@ -290,15 +272,6 @@ A Study of Clinician Satisfaction and Likelihood of Clinical Adoption of the VER
 
 Intervention: : VERABAND information — The device, VERABAND™, activity data reports (including a summary broken down by week) will be provided to treating clinicians prior to each patient's follow-up clinic visit.
 Link: https://clinicaltrials.gov/study/NCT06080464
-
-SUMMARY:
-
-
-## NCT07245888
-Endotyping of Ventilator-associated Pneumonia With Proteomics on Bronchoalveolar Lavage for Improved Diagnosis, the ClusterVAP Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07245888
 
 SUMMARY:
 
@@ -459,42 +432,6 @@ Link: https://clinicaltrials.gov/study/NCT06412172
 SUMMARY:
 
 
-## NCT07057128
-Descriptors of Neuropathic Pain and Its Association With Central Sensitization in Subacromial Pain Syndrome
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07057128
-
-SUMMARY:
-
-
-## NCT07235709
-Effect of Agalsidase Alfa on Cardiac Inflammation in Patients With Fabry Disease: A [18F]-FDG PET-CMR Study (ESCAPE-FABRY Trial)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07235709
-
-SUMMARY:
-
-
-## NCT07373483
-Interactive Electronic Devices (IEDs) in the Home: Exploring How Young Children Use IEDs in the Family Home Setting
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07373483
-
-SUMMARY:
-
-
-## NCT07156890
-Surveillance of Respiratory Viruses in Healthcare and Animal Workers in the Netherlands
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07156890
-
-SUMMARY:
-
-
 ## NCT06770751
 Family Involvement in the Intensive Care Unit: a Prospective Cohort Study Exploring Its Effects on Sedation Dosages, Delirium, Ventilator-Free Days, and Length of Stay.
 
@@ -576,47 +513,11 @@ Link: https://clinicaltrials.gov/study/NCT07697872
 SUMMARY:
 
 
-## NCT07118098
-INNODIA Family & Friends Early-Stage T1D Detection Protocol
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07118098
-
-SUMMARY:
-
-
-## NCT07134543
-Using the Smart Underwear Device to Determine a Baseline of Flatus Activity Normalized to Fiber Intake
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07134543
-
-SUMMARY:
-
-
-## NCT07151339
-Pilotprojekt Renale Und kardiovaskuläre Tertiärprävention Nach Präeklampsie
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07151339
-
-SUMMARY:
-
-
 ## NCT07454135
 Mechanisms of Atrial Pathoelectrophysiology in HCM
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07454135
-
-SUMMARY:
-
-
-## NCT07350395
-Assessing the Impact of Glucocorticoids in Children and Young People With Rheumatic Conditions, to Develop a Patient Reported Outcome Measure (PROM).
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07350395
 
 SUMMARY:
 
@@ -689,15 +590,6 @@ A Prospective, Longitudinal and Decentralised Study Investigating the Motor Deve
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07543003
-
-SUMMARY:
-
-
-## NCT07330362
-The Clinical Application of Artificial Intelligence Assisted Renal Biopsy Image Diagnosis System.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07330362
 
 SUMMARY:
 

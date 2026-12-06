@@ -11,15 +11,6 @@ Link: https://clinicaltrials.gov/study/NCT07384871
 SUMMARY:
 
 
-## NCT07060378
-A Study of Contrast-enhanced EBUS in Lung Lesions and Intrathoracic Lymph Nodes
-
-Intervention: : Contrast-enhanced endobronchial ultrasound — Using CE-EBUS to observe pulmonary lesions and abnormal enlarged intrathoracic lymph nodes, the enhancement characteristics of benign and malignant lesions under CE-EBUS were extracted for both conditions.
-Link: https://clinicaltrials.gov/study/NCT07060378
-
-SUMMARY:
-
-
 ## NCT06591780
 Innovative Multi-Variable Biofeedback for Improving Gait Performance in Individuals With Diabetic Peripheral Neuropathy
 
@@ -47,17 +38,6 @@ Predicting Heart Failure Recovery by Wearables and Machine Learning
 
 Intervention: : Monitoring with Apple Watch — Patients will receive Apple Watch for Monitoring of Biosignals throughout the hospital stay
 Link: https://clinicaltrials.gov/study/NCT06819618
-
-SUMMARY:
-
-
-## NCT07248501
-Effects of Bulgarian Bag Exercise on Lower Limb Function, Posture and Balance Among School Going Children
-
-Intervention: : Bulgarian Bag Exercises — The Bulgarian Bag exercises will be performed under the guidance of a trained physical therapist or instructor. Key exercises will include squats, lunges, deadlifts, and shoulder presses, all performed with the Bulgarian Bag to target lower body strength, balance, and coordination.
-
-Progressions (e.g., increasing repetitions or load) will be made gradually as participants adapt to the exercises.
-Link: https://clinicaltrials.gov/study/NCT07248501
 
 SUMMARY:
 
@@ -231,18 +211,6 @@ Link: https://clinicaltrials.gov/study/NCT07595926
 SUMMARY:
 
 
-## NCT07062562
-The Effect of Repeated Sessions of Whole-body Neuromuscular Electrical Stimulation (NMES), With or Without Subsequent Intake of a Protein Bolus, on Muscle Protein Synthesis in Healthy, Young Volunteers During 3 Days of Bed Rest
-
-Intervention: : Sham (No Treatment) — A placebo treatment in which no actual electrical stimulation is delivered, serving as a control for the active NMES.
-: NMES — Active neuromuscular electrical stimulation applied to the entire body to induce muscle contractions through small electric currents.
-: Protein bolus (20g) — A bolus dose of 20 grams of protein provided after the NMES intervention to assess the combined effect of muscle stimulation and protein intake on muscle protein metabolism.
-: Standard nutrition — Provision of a normal Western standardized diet.
-Link: https://clinicaltrials.gov/study/NCT07062562
-
-SUMMARY:
-
-
 ## NCT06206486
 The Gut Microbiome and Serum Metabolites as a Biological Mechanism Underlying Pain in Kidney Transplantation (Biome-KT)
 
@@ -316,16 +284,6 @@ Intervention: : Laypersons — 1. Participants will be asked to draw a 5cm line.
 : Health-Care Providers — 1. Participants will be asked to draw a 5cm line.
 2. Participants will be asked to press a depth measuring device and resuscitation training manikin to depth of 5cm without and with assistance.
 Link: https://clinicaltrials.gov/study/NCT06552299
-
-SUMMARY:
-
-
-## NCT07041073
-Restoring Emotional Stability Through Neurofeedback and AI for Transformative Empowerment
-
-Intervention: : Active swLORETA Z-score Neurofeedback — Participants receive 10 sessions (25 minutes each, twice per week for 5 weeks) of EEG-based neurofeedback using the NeuroGuide® software and a 24-channel EEG recording system (eego™, ANT Neuro). The neurofeedback protocol is based on real-time swLORETA Z-score training targeting brain regions involved in emotion regulation. Feedback is provided via gamified visual displays when EEG activity moves toward normative patterns. This is an operant conditioning-based protocol designed to enhance emotional self-regulation.
-: Yoked-sham swLORETA Z-score Neurofeedback — Participants receive 10 sessions identical in appearance and duration to the active neurofeedback condition. However, the feedback provided is not based on their own EEG activity. Instead, it is pre-recorded data from a matched participant in the active group ("yoked" design), ensuring no real-time neurophysiological modulation occurs. The same EEG equipment and visual feedback interface are used to maintain blinding.
-Link: https://clinicaltrials.gov/study/NCT07041073
 
 SUMMARY:
 
@@ -475,16 +433,6 @@ Link: https://clinicaltrials.gov/study/NCT05833360
 SUMMARY:
 
 
-## NCT07113860
-Reframing Expectations About Aging - Physical Activity and Inclusive Reappraisal (RE-PAIR): Protocol of an Intervention Aiming to Promote Positive Views on Aging and Behavior Change in Older Couples
-
-Intervention: : Views on Aging Intervention — This intervention was developed by Wolff, Warner (47) in 2013-2014; refined by Beyer, Wolff (59) in 2017-2018; and further refined for this project. It will be delivered through three in-person one-hour sessions by two psychologists. it will include homework between sessions two and three. The first session will consist of a quiz on aging with questions about healthy aging and aging in general to detect own negative personal views on aging and misconceptions regarding aging. The second session will provide information on the benefits of more positive views on aging on health, functional and cognitive abilities, and longevity. During the third session participants are thought a technique to modify negative automatic thoughts about aging and asked/invited to put in practice this technique. Finally, the intervention ends with a focus on positive views on aging and their importance for one's health and wellbeing.
-: Projecte Moviment — The intervention lasts 12 weeks and is based on international guidelines of physical exercise. Participants will be instructed to walk briskly in one continuous bout (45 minutes for 5 days, 225 minutes per week). Intensity, duration, and times per week will be initiated in a stepwise manner to reduce the possibility of injury. During the first week participants will be asked to walk 30 minutes at 9-10 on the Borg Rating of Perceived Exertion Scale (i.e., light intensity). During the second week, participants will be asked to walk 45 minutes with the same intensity. During the remaining weeks, participants will be asked to maintain the duration of 45 minutes and increase the intensity of the activity to a moderate-high effort that corresponds with 12-14 in the Borg Rating of Perceived Exertion Scale.
-Link: https://clinicaltrials.gov/study/NCT07113860
-
-SUMMARY:
-
-
 ## NCT05973539
 Investigating Blood Lipid Responses to Dietary Macronutrient Content
 
@@ -627,16 +575,6 @@ Link: https://clinicaltrials.gov/study/NCT05049538
 SUMMARY:
 
 
-## NCT07050693
-Efficacy of A 2'-Fucosylactose-based Food Supplement on the Prevention of Respiratory and Gastrointestinal Infections in Schhol-attended Children: a Randomized, Double-blind, Placebo-controlled Trial.
-
-Intervention: : Vitamin + Zinc + micronutrient mixture — a dietary supplement containing Vitamin D, Zinc, Beta glucan WELLMUNE WGP, 2'Fucosyllactose.
-: Placebo — Placebo is identical to intervention product
-Link: https://clinicaltrials.gov/study/NCT07050693
-
-SUMMARY:
-
-
 ## NCT05410275
 Chronic Anticoagulation in End-stage Renal Disease Patients: Pharmacokinetics and Pharmacodynamic of a Reduced Dose Regimen of Rivaroxaban
 
@@ -717,29 +655,6 @@ PEMBRO-K : Evaluation of Pembrolizumab Therapeutic Pharmacological Monitoring Be
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06195527
-
-SUMMARY:
-
-
-## NCT07301814
-Clinical Application of PET Imaging Targeting CLDN18.2 in Malignant Tumors
-
-Intervention: : Specific PET imaging agents targeting CLDN18.2 — The project aims to perform integrated PET/MR or PET/CT imaging in patients with histologically confirmed or clinically suspected gastric cancer, pancreatic cancer, cholangiocarcinoma, or other malignant tumors with high Claudin18.2 (CLDN18.2) expression, as well as healthy volunteers. This study utilizes a CLDN18.2-specific PET imaging probe (e.g., \[\^68Ga\]Ga-labeled humanized antibody fragment) to evaluate the feasibility, accuracy, and clinical value of non-invasive, in vivo CLDN18.2 visualization.
-Link: https://clinicaltrials.gov/study/NCT07301814
-
-SUMMARY:
-
-
-## NCT07110207
-Single-centre Descriptive Study of Taste in Frontotemporal Lobar Degeneration Through the Analysis of Taste Evoked Potentials
-
-Intervention: : Blood test — Metabolic measurements and measurements of hormones related to food intake
-: Interrogation of the subject — Collection of socio-demographic data, medical and family history, medication
-: Cognitive assessment — MMSE and MoCA cognitive tests
-: Nutritional assessment — Anthropometric data (weight, height, BMI, waist circumference, hip circumference, android/gynoid ratio, triceps skinfold thickness, brachial circumference), bioelectrical impedance analysis (body fat percentage, lean body mass, body water percentage and bone mass in kg)
-: Taste tests — Recording of PEGs in response to a sucrose solution (prepared beforehand)
-: Sucrose taste detection test — Triangular test
-Link: https://clinicaltrials.gov/study/NCT07110207
 
 SUMMARY:
 
@@ -848,16 +763,6 @@ Link: https://clinicaltrials.gov/study/NCT04645251
 SUMMARY:
 
 
-## NCT07217535
-The Rutgers University Study of the Genetics of Kidney Disease
-
-Intervention: : Saliva sample — Saliva sample is sent via prepaid US Mail for DNA extraction
-: Health surveys — Health surveys are filled out online in the study portal.
-Link: https://clinicaltrials.gov/study/NCT07217535
-
-SUMMARY:
-
-
 ## NCT05019625
 Biomarker Development for Muscular Dystrophies
 
@@ -872,15 +777,6 @@ Prospective Study Evaluating the Role of Urinary Sphingosine 1-Phosphate as a Bi
 
 Intervention: : S1P level — Patients will undergo urinary S1P level assessments before treatment, 6 weeks post-injection, and following any symptomatic changes that may lead to another urodynamic assessments.
 Link: https://clinicaltrials.gov/study/NCT06161376
-
-SUMMARY:
-
-
-## NCT07345091
-Feasibility Performance Study Protocol for ABL90 FLEX PLUS HEM
-
-Intervention: : The purpose of this study is to investigate the performance of the hemolysis detection function on the ABL90 FLEX PLUS HEM using arterial or venous whole blood — The hemolysis detection function is a newly developed sample quality feature on the ABL90 FLEX PLUS HEM intended to detect hemolyzed samples and to improve the reliability of the results provided by blood gas analyzer.
-Link: https://clinicaltrials.gov/study/NCT07345091
 
 SUMMARY:
 
@@ -926,15 +822,6 @@ Blood Glucose Levels in Pregnant Non-diabetic Women During Treatment With Betame
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06794307
-
-SUMMARY:
-
-
-## NCT07067125
-A Qualitative Evaluation of the Effects of Augmented Reality-Supported Training Methods on Body Awareness and Exercise Adherence in Adolescents With Idiopathic Scoliosis
-
-Intervention: : AR-Supported Scoliosis-Specific Physiotherapy — This intervention consists of scoliosis-specific physiotherapy supported by AR technology. Participants will engage in postural correction exercises delivered by licensed physiotherapists using an AR system that provides real-time avatar feedback, movement guidance, and gamified motivation. The intervention aims to improve body awareness, adherence, and motivation among adolescents diagnosed with AIS. Each participant will complete at least four weeks of structured AR-supported sessions.
-Link: https://clinicaltrials.gov/study/NCT07067125
 
 SUMMARY:
 
@@ -1013,17 +900,6 @@ Link: https://clinicaltrials.gov/study/NCT06419361
 SUMMARY:
 
 
-## NCT07377929
-Intradetrusor Onabotulinumtoxin A (Botox) at the Time of Transurethral Resection of the Prostate or Transurethral Waterjet Ablation of the Prostate for Mixed Lower Urinary Tract Symptoms
-
-Intervention: : Survey using a questionnaire. — * 1 week post-operative visit for: trial of void, to assess for rates of postoperative urinary retention.
-* 4 and 12 week post-operative visits for: post void residual assessment via bladder scan, AUA symptom score, PGI-I, UDI-6, and VM Post Procedure questionnaires will be administered
-* Hospitalization readmission rates, urinary retention episodes will also be recorded.
-Link: https://clinicaltrials.gov/study/NCT07377929
-
-SUMMARY:
-
-
 ## NCT06159244
 Intestinal Microbiota Profiling in HAA Patients
 
@@ -1060,16 +936,6 @@ Link: https://clinicaltrials.gov/study/NCT05151952
 SUMMARY:
 
 
-## NCT07168993
-Detection of Early-Stage Lung Cancer in Sputum Using Flow Cytometry and an Automated Analysis Pipeline
-
-Intervention: : Standard medical treatment — Standard of care follow up per institution
-: Standard medical treatment — SOC per institution
-Link: https://clinicaltrials.gov/study/NCT07168993
-
-SUMMARY:
-
-
 ## NCT06944795
 A Short Wave Infrared Otoscope for Objective Middle Ear Effusion Diagnosis
 
@@ -1092,25 +958,6 @@ Link: https://clinicaltrials.gov/study/NCT07596316
 SUMMARY:
 
 
-## NCT07331506
-Validation of the Oncoliq Test for the Early Detection of Breast Cancer.
-
-Intervention: : Peripheral blood draw — Collection of a blood sample for plasma isolation and miRNA analysis.
-Link: https://clinicaltrials.gov/study/NCT07331506
-
-SUMMARY:
-
-
-## NCT07315282
-The Effect of Oral Iron Supplements on Insulin and Glucose Metabolism in Overweight and Obese Women
-
-Intervention: : 195 mg iron daily — 3 x 65 mg iron as ferrous sulfate
-: 15 mg iron daily — 3 x 5 mg iron as ferrous sulfate
-Link: https://clinicaltrials.gov/study/NCT07315282
-
-SUMMARY:
-
-
 ## NCT06244888
 Control Systems Engineering to Address the Problem of Weight Loss Maintenance: A System Identification Experiment to Model Behavioral & Psychosocial Factors Measured by Ecological Momentary Assessment
 
@@ -1119,15 +966,6 @@ Intervention: : Intervention Targeting Stress and Emotion Regulation — This in
 : Intervention for Normalization of Eating — This intervention involves dietary self-monitoring with the goal of staying within a calorie goal ranging from 1,200 kcal/day to 1,800 kcal/day. Participants are also provided with meal planning tools and encouraged to addresses hunger and cravings by promoting feelings of satiety via consumption of foods that are high in volume but low in calories.
 : Intervention Targeting Physical Activity and Sleep — This simple intervention prompts participants at the start of the day to schedule up to 30 minutes of moderate-to-vigorous intensity physical activity; brisk walking is encouraged. Participants also set a bedtime and wake time and are encouraged to set a reminder alarm to ensure at least 8 hours of sleep.
 Link: https://clinicaltrials.gov/study/NCT06244888
-
-SUMMARY:
-
-
-## NCT07373184
-Three-dimensional Virtual Planning of Total Temporomandibular Joint Replacement Using Standardized Prosthesis.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07373184
 
 SUMMARY:
 
@@ -1168,29 +1006,6 @@ Link: https://clinicaltrials.gov/study/NCT06933758
 SUMMARY:
 
 
-## NCT07082478
-External Carotid Blood Flow Dynamics in Individuals With Post-Bariatric Hypoglycemia (PBH): Pilot Study
-
-Intervention: : in-ear device measuring blood flow — A small in-ear wearable device will be placed to monitor the blood flow to the head. The investigators will make sure it fits comfortably and show the participant how to use it properly.
-
-Dexcom G6 Pro: This continuous glucose monitor (CGM) will be placed under the skin of the abdomen to monitor sensor sugar levels.
-
-These sensors will be placed during visit one and will be worn together for 10 days. A followup visit (visit 2) will occur remotely at 4-6 days later. A final visit will occur after 10 days when the device will be removed.
-Link: https://clinicaltrials.gov/study/NCT07082478
-
-SUMMARY:
-
-
-## NCT07198789
-Randomized, Double-Blind, Placebo-Controlled Crossover Clinical Trial to Evaluate the Effect of a Functional Low-Glycemic Index Carbohydrates Versus Standard Wholegrain Carbohydrates on Glycolipid Metabolism and Vascular Stress Markers in Subjects With Suboptimal Triglyceridemia
-
-Intervention: : Altograno® Bakery Foods — Altograno® Pasta, Pizza and Flatbrad, in substitution of the same amount of carbohydrates usually eaten in a stabilized diet
-: Standard Whole-Grain Bakery Foods — Industrial standard whole-grain Pasta, Pizza and Flatbrad, in substitution of the same amount of carbohydrates usually eaten in a stabilized diet
-Link: https://clinicaltrials.gov/study/NCT07198789
-
-SUMMARY:
-
-
 ## NCT05791786
 The Establishment of a Registry and a Biorepository of Patients With Suspected Amniotic Fluid Embolism (AFE)
 
@@ -1213,15 +1028,6 @@ Bariatric surgery is considered a treatment option
 * for patients with a BMI \>40 kg/m 2 , assuming the patient has previously participated successfully in a group weight management programme (weight loss \>7%) or
 * for patients with a BMI of 35-40 kg/m 2 when the obesity is associated with type 2 diabetes or hypertension, or OAS (with CPAP therapy) or severe musculoskeletal disease
 Link: https://clinicaltrials.gov/study/NCT05315752
-
-SUMMARY:
-
-
-## NCT07236671
-International Multi-centre, Prospective, Longitudinal Cohort to Evaluate the Progression Pattern of Choroidal Venous Alterations
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07236671
 
 SUMMARY:
 

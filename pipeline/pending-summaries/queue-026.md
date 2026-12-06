@@ -462,19 +462,6 @@ Link: https://clinicaltrials.gov/study/NCT07615582
 SUMMARY:
 
 
-## NCT07089940
-An Early Phase 1 Trial to Assess Pharmacodynamic Effects of OMO-103 in Patients With Pancreatic Ductal Adenocarcinoma
-
-Intervention: : Biopsy Procedure — Undergo tumor biopsy
-: Biospecimen Collection — Undergo collection of blood samples
-: Computed Tomography — Undergo CT
-: Magnetic Resonance Imaging — Undergo MRI
-: Myc Inhibitor OMO-103 — Given IV
-Link: https://clinicaltrials.gov/study/NCT07089940
-
-SUMMARY:
-
-
 ## NCT06353854
 National French Cohort Evaluating Predictive Factors of Resistance to Immunotherapy in Patients With MSI Metastatic Colorectal Cancer
 

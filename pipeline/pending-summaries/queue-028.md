@@ -2,15 +2,6 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT07280611
-The Hering-Breuer Reflex in Bilateral Lung Transplant Patients
-
-Intervention: : Nasogastric tube placement and elicitation of Hering-Breuer reflex — Enrolled patients will have a nasogastric tube placed, through which diaphragmatic electrical activity will be measured. Patients will be ventilated in pressure support mode with an expansion breath delivered at a maximum pressure of approximately 30 cmH2O in order to elicit the Hering-Breuer Reflex. Diaphragmatic electrical activity, timing, volumes and pressures will then be analyzed before and after the expansion breath over a 10 minute period, testing two levels of PEEP (8 and 12 cmH2O).
-Link: https://clinicaltrials.gov/study/NCT07280611
-
-SUMMARY:
-
-
 ## NCT06390319
 SJALL23T: Adding Dasatinib Or Venetoclax To Improve Responses In Children With Newly Diagnosed T-Cell Acute Lymphoblastic Leukemia (ALL) Or Lymphoma (T-LLY) Or Mixed Phenotype Acute Leukemia (MPAL)
 
@@ -29,41 +20,6 @@ Intervention: : Dexamethasone — Given orally (PO) or intravenously (IV).
 : Methotrexate — Given IT, IV, PO or intramuscular (IM).
 : Thioguanine — Given PO (participants intolerant to mercaptopurine).
 Link: https://clinicaltrials.gov/study/NCT06390319
-
-SUMMARY:
-
-
-## NCT07061119
-Effect of Cawthorne Cooksey Exercises on Balance in Autistic Children With Vestibular Hypofunction.
-
-Intervention: : Conventional treatment — Trampolinejumping:5times. Gym ball exercise:5reps'Sensory diet:- Joint compressions: 1 set x 10reps on limbs, neck, and head region.
-
-Deeppressure:1 setx10reps. Balance board exercises.
-: cawthorne cooksey exercises — Cawthorne Cooksey exercises
-
-* Start with low to moderate intensity.
-* Gradually increase range, speed, and Complexity over time
-* Trampoline jumping- Gym ball exercise- Sensory diet
-* Cawthorne Cooksey exer cise Training
-
-Phase1-In bed exerercises:- Eye movements:
-
-1)Up and down 2)Side to side 3)Moving finger away from face
-
-* Phase2-Sitting: Eye movements as above. Head movements at firsts low, then quick later with eyes closed
-* bending forward and backward
-* turning from side to side.
-
-  --Shoulder shrugging and circling
-* Bending forward and picking up objects from the ground
-* Phase 3 - Standing:
-* Eye, Head, Shoulder movements
-* Throwing ball from hand to hand, hand under knee
-* Switch to sitting to standing and turning around in between.
-* Phase 4 - Walk: with eyes closed and open:
-* Across room
-* Slope and Stairs
-Link: https://clinicaltrials.gov/study/NCT07061119
 
 SUMMARY:
 
@@ -87,15 +43,6 @@ Probing the Functional and Behavioral Impact of Precision Circuit Modulation in 
 
 Intervention: : Intermittent Theta Burst Stimulation (iTBS) — iTBS is a form of non-invasive brain stimulation used to treat depression. It works on the principles of electromagnetic induction.
 Link: https://clinicaltrials.gov/study/NCT05523817
-
-SUMMARY:
-
-
-## NCT07305753
-CanCan Body Composition Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07305753
 
 SUMMARY:
 
@@ -156,30 +103,12 @@ Link: https://clinicaltrials.gov/study/NCT06102187
 SUMMARY:
 
 
-## NCT07260526
-Response-adapted Total Neoadjuvant Therapy Guided by Induction Chemotherapy in Early- and Intermediate-risk Low Rectal Cancer for Implementation of a Watch-and-wait Strategy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07260526
-
-SUMMARY:
-
-
 ## NCT06691074
 Systematic Assessment of the Acute Cavo-Tricuspid Isthmus Block Durability After Pulsed Electric Field Ablation
 
 Intervention: : Catheter ablation of cavotricuspid isthmus using flower configuration of the Farapulse catheter — catheter ablation
 : Catheter ablation of cavotricuspid isthmus using basket configuration of the Farapulse catheter — Catheter ablation of cavotricuspid isthmus using basket configuration of the Farapulse catheter
 Link: https://clinicaltrials.gov/study/NCT06691074
-
-SUMMARY:
-
-
-## NCT07364318
-Cognitive Function and Pathophysiological Mechanisms in Adults With Obstructive Sleep Apnea: Long-term Impact of Positive Airway Pressure Therapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07364318
 
 SUMMARY:
 
@@ -263,15 +192,6 @@ Link: https://clinicaltrials.gov/study/NCT06760923
 SUMMARY:
 
 
-## NCT07145567
-Microangiopathy IN Diabetes
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07145567
-
-SUMMARY:
-
-
 ## NCT06819475
 Imaging Skeletal Muscle Mitochondrial OXPHOS Activity In Acute Lymphoblastic Leukemia Survivors
 
@@ -335,15 +255,6 @@ Recovery After Acute Pulmonary Embolism
 Intervention: : Healthy Living Intervention-1 — Participants will receive a text or email each day with instructions about a healthy intervention.
 : Healthy Living Intervention-2 — Participants will receive a text or email each day with instructions about a healthy intervention.
 Link: https://clinicaltrials.gov/study/NCT06784492
-
-SUMMARY:
-
-
-## NCT07356570
-Second Prospective Cohort of Patients Entering the Multidisciplinary Care Pathway for Post-Covid Syndromes - SyPoCo2 Cohort
-
-Intervention: : Blood sample collection — A one-time 30 mL blood draw is performed during the inclusion visit for immunological and molecular analysis as part of the HERVCOV research program. No therapeutic intervention is administered, and no samples are stored after analysis.
-Link: https://clinicaltrials.gov/study/NCT07356570
 
 SUMMARY:
 
@@ -1259,15 +1170,6 @@ The MIND Study - Microangiopathy IN Diabetes
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06989190
-
-SUMMARY:
-
-
-## NCT07356323
-A Prospective, Single-arm, Trial to Determine Contamination Rates When Using an Antibacterial Incise Drape During Orthopedic Surgery
-
-Intervention: : 3M™ Ioban™ CHG Chlorhexidine Gluconate Incise Drape (2% w/w CHG) — A CHG-impregnated antimicrobial incise drape applied to the surgical site prior to incision during primary hip or knee arthroplasty.
-Link: https://clinicaltrials.gov/study/NCT07356323
 
 SUMMARY:
 

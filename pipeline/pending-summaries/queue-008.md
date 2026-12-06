@@ -11,26 +11,6 @@ Link: https://clinicaltrials.gov/study/NCT06508164
 SUMMARY:
 
 
-## NCT07161180
-A Phase 1 Clinical Trial to Evaluate the Pharmacokinetic Characteristics of "PBK_M2301" in Healthy Adult Volunteers
-
-Intervention: : PBK_M2301 (levodropropizine + Pelargonium sidoides extract) — A single oral tablet containing levodropropizine 60 mg and Pelargonium sidoides extract (11% ethanol dried extract, 5.5\~6.6→1) 20 mg. Administered after at least 10 hours of fasting with 150 mL of water at room temperature.
-: R1_PBK_M2301 (levodropropizine) — A single oral tablet containing levodropropizine 60 mg. Administered after at least 10 hours of fasting with 150 mL of water at room temperature.
-: R2_PBK_M2301 (Pelargonium sidoides extract) — A single oral tablet containing Pelargonium sidoides extract (11% ethanol dried extract, 5.5\~6.6→1) 20 mg. Administered after at least 10 hours of fasting with 150 mL of water at room temperature.
-Link: https://clinicaltrials.gov/study/NCT07161180
-
-SUMMARY:
-
-
-## NCT07043387
-Streamlining Radioembolization for Cholangiocarcinoma or Metastatic Liver Cancer ≤ 7 cm : Multicenter Prospective Registry Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07043387
-
-SUMMARY:
-
-
 ## NCT05770765
 Creation of a Bank of Biological Materials and Associated Data Related to Patients With Infectious and Tropical Diseases
 
@@ -49,15 +29,6 @@ Link: https://clinicaltrials.gov/study/NCT06691932
 SUMMARY:
 
 
-## NCT07189806
-A Study of Mild, Moderate and Severe Asthma: Characterisation of Phenotypes and Endotypes and Longitudinal Associations With Exacerbations, Triggers and Disease Progression (MAPLE-UK)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07189806
-
-SUMMARY:
-
-
 ## NCT07592234
 Chemokeyp: A Feasibility Study to Evaluate and Further Develop Patient Safety Software Enabling Efficient and Effective Information Exchange for Patients Undergoing Systemic Cancer Treatment Who Access Emergency or Unscheduled Care.
 
@@ -72,24 +43,6 @@ Obstructive Colon Cancer, a Bridge to Surgery in Right Sided Obstructive Colon C
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06338332
-
-SUMMARY:
-
-
-## NCT07312058
-Long-term Evaluation of Fertility Preservation Options in Women in Cancer Remission or Haematological Pathology
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07312058
-
-SUMMARY:
-
-
-## NCT07054879
-A Prospective Single-center Observational Study: ctDNA-guided Maintenance Therapy for Postoperative Pancreatic Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07054879
 
 SUMMARY:
 
@@ -220,15 +173,6 @@ Link: https://clinicaltrials.gov/study/NCT07444216
 SUMMARY:
 
 
-## NCT07373626
-Prospective Study on Physical Activity Trends in Cancer Survivors Treated at the 'MOvement and REhabilitation' (MO.RE) Clinic
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07373626
-
-SUMMARY:
-
-
 ## NCT07444931
 Validation of Sudden Cardiac Arrest Risk Factors in Patients With CAD - CVDLINK Clinical Validation Study.
 
@@ -288,15 +232,6 @@ Adaptability of an Undetectable = Untransmissible Model for HBV: Are Suppressed 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07449091
-
-SUMMARY:
-
-
-## NCT07293832
-The Impact of Sympathetic Drive Control With Cardio-Selective Beta-Blockers on Infarct Size After Acute Myocardial Infarction
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07293832
 
 SUMMARY:
 

@@ -117,15 +117,6 @@ Link: https://clinicaltrials.gov/study/NCT07615985
 SUMMARY:
 
 
-## NCT07137442
-Distinguishing Tics and Functional Tics Using Clinical Neurophysiological Techniques
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07137442
-
-SUMMARY:
-
-
 ## NCT06479837
 Modeling Host-Pathogen Interaction Using Lymphoid Organoids
 
@@ -514,16 +505,6 @@ Identification of Metabolic Phenotypes Associated With Melanoma Metastasis
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06400550
-
-SUMMARY:
-
-
-## NCT07248826
-Study Protocol for Developing a Methodological Framework and a Theory-informed Dissemination Plan for Herb-drug Interactions-related Clinical Practice Guidelines: a Delphi Survey and a Semi-structured Interview Study
-
-Intervention: : Delphi method survey — The Delphi survey intervention will comprise two rounds of structured questionnaire surveys to gather stakeholder consensus on the factors and components to consider when translating herb-drug interactions' evidence into recommendations. Following the first round of surveys, we will calculate the median score and interquartile range for each consideration factor, expressing participant consensus on these factors as percentages. Consideration factors achieving consensus in the first round will be considered for inclusion in the clinical practice guideline development framework. For factors where consensus was not reached, we will summarize relevant opinions and further evaluate them in the second round of the Delphi survey. Finally, descriptive statistics (frequencies and proportions) will be used to summarize the quantitative results of the Delphi survey.
-: Semi-structured interview — A face-to-face semi-structured interview with participants will be conducted. Interview questions will be developed based on the Theoretical Domains Framework (TDF). The interview will cover three main aspects: a. participants' experiences in searching for evidence and clinical practice guidelines (CPGs) related to herb-drug interactions (HDIs); b. barriers and facilitators encountered when retrieving HDI-related CPGs or obtaining information from existing CPGs; c. their views on the ideal platform for disseminating HDI-related CPGs.
-Link: https://clinicaltrials.gov/study/NCT07248826
 
 SUMMARY:
 

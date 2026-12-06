@@ -44,15 +44,6 @@ Link: https://clinicaltrials.gov/study/NCT06418412
 SUMMARY:
 
 
-## NCT07315360
-A PHASE 1, OPEN-LABEL, SINGLE-DOSE, PARALLEL-COHORT STUDY TO EVALUATE THE PHARMACOKINETICS, SAFETY, AND TOLERABILITY OF PF-07328948 IN ADULTS WITH RENAL IMPAIRMENT AND HEALTHY ADULT PARTICIPANTS WITH NORMAL RENAL FUNCTION
-
-Intervention: : PF-07328948 — PF-07328948 , 1 tablet orally, once on Day 1
-Link: https://clinicaltrials.gov/study/NCT07315360
-
-SUMMARY:
-
-
 ## NCT06062927
 Geno-radiomics Based Model for Response and Prognostic Evaluation of Immunotherapy and Targeted Therapy for Advanced Soft Tissue Sarcoma
 
@@ -314,16 +305,6 @@ Link: https://clinicaltrials.gov/study/NCT06799494
 SUMMARY:
 
 
-## NCT07237464
-A Randomized, Double-Blind, Placebo-Controlled, Dose-Escalation Phase I Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of GB18 Following Single Subcutaneous Injection in Healthy Adult Participants
-
-Intervention: : GB18 injection — GB18 will be administered to participants at a starting dose of 50 mg and increasing to 100, 200, 400 and 600 mg in sequential dosing cohorts.
-: Placebo — Placebo will be administered to participants at doses matching GB18.
-Link: https://clinicaltrials.gov/study/NCT07237464
-
-SUMMARY:
-
-
 ## NCT05294978
 Qualification for Cone-Optogenetics (EyeConic)
 
@@ -544,15 +525,6 @@ Link: https://clinicaltrials.gov/study/NCT04598750
 SUMMARY:
 
 
-## NCT07214883
-UCF MammoChat: An AI-Driven Platform for Personalized Breast Cancer Patient Support -Image Repository
-
-Intervention: : No Interventions — No intervention for participants.
-Link: https://clinicaltrials.gov/study/NCT07214883
-
-SUMMARY:
-
-
 ## NCT06267183
 A Phase I, Single-center, Randomized, Double-blind, Single-dose, Dose-ascending, Placebo-controlled Clinical Study to Evaluate Safety, Tolerability and Pharmacokinetics of SV001 in Chinese Healthy Adult Volunteers.
 
@@ -693,15 +665,6 @@ Link: https://clinicaltrials.gov/study/NCT06931769
 SUMMARY:
 
 
-## NCT07316452
-Risk Prediction of Disease Progression in Early-Onset Coronary Atherosclerosis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07316452
-
-SUMMARY:
-
-
 ## NCT06529614
 A New Detection Method for MicroRNA in Patients With Breast Cancer
 
@@ -775,15 +738,6 @@ Link: https://clinicaltrials.gov/study/NCT06437665
 SUMMARY:
 
 
-## NCT07149675
-A Multi-center Prospective-retrospective Study of the Clinical Characteristics, Biochemical Response, and Long-term Outcomes in Patients With Primary Biliary Cholangitis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07149675
-
-SUMMARY:
-
-
 ## NCT07596576
 Sheba Healthspan Research Population (SHARP) Trial
 
@@ -808,15 +762,6 @@ Efficient Deep Learning Approaches for the Rapid and Interpretable Detection of 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07644715
-
-SUMMARY:
-
-
-## NCT07183800
-Does a 10-minute Trampoline Protocol Induce Urine Leakage or Changes in Pelvic Morphometry Among Females Who Report That They do Not Experience Symptoms of Urinary Incontinence?
-
-Intervention: : Water — Participants will undergo a standardized 10-minute high-intensity trampoline jumping protocol designed to elicit mechanical loading on the pelvic floor. Prior to the jumping session, bladder volume will be assessed via transabdominal ultrasound. If a participant's bladder contains less than 100 mL of urine, they will be asked to drink water and wait until a target range of 100-200 mL is reached to ensure consistent pre-jump bladder filling across participants. This approach minimizes variability in bladder volume, which could influence pelvic floor measurements.
-Link: https://clinicaltrials.gov/study/NCT07183800
 
 SUMMARY:
 
@@ -871,15 +816,6 @@ Collection of Blood and Skin Samples From Patients With Primary Mitochondrial Di
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06474104
-
-SUMMARY:
-
-
-## NCT07335627
-Clindamycin as Antimicrobial Treatment for Streptococcus Spp. PeRiprosthetic Infection
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07335627
 
 SUMMARY:
 
@@ -946,35 +882,6 @@ A Transdisciplinary Approach to Investigating Metabolic and Risk of Early-Onset 
 
 Intervention: : IMAGINE HEALTHY — An anti-inflammatory nutrition program including cooking classes, physical activity, and stress reduction.
 Link: https://clinicaltrials.gov/study/NCT06117241
-
-SUMMARY:
-
-
-## NCT07205354
-Design of a Food Preference Assessment Tool for Older Patients in Geriatrics Units
-
-Intervention: : ADAPTATION — For each patient (set of at least 35 patients), the assessor will ask the patient:
-
-* Have you ever eaten this food? YES or NO
-* Does the photo match the description? YES or NO
-* 20 photos of foods per category are provided (10 + 10)
-* If the foods tested are recognised (YES answer to both questions) by more than 80% of the study population, they will be retained.
-* The 16 foods (8+8) with the highest recognition rates will be retained.
-* If fewer than 16 foods (8+8) per category are recognised, the list will be modified by retaining the recognised foods and adding new foods to obtain the 'modified list'.
-
-  2- If the criteria are not validated, a modified list is resubmitted to a new sample of 35 patients until the objectives are validated and a suitable questionnaire is obtained.
-
-Obtaining an ADAPTED DYSPHAGING PREFERENCES QUESTIONNAIRE is a prerequisite for moving on to the test-retest reliability phase
-: test-retest reliability — For each patient (new set of 35 patients)
-
-* the DYSPHAGING preferences questionnaire (including previously adapted pictures) will be assessed and preference indexes will be determined.
-* Within 3-7 days, each patient will be asked for the forced choice in the second step of phase 2. A new preference index will be determined using the first recognition and the second forced choices answers.
-* Test-retest reliability will be assessed by determination of an intra-class correlation coefficient between the two indexes obtained for each patient tested. (Good test-retest reliability will be considered with an intra-class correlation coefficient upper than 0,75 in each category and will be expected in at least 4 of the 6 tested categories to perform the cross-sectional study (phase 3)
-: Cross-sectional study — For each patient (new set of 174 patients)
-
-* the DYSPHAGING preferences questionnaire (including previously adapted pictures) will be assessed and preference indexes will be determined.
-* In addition, for each patient, collection of geriatric covariates obtained in routine care will be performed for analyses ( demographic characteristics (age, sex, functionality according to the activity of daily living (ADL)8 and instrumental ADL6 scores), local and factors affecting taste, mastication or dietary patterns (dental condition/dental apparatus, alcoholism, smoking, food allergies, comorbidities, treatments), nutritional status (ideal and current weight/height/BMI, albumin, pre-albumin, Vitamins B12, B9, D), comedications (as described as according to the galenic form and drug class prescribed) and swallowing disorders (EAT-10 score with cut-off of 3)
-Link: https://clinicaltrials.gov/study/NCT07205354
 
 SUMMARY:
 
@@ -1064,39 +971,12 @@ Link: https://clinicaltrials.gov/study/NCT07701694
 SUMMARY:
 
 
-## NCT07178886
-Breast Reconstruction and Radiotherapy: a Nationwide Cohort Study on Care Evaluation and Optimization
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07178886
-
-SUMMARY:
-
-
-## NCT07133516
-A Multi-center Study on Artificial Intelligence-Based Quantitative Evaluation of Echocardiography
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07133516
-
-SUMMARY:
-
-
 ## NCT06789653
 Investigating Cellular Senescence and Organ Aging in Breast Cancer Patients Undergoing Adjuvant Chemotherapy: A Novel Approach Utilizing Organ Specific Age Proteomics
 
 Intervention: : p16INK4a mRNA level assessment — Blood samples will be collected at two time points, plasma samples will be aliquoted, and T cells will be separated and expression of p16INK4a mRNA in peripheral blood T-lymphocytes will be determined
 : organ-specific protein signatures assessment — Blood samples will be collected at two time points, plasma samples will be aliquoted, and organ-specific protein signatures assessment will be determined.
 Link: https://clinicaltrials.gov/study/NCT06789653
-
-SUMMARY:
-
-
-## NCT07297849
-The Effect of Eyelid Closure on the Quality Index of Keratometric Measurements: a Non-controlled Interventional Study
-
-Intervention: : Eyelid closure for 3 minutes — Patients will be advised to close their eyes for 3 minutes before the third and before the fourth study measurement.
-Link: https://clinicaltrials.gov/study/NCT07297849
 
 SUMMARY:
 
@@ -1115,96 +995,6 @@ Development of an Italian Questionnaire to Assess Awareness and Knowledge of Inf
 
 Intervention: : Delphi Consensus Process — A structured Delphi consensus process involving a multidisciplinary panel of healthcare professionals aimed at developing and validating questionnaire items assessing awareness and knowledge of infectious risk prevention strategies and vaccination attitudes in splenectomized individuals. Participants evaluate questionnaire items across two online Delphi rounds, rating relevance and clarity. Items reaching predefined consensus thresholds are retained to produce the final questionnaire.
 Link: https://clinicaltrials.gov/study/NCT07428005
-
-SUMMARY:
-
-
-## NCT07376174
-A Multicenter Retrospective Cohort Study Protocol on the Prognostic Impact of HER2 Expression in Non-Metastatic HER2-Positive Breast Cancer Treated With Dual HER2-Targeted Therapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07376174
-
-SUMMARY:
-
-
-## NCT07376109
-Effect of Infertility and Assisted Reproductive Technology (ART) on Sexual Function and Behaviour
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07376109
-
-SUMMARY:
-
-
-## NCT07378163
-Study on the Preferences for Percutaneous Coronary Intervention Implantation Devices Among Healthcare Providers and Patients With Coronary Artery Disease
-
-Intervention: : Questionnaire — A questionnaire regarding the preference of DCB or DES-based PCI among patients with CAD and medical staff
-Link: https://clinicaltrials.gov/study/NCT07378163
-
-SUMMARY:
-
-
-## NCT07298122
-Cardiac Assessment for Thrombus Detection in the Heart Using Advanced Imaging (MRI, CT) in ESUS With Left Ventricular Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07298122
-
-SUMMARY:
-
-
-## NCT07298356
-Automated Applanation Tonometry - Updated
-
-Intervention: : Standard GAT — Standard Goldmann Applanation Tonometry (GAT): this is the standard method for IOP measurement in clinical practice
-: Fixed force GAT — An investigational device similar to standard GAT
-: Upright applanating prototype — An investigational device, prism used in standard and fixed-force GAT is attached to a portable device
-: Pneumotonometer — This is a standard for checking eye pressure. A topical anesthetic (numbing agent). A probe will touch the front of the eye while the machine measures the eye pressure
-Link: https://clinicaltrials.gov/study/NCT07298356
-
-SUMMARY:
-
-
-## NCT07379554
-Personalized Immunological Score for the Prediction of Severe Infectious Events in Immunocompromised Patients and Tailored Management (PERISCOPE)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07379554
-
-SUMMARY:
-
-
-## NCT07380243
-Health Care by Food Planning Grant
-
-Intervention: : Nutrition Education — Participants will receive handouts and access to an online curriculum for nutrition education. This education will be based on the Great Garden Detective Adventure (GDA) Team Nutrition, a USDA-supported Team Nutrition program that supports the United States Department of Agriculture (USDA) MyPlate guidelines and United States Dietary Guidelines. Educational content includes: increasing fruits and vegetables, improving whole grain intake, increasing water intake and limiting sugar-sweetened and high-fat beverages, selecting lean proteins, limiting sweets, and incorporating 60 minutes of physical activity per day.
-: PRO-CVH — PRO-CVH is the name of a cardiovascular health assessment and risk communication using a personalized, visual, and health-literacy friendly method. This web-based application is interactive and will assess and communicate cardiovascular health based on participant responses to surveys. The surveys will assess participant cardiovascular health indices based on the American Heart Association's Life's Essential 8 framework, behavioral components to change (e.g., motivation) and environmental barriers.
-: Healthy Conversation Skills — Healthy Conversation Skills are a behavioral intervention where health coaches and participants engage in conversations that promote change, supporting the client's autonomy in the change process, and goal-setting skills
-: Medically tailored groceries/cooking classes — Participants will receive funds for an online shopping cart, which will be tailored to promote a Mediterranean diet for cardiovascular health. Participants will attend cooking classes that use these foods. Classes are a skills-based training in home-cooked meals to educate parents on creating healthy meals on a budget. The curriculum consists of weekly classes by a Land Grant Extension Specialist. Each class includes nutrition education, hands-on cooking experience, and health promoting activities.
-Link: https://clinicaltrials.gov/study/NCT07380243
-
-SUMMARY:
-
-
-## NCT07284342
-Observational Study Evaluating Subcutaneous LDp/CDp Solution for Infusion Effectiveness on Sleep Disturbances in Advanced Parkinson's Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07284342
-
-SUMMARY:
-
-
-## NCT07383493
-Evaluation of Treatments for Acute Viral Rhinitis, Rhinosinusitis, and Rhinopharyngitis
-
-Intervention: : PIR — Patients included in the "PIR" arm will receive the medical device of the same name.
-: NS — Patients included in the "NS" arm will receive the medical device of the same name.
-: NHE — Patients included in the "NHE" arm will receive the medical device of the same name.
-: NHG — Patients included in the "NHG" arm will receive the medical device of the same name.
-Link: https://clinicaltrials.gov/study/NCT07383493
 
 SUMMARY:
 
@@ -1267,15 +1057,6 @@ Link: https://clinicaltrials.gov/study/NCT06719856
 SUMMARY:
 
 
-## NCT07303166
-Qualitative Study Exploring the Determinants Involved in the Management of Osteoporosis in Frail Elderly People by Doctors in Alsace Who Had Access to a Practical Guide on Osteoporosis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07303166
-
-SUMMARY:
-
-
 ## NCT06714656
 Drivers and Barriers for Adopting Healthy and Sustainable Food Swaps in Young. The FOOD SWAPS Study
 
@@ -1290,30 +1071,6 @@ Evaluation of Microscopic Muscle Properties in Growing Children With Cerebral Pa
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06584851
-
-SUMMARY:
-
-
-## NCT07132814
-An In-Clinic Confinement Study to Assess Elements of Abuse Liability for Five Modern Oral Nicotine Products
-
-Intervention: : Product A — Usual Brand (UB) filtered, non-menthol or menthol combustible cigarette
-: Product B — 8 mg nicotine oral product
-: Product C — 12 mg nicotine oral product
-: Product D — 6 mg nicotine oral product
-: Product E — 8 mg nicotine oral product
-: Product F — 8 mg nicotine oral product
-: Product N — Nicorette® White Ice Mint 4 mg nicotine polacrilex gum
-Link: https://clinicaltrials.gov/study/NCT07132814
-
-SUMMARY:
-
-
-## NCT07299448
-Biological Determinants and Neural Compensatory Mechanisms of Oropharyngeal Dysphagia in Parkinson's Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07299448
 
 SUMMARY:
 
@@ -1360,27 +1117,6 @@ A Prospective, Multicenter, Observational Study Validating the Multimodal Deep L
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07401173
-
-SUMMARY:
-
-
-## NCT07299994
-Efficacy and Safety of Intravenous Thrombolysis in Branch Atheromatous Disease - a Retrospective Data Analysis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07299994
-
-SUMMARY:
-
-
-## NCT07300267
-A Phase 1, Randomized, Double-Blind, Active Comparator Controlled Study to Evaluate the Safety, Tolerability, and Immunogenicity of a Novel Pneumococcal Vaccine in Children
-
-Intervention: : V118C (Stage 1) — IM administration of V118C
-: V118C (Stage 2) — IM administration of V118C
-: PCV20 (Stage 1) — IM administration of PCV20
-: PCV20 (Stage 2) — IM administration of PCV20
-Link: https://clinicaltrials.gov/study/NCT07300267
 
 SUMMARY:
 
@@ -1443,15 +1179,6 @@ Link: https://clinicaltrials.gov/study/NCT07401212
 SUMMARY:
 
 
-## NCT07085247
-The Role of Cutibacterium Acnes in the Development of Degenerative Lumbar Intervertebral Disc Disease and the Clinical Effect of Microdiscectomy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07085247
-
-SUMMARY:
-
-
 ## NCT07402200
 Disrupting Noxious Synergies of Indoor Air Pollutants and Their Impact in Childhood Health and Wellbeing, Using Advanced Intelligent Multisensing and Green Interventions: an Interventional Study in a Sub-group of Schoolchildren
 
@@ -1493,62 +1220,11 @@ Link: https://clinicaltrials.gov/study/NCT07497347
 SUMMARY:
 
 
-## NCT07241923
-A Phase I, Single-Center, Randomized, Double-Blind, Placebo-Controlled, Single-Ascending-Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of SYH2070 Injection in Healthy Subjects
-
-Intervention: : SYH2070 injection — subcutaneous injection
-: Placebo — subcutaneous injection
-Link: https://clinicaltrials.gov/study/NCT07241923
-
-SUMMARY:
-
-
-## NCT07309653
-Colour Matching, Stability, and Patient's Satisfaction in Maxillary Anterior Restorations Using Single-Shade Composite and Silicone-Guided Index: A 12-Month Clinical Evaluation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07309653
-
-SUMMARY:
-
-
-## NCT07254338
-Blood and uRine Metabolomics Exploration for Assessing Thoracic Health After Treatment of Group 3 Pulmonary Hypertension
-
-Intervention: : Blood sampling for metabolomic profiling — Blood (veinous) will be collected under standard care conditions, in a dry red blood tube without additional gel (4 mL) to obtain serum after centrifugation for 10 minutes at 1500g, in the form of 500µL aliquots, labelled with the patient's code in the study.
-
-This sampling will be performed at baseline in both group; and after follow up completion in Group 1 (4-6 month)
-: Urine sampling for metabolomic profiling — Urine collected from patient into a dry powder compact in the waiting room before or after the consultation. Preparation of two cryotubes containing at least 1 mL per sample, labelled with the patient's code in the study. In the absence of a calling point, strict aseptic conditions are not required, as the use of chemicals or antiseptic soaps can interfere with the dosages.
-
-This sampling will be performed in Group 1 and 2 at baseline; and in Group 1 at 2-month and after completion of follow-up time (4-6 month).
-Link: https://clinicaltrials.gov/study/NCT07254338
-
-SUMMARY:
-
-
 ## NCT06611787
 A Comprehensive Registry Study of the Whole Life Cycle of Patients With Congenital Heart Diseases
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06611787
-
-SUMMARY:
-
-
-## NCT07310446
-Collection of Samples From the United States Population for Optimization and Evaluation of Colorectal Cancer (CRC) Plasma Circulating Free-DNA (cfDNA) Marker Panel Performance (PROVE)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07310446
-
-SUMMARY:
-
-
-## NCT07243587
-Cohort of the Franco-European Multidisciplinary Institute of Endometriosis
-
-Intervention: : OBSERVATIONAL — OBSERVATIONAL STUDY
-Link: https://clinicaltrials.gov/study/NCT07243587
 
 SUMMARY:
 
@@ -1559,27 +1235,6 @@ Physiological, Sensory and Ergogenic Effects of Salbutamol - Implications for At
 Intervention: : Salbutamol — Meter-dose inhaler of salbutamol performed using large-volume spacer
 : Placebo — Meter-dose inhaler of placebo performed using large-volume spacer
 Link: https://clinicaltrials.gov/study/NCT07037511
-
-SUMMARY:
-
-
-## NCT07311044
-Cardiovascular Disease/ Pulmonary Hypertension and Voice Characteristics Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07311044
-
-SUMMARY:
-
-
-## NCT07290335
-Optimizing Strategies to Maximize Patient Recruitment Yield
-
-Intervention: : Baseline (control) message — The MyChart study recruitment program will send a message based on the current template, which is a brief message with a neutral tone.
-: Positively-valenced message — The MyChart study recruitment program will send a message based on a template that contains positively-valenced language related to the value/importance of the study.
-: Payment-inclusive message — The MyChart study recruitment program will send a message based on a template that includes more detailed information about participant payment.
-: Positively-valenced, payment-inclusive message — The MyChart study recruitment program will send a message based on a template that includes both positively-valenced language and detailed information about participant payment.
-Link: https://clinicaltrials.gov/study/NCT07290335
 
 SUMMARY:
 
@@ -1719,42 +1374,11 @@ Link: https://clinicaltrials.gov/study/NCT07417566
 SUMMARY:
 
 
-## NCT07312474
-Epidemiological, Clinical and Biological Characteristics of Human Anaplasmosis Cases in Alsace: a Retrospective and Multicenter Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07312474
-
-SUMMARY:
-
-
 ## NCT05799118
 Study of the Role of Genetic Modifiers in Hemoglobinopathies
 
 Intervention: : GWAS — The study will perform a GWAS experiments for all recruited subjects. The blood sample will be collected during routine clinical visits, only if DNA is not already available in existing biobanks. All individuals will provide consent for participation in the study.
 Link: https://clinicaltrials.gov/study/NCT05799118
-
-SUMMARY:
-
-
-## NCT07312552
-The Impact of Periodontal Status and Smoking on Salivary Inflammasome Levels: A Cross-Sectional Study
-
-Intervention: : Periodontal examinations — With periodontal evaluation, plaque percentage, probing pocket depth, percentage of bleeding on probing, clinical attachment level, number of teeth, periodontal inflammatory surface area (PISA) parameters are recorded.
-: Collection of saliva samples — Levels of salivary NOD-like receptor family, pyrin domain containing 3 (NLRP-3), NOD-like receptor family, pyrin domain containing 6 (NLRP-6), NOD-like receptor family, pyrin domain containing 12 (NLRP-12), NOD-like receptor family, CARD domain containing 5 (NLRC-5), interleukin-1 beta (IL-1β), and interleukin-10 (IL-10) will be determined using an enzyme-linked immunosorbent assay (ELISA).
-Link: https://clinicaltrials.gov/study/NCT07312552
-
-SUMMARY:
-
-
-## NCT07234006
-EFFECT OF NEUROFEEDBACK-MINDFULNESS TECHNIQUES ON ANXIETY, STRESS, AND ACADEMIC PERFORMANCE OF NURSING STUDENTS
-
-Intervention: : NEUROFEEDBACK-MINDFULNESS — The Neurofeedback-Assisted Mindfulness Training sessions will be given to the intervention group participants after randomization. Each session will vary in length depending on the session, but will last a maximum of 20 minutes.
-
-A total of 20 sessions will be held at the participant's home, preferably in the afternoon, at a rate of 5 sessions per week for 4 weeks after randomization. The organization of the sessions is described in the following table of this study's protocol.
-: No intervention — No intervention
-Link: https://clinicaltrials.gov/study/NCT07234006
 
 SUMMARY:
 
@@ -1768,39 +1392,11 @@ Link: https://clinicaltrials.gov/study/NCT06751641
 SUMMARY:
 
 
-## NCT07042009
-inVestigating the effectIveness of nuTritionAl Information Resources for MIlk doNors
-
-Intervention: : Nutritional resources — The participants will be provided with the nutritional resources only.
-: Milk docosahexaenoic acid levels — The participants will be provided with information on the levels of docosahexaenoic acid in their breast milk.
-Link: https://clinicaltrials.gov/study/NCT07042009
-
-SUMMARY:
-
-
 ## NCT06033404
 Registry of Patients Undergoing Anesthesia or Intensive Care Maneuvers
 
 Intervention: : Normal Clinical practice — Normal Clinical practice
 Link: https://clinicaltrials.gov/study/NCT06033404
-
-SUMMARY:
-
-
-## NCT07313904
-Effects of Environmental Fungal Exposure on Bronchial Asthma, Allergic Bronchopulmonary Aspergillosis (ABPA), and Bronchiectasis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07313904
-
-SUMMARY:
-
-
-## NCT07314034
-Facially Driven Digital Workflow for Esthetic and Functional Full-mouth Rehabilitation
-
-Intervention: : Facially Driven, Fully Digital Full-Mouth Rehabilitation with Guided Implant Placement, TAD-Assisted Molar Intrusion, and Restorative Crowns/Veneers — Participants will receive full-mouth dental rehabilitation using advanced digital planning. Scans of the teeth, face, and jaw will guide treatment, which may include tooth movement with temporary devices, guided implant placement, and placement of custom veneers and crowns. This approach aims to restore bite function, improve smile esthetics, and ensure accurate, comfortable, and durable results.
-Link: https://clinicaltrials.gov/study/NCT07314034
 
 SUMMARY:
 
@@ -1815,49 +1411,12 @@ Link: https://clinicaltrials.gov/study/NCT07424781
 SUMMARY:
 
 
-## NCT07133958
-A Bidirectional Observational Clinical Study of Tumor Regression Patterns in Patients With Locally Advanced Oral and Oropharyngeal Squamous Cell Carcinoma Treated With Neoadjuvant Immunochemotherapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07133958
-
-SUMMARY:
-
-
 ## NCT07302906
 The SOAR Trial (Scribe Optimization for Ambulatory Records): Ambient Artificial Intelligence Scribe With Voa Health for Generating Medical Documentation From Outpatient Visit Audio - A Randomized Controlled Trial
 
 Intervention: : Ambient AI scribe for clinical documentation (Voa Health) — Use of an ambient artificial-intelligence (AI) scribe during outpatient consultations. The Voa Health system records the audio of the visit and generates a structured draft clinical note based on specialty-specific templates that follow the usual flow of each clinic. After the consultation, the physician reviews, edits, and signs the note in the electronic medical record. The AI does not make diagnostic or therapeutic decisions; it only assists documentation. All other aspects of clinical care follow routine practice.
 : Usual documentation without AI scribe (standard care) — Clinical documentation performed using usual methods without AI support (standard care). Physicians document the encounter in the electronic medical record as they normally do (typing, dictation, or handwritten notes as applicable). Audio of the visit may be recorded for study purposes, but no AI-generated draft note is shown to the clinician. After the consultation, physicians and patients complete the same brief questionnaires about workload, well-being, communication, empathy, and satisfaction.
 Link: https://clinicaltrials.gov/study/NCT07302906
-
-SUMMARY:
-
-
-## NCT07314593
-Effectiveness of Cod-Derived Omega Oil Enriched With Free Fatty Acids Against the Common Cold and Other Respiratory Infections in Healthy Icelandic Adults During the Influenza Season
-
-Intervention: : Omega-3 oil with 2% Free Fatty Acids — Omega-3 oil enriched with Free Fatty Acids (2%) for oral intake
-: Vegatable oil — Vegetable oil as placebo
-Link: https://clinicaltrials.gov/study/NCT07314593
-
-SUMMARY:
-
-
-## NCT07314762
-Elderly Patients Undergoing Surgery During Perioperative Period: a Prospective Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07314762
-
-SUMMARY:
-
-
-## NCT07314892
-Prospective Assessment of the Impact of Psychiatric Status on Clinical Symptom Severity in Patients With Graft-versus-Host Disease (GvHD).
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07314892
 
 SUMMARY:
 
@@ -1899,15 +1458,6 @@ Link: https://clinicaltrials.gov/study/NCT05850273
 SUMMARY:
 
 
-## NCT07315633
-An Innovative CFD-based Dosimetry and Pre-treatment Planning Platform to Support Personalized Transarterial Therapies for Liver Cancer
-
-Intervention: : Endovascular treatment — Endovascular treatment
-Link: https://clinicaltrials.gov/study/NCT07315633
-
-SUMMARY:
-
-
 ## NCT05898477
 Describing Treatment Outcomes and Responses in Lymphoma-associated Hemophagocytic Lymphohistiocytosis
 
@@ -1942,15 +1492,6 @@ Behavioral Intervention Development Core - Working Memory Digital Intervention i
 Intervention: : Coherence — Coherence is a music-based rhythm training app.
 : Worder — Worder is a word search app.
 Link: https://clinicaltrials.gov/study/NCT06918704
-
-SUMMARY:
-
-
-## NCT07315945
-Implementation of an Allergic Rhinitis Severity Questionnaire in ENT Consultations
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07315945
 
 SUMMARY:
 
@@ -2028,15 +1569,6 @@ Link: https://clinicaltrials.gov/study/NCT07443618
 SUMMARY:
 
 
-## NCT07272044
-Research on Anesthesia Depth Control Strategy Based on Continuous and Non-invasive Monitoring of Exhaled Breath
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07272044
-
-SUMMARY:
-
-
 ## NCT05718622
 A Neuroimaging Prediction Study Based on Multi-model Magnetic Resonance Imaging Technology to Evaluate the Therapeutic Effect of EECP on HR-NICE Patients
 
@@ -2070,15 +1602,6 @@ Using Shared Decision Making to Improve Family Media Use Planning
 
 Intervention: : Family Media Check-In (FMC) — An interactive, web-based tool to support within-family media use planning will be developed and shared with families.
 Link: https://clinicaltrials.gov/study/NCT05722535
-
-SUMMARY:
-
-
-## NCT07319923
-Establishment and Promotion of an AI-Based Early Warning System for Prostate and Bladder Cancer Screening in the Male Community Population of Beijing
-
-Intervention: : No intervention — No intervention
-Link: https://clinicaltrials.gov/study/NCT07319923
 
 SUMMARY:
 
@@ -2260,24 +1783,6 @@ Link: https://clinicaltrials.gov/study/NCT04923828
 SUMMARY:
 
 
-## NCT07322627
-ALDH2 Single Nucleotide Polymorphisms and Prognosis of Esophageal Cancer Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07322627
-
-SUMMARY:
-
-
-## NCT07322523
-Validation of Smartwatch Technology for Preoperative Monitoring of Sleep Quality, Anxiety, and Vital Signs in Patients Undergoing Disc Herniation Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07322523
-
-SUMMARY:
-
-
 ## NCT05756244
 A Prospective Cohort Study Evaluating Peripartum Anticoagulation Management Among Pregnant Women With Venous Thromboembolism and Its Impact on Patient Outcomes
 
@@ -2301,15 +1806,6 @@ Link: https://clinicaltrials.gov/study/NCT07461584
 SUMMARY:
 
 
-## NCT07322796
-Smoking Cessation Before Intervention in Patients With Pulmonary Nodules Requiring Further Diagnosis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07322796
-
-SUMMARY:
-
-
 ## NCT06896331
 Inside a Neuron - Ex Vivo Evaluation of Cerebral and Cerebellar Neuronal Activity Through Electrophysiological and Imaging Techniques on Human Tissue from Surgical Activity.
 
@@ -2324,25 +1820,6 @@ Impact of Help-Seeking Behaviors on Allergic Rhinitis, Asthma Control, and Menta
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06623799
-
-SUMMARY:
-
-
-## NCT07257367
-Accuracy and Safety Assessment of Pressure Sensing Sheath Blood Pressure Monitoring Compared to Traditional Invasive and Non-invasive Blood Pressure Monitoring in Interventional Procedures: A Prospective, Single-Center, Self-Controlled Randomized Study
-
-Intervention: : Pressure Sensing Sheath Monitoring — Continuous invasive blood pressure monitoring via pressure sensing sheath inserted through radial artery during interventional procedure. The pressure sensing sheath integrates a miniature pressure sensor within the vascular access sheath, enabling simultaneous vascular access and continuous blood pressure monitoring.
-: Radial Arterial Line Monitoring — Traditional invasive blood pressure monitoring via radial arterial catheterization (RAC) on the contralateral radial artery, combined with standard non-invasive blood pressure cuff monitoring. This serves as the gold standard comparator for blood pressure measurement accuracy.
-Link: https://clinicaltrials.gov/study/NCT07257367
-
-SUMMARY:
-
-
-## NCT07274436
-The Clinical Value of Deep Learning-Based Reconstruction Techniques in Cardiac MRI Scanning
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07274436
 
 SUMMARY:
 
@@ -2424,24 +1901,6 @@ Link: https://clinicaltrials.gov/study/NCT07545980
 SUMMARY:
 
 
-## NCT07069400
-An International Observational Study of Adults With Acute Infection
-
-Intervention: : No intervention — This is an observational study
-Link: https://clinicaltrials.gov/study/NCT07069400
-
-SUMMARY:
-
-
-## NCT07191171
-Impact of Dysbiosis-inducing Drugs on Effectivity of Immune Checkpoint Inhibitor in Non-small Cell Lung Cancer Patients: a Retrospective Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07191171
-
-SUMMARY:
-
-
 ## NCT07471958
 Implementation of eHealth Delivery Alternatives for Cancer Genetic Testing for Hereditary Cancer (eREACH3)
 
@@ -2478,16 +1937,6 @@ Link: https://clinicaltrials.gov/study/NCT07473141
 SUMMARY:
 
 
-## NCT07235163
-AN INTERVENTIONAL, PHASE 1, RANDOMIZED STUDY WITH DOUBLE-BLIND AND SPONSOR-OPEN, PLACEBO-CONTROLLED SINGLE AND MULTIPLE DOSE ESCALATION TO EVALUATE THE SAFETY, TOLERABILITY, PHARMACOKINETICS, PHARMACODYNAMICS, AND IMMUNOGENICITY OF PF-08065010 IN HEALTHY ADULT PARTICIPANTS
-
-Intervention: : PF-08065010 — Experimental Pfizer compound which will be subcutaneous (SC) or intravenous (IV).
-: Placebo — Placebo which will be SC or IV
-Link: https://clinicaltrials.gov/study/NCT07235163
-
-SUMMARY:
-
-
 ## NCT06766604
 Exploratory In-vitro Study Evaluating the Addition of Super-GDF9 During Capacitation-in-vitro Maturation (CAPA-IVM) of Donated Human Cumulus-oocyte Complexes (COCs) Derived From Small Antral Follicles
 
@@ -2503,24 +1952,6 @@ Assessing the Enhanced Precision: The Value of Impedance in Ultrasound-Guided Ne
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06620471
-
-SUMMARY:
-
-
-## NCT07328178
-Analysis of the Role of IgE Proteoforms in Health and Disease
-
-Intervention: : Blood sample collection — Blood sample collection
-Link: https://clinicaltrials.gov/study/NCT07328178
-
-SUMMARY:
-
-
-## NCT07324421
-Prospective Monocentric Study Comparing Cerebral Perfusion Parameters From an ULtrasonic Imaging System With Measures Provided by Clinical Routine Perfusion CT
-
-Intervention: : Ultrasound contrast agent (Contrast-enhanced ultrasound) — The V0 (screening) visit occurs during ICU/CCU hospitalization, with routine clinical exam, eligibility check, and informed consent from the patient or a relative. Assessments include demographics, medical history, clinical exam, treatments, cerebral perfusion by CTP, anatomy by CTA, SYLVER perfusion/anatomy, TCD velocities, and AE/device deficiency recording. V0 lasts \~30 min. V1 (Day 1 or possibly Day 0 in urgent cases) includes clinical exam, TCD, CTP/CTA, and SYLVER use (\~30 min extra; total \~1h30). Imaging order is flexible but times are logged. V2-V5 occur if, by Day 21, ICU/CCU stay continues and care requires further CTP for suspected hypoperfusion (max once/day).
-Link: https://clinicaltrials.gov/study/NCT07324421
 
 SUMMARY:
 
@@ -2625,24 +2056,6 @@ Link: https://clinicaltrials.gov/study/NCT07483515
 SUMMARY:
 
 
-## NCT07330297
-The Capabilities of Exhaled Breath Mass Spectrometry in Identifying Metabolic Syndrome and Metabolically Healthy Obesity
-
-Intervention: : Breath Sampling and Analysis by PTR-MS — A single sample of exhaled breath will be collected from each participant during quiet breathing. The sample will be analyzed in real-time using Proton-Transfer-Reaction Time-of-Flight Mass Spectrometry (Compact PTR-TOF-MS 1000, Ionicon, Austria) to identify and quantify the spectrum of volatile organic compounds (VOCs).
-Link: https://clinicaltrials.gov/study/NCT07330297
-
-SUMMARY:
-
-
-## NCT07326293
-The Effectiveness of Oxygen Reserve Index in Early Detection of Desaturation in Geriatric Patients Scheduled for Oncological Surgery; a Prospective, Observational Study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07326293
-
-SUMMARY:
-
-
 ## NCT07486661
 A Pilot Project for PLWH Aged 65-75: Preventing the Development of Frailty
 
@@ -2724,15 +2137,6 @@ Link: https://clinicaltrials.gov/study/NCT05908461
 SUMMARY:
 
 
-## NCT07332975
-A Proportion of ctDNA Positive Patients Diagnosed With cT1bN0 and cT1cN0 TNBC (ARES)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07332975
-
-SUMMARY:
-
-
 ## NCT07333027
 Effects of Loneliness in the Treatment of Depression
 
@@ -2742,41 +2146,11 @@ Link: https://clinicaltrials.gov/study/NCT07333027
 SUMMARY:
 
 
-## NCT07261826
-Real-World Study on Fecal Microbiota Transplantation: Long-Term Effectiveness and Safety Statistics
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07261826
-
-SUMMARY:
-
-
 ## NCT07494890
 Measurement Properties of Mechanical Cost of Walking for Individuals With Walking Impairment
 
 Intervention: : Resisted walking — Comfortable speed treadmill walking with resisted forward progression.
 Link: https://clinicaltrials.gov/study/NCT07494890
-
-SUMMARY:
-
-
-## NCT07334275
-Pilot Study for the Detection of Minimal Residual Disease Post-prostatectomy and Early Disease Recurrence in Circulating Tumor DNA to Guide Future Adjuvant Therapy in High-risk Prostate Cancer Patients (MiRaDE)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07334275
-
-SUMMARY:
-
-
-## NCT07334080
-A Phase I, Open-Label, Randomized, Single-Dose, Crossover Study to Evaluate Food Effect and Relative Bioavailability of ECC4703 Formulations (F0, F1, F2, and F3) in Healthy Adults
-
-Intervention: : ECC4703 F0 formulation — A single dose of ECC4703 F0
-: ECC4703 F1 formulation — A single dose of ECC4703 F1
-: ECC4703 F2 formulation — A single dose of ECC4703 F2
-: ECC4703 F3 formulation — A single dose of ECC4703 F3
-Link: https://clinicaltrials.gov/study/NCT07334080
 
 SUMMARY:
 
@@ -2868,24 +2242,6 @@ Link: https://clinicaltrials.gov/study/NCT07405060
 SUMMARY:
 
 
-## NCT07335679
-Characterization of the Strasbourg Cohort of Patients With Adrenal Cortex Carcinoma
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07335679
-
-SUMMARY:
-
-
-## NCT07335965
-Study of the Clinical, Microbiological, and Epidemiological Characteristics of Recurrent Imported Borreliosis Confirmed by the Borrelia National Reference Center
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07335965
-
-SUMMARY:
-
-
 ## NCT04873258
 Development of a Non-invasive Screening Tool to Predict Metabolic Dysfunction-associated Steatotic Liver Disease (MASLD) in Volunteers on Clinical Trials Utilising Machine-learning and Bioimpedance Vector Analysis
 
@@ -2928,16 +2284,6 @@ Methods for Assessing Nutrition, Inflammation, Kidney Function, Aging, Body Comp
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07501195
-
-SUMMARY:
-
-
-## NCT07314359
-Rapid Effects of a Biofield Patch on Antioxidant Status and Cellular Energy
-
-Intervention: : Active dermal patch — Non-transdermal patch
-: Placebo dermal patch — Non-transdermal patch
-Link: https://clinicaltrials.gov/study/NCT07314359
 
 SUMMARY:
 
@@ -3006,27 +2352,6 @@ Link: https://clinicaltrials.gov/study/NCT06418048
 SUMMARY:
 
 
-## NCT07338461
-High Resolution Imaging OCT Pilot Study
-
-Intervention: : Autofluorescence Imaging — Autofluorescence imaging with blue and green light and, multicolor imaging
-: Infrared reflectance imaging — Infrared reflectance imaging, 30° Field of View
-: OCT imaging — OCT Imaging Volume and Line Scans
-: OCTA imaging — OCT Angiography, volume and SCOUT scan
-Link: https://clinicaltrials.gov/study/NCT07338461
-
-SUMMARY:
-
-
-## NCT07338565
-Magnesium Status in Patients With Gastrointestinal Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07338565
-
-SUMMARY:
-
-
 ## NCT06843525
 Exploring a Neuropathic Basis for Acute Pulpal Pain- a Clinical Pilot
 
@@ -3088,33 +2413,12 @@ Link: https://clinicaltrials.gov/study/NCT06259019
 SUMMARY:
 
 
-## NCT07124260
-Dysbiosis of Gut-Tongue Coating Microbiota Crosstalk and Its Clinical Association With Diminished Ovarian Reserve: A Microbiome-Based Case-Control Study
-
-Intervention: : gut microbiota — Fresh fecal samples were collected from patients during the non-menstrual period and subjected to 16S rDNA sequencing.
-: tongue coating microbiota — Tongue coating samples were collected under fasting conditions between 6:00-9:00 AM on the same day as fecal specimen collection and subjected to 16S rDNA sequencing.
-: tongue picture — Tongue images were captured under fasting conditions between 6:00-9:00 AM on the same morning as fecal specimen collection.
-Link: https://clinicaltrials.gov/study/NCT07124260
-
-SUMMARY:
-
-
 ## NCT07024628
 Heat Smart: Empowering Primary Care Providers to Safeguard Vulnerable Populations Against Extreme Heat
 
 Intervention: : Heat adaptation digital messaging — Digital messages to equip and prepare patients for extreme heat events. The first message will to encourage patients to prepare by creating a heat safety plan, and to form Check-in Companion groups among friends, neighbours, and relatives as well as to connect patients with existing key infrastructure that can be vital during heat events (ex: cooling stations and public facilities with air conditioning). When a heat-advisory is announced, additional messages will be sent to alert patients in the Treated group to activate their heat safety plans.
 : Non-heat-related digital messaging — Digital health promotion messages not related to heatwaves
 Link: https://clinicaltrials.gov/study/NCT07024628
-
-SUMMARY:
-
-
-## NCT07341087
-Skin Inflammation in (Peri)Menopause: A Probiotic Intervention Proof of Concept Trial (SIPPI)
-
-Intervention: : Lactobacillus casei Shirota (LcS) Probiotic Drink — Daily intake of 130 ml low-sugar fermented milk drink containing Lactobacillus casei Shirota for 8 weeks.
-: Skimmed Milk Control Drink — Daily intake of 130 ml skimmed milk for 8 weeks.
-Link: https://clinicaltrials.gov/study/NCT07341087
 
 SUMMARY:
 

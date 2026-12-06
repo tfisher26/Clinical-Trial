@@ -2,45 +2,6 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT07380204
-In Vivo Quantification of Hsp90 in the Human Brain in Healthy Aging and Neurodegeneration Using the Novel PET Radioligand [11C]HSP990
-
-Intervention: : [11C]HSP990 PET dosimetry — 120 minute whole body PET/CT scan with \[11C\]HSP990 radiotracer
-: [11C]HSP990 PET test-retest — 2 120-minute brain PET scan with \[11C\]HSP990 radiotracer
-: [11C]HSP990 simplified scan protocol — Simplified quantitative \[11C\]HSP990 PET scan as will be determined in part 2.
-Link: https://clinicaltrials.gov/study/NCT07380204
-
-SUMMARY:
-
-
-## NCT07381933
-The Effect of Consumed Berries on Extracellular Vesicle Signalling in the Body
-
-Intervention: : Cloudberries — Participants consume 270 grams (equivalent of 3 dl) of cloudberries orally twice daily for 7 days.
-: Lingonberries — Participants consume 200 grams (equivalent of 3 dl) of lingonberries orally twice daily for 7 days
-Link: https://clinicaltrials.gov/study/NCT07381933
-
-SUMMARY:
-
-
-## NCT07184723
-Investigating Practice Patterns in Symptomatic Non-ruptured Abdominal Aortic Aneurysms (AAA) in Europe
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07184723
-
-SUMMARY:
-
-
-## NCT07068529
-Development and Validation of Metabolic Biomarkers for Early Diagnosis, Prognosis, and Recurrence of Gastric Cancer：MetBio-CRC
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07068529
-
-SUMMARY:
-
-
 ## NCT06962202
 Modified Desmopressin (Mdesmo Cold-Kit) for PET Imaging to Localize Adrenocorticotropic Hormone (ACTH) Dependent Cushing Syndrome (CS)
 
@@ -118,25 +79,6 @@ Pulse-width Modulation During Pedicle Screw Stimulation
 
 Intervention: : Pulse width modulation — Will be stimulating the pedicle screws utilizing three different pulse-width settings, 0.4 milliseconds, 0.2 milliseconds, and 0.05 milliseconds.
 Link: https://clinicaltrials.gov/study/NCT06120231
-
-SUMMARY:
-
-
-## NCT07342933
-Outcomes of Children in Whom a Prenatal Exome Was Performed Based on Ultrasound Findings
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07342933
-
-SUMMARY:
-
-
-## NCT07325448
-Assessing MB-Spirit: A Novel Intervention for Promoting Spiritual Development and Psychological Well-being
-
-Intervention: : MB-Spirit — 8-week online course that uses character strengths and mindfulness to promote well-being. Based on 3-part model of spirituality
-: Strong Behaviors for Stress Reduction — Self-paced
-Link: https://clinicaltrials.gov/study/NCT07325448
 
 SUMMARY:
 
@@ -232,15 +174,6 @@ Link: https://clinicaltrials.gov/study/NCT06907771
 SUMMARY:
 
 
-## NCT07122869
-Eligibility of Patients Referred to Emergency Departments by Their General Practitioners for Care in Walk-in Clinics: A Single-Center Study in Île-de-France
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07122869
-
-SUMMARY:
-
-
 ## NCT05894967
 Moderators and Mediators of Perceptual Learning
 
@@ -294,15 +227,6 @@ Exploring the Gut Microbiota and Dietary Contributors to Elevated Infant Fecal C
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07385807
-
-SUMMARY:
-
-
-## NCT07070258
-Pediatric Intensive Care Transport Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07070258
 
 SUMMARY:
 
@@ -446,15 +370,6 @@ Link: https://clinicaltrials.gov/study/NCT04697095
 SUMMARY:
 
 
-## NCT07302503
-Pilot Study Evaluating brainQuant's Ability to Detect Alterations in White Matter in Diffusion MRI, Indicative of Post-traumatic Lesions
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07302503
-
-SUMMARY:
-
-
 ## NCT06999057
 Quadriceps Motor Unit Adaptation to Simulated Knee Injury
 
@@ -462,15 +377,6 @@ Intervention: : Joint Effusion via 60 mL Sterile Saline — Injection of sterile
 : Intra-articular Lidocaine — Injection of 7 mL lidocaine into the knee joint to simulate deafferentation by temporarily blocking sensory input.
 : Sham injection — Simulated knee injection using a stage needle without skin penetration, used to blind participants and serve as control.
 Link: https://clinicaltrials.gov/study/NCT06999057
-
-SUMMARY:
-
-
-## NCT07190066
-Data Collection Campaigns for Early Development Versions of the MELIORA Digital Tools
-
-Intervention: : Data Collection campaign — Participants will be asked to download the MELIROA app, compatible with iOS and Android, to their smartphones and test it for 14 days. The app will prompt the user to set a weekly goal on physical activity and support daily self-monitoring and step count tracking. Τhe app will also offer culturally adapted educational material through mini-courses, motivational and practical tips and an embedded library of materials relevant to physical activity, healthy diet and alcohol consumption. To boost motivation, it will also include reminders and gamification features like badges and points.
-Link: https://clinicaltrials.gov/study/NCT07190066
 
 SUMMARY:
 

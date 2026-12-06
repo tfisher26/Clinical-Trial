@@ -11,15 +11,6 @@ Link: https://clinicaltrials.gov/study/NCT05239858
 SUMMARY:
 
 
-## NCT07054073
-HCMR Re-Imaging Study
-
-Intervention: : None - observational study — None - observational study
-Link: https://clinicaltrials.gov/study/NCT07054073
-
-SUMMARY:
-
-
 ## NCT07141043
 New Directions and Perspectives in the Assessment of Mineral and Bone Disorders in Kidney Transplant Recipients
 
@@ -388,15 +379,6 @@ Link: https://clinicaltrials.gov/study/NCT06798233
 SUMMARY:
 
 
-## NCT07206355
-In-Depth Characterisation of Biliary Strictures and Hepato-Pancreato-Biliary Focal Lesions for Development of New Technologies to Tackle Hepato-Pancreato-Biliary Cancers
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07206355
-
-SUMMARY:
-
-
 ## NCT06446947
 Identification de Marqueurs de Mauvais Pronostic Clinique du Sepsis Par Analyse épigénétique.
 
@@ -441,15 +423,6 @@ Link: https://clinicaltrials.gov/study/NCT06087315
 SUMMARY:
 
 
-## NCT07351825
-Prognostic Value of Multiparametric Cardiovascular Magnetic Resonance in Patients With Ischemic Heart Disease: A Multicenter Retrospective Cohort Study
-
-Intervention: : Cardiac Magnetic Resonance Imaging — Cardiac magnetic resonance imaging performed as part of routine clinical care. Imaging data are used for observational research analyses only, without altering clinical management.
-Link: https://clinicaltrials.gov/study/NCT07351825
-
-SUMMARY:
-
-
 ## NCT06850025
 Heat Waves, Urban Heat Islands, and Wellbeing and Health: a Mobile Sensing Approach (H3Sensing)
 
@@ -459,45 +432,11 @@ Link: https://clinicaltrials.gov/study/NCT06850025
 SUMMARY:
 
 
-## NCT07322406
-Kaempferol Absorption and Pharmacokinetics Evaluation (K.A.P.E.)
-
-Intervention: : Kaempferol — Kaempferol (KMP) is administered orally as encapsulated doses once daily for 8 consecutive days in healthy adult participants under controlled dietary conditions. This intervention is designed specifically for intensive pharmacokinetic characterization and biological absorption assessment, incorporating high-frequency serial blood and urine sampling across multiple time points. In contrast to typical dietary supplement studies, this intervention integrates comprehensive multi-omics profiling (including transcriptomics, miRNA-seq, metabolomics, lipidomics, proteomics, and genomic analyses) to evaluate mechanistic and functional biological responses to Kaempferol exposure. Safety and tolerability are monitored throughout the intervention period.
-Link: https://clinicaltrials.gov/study/NCT07322406
-
-SUMMARY:
-
-
-## NCT07250217
-Collection of Biological Samples for Research Purposes: Determination of Epigenetic Markers of Acute Myeloblastic Leukemia in Elderly Patients
-
-Intervention: : Epigenetic markers — Methylation profiles will be analyzed and DNA regions (CpG sites) that show significant differences between healthy and pathological cells from bone marrow will be identified. These regions could serve as epigenetic markers for cells from patients with LAM, if they can be used by digital PCR. These differentially methylated CpG islands will be targeted for the design of specific primer and probe pairs for use in digital PCR. The markers will then be tested in circulating free DNA from blood.
-Link: https://clinicaltrials.gov/study/NCT07250217
-
-SUMMARY:
-
-
 ## NCT06720376
 Assessment of Spondyloarthritis in an Acute Anterior Uveitis Inception Cohort: a Cross Sectional and Prospective Comparative Study of HLA-B27-positive and -negative Cases
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06720376
-
-SUMMARY:
-
-
-## NCT07041489
-A Multi Center, Randomized, Double-Blind, Placebo-controlled Trial With Extension to an Open-Label Study to Evaluate the Safety and Efficacy of Xtressé™ Supplement + Serum Treatment Combination in Promoting Hair Growth in Women With Self-perceived Thinning Hair
-
-Intervention: : Active Comparator- Xtressé™ Supplement and Serum — Participants will receive 3 month supplies 3 times during the study. Participants will apply serum and take supplements daily.
-
-Participants in the Intervention group will receive Xtressé™ Supplements and Serum in Part A and Part B of the study.
-
-Participants in the Placebo Group will receive Xtressé™ Supplement and Serum in Part B of the study only.
-: Placebo Comparator- Placebo Supplement and Serum — Participants will receive 3 month supplies 3 times during the study. Participants will apply serum and take supplements daily.
-
-Participants in the Placebo Group will receive Placebo Supplement and Serum in Part A of the study only.
-Link: https://clinicaltrials.gov/study/NCT07041489
 
 SUMMARY:
 
@@ -543,15 +482,6 @@ Link: https://clinicaltrials.gov/study/NCT04697966
 SUMMARY:
 
 
-## NCT07220668
-Sense4Safety Intervention
-
-Intervention: : Sense4Safety — Sense4Safety is a technology-enhanced intervention that includes multiple components: 1) in-home assessment; 2) tailored education and exercise; 3) passive monitoring and communication. The intervention is primarily via video-conferencing or phone, supplemented by in-home visits at intake, and 6 months to conduct in-person assessments.
-Link: https://clinicaltrials.gov/study/NCT07220668
-
-SUMMARY:
-
-
 ## NCT06330467
 Prevalence of Dissociative Identity Disorder in At-risk Outpatient Groups Reporting Childhood Trauma.
 
@@ -581,29 +511,11 @@ Link: https://clinicaltrials.gov/study/NCT06956248
 SUMMARY:
 
 
-## NCT07289737
-Clinical Study on the Therapeutic Efficacy of Biportal Endoscopic Decompression Spine Surgery and Lumbar Decompression Fusion Surgery in the Treatment of Degenerative Lumbar Spondylolisthesis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07289737
-
-SUMMARY:
-
-
 ## NCT07605572
 Impact of GLP-1 Receptor Agonists on Dry Eye Disease in Patients With Type 2 Diabetes Mellitus and Obesity
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07605572
-
-SUMMARY:
-
-
-## NCT07236541
-Impact of Airway Mucus Plugs on Secondary Pulmonary Fibrosis in COPD Patients: A Single-Center Case-Control Study
-
-Intervention: : No intervention; observational biospecimen collection only — No intervention; observational biospecimen collection only
-Link: https://clinicaltrials.gov/study/NCT07236541
 
 SUMMARY:
 
@@ -886,15 +798,6 @@ Link: https://clinicaltrials.gov/study/NCT06160635
 SUMMARY:
 
 
-## NCT07311421
-Clinical Study of Non-invasive Blood Glucose Detection Technology Based on Raman Spectroscopy
-
-Intervention: : Raman spectroscopy for blood glucose measurement — Raman spectroscopy non-invasive blood glucose measurement group
-Link: https://clinicaltrials.gov/study/NCT07311421
-
-SUMMARY:
-
-
 ## NCT07026890
 The Value of Virtual Reality in the Care of Elderly People With Psychomotor Disadaptation Syndrome: a Randomised Controlled Trial of Mixed Efficacy and Implementation vs. Conventional Rehabilitative Care
 
@@ -915,15 +818,6 @@ Link: https://clinicaltrials.gov/study/NCT07026890
 SUMMARY:
 
 
-## NCT07258212
-Safety and Normative Data With Neos™, in Healthy Volunteers, Children and Patient Populations With Ophthalmological or Neurological Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07258212
-
-SUMMARY:
-
-
 ## NCT06397287
 Standardized Collection of Patient Reported Outcomes (PROs) in Everyday Clinical Practice
 
@@ -933,41 +827,11 @@ Link: https://clinicaltrials.gov/study/NCT06397287
 SUMMARY:
 
 
-## NCT07125365
-UK Islet Autoantibody Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07125365
-
-SUMMARY:
-
-
 ## NCT05918367
 Multicenter Ventral Mesh Rectopexy Registry Collaborative
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05918367
-
-SUMMARY:
-
-
-## NCT07236866
-Prospective, Single-center Interventional Study to Assess the Reliability of the GRAMPA Score, Measuring the Graduation of Motor Abilities of the Elderly Patients Hospitalised
-
-Intervention: : GRAMPA scale — The GRAMPA scale will be carried out for every patient.
-
-The patient will be asked to do the following basic movement, in an order defined by the physiotherapist:
-
-* Get back into bed
-* Turn on the side in bed
-* Sit on the edge of the bed
-* Stand up
-* Move around the room
-* Sitting up
-* Getting back into bed
-
-It takes around 5 to 10 minutes to complete the scale
-Link: https://clinicaltrials.gov/study/NCT07236866
 
 SUMMARY:
 
@@ -1060,15 +924,6 @@ Link: https://clinicaltrials.gov/study/NCT05888961
 SUMMARY:
 
 
-## NCT07098650
-Haemdall: Developing a Quantitative MRI Biomarker of Classical (Infratentorial) Superficial Siderosis of the Central Nervous System
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07098650
-
-SUMMARY:
-
-
 ## NCT06459934
 Clinical Outcomes of Cardiovascular Disease: a Prospective Cohort Study
 
@@ -1105,16 +960,6 @@ Link: https://clinicaltrials.gov/study/NCT06369818
 SUMMARY:
 
 
-## NCT07058220
-Physical Therapist at 23 July Hospital Marg Egypt
-
-Intervention: : Cervical proprioceptive training — Study group will receive proprioceptive training through use of a laser pointer in a similar way to the testing. From sitting position, patients were asked to flex, extend and rotate their head and then return to the neutral position . This training was commenced with open eyes. Each direction was repeated 8 times for two sets, 30 seconds rest between sets. Progression of exercise was achieved by closing eyes, and altering the duration (trace shapes for 5 minutes and progress by increasing 2-3 minutes weekly as tolerated), repetitions (2-3 repetitions weekly), sets (1 set weekly) and the degree of difficulty of the task (different shapes and positions as standing and walking)
-: Advices — Patients of control group were allowed to stay active, avoid poor cervical ergonomics (poor sleeping habits, improper use of mobile/telephone),hot/cold packs, some range of motion exercises, and local medicines as prescribed by their general practitioner.
-Link: https://clinicaltrials.gov/study/NCT07058220
-
-SUMMARY:
-
-
 ## NCT06152250
 Characterization of the Intrahepatic Inflammatory Microenvironment in Patients With Non-alcoholic Steatohepatitis by Transcriptomics, Immunophenotyping and Functional Proteomics: Profil-NASH
 
@@ -1141,16 +986,6 @@ Study of the Effect of Sevoflurane General Anesthetic on Spatial Memory in Human
 
 Intervention: : Surgery/general anesthesia — Adult patients between the ages of 30 and 50 who are to undergo elective surgery under general anesthesia will have their spatial memory tested and interleukin 1beta and alpha tumor necrosis measured before and after surgery.
 Link: https://clinicaltrials.gov/study/NCT05991817
-
-SUMMARY:
-
-
-## NCT07366086
-Multicenter, Safety Follow-up Study to Assess Safety of Prior Treatment With Romosozumab in Children and Adolescents With Osteogenesis Imperfecta
-
-Intervention: : Vitamin D — Participants are recommended to receive Vitamin D supplements as standard of care treatment, per investigator discretion and local guidance.
-: Calcium — Participants are recommended to receive Calcium supplements as standard of care treatment, per investigator discretion and local guidance.
-Link: https://clinicaltrials.gov/study/NCT07366086
 
 SUMMARY:
 
@@ -1192,24 +1027,6 @@ Link: https://clinicaltrials.gov/study/NCT06249269
 SUMMARY:
 
 
-## NCT07378137
-A Preference Study Comparing the Components of Composite Endpoints for Healthcare Providers and Patients With CAD
-
-Intervention: : Questionnaire — A questionnaire regarding the weights given by the patients with CAD and the medical staff for the individual components of the composite endpoint
-Link: https://clinicaltrials.gov/study/NCT07378137
-
-SUMMARY:
-
-
-## NCT07075731
-Cervical and Endometrial Cancer Screening in Patients Seeking Gender-Affirming Hysterectomy
-
-Intervention: : No intervention — Observational study
-Link: https://clinicaltrials.gov/study/NCT07075731
-
-SUMMARY:
-
-
 ## NCT06684379
 Double-blind, Randomized, Placebo-controlled, Pilot Clinical Trial to Evaluate the Safety, Tolerability and Efficacy of Two Doses of a Conditioned Medium From a Co-culture of M2-macrophages and Fat-derived Mesenchymal Cells (PRS CK STORM) in the Modulation of the Cytokine Storm in Patients With Acute Respiratory Infection Caused by SARS-Cov-2, Influenza A, Influenza B and Respiratory Syncytial Virus (RSV)
 
@@ -1226,15 +1043,6 @@ The "Seamless" Patient: From Preoperative Preparation to Postoperative Rehabilit
 
 Intervention: : pre rehabilitation — preoperative pre-rehabilitation (respiratory training, exercise therapy). Establish an individualized rehabilitation plan and postoperative communication via telephone or app
 Link: https://clinicaltrials.gov/study/NCT06699446
-
-SUMMARY:
-
-
-## NCT07069491
-Study of Contributing Factors of Intradialytic Hypertension In Hemodialysis Patients at Sohag University Hospitals
-
-Intervention: : Sphygmomanometer — Blood pressure measurement by Sphygmomanometer
-Link: https://clinicaltrials.gov/study/NCT07069491
 
 SUMMARY:
 
@@ -1316,40 +1124,11 @@ Link: https://clinicaltrials.gov/study/NCT06784817
 SUMMARY:
 
 
-## NCT07066449
-Clinical Performance Evaluation of the Vivid Pioneer Diagnostic Ultrasound System
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07066449
-
-SUMMARY:
-
-
 ## NCT06142773
 Study to Investigate an Association Between Brain Activity and Tidal Volume in Humans (BATMAN) - a Pilot Study
 
 Intervention: : Tidal Volume set on ventilator — Mechanically ventilated patients who are undergoing MRI examinations under general anesthesia in isocapnic and isoxic conditions will have brain activity investigated under two different tidal volumes, 6 ml/kg and 12 ml/kg applied for 3-5 minutes.
 Link: https://clinicaltrials.gov/study/NCT06142773
-
-SUMMARY:
-
-
-## NCT07162441
-A Two-arm, Open-label, Single-sequence, Multiple-dose, Cross-over Study to Evaluate the Pharmacokinetic Interaction and the Safety of UIC202502 and UIC202505 in Healthy Adult Volunteers
-
-Intervention: : treatment A — UIC202502 1 Tab/day for 7 days
-: treatment B — UIC202505 1 Tab/day for 7 days
-: treatment C — UIC202502+UIC202505 2 Tab/day for 7 days
-Link: https://clinicaltrials.gov/study/NCT07162441
-
-SUMMARY:
-
-
-## NCT07281170
-Xinqiao High-risk Cohort of Diabetes
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07281170
 
 SUMMARY:
 
@@ -1381,48 +1160,11 @@ Link: https://clinicaltrials.gov/study/NCT06944652
 SUMMARY:
 
 
-## NCT07313345
-Predicting the Pain Outcome of Surgery for Endometriosis
-
-Intervention: : Surgical treatment of endometriosis — This is an observational study and thus the surgery performed is part of standard clinical care. The procedure will be at the discretion of the operating surgeon/endometriosis multi-disciplinary team and may include bowel resection, stoma formation, ureteric stenting/reimplantation, salpingectomy, oophorectomy or hysterectomy in addition to excision/ablation of endometriosis lesions. Information about the surgical procedure will be collected, but no planned surgical procedure will be an exclusion.
-Link: https://clinicaltrials.gov/study/NCT07313345
-
-SUMMARY:
-
-
 ## NCT06635954
 A Prospective Real World Evidence Study (PROWES) for Concordance Rate of Blood-based 3D Genome Conformation Mapping (Episwitch CiRT®) to Identify Likelihood of Response and Actual Response Rates to PD-(L)-1 Checkpoint Inhibitors Across Multiple Oncological Indications.
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06635954
-
-SUMMARY:
-
-
-## NCT07339891
-Experience of Staying in Intensive Care and Impact on Quality of Life
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07339891
-
-SUMMARY:
-
-
-## NCT07052344
-Gut-Brain Neural Coupling in Spinal Cord Injury
-
-Intervention: : Preload condition — Participants will consume a fixed compulsory preload meal of Campbell's Tomato soup (\~300 grams) 30 minutes after the baseline assessments. Fifteen minutes after consuming the preload meal, participants will receive the ad libitum test meal, consisting of a pre-weighed serving of Stouffer's Macaroni and Cheese (\~700 g).The pre-load condition will be completed at only one of two visits. Participation will be up to 2 weeks with the visits separated by up to 2 weeks. Duration for the pre-load condition visit will be up to 6 hours
-: Ad-libitum control condition — Participants will only consume the ad libitum test meal, which consists of a pre-weighted serving of Stouffer's Macaroni and Cheese (\~700 g). The ad-libitum meal will be consumed at both visits. Participation will be up to 2 weeks with the visits separated by up to 2 weeks. The ad-libitum control condition visit will take up to 2 hours.
-Link: https://clinicaltrials.gov/study/NCT07052344
-
-SUMMARY:
-
-
-## NCT07040774
-Natural History of Type 1 Interferonopathies: Insights From a European Cohort
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07040774
 
 SUMMARY:
 
@@ -1739,15 +1481,6 @@ Link: https://clinicaltrials.gov/study/NCT05102110
 SUMMARY:
 
 
-## NCT07352280
-An Observational, Prospective, Real-World Study of Tislelizumab as Neoadjuvant Therapy for dMMR/MSI-H Stage II-III Colorectal Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07352280
-
-SUMMARY:
-
-
 ## NCT05402696
 The St. Paul's Hospital Advanced Endoscopic Resection Centre Cohort for Colorectal Neoplasia (SPARC-C): A Prospective Observational Study
 
@@ -1816,15 +1549,6 @@ Sarcopenia in Cirrhosis and Chronic Inflammatory Bowel Disease: An Austrian Biob
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06632743
-
-SUMMARY:
-
-
-## NCT07258121
-A Phase 1/2 Dose Escalation and Cohort Expansion Study of the Tolerability, Safety, Efficacy, and Pharmacokinetics of ZGGS34 in Participants With Advanced Solid Tumors
-
-Intervention: : ZG006 — ZG006 will be administered as an intravenous (IV) infusion.
-Link: https://clinicaltrials.gov/study/NCT07258121
 
 SUMMARY:
 
@@ -1904,26 +1628,6 @@ A Study to Evaluate the Utilization of 3D Printed Models in Pre-Operative Planni
 Intervention: : 3D Printed Anatomic Model — Patient-specific 3D printed anatomic model for pre-surgical planning
 : CT/MRI — Standard imaging type for bony tumors
 Link: https://clinicaltrials.gov/study/NCT06387485
-
-SUMMARY:
-
-
-## NCT07255105
-The First Phase of the Closed-loop Improvement Project for Preventing CLABSI
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07255105
-
-SUMMARY:
-
-
-## NCT07094334
-Investigation of the Acute Effects of a Single Session of Action Observation and Motor Imagery Training on Upper Extremity Balance, Muscle Oxygenation, and Fatigue in Young Adults
-
-Intervention: : Action Observation — This study, in contrast to prior research, will examine both the acute effects of action observation therapy and its impacts at the peripheral level.
-: Action Observation combined with Motor Imagery — This study, in contrast to prior research, will examine both the acute effects of action observation therapy combined with motor imagery and its impacts at the peripheral level.
-: Sham (No Treatment) — Participants in this intervention group will watch landscape and nature-themed videos for the duration corresponding to the intervention period applied in the other groups.
-Link: https://clinicaltrials.gov/study/NCT07094334
 
 SUMMARY:
 
@@ -2098,24 +1802,6 @@ Identify a Specific Immune Profile in Patients With Chronic Pelvic Pain Resistan
 
 Intervention: : Immune profile — The immune profile will be determined by measuring blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines measured after non-specific stimulation of peripheral blood cells from each patient: IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ.
 Link: https://clinicaltrials.gov/study/NCT07429773
-
-SUMMARY:
-
-
-## NCT07211269
-Individual Differences in Cognitive Control Predict Real-time fMRI Neurofeedback Performance
-
-Intervention: : Real-time fMRI neurofeedback training — Real-time neurofeedback information is computed using the Turbo Brain voyager (TBV) 4.0 software (Brain Innovation, Maastricht, The Netherlands). Functional images are collected and processed in real time based on contrasts of regulation vs. rest conditions. The BOLD signal of the target region is then transformed into visual bars and displayed to participants via the projector screen while participants keep using regulation strategy (heartbeat interoception in our study) to upregulate the target region.
-Link: https://clinicaltrials.gov/study/NCT07211269
-
-SUMMARY:
-
-
-## NCT07128186
-The Application of an AI-driven Multimodal Predictive Model for Cognitive Impairment in Patients With Type 2 Diabetes Mellitus
-
-Intervention: : follow-up observation — In this study, no additional interventions were administered to any enrolled participants; only 3-5 years of follow-up observation were conducted, with cognitive status data collected at both baseline and endpoint.
-Link: https://clinicaltrials.gov/study/NCT07128186
 
 SUMMARY:
 

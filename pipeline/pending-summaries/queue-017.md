@@ -40,15 +40,6 @@ Link: https://clinicaltrials.gov/study/NCT05546307
 SUMMARY:
 
 
-## NCT07102589
-Predictive Value of the Shuttle Walking Test for Postoperative Dyspnea in Chronic Respiratory Disease Patients Undergoing Lung Resection: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07102589
-
-SUMMARY:
-
-
 ## NCT04858217
 Diagnostic Accuracy and Cost-effectiveness Analysis of Serum and Synovial Fluid Markers for the Diagnosis of Periprosthetic Hip and Knee Joint Infections
 
@@ -72,25 +63,6 @@ Advancing Medical Illustration in Patient Education Materials: From Art to Scien
 
 Intervention: : Embodied Conversational Agent (ECA) — A computer-animated character that can explain a medical illustration to laypersons.
 Link: https://clinicaltrials.gov/study/NCT06435819
-
-SUMMARY:
-
-
-## NCT07103876
-Rescuing Mobility Function Through Surgical Removal of the Parathyroid Gland
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07103876
-
-SUMMARY:
-
-
-## NCT07344727
-Impact of Haskap Berries on Recovery From High Intensity Resistance Training
-
-Intervention: : Haskap berry smoothie — A smoothie blend of berries and water
-: Placebo Comparator — A smoothie with no polyphenolic content and matched in carbohydrate composition to the experimental haskap smoothie
-Link: https://clinicaltrials.gov/study/NCT07344727
 
 SUMMARY:
 
@@ -123,55 +95,6 @@ Link: https://clinicaltrials.gov/study/NCT05736627
 SUMMARY:
 
 
-## NCT07120997
-A Prevention Strategy for the Indication of Prune Consumption in Perimenopausal Females: Can Prunes Attenuate Bone Loss?
-
-Intervention: : Prunes — Participants randomized to the 50g prune group will consume 6 prunes per day for the duration of the 18-month intervention.
-: Calcium supplement — All participants will consume calcium supplements daily for a baseline period and for the duration of the 18-month intervention.
-: Vitamin D Supplement — All participants will consume Vitamin D supplements daily for a baseline period and for the duration of the 18-month intervention.
-Link: https://clinicaltrials.gov/study/NCT07120997
-
-SUMMARY:
-
-
-## NCT07105631
-Patient-reported Outcomes (PRO) and Treatment Outcomes of Chinese Patients With MSS-type Advanced Colorectal Cancer Who Received the Zidovudine Combination Regimen in the Real World: A Prospective, Multicenter, Observational Study Protocol
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07105631
-
-SUMMARY:
-
-
-## NCT07136064
-Jockey Club Support Project to Enhance Emotion Regulation Skills and Resilience of Cross-Boundary Families: A Randomized Controlled Trial
-
-Intervention: : Emotion Regulation Skills Training — This arm will receive training in emotion regulation skills, including mindfulness skills to help redeploy their attention, cognitive reappraisal skills to analyze stimuli or emotion-eliciting events from a more comprehensive perspective, situation change skills to regulate emotions by exposing oneself to nature, experiential acceptance skills through metaphor, and breathing techniques. They will also receive training in theories of the family emotion system.
-: Moderation in Consumer Electronics Use Training — This arm will be trained to moderate their and their family members' use of commercial electronics. They will do so by learning mechanisms behind addictions, family communication skills, and various substitute activities for commercial electronics usage.
-Link: https://clinicaltrials.gov/study/NCT07136064
-
-SUMMARY:
-
-
-## NCT07195318
-Low-dose Fisetin Supplementation for Healthy Aging - a Triple-blind, Randomized, Placebo-controlled Trial
-
-Intervention: : Fisetin — One capsule (100 mg) daily
-: Placebo — One capsule daily
-Link: https://clinicaltrials.gov/study/NCT07195318
-
-SUMMARY:
-
-
-## NCT07081217
-[18F]Radiocaine: Radiation and Radiochemical Safety
-
-Intervention: : Intravenous Radiocaine — Intravenous injection of Radiocaine
-Link: https://clinicaltrials.gov/study/NCT07081217
-
-SUMMARY:
-
-
 ## NCT05544266
 Rare and Atypical Diabetes Network
 
@@ -199,41 +122,11 @@ Link: https://clinicaltrials.gov/study/NCT06898307
 SUMMARY:
 
 
-## NCT07162168
-Development and Evaluation of a Deep Learning-Based Model for Automated Osteoporosis Assessment Using CT Images
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07162168
-
-SUMMARY:
-
-
-## NCT07283185
-Prospective Comparison of the Carbon Footprint of Endoscopic Ultrasound (EUS) vs Magnetic Resonance Cholangiopancreatography (MRCP) for Evaluation of Suspected Choledocholithiasis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07283185
-
-SUMMARY:
-
-
 ## NCT04867915
 Observational Study on the Diagnosis and Management of Chronic Lymphocytic Leukemia (CLL) in Italy by Gruppo Italiano Malattie EMatologiche Dell'Adulto (GIMEMA)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04867915
-
-SUMMARY:
-
-
-## NCT07042087
-Lifestyle for the BRAin Health - Time Restricted Eating and Mindfulness
-
-Intervention: : Mindfulness Yoga — A structured 9-month program integrating physical yoga postures (asanas), breathing techniques, sound, and meditation. Sessions are conducted twice weekly (90 minutes each) and focus on enhancing physical health, stress regulation, and cognitive performance. Delivered by certified instructors.
-: Time-Restricted Eating with nutritional counseling promoting a flexitarian dietary pattern — Participants follow a 16:8 time-restricted eating schedule (16 hours fasting / 8 hours eating window) for 9 months, with nutritional counseling promoting a flexitarian dietary pattern. The intervention is designed to support metabolic health and reduce risk factors for neurodegeneration.
-: Cognitive Training — A 9-month structured program of twice-weekly cognitive training sessions (90 minutes each), targeting memory, attention, executive function, and social cognition using both paper-based and computer-based tasks. Supervised by trained therapists.
-: Stretching — A twice-weekly stretching routine performed over 9 months (90-minute sessions), led by physiotherapists. This intervention provides low-intensity physical activity to control for physical engagement across study arms.
-Link: https://clinicaltrials.gov/study/NCT07042087
 
 SUMMARY:
 
@@ -276,20 +169,6 @@ Link: https://clinicaltrials.gov/study/NCT06796790
 SUMMARY:
 
 
-## NCT07180550
-Evaluation of the Acute Effects of High-intensity Interval Aerobic Training, Moderate- and High-intensity Functional Training, and Moderate-intensity Functional Training
-
-Intervention: : High-intensity interval training, running — Six sets of 2-minute runs will be performed at an intensity of 90-95% of the maximal aerobic speed (MAS) on a treadmill. The recovery between each set will be 2 minutes, during which the subject will walk at an intensity of 50-60% of MAS.
-: High-intensity interval training, cycling — Six sets of 2-minute cycling will be performed at an intensity of 90-95% of the maximal heart rate on a stationary bike. The recovery between each set will be 2 minutes, during which the subject will cycle at an intensity of 50-60% of maximal heart rate.
-: High-intensity functional training — Three sets of six repetitions will be performed at 80% of the one repetition-maximum (1-RM) for six exercises. The recovery between exercises will be the minimum time required to switch from one exercise to the next, and between sets, it will be two minutes. Participants will be instructed to move the load as quickly as possible during each repetition.
-: Moderate-intensity functional training — Three sets of six repetitions will be performed at 60% of the 1-RM for six exercises. The recovery between exercises will be the minimum time required to switch from one exercise to the next, and between sets, it will be two minutes. Participants will be instructed to move the load as quickly as possible during each repetition.
-: Moderate intensity traditional strength training — Three sets of six repetitions will be performed at 60% of the 1-RM for six exercises. The recovery after each set will be two minutes of passive rest. Participants will be instructed to move the load as quickly as possible during each repetition.
-: High intensity traditional strength training — Three sets of six repetitions will be performed at 80% of the 1-RM for six exercises. The recovery after each set will be two minutes of passive rest. Participants will be instructed to move the load as quickly as possible during each repetition.
-Link: https://clinicaltrials.gov/study/NCT07180550
-
-SUMMARY:
-
-
 ## NCT06774677
 Decoding the Extracellular Vesicles-driven Communication in the Microenvironment of Hairy Cell Leukemia to Improve Patient Care Management
 
@@ -308,29 +187,11 @@ Link: https://clinicaltrials.gov/study/NCT06706492
 SUMMARY:
 
 
-## NCT07237321
-Peripheral Magnetic Stimulation of Foot Muscles
-
-Intervention: : Repetitive Peripheral Magnetic Stimulation (rPMS) — Repetitive peripheral magnetic stimulation (rPMS) will be applied to the foot invertor muscles three times per week for 12 weeks. Stimulation will target the upper third of the anteromedial side of the shin, near the tibia, using an oval magnetic coil. To ensure correct coil placement, visible muscle contraction and ankle inversion will be monitored. Intrinsic foot muscles will be simultaneously stimulated using a foot stimulator, with the nondominant foot positioned on the stimulation platform. Participants will perform isometric inversion contractions during rPMS to enhance neuromuscular activation and short-foot exercises to engage local foot stabilizers.
-Link: https://clinicaltrials.gov/study/NCT07237321
-
-SUMMARY:
-
-
 ## NCT06952881
 A Study on COPD Phenotypes, Endotypes and Treatable Traits
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06952881
-
-SUMMARY:
-
-
-## NCT07255469
-Parameters Associated With Metabolic Response to Volume Expansion in Children Post-operative of Cardiac Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07255469
 
 SUMMARY:
 
@@ -359,24 +220,6 @@ Investigation of the Activity of Novel Compounds for the Treatment of Myeloma an
 
 Intervention: : Observational study - sample collection only. — No intervention - blood and/or bone marrow sample collection only
 Link: https://clinicaltrials.gov/study/NCT05968417
-
-SUMMARY:
-
-
-## NCT07043413
-Thrombus Analysis of Ischemic Stroke
-
-Intervention: : thrombus analysis — Detailed expression pattern of RNA and histological characteristics will be investigated.
-Link: https://clinicaltrials.gov/study/NCT07043413
-
-SUMMARY:
-
-
-## NCT07259291
-Minto and Eleveld Remifentanil Target Controlled Infusion (TCI) Models: a Clinical Comparison Through qNOX and ANIi Reactions to Post-tetanic Count
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07259291
 
 SUMMARY:
 
@@ -539,15 +382,6 @@ Link: https://clinicaltrials.gov/study/NCT07394790
 SUMMARY:
 
 
-## NCT07112014
-Development of Gastrointestinal Symptoms in Patients With Anorexia Nervosa and Bulimia Nervosa During Weight Rehabilitation Over Time, Depending on the Nutritional Strategy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07112014
-
-SUMMARY:
-
-
 ## NCT07531511
 SLC6A1-NDD Prospective Longitudinal Natural History Study
 
@@ -605,24 +439,6 @@ Link: https://clinicaltrials.gov/study/NCT06662084
 SUMMARY:
 
 
-## NCT07228767
-Assessment of Surgeons' Mental Fatigue Based on Operating Time
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07228767
-
-SUMMARY:
-
-
-## NCT07048106
-Natural History and Structural Consequences of a Diseased Bruch's Membrane in Pseudoxanthoma Elasticum (PXE)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07048106
-
-SUMMARY:
-
-
 ## NCT06756542
 Utilizing Large Language Models to Augment Family Conversations in the Intensive Care Unit
 
@@ -646,15 +462,6 @@ Survival and cArdiovascular eVents in Patients With Acute Myocardial Infarction 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06489080
-
-SUMMARY:
-
-
-## NCT07325773
-Effects of Magnesium Sulfate on Intraoperative Oxygenation and Lung Mechanics During One-Lung Ventilation: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07325773
 
 SUMMARY:
 
@@ -703,24 +510,6 @@ A Randomized, Triple-blind, Placebo-controlled Study on the Effect of Rifaximin 
 Intervention: : Rifaximin — Rifaximin oral tablet, 550 mg, twice daily, two-weeks
 : Placebo — Placebo oral tablet, twice daily, two-weeks
 Link: https://clinicaltrials.gov/study/NCT05587036
-
-SUMMARY:
-
-
-## NCT07118228
-Evaluation of the Relationship Between Ultrasonographic Muscle Morphology, Functional Properties, and Clinical Parameters in Children With Spastic Cerebral Palsy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07118228
-
-SUMMARY:
-
-
-## NCT07051967
-Post-intensive Care Syndromes in Pregnant Patients With Respiratory Failure and COVID-19 Compared to Non-pregnant Patients With Respiratory Failure and COVID-19
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07051967
 
 SUMMARY:
 
@@ -895,15 +684,6 @@ Link: https://clinicaltrials.gov/study/NCT06903806
 SUMMARY:
 
 
-## NCT07102368
-Generation of Real-world Evidence of Guselkumab in IBD Evaluating Effectiveness, Early Outcomes and Patient Relevant Aspects
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07102368
-
-SUMMARY:
-
-
 ## NCT06460116
 Health Equity and Rural Education (HERE!) Clinical Trial: A Healthcare-Community Partnership Leveraging School-Based Community Health Workers to Improve Student Attendance
 
@@ -919,15 +699,6 @@ Psychological Evaluation of Patients Undergoing Elective Surgery With Anxiety an
 
 Intervention: : Semi-structured interview — A qualitative semi-structured interview of the patient's anxiety before and one month after surgery.
 Link: https://clinicaltrials.gov/study/NCT07158684
-
-SUMMARY:
-
-
-## NCT07308314
-Taining Golden Lake Comprehensive Chronic Disease Management Initiative
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07308314
 
 SUMMARY:
 
@@ -1054,29 +825,11 @@ Link: https://clinicaltrials.gov/study/NCT06782230
 SUMMARY:
 
 
-## NCT07362277
-The Effect of Mat Pilates on Body Composition and Physical Activity Levels in Sedentary Women Emerging Adulthood
-
-Intervention: : Pilates training (experimental) — Pilates training
-Link: https://clinicaltrials.gov/study/NCT07362277
-
-SUMMARY:
-
-
 ## NCT05819463
 Treatment and Medical Care of Patients With Moderate-to-severe Atopic Dermatitis - Swiss National Clinical Registry TREATswitzerland
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05819463
-
-SUMMARY:
-
-
-## NCT07115017
-Investigation of Inflammation Using [18F]FZTA
-
-Intervention: : [18F] FZTA — Participants will receive a single intravenous bolus injection of 7 ± 20% milliCurie (mCi) of the investigational radiotracer \[18F\]-FZTA. A PET-certified medical professional will prepare and administer the \[18F\]-FZTA. Prior to the administration, the dosage will be assayed in a dose calibrator and diluted with 0.9% sodium chloride (normal saline) up to a total 20 mL syringe volume. Participants will receive a maximum intravenous bolus injection of 7+20% mCi of \[18F\]-FZTA followed by a 10 mL 0.9% sodium chloride (normal saline) flush.
-Link: https://clinicaltrials.gov/study/NCT07115017
 
 SUMMARY:
 
@@ -1136,17 +889,6 @@ Link: https://clinicaltrials.gov/study/NCT06111105
 SUMMARY:
 
 
-## NCT07119645
-A Decentralized, Randomized, Active-Controlled Clinical Trial Investigating the Effects of NT-II™ (Salmon Undenatured Type II Collagen) on Activity-Related Knee Discomfort and Functional Performance in Healthy Adults
-
-Intervention: : NT-II™ (240 mg) — A once-daily capsule containing 240 mg of NT-II™, a marine-derived undenatured type II collagen supplement obtained from enzymatically processed salmon cartilage and bone. Taken orally for 12 weeks.
-: NT-II™ 480 mg — Two capsules of NT-II™ (each 240 mg), taken orally once daily for a total of 480 mg/day over 12 weeks. Sourced from salmon bone and cartilage to support joint health via oral tolerance.
-: Glucosamine/Chondroitin — A combined dietary supplement containing 1500 mg glucosamine and 1300 mg chondroitin, taken orally once daily for 12 weeks. This supplement serves as the active comparator and is widely used to support joint structure and function.
-Link: https://clinicaltrials.gov/study/NCT07119645
-
-SUMMARY:
-
-
 ## NCT05455489
 The GIOTTO4 Study: GISE Registry of Transcatheter Treatment of Mitral Valve Regurgitation With the MitraClip G4
 
@@ -1180,15 +922,6 @@ Prevalence, Reproducibility, and Feasibility of Longitudinal Assessment of Neuro
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06817395
-
-SUMMARY:
-
-
-## NCT07364539
-Local Registry of Central Nervous System Infections (ReCeNSI)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07364539
 
 SUMMARY:
 
@@ -1271,15 +1004,6 @@ Link: https://clinicaltrials.gov/study/NCT04920474
 SUMMARY:
 
 
-## NCT07258186
-Feasibility Study of the Generation of Endometrial Carcinoma Organoids From Tumor Samples Transferred From Extramural Facilities
-
-Intervention: : Generation of organoids from endometrial tumor tissue collected during surgery, performed according to standard clinical practice — Creation of endometrial carcinoma organoids from tumor tissue from extramural structures, verifying the feasibility of organoid generation. Evaluate the impact of sample transport and storage conditions on the success of the process, considering the challenges associated with preserving tissue integrity.
-Link: https://clinicaltrials.gov/study/NCT07258186
-
-SUMMARY:
-
-
 ## NCT06343597
 Volume Outcome Relationships and Effects of Adjuvant and Neoadjuvant Therapy in Mortality in Esophageal Cancer
 
@@ -1327,24 +1051,6 @@ Link: https://clinicaltrials.gov/study/NCT06677645
 SUMMARY:
 
 
-## NCT07304349
-Prospective Multicenter Field Study for Rapid Diagnostic Tests Evaluation for Timely Detection of Chronic Chagas Disease in Public Health Sites in Argentina.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07304349
-
-SUMMARY:
-
-
-## NCT07337057
-PROMs in Implant Dentistry: Development of a Dental Implant Standard Set
-
-Intervention: : Implantology — Implantology is a branch of dentistry focused on the placement and maintenance of dental implants, which are artificial tooth roots made typically from titanium. These implants are surgically inserted into the jawbone to support crowns, bridges, or dentures, providing a stable and long-lasting solution for missing teeth. Implantology involves careful planning, surgical procedures, and prosthetic restoration, often requiring collaboration between dental specialists. It aims to restore function, aesthetics, and patient quality of life.
-Link: https://clinicaltrials.gov/study/NCT07337057
-
-SUMMARY:
-
-
 ## NCT07389408
 A Prospective, Multicenter Registry to Observe the Treatment Patterns, Clinical Outcomes, and Decision-Making in Patients With Early Breast Cancer Eligible for EndoPredict® Testing
 
@@ -1359,27 +1065,6 @@ Assessing Benefits and Harms of Cannabis Use in Patients Treated With Immunother
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06206941
-
-SUMMARY:
-
-
-## NCT07210099
-The Effect of Short-term Supplementation of OliPhenolia® on Fat Oxidation in Recreationally Active Volunteers
-
-Intervention: : Concentrated olive fruit water — Supplementation of OliPhenolia twice daily for eight days. Dose equivalent to ≤1.0mg∙kg-1 of hydroxytyrosol.
-: Placebo — Placebo matched for taste and appearance consumed twice daily for eight days in the equivalent volume to the experimental product.
-: Anhydrous caffeine — A single bolus of flavoured water (150mL) containing 6mg/kg anhydrous caffeine taken as a pre-exercise beverage
-: Placebo beverage — A single bolus of flavoured water (150mL) containing 6mg/kg microcrystalline cellulose
-Link: https://clinicaltrials.gov/study/NCT07210099
-
-SUMMARY:
-
-
-## NCT07195721
-The Effect of PROSE Treatment on Mental Health
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07195721
 
 SUMMARY:
 
@@ -1399,15 +1084,6 @@ Comparison of Intr-operative Neuromonitoring Technique in Trans-oral Endoscopic 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06801444
-
-SUMMARY:
-
-
-## NCT07173283
-Evaluation of the Impact of a Peer Mentorship Program on the Professional Integration of Newly Graduated Occupational Therapists: The MenTOras Program
-
-Intervention: : MenTOras: Peer Mentorship Program for Newly Graduated Occupational Therapists — The MenTOras intervention is a structured peer mentorship program designed for newly graduated occupational therapists in Aragón, Spain. The program pairs early-career occupational therapists (mentees, graduated within the past two years) with experienced colleagues (mentors, with at least five years of practice). Over approximately three months, each mentor-mentee pair participates in at least six structured sessions (online or in person). Sessions follow three phases-initiation, development, and closure-focusing on professional identity, reflective practice, emotional support, and skill integration. Mentors receive orientation and guidance to ensure program consistency. COPTOA also offers topic-specific training to address emerging professional needs. The intervention aims to foster professional integration, enhance self-confidence, and promote well-being among new occupational therapists, while strengthening professional cohesion and retention.
-Link: https://clinicaltrials.gov/study/NCT07173283
 
 SUMMARY:
 
@@ -1439,33 +1115,6 @@ Link: https://clinicaltrials.gov/study/NCT05570929
 SUMMARY:
 
 
-## NCT07151534
-Investigation of the Relationship Between Body Awareness, Trunk Stabilization, and Upper Extremity Functionality in Individuals With Multiple Sclerosis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07151534
-
-SUMMARY:
-
-
-## NCT07264985
-Gut Microbiota Changes in Breast Cancer Patients Treated With Pyrotinib and Correlation With Drug-Induced Diarrhea: An Observational Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07264985
-
-SUMMARY:
-
-
-## NCT07331298
-Apparent Diffusion Coefficient of the Intervertebral Disc in Children: Pilot Study
-
-Intervention: : magnetic resonance imaging of the lumbar or spinal region — The duration of the acquisition sequence between 2 and 10 minutes additional compared to a conventional magnetic resonance imaging examination.
-Link: https://clinicaltrials.gov/study/NCT07331298
-
-SUMMARY:
-
-
 ## NCT07026513
 Observational Study on the Effectiveness of a First-line Therapy With Aminaphtone and Lidocaine Cream in Patients With Hemorrhoidal Disease: a Prospective Monocentric Cohort Study
 
@@ -1489,18 +1138,6 @@ Swiss Cardiac Amyloidosis REgistry (Swiss-CARE)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04776824
-
-SUMMARY:
-
-
-## NCT07265466
-A Phase 1 Clinical Trial to Evaluate the Safety and the Pharmacokinetic and Pharmacodynamic Interactions Between JP-1366 and Clopidogrel, Aspirin, Atorvastatin and Apixaban in Healthy Volunteers.
-
-Intervention: : JP-1366 and clopidogrel — A randomized, open label, multiple-dosing, 6-sequence, 3-period, 3-treatment, crossover design
-: JP-1366 and aspirin — An open-label, multiple-dosing, fixed sequence, 3-period design
-: JP-1366 and atorvastatin — An open-label, multiple-dosing, fixed sequence, 3-period design Period 1: Atorvastatin
-: JP-1366 and apixaban — An open-label, multiple-dosing, fixed sequence, 3-period design
-Link: https://clinicaltrials.gov/study/NCT07265466
 
 SUMMARY:
 
@@ -1537,25 +1174,6 @@ Evaluation and Improvement of the Health-care Quality in Semi-intensive Care Uni
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04676347
-
-SUMMARY:
-
-
-## NCT07102433
-CHESS - Complexity and Outcomes in Health, Education, and Social Support Among Children and Young People With Life-limiting Conditions: Establishing a Multisectoral Collaboration and Conceptual Framework to Advance Evidence and Practice.
-
-Intervention: : Children and young people with life-limiting conditions, their parents/carers, and professionals across healthcare, education, and social care sectors. — Children and young people with life-limiting conditions, their parents/carers, and professionals across healthcare, education, and social care sectors.
-Link: https://clinicaltrials.gov/study/NCT07102433
-
-SUMMARY:
-
-
-## NCT07109843
-Effect of Boswellia Serrata on Pain Intensity, Central and Peripheral Sensitization, and Pain Modulation in Healthy Volunteers - a Randomized, Double-blind, Placebo-controlled, Cross-over Pilot Trial
-
-Intervention: : Boswellia serrata extract — Boswellia Serrata 1x day (600mg)
-: Placebo — Placebo 1x/day
-Link: https://clinicaltrials.gov/study/NCT07109843
 
 SUMMARY:
 
@@ -1609,29 +1227,11 @@ Link: https://clinicaltrials.gov/study/NCT06184646
 SUMMARY:
 
 
-## NCT07252986
-A Multi-omics Breast Cancer Distant Metastasis Prediction Model Empowered by Artificial Intelligence and Its Clinical Translation Research
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07252986
-
-SUMMARY:
-
-
 ## NCT05499182
 Identification of Implementation Strategies to Promote Depression Treatment Use Among Latino Adolescents
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05499182
-
-SUMMARY:
-
-
-## NCT07069010
-Evaluation of Burnout Syndrome Among Healthcare Professionals in Intensive Care Units Within the EPIC (Enhancing Palliative Care in ICU) Research
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07069010
 
 SUMMARY:
 
@@ -1801,26 +1401,6 @@ Link: https://clinicaltrials.gov/study/NCT07561242
 SUMMARY:
 
 
-## NCT07061366
-The Use of the Bambi-Belt in Exteremly Preterm Infants: an Implementation Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07061366
-
-SUMMARY:
-
-
-## NCT07349797
-An Open Label, Single-Center, Safety and Pharmacokinetic Study of Lumitrace® Injection (Relmapirazin) and the Use of the MediBeacon® Transdermal GFR System Using the TGFR Reusable Sensor With TGFR Disposable Ring for the Evaluation of Kidney Function in Patients With Heart Failure
-
-Intervention: : Lumitrace — 18.6 mg/mL in a 7.0 mL volume administered by intravenous injection over 30 - 60 seconds, followed by a 10 mL normal saline flush administered intravenously over 30 - 60 seconds
-: MediBeacon Transdermal Glomerular Filtration Rate Measurement System (tGFR) — Site staff will place and affix the tGFR reusable sensor and Disposable Ring for all enrolled participants. One sensor will be attached to the upper chest. An adhesive clip, surgical tape or other means may also be used to alleviate tension on the sensor cord. TGFR assessments will be collected for a minimum of 6 hours up to 8 hours post Lumitrace injection.
-: Iohexol — 1.5 mL of a 647 mg/mL solution administered by intravenous injection over 30 seconds, followed by a 10 mL normal saline flush administered intravenously over 30 -60 seconds
-Link: https://clinicaltrials.gov/study/NCT07349797
-
-SUMMARY:
-
-
 ## NCT06248957
 SYSTEMS-LEVEL ANALYSES OF IMMUNE DYSREGULATION
 
@@ -1856,15 +1436,6 @@ Transforming Healthcare in Post-Pandemic Recovery: Innovation in Process & Techn
 Intervention: : One-4-ALL Initiative — We can successfully implement a patient app that will be used by families to 1) increase throughput for all patients, including minoritized, low-income, and low health literacy patients, and 2) reduce administrative burdens on providers.
 : Control — Patients will receive standard of care.
 Link: https://clinicaltrials.gov/study/NCT05454969
-
-SUMMARY:
-
-
-## NCT07292766
-Metabolomic Profiling of Patients With Traumatic Brain Injury
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07292766
 
 SUMMARY:
 
@@ -2003,16 +1574,6 @@ Link: https://clinicaltrials.gov/study/NCT05859490
 SUMMARY:
 
 
-## NCT07241910
-A Phase I, Single-Center, Randomized, Double-Blind, Placebo-Controlled, Single-Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of SYH2061 in Healthy Subjects
-
-Intervention: : SYH2061 — subcutaneous injection
-: Placebo — subcutaneous injection
-Link: https://clinicaltrials.gov/study/NCT07241910
-
-SUMMARY:
-
-
 ## NCT05030220
 Association Between Serum Testosterone Levels and Cutibacterium Culture Positivity During Shoulder Arthroplasty
 
@@ -2040,16 +1601,6 @@ Link: https://clinicaltrials.gov/study/NCT06889805
 SUMMARY:
 
 
-## NCT07267559
-An Investigation of the Effects of Dual Orexin Antagonism on Emotional Processing and Learning in Healthy Individuals
-
-Intervention: : Daridorexant 50 mg — Acute (single dose) daridorexant encapsulated in an opaque capsule. Oral administration. Daridorexant (brand name Quviviq) is FDA-approved for the treatment of insomnia in adults.
-: Placebo — Lactose film-coated tablet will be encapsulated in an opaque capsule (identical to the experimental arm drug).
-Link: https://clinicaltrials.gov/study/NCT07267559
-
-SUMMARY:
-
-
 ## NCT06649253
 REALL CD9 : Molecular Mechanisms Involved in Relapses of Childhood B-acute Lymphoblastic Leukaemia, Role of Non-coding RNA in CD9 Gene Regulation
 
@@ -2073,24 +1624,6 @@ Predicting Future Errors During Skill Performance
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06707207
-
-SUMMARY:
-
-
-## NCT07345936
-Endoscopic Treatment of Post Surgical Biliary Tract Injury
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07345936
-
-SUMMARY:
-
-
-## NCT07048574
-TIDES 2.0: Prevalence and Longitudinal Course of Depression, Anxiety, and Behavior Problems in Children With Cystic Fibrosis Under 12 Years of Age
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07048574
 
 SUMMARY:
 

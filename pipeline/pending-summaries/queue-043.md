@@ -10,14 +10,6 @@ Link: https://clinicaltrials.gov/study/NCT07283081
 
 SUMMARY:
 
-## NCT07144228
-Validation of a Platelet Proteomic Assay for Diagnosing and Monitoring Prostate Cancer: A Prospective Study.
-
-Intervention: : HeLP TM — lab test for prostate cancer
-Link: https://clinicaltrials.gov/study/NCT07144228
-
-SUMMARY:
-
 ## NCT06106685
 Washed Microbiota Transplantation for Chronic Constipation in Adults: a Single-center, Randomized, Double-blind, Placebo-controlled, Dose-exploring Clinical Study
 
@@ -468,19 +460,6 @@ Intervention: : Single Dose Radiotherapy — Procedure: external-beam radiothera
 Link: https://clinicaltrials.gov/study/NCT07112781
 
 SUMMARY: Radiation for localized prostate cancer is usually given over many sessions. This study tests delivering the treatment in a single dose for low and intermediate risk disease, using a special system to keep the prostate from moving.
-
-## NCT07342582
-Identifying the Burden of Hospitalization Due to Rhinovirus (RV) in Children and Mechanisms of Pathogenesis Using Airway Molecular Profiling
-
-Intervention: : Nasal Swab Healthy Surveillance — Families will be asked to collect nasal swabs from their children during specified surveillance months (February, April, September, and December). Caregivers will be instructed to only collect surveillance samples during these months if and when children have been free of respiratory symptoms for at least two weeks prior to sampling. Caregiver surveys are part of quarterly surveillance.
-: Nasal Swab Sick Samples — Caregivers will be instructed to watch for respiratory symptoms and collect nasal swabs 24-48 hours after symptom onset. Caregiver surveys are part of sick sample collection
-: Nasal Swab Hospitalized Cohort — 2 nasal swabs collected upon consent, one anterior and one mid-turbinate
-: Sick Follow-up Survey — Caregivers are surveyed 7-13 days after sick sample collection
-: Older Cohort Control Group — Participants will be enrolled as needed based on enrollment of hospitalized patients
-: Procedural Comfort or Care — For hospitalized participants who opt to induce sputum, 3 medications will be used to obtain the sample, albuterol sulfate solution and hypertonic saline (3% solution) administered via nebulizer and and lidocaine spray (4% solution) via atomizer to the nose. For hospitalized participants with pneumonia who opt for research blood draw or induced sputum, optional administration of oral sucrose (Sweet-Ease) may occur at the discretion of the treating provider.
-Link: https://clinicaltrials.gov/study/NCT07342582
-
-SUMMARY:
 
 ## NCT07126158
 Phase II Study of Stereotactic Body Radiotherapy Plus FAK and RAF/MEK Inhibition in Advanced Pancreatic Adenocarcinoma
@@ -1305,18 +1284,6 @@ A Pilot Study Evaluating the Effects of a Dietary Supplement on Serum Biomarkers
 
 Intervention: : Dietary Supplement (Kids Multi & Omegas) — The intervention consists of a gummy dietary supplement administered orally to healthy children. Participants will be instructed to take two gummies once daily, with or without food, starting on Day 1 and continuing for a total duration of 4 weeks. The supplement contains vitamins, minerals, and omega-3 fatty acids, including vitamin D, vitamin B12, folate, and polyunsaturated fatty acids (DHA and EPA). The intervention is evaluated by measuring serum nutritional biomarkers at baseline and after 4 weeks of supplementation.
 Link: https://clinicaltrials.gov/study/NCT07385144
-
-SUMMARY:
-
-## NCT07063693
-Phase 1 Trial of ABY-029 Fluorescence in Patients With High-Grade Glioma
-
-Intervention: : ABY-029 — ABY-029 will be administered via single intravenous injection to subjects with high-grade glioma approximately 1-3 hours prior to surgery.
-
-All research procedures will occur during surgery. The research procedures involve image and measurement data collection and biopsy specimen sampling. Research data collection will occur at 3 or 4 time points during surgery using either standard-of-care tools and methods or non-significant risk experimental devices.
-
-No follow-up visit will be required of participants. Participants will be monitored for possible adverse events for approximately 30 days by the operating surgeon involved in the clinical trial procedures and through review of participant medical records.
-Link: https://clinicaltrials.gov/study/NCT07063693
 
 SUMMARY:
 

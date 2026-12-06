@@ -141,37 +141,6 @@ Link: https://clinicaltrials.gov/study/NCT06950073
 SUMMARY:
 
 
-## NCT07303257
-Quality of Life After Glaucoma Surgery: Evaluating the Patient Perspective Across Surgical Options - G-SCOPE (Glaucoma Surgery - Comparative Patient Evaluation)
-
-Intervention: : NEI-VFQ-25 (National Eye Institute Visual Function Questionnaire-25). — The NEI-VFQ-25 questionnaire, translated into French and validated by the French National Authority for Health (HAS), is used to assess quality of life related to visual function.
-
-This questionnaire includes 25 items divided into 11 subdomains assessing vision-related functioning and 1 subdomain assessing general health status (see appendix for the detailed list).
-
-The composite score ranges from 0 to 100, with lower scores indicating a poorer perceived level of health and visual functioning.
-Link: https://clinicaltrials.gov/study/NCT07303257
-
-SUMMARY:
-
-
-## NCT07056881
-Monotherapy vs Combination Therapy for Bone Infections Caused by Pseudomonas Aeruginosa
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07056881
-
-SUMMARY:
-
-
-## NCT07330011
-Inter- and Intra-observer Reliability of the Iowa Level of Assistance (ILoA) Scale for Measuring Postoperative Functional Recovery in Orthopedic Patients: an Observational Study
-
-Intervention: : staff training — A structured training session will be provided to all participating physiotherapists to review the content of the ILoA scale and standardize administration procedures. The training will be delivered by IOR-employed physiotherapists with documented experience in orthopedic patient assessment and in the use of the ILoA scale. For each scale item, potential sources of uncertainty and specific clinical scenarios will be discussed.
-Link: https://clinicaltrials.gov/study/NCT07330011
-
-SUMMARY:
-
-
 ## NCT06982508
 A Randomized, Double-Blind, Placebo-Controlled Parallel Trial to Assess the Effects of Obicetrapib on Levels of Antioxidants in Plasma and HDL Particles in Healthy Volunteers: The VERMEER Study
 
@@ -305,15 +274,6 @@ Link: https://clinicaltrials.gov/study/NCT06767579
 SUMMARY:
 
 
-## NCT07361445
-Agilis Radiofrequency Transseptal System Early Feasibility Study
-
-Intervention: : Transseptal procedure with Agilis RF TSP System. — Radiofrequency wire will be used for the transseptal procedure.
-Link: https://clinicaltrials.gov/study/NCT07361445
-
-SUMMARY:
-
-
 ## NCT06381037
 Quality of Life and Psychological Strengths of Older People: Assessment and Intervention
 
@@ -340,31 +300,6 @@ Study of B7-H3 Mediated Tumor Immune Response Using a Whole-Body Kinetic Approac
 
 Intervention: : [68Ga] B7H3 Affibody-BCH — An affibody structure specifically targeting B7H3 was developed based on the B7H3 binding domain, and it was structurally optimized to yield a small molecular agent, B7H3 Affibody-BCH, suitable for nuclear medical diagnostic and therapeutic uses targeting B7H3. By labeling with the radioactive isotope \^68Ga, this agent can be used for PET/CT diagnosis of solid tumors.
 Link: https://clinicaltrials.gov/study/NCT06454955
-
-SUMMARY:
-
-
-## NCT07181018
-Multimorbidity in Metabolic Syndrome: A Longitudinal Cohort Study in TWINS.PL
-
-Intervention: : Trial within cohort (TWIC) — Educational intervention based on a protocol specifically developed for the TWINS.PL cohort, aimed at activating and engaging the participant in the intervention process.
-
-Intervention group: Phenotypically concordant participants from the TWINS.PL STUDY cohort, randomized to receive an educational intervention designed to actively engage them in modifying selected health-relevant endpoints.
-
-Control group: The co-twin of the participant randomized to the intervention arm, serving as the control.
-
-1. TWINS-TWIC HL: Research Question: Does participation in a structured, participant-activating educational intervention program influence health literacy indicators among participants of the TWINS.PL study? Study Design: A randomized controlled trial embedded within a prospective observational twin cohort (TWiC study in a twin cohort).
-2. TWINS-TWIC DIET Research Question: Does participation in a structured, participant-activating educational intervention focused on dietary habits influence the
-Link: https://clinicaltrials.gov/study/NCT07181018
-
-SUMMARY:
-
-
-## NCT07250204
-A Study on Combined Low-pass Whole-genome and Methylome Testing of Bloody Nipple Discharge Specimens for Benign-Malignant Differentiation.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07250204
 
 SUMMARY:
 
@@ -428,16 +363,6 @@ High-resolution Multi-parametric Magnetic Resonance Imaging for Focal Epilepsy
 
 Intervention: : Magnetic Resonance Imaging — Subjects will undergo MRI scanning in our 3T machine with dedicated high resolution sequences (including 2D T1-weighted inversion recovery sequences, 3D FLAIR MRI whole brain, 3D T1-weighted Sagittal MPRAGE; plus other sequences for the clinical purpose of pre-operative planning as per consensus with referring doctor)
 Link: https://clinicaltrials.gov/study/NCT06550726
-
-SUMMARY:
-
-
-## NCT07254351
-Biomechanical Analysis of the Impact of Lower Limb Length Discrepancy on Hip and Lumbar Spine Joints in Children
-
-Intervention: : EOS Imaging System — Low-dose biplanar radiographs of the whole body in standing position (EOS Imaging System). At baseline, two EOS acquisitions will be performed in static standing position : one without compensation (natural position) and one with temporary orthopedic compensation (shoe lift under the shorter limb). At 24 months, one EOS acquisition will be performed without compensation. Each acquisition lasts a few seconds, with radiation exposure 5 to 10 times lower than conventional radiographs.
-: Force Platform (Bertec®, integrated into EOS cabin) — Ground reaction force (GRF) measurements obtained from a force platform integrated in the EOS cabin. The platform records weight distribution and center of pressure during static standing posture. Measurements are fully synchronized with EOS acquisitions, without additional time or discomfort for participants. At baseline, GRF measurements will be collected in two conditions (with and without orthopedic compensation). At 24 months, GRF measurements will be collected in the non-compensated condition.
-Link: https://clinicaltrials.gov/study/NCT07254351
 
 SUMMARY:
 
@@ -513,15 +438,6 @@ Intervention: : Busulfan (Busulfex) — Myeloablative conditioning: Busulfan (Bu
 
 Semustine (MeCCNU: 250 mg/m2 orally-3d)
 Link: https://clinicaltrials.gov/study/NCT06809712
-
-SUMMARY:
-
-
-## NCT07133087
-Body Awareness, Upper Extremity Function, and Quality of Life in Breast Cancer Survivors: A Case-Control Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07133087
 
 SUMMARY:
 
@@ -661,37 +577,6 @@ Link: https://clinicaltrials.gov/study/NCT06862453
 SUMMARY:
 
 
-## NCT07103993
-Food Intake and Thermogenesis in High Spinal Cord Injury
-
-Intervention: : Low meal condition — Participants will consume a standardized meal (500 grams) with a low nutrient modification one time at one visit. Participants will attend one visit per week for 3 weeks. Each is visit separated by one week and each visit will take approximately 6 hours
-: Moderate meal condition — Participants will consume a standardized meal (500 grams) with a moderate nutrient modification one time at one visit. Participants will attend one visit per week for 3 weeks. Each is visit separated by one week and each visit will take approximately 6 hours.
-: High meal condition — Participants will consume a standardized meal (500 grams) with a high nutrient modification one time at one visit. Participants will attend one visit per week for 3 weeks. Each is visit separated by one week and each visit will take approximately 6 hours.
-: Ad-libitum control condition — The ad-libitum meal consists of 600-700 g of a standardized control meal one time at all visits. Participants will attend one visit per week for 3 weeks. Each visit is separated by one week and each visit will take approximately 6 hours.
-Link: https://clinicaltrials.gov/study/NCT07103993
-
-SUMMARY:
-
-
-## NCT07290153
-Prospective Observational Study of Psychological State, Immunotherapy Response, and Multi-Omics Features in Triple-Negative Breast Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07290153
-
-SUMMARY:
-
-
-## NCT07149792
-A Multi-center RCT Clinical Trial on Personalized Precision Medicine for Patients With Psoriasis and Psoriatic Arthritis and Investigation on Cardiovascular Biomarkers
-
-Intervention: : Prescreen platform — Different biomarkers on PsO, PsA and paradoxical PsA
-: biologics treatment — All psoriasis patients are receiving biologics treatment
-Link: https://clinicaltrials.gov/study/NCT07149792
-
-SUMMARY:
-
-
 ## NCT05789108
 Deep Venous Thrombosis and Risk of Long Term Complications in Acutely Admitted Patients
 
@@ -768,29 +653,11 @@ Link: https://clinicaltrials.gov/study/NCT06253104
 SUMMARY:
 
 
-## NCT07081269
-Physical Fitness and Hot Executive Function in Alzheimer's Risk
-
-Intervention: : observation alone — No interventions will be conducted during the observation period, maintaining participants' normal daily living conditions.
-Link: https://clinicaltrials.gov/study/NCT07081269
-
-SUMMARY:
-
-
 ## NCT05992532
 GammaGA: Study of the Prevalence of Acid Sphingomyelinase Deficiency Disease (ASMD) and Gaucher Disease in Patients With Monoclonal Gammopathies and/or Multiple Myeloma
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05992532
-
-SUMMARY:
-
-
-## NCT07350083
-Promoting Parental and Child Mental Health Through Emotion-focused Parenting Programs: Adaptation, Implementation, and Evaluation of Tuning in to Kids® in Portugal
-
-Intervention: : Tuning in to Kids® — Tuning in to Kids® (TIK) is a manualized program delivered by trained facilitators (6 weekly - 2h - group sessions) and aimed to promote parents' emotion socialization practices that are supportive of the child's expression of emotion (emotion coaching; e.g., comforting, teaching constructive means of coping), while reducing unsupportive ESPP (emotion dismissing; e.g., punishing or minimizing). An additional booster session may be held after two months of program's conclusion. TIK includes strategies informed by emotion coaching principles, including psychoeducation, roleplays, video materials, mindfulness-based exercises, and group discussions. By addressing a core mechanism leading to different emotional and behavioral childhood disorders (i.e. difficulties in emotion regulation), TIK is susceptible to promoting children's long-term full potential and parental mental health outcomes.
-Link: https://clinicaltrials.gov/study/NCT07350083
 
 SUMMARY:
 
@@ -809,15 +676,6 @@ Whole-slide Image and CT Radiomics Based Deep Learning System for Prognosticatio
 
 Intervention: : Deep learning system for prognostication prediction in bladder cancer — develop and validate a deep learning system for prognostication prediction in bladder cancer based on CT radiomics and whole slide images.
 Link: https://clinicaltrials.gov/study/NCT06389019
-
-SUMMARY:
-
-
-## NCT07340385
-The Effects of Training History on Physiological and Biochemical Responses in Blood Flow Restriction Strength Training
-
-Intervention: : Blood Flow Restriction Training — Adaptation to blood flow restriction exercise training and the individually tailored occlusion pressure will be determined during the initial sessions. Occlusion pressure will be assessed while the participant is in a supine position by inflating a pneumatic cuff placed on the thigh until the tibial artery pulse is no longer detectable, which will be confirmed using a handheld Doppler device. To ensure safe adaptation to the training protocol, the pressure applied during the first two training sessions will be set below the individually determined target pressure. The full target occlusion pressure will be implemented starting from the third training session. For example, if the target pressure is determined as 300 mmHg, exercises will be performed at 200 mmHg during the first session and 250 mmHg during the second session. Blood flow restriction training principles will be applied during exercise loading. Four different types of exercises will be set up in four sets.
-Link: https://clinicaltrials.gov/study/NCT07340385
 
 SUMMARY:
 
@@ -917,34 +775,6 @@ Link: https://clinicaltrials.gov/study/NCT07652151
 SUMMARY:
 
 
-## NCT07357272
-A Cohort Study on Increasing Blood Pressure Benefits in Sleep Apnea Patients After CPAP Treatment
-
-Intervention: : continuous positive airway pressure — All will undergo auto-titrating CPAP for 3 months (≥4 h/night, ≥21 nights/month) with mask-fitting, education and side-effect management to maximize adherence.
-Link: https://clinicaltrials.gov/study/NCT07357272
-
-SUMMARY:
-
-
-## NCT07122739
-Reducing Spontaneous Recovery Using Functional Connectivity Based Real-time Functional Magnetic Resonance Imaging Neurofeedback Targeting the Memory Control Network
-
-Intervention: : Active Real-time fMRI Neurofeedback — Active neurofeedback to target a functional connection associated with increased memory control ability
-: Sham Real-time fMRI neurofeedback — Sham neurofeedback
-Link: https://clinicaltrials.gov/study/NCT07122739
-
-SUMMARY:
-
-
-## NCT07045857
-Recurrence of H Pylori : Incidence and Influential Factors in Sohag Government.
-
-Intervention: : follow up of patients that had H. Pylori infection and recieved medical treatment for recurrence — follow up of patients that had H. Pylori infection and recieved medical treatment for recurrence and influential factors for recurrence
-Link: https://clinicaltrials.gov/study/NCT07045857
-
-SUMMARY:
-
-
 ## NCT06482957
 CAUSAL: Cohort to Augment the Understanding of Sarcoma Survivorship Across the Lifespan
 
@@ -965,17 +795,6 @@ Study of Antitumor Immune Response Generated After Concurrent Chemo-radiotherapy
 
 Intervention: : Durvalumab — Chemo-radiotherapy + Durvalumab for non-resectable stage III NSCLC patients according to clinical practice of each participant hospital
 Link: https://clinicaltrials.gov/study/NCT06634199
-
-SUMMARY:
-
-
-## NCT07377162
-HYPERMIND - Hyperoxia Effects on Cerebral Hemodynamics
-
-Intervention: : Normobaric Hyperoxic Stimulus (NBHO) — The intervention consists of a short, controlled increase in the inspired oxygen fraction (FiO₂) delivered by the mechanical ventilator. Depending on baseline FiO₂, patients will receive: Depending on baseline FiO₂, patients will receive:
-
-Two-step NBHO (baseline FiO₂ \< 0.5): FiO₂ raised to 0.5 and then to 1.0 One-step NBHO (baseline FiO₂ ≥ 0.5): FiO₂ raised to 1.0 Each step includes 5 minutes to reach steady state followed by a 10-minute recording period. Cerebral blood flow velocity and autoregulation are continuously assessed using transcranial Doppler ultrasound.
-Link: https://clinicaltrials.gov/study/NCT07377162
 
 SUMMARY:
 
@@ -1052,39 +871,11 @@ Link: https://clinicaltrials.gov/study/NCT06125236
 SUMMARY:
 
 
-## NCT07188337
-Examining the Demographic, Clinical, and Laboratory Data of Patients With Diabetic Foot Ulcers Admitted to 5 Azar Hospital in 2024 (Registry Project)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07188337
-
-SUMMARY:
-
-
 ## NCT05520632
 Autism Spectrum Disorder: Brainstem Auditory Evoked Potential Findings and Behavioral Responses to Sounds
 
 Intervention: : Brainstem Auditory Evoked Potentials — Performing Brainstem Auditory Evoked Potentials under sedation
 Link: https://clinicaltrials.gov/study/NCT05520632
-
-SUMMARY:
-
-
-## NCT07331857
-First-in-Human Pilot Study for the Evaluation of Digma Medical's Endoscopic Gastrointestinal Ablation Device (EGAD) in the Esophagus
-
-Intervention: : Endoscopic Gastrointestinal Ablation Device (EGAD) — Application of different doses of laser energy in the ablation of esophageal mucosa using the Digma System and the EGAD procedure (Cohort A) followed by application of the optimal dose for treatment of patients with BE with LGD or HDG without a visible lesion (Cohort B).
-Link: https://clinicaltrials.gov/study/NCT07331857
-
-SUMMARY:
-
-
-## NCT07074145
-WEAVE NM Project: Heart Health and Nutrition for Life (HHNL)
-
-Intervention: : Heart Health and Nutrition for Life (HHNL) — The CHW-led educational intervention will draw on two evidence-based programs, Healthy for Life (American Heart Association) and Your Heart, Your Life (NHLBI). Both curricula are designed to be facilitated by community health workers/promotores de salud and have been tested in both English and Spanish. Study-adapted curricular elements will include 12 core educational activities, delivered in six, two-hour, in-person sessions. In the context of expected family and work obligations alongside limited resources of FNCH patients, the investigators anticipate structuring sessions over, at most, 2 months with a class size of approximately 5-15 patients. In the CHW-led educational intervention, participants will learn about topics such as understanding risk for heart disease, the importance of physical activity, affordable healthy eating, and how family members can support health.
-: Self-Measured Blood Pressure — Self-measured blood pressure (SMBP) is a proven, cost-effective strategy to improve blood pressure control by promoting patient engagement and medication adherence. All study participants will receive the same validated BP monitor, with cuff sizes adjusted as needed, selected from the US Blood Pressure Validated Device Listing. Patients will be trained using the AMA's 7-Step SMBP Quick Guide, consistent with FNCH clinical education practices. They will be asked to record baseline BP readings and complete at least one SMBP cycle per month during the 12-month study. Each cycle includes at least three consecutive days of morning and evening BP measurements.
-Link: https://clinicaltrials.gov/study/NCT07074145
 
 SUMMARY:
 
