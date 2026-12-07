@@ -748,15 +748,6 @@ Link: https://clinicaltrials.gov/study/NCT05666986
 SUMMARY:
 
 
-## NCT04891029
-Phase III Diagnostic Trial for Early Detection of Endometrial/Ovarian Cancer and Hereditary Predisposition of These Cancers
-
-Intervention: : DOvEEgene test — Women participating in the study will undergo a genomic uterine pap test, DOvEEgene test, for the screening of ovarian and endometrial cancers. Clinical tests will also be administered as a comparator (CA-125 blood test and TVUS).
-Link: https://clinicaltrials.gov/study/NCT04891029
-
-SUMMARY:
-
-
 ## NCT06197152
 Identification and Clinical Validation of Biomarkers Associated With Clinical Severity in Adults Infected With Respiratory Syncytial Virus
 
@@ -841,16 +832,6 @@ Prospective Multicenter Clinical Investigation Evaluating the Performance and Sa
 
 Intervention: : Measurement of peak nasal flow. — Peak nasal flow measurements will be performed before and after the first use of the spray at D0, as well as after the use of the spray at the medical office at D3 (only for arm A).
 Link: https://clinicaltrials.gov/study/NCT05494346
-
-SUMMARY:
-
-
-## NCT07393490
-The Effect of Apneic Oxygenation of the Non-ventilated Lung on the Expression of Hypoxia-inducible Factor-1 Alpha (HIF-1α) and Interleukin-6 (IL-6) in Lung Tissue During Lung Cancer Surgery.
-
-Intervention: : Apnoeic Oxygenation — Apneic oxygenation of the non-ventilated lung is applied during lung cancer surgery to maintain oxygenation and decrease inflammatory response while the lung is not mechanically ventilated.
-: Standard Ventilation — Standard ventilation is applied during lung cancer surgery according to routine clinical practice.
-Link: https://clinicaltrials.gov/study/NCT07393490
 
 SUMMARY:
 
@@ -1962,15 +1943,6 @@ Multicenter Cohort Study of Chemo-radiotherapy After Endoscopic Submucosal Disse
 
 Intervention: : chemo-radiation — different Chemo-radiotherapy regimen
 Link: https://clinicaltrials.gov/study/NCT06385717
-
-SUMMARY:
-
-
-## NCT04562623
-Prospective Study of Immune Alterations in Operable Breast and Ovarian Carcinoma
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04562623
 
 SUMMARY:
 

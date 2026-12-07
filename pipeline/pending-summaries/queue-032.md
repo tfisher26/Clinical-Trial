@@ -144,15 +144,6 @@ Link: https://clinicaltrials.gov/study/NCT07673016
 SUMMARY:
 
 
-## NCT04560517
-Study of Remission Factors in Anorexia Nervosa of Adult Women (REMANO)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04560517
-
-SUMMARY:
-
-
 ## NCT07814235
 Human Sperm Cryopreservation as an Alternative to the Decline of Sperm Quality With Aging
 

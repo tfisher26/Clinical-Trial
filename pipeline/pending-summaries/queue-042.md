@@ -2060,15 +2060,6 @@ Link: https://clinicaltrials.gov/study/NCT07402915
 
 SUMMARY:
 
-## NCT06666660
-Centrum; the Effect of Daily Intake of Multivitamin & Mineral Supplementation, on Biological Age in Relatively Healthy Middle-aged Individuals (CEDIRA)
-
-Intervention: : Multivitamin/Mineral supplements — Each participant will be given 180 MVM tablets in bottles at baseline visit, and another 180 tablets at 6-month visit. Participants will be advised to take 1 tablet orally daily, in the morning before food. Participants will be asked to return the remainder of dispensed MVM tablets, along with the bottle when they come for visit 2 and visit 3. This is done for investigational product accounting and checking for adherence to the assigned treatment arm.
-: Placebo — Each participant will be given 180 placebo tablets in bottles at baseline visit, and another 180 tablets at 6-month visit. Participants will be advised to take 1 tablet orally, daily, in the morning before food. Participants will be asked to return the remainder of dispensed placebo tablets, along with the bottle when they come for visit 2 and visit 3. This is done for investigational product accounting and checking for adherence to the assigned treatment arm. The placebo pills and bottles will be identical in appearance as MVM to ensure effective blinding.
-Link: https://clinicaltrials.gov/study/NCT06666660
-
-SUMMARY:
-
 ## NCT04935021
 Clinical Study Protocol of Transthyroxine Protein Amyloidosis Cardiomyopathy and Its Gene Carriers
 
@@ -2140,14 +2131,6 @@ Diabetic Foot Ulcer (DFU) Biofilm Infection and Recurrence
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05172089
-
-SUMMARY:
-
-## NCT06224764
-Assessment of the Impact of the Return Home of Premature Newborns With Intrauterine Growth Retardation Weighing Less Than 2 Kilos (Low Birth Weight) on Short- and Long-term Morbidity/Mortality
-
-Intervention: : Mother and Father questionnaires — Mother and Father questionnaires (on paper or by phone) and data collectionon newborns weighing less than 2 kilos (at discharge from birth to 11 months)
-Link: https://clinicaltrials.gov/study/NCT06224764
 
 SUMMARY:
 
@@ -2834,14 +2817,6 @@ Causal Dynamics of Human Amygdala-Prefrontal Circuits During Fear Extinction Lea
 Intervention: : Direct intracranial electrical stimulation — During a resting state and extinction learning phase, participants will receive electrical stimulation (single-pulse and/or high-frequency stimulation) through the intracranial electrodes while recording local field potentials from the neural networks. Direct electrical stimulation will be accomplished using FDA-approved equipment and stimulation protocols that are consistent with those used routinely for clinical purposes.
 : Fear conditioning — Participants will be involved in a Pavlovian fear conditioning/extinction experiment while recording local field potential signals from the neural networks. During the experiment, neutral stimuli will be paired with an aversive but not painful electric shock (via the surface skin of the hand/foot) or screeching sound.
 Link: https://clinicaltrials.gov/study/NCT07800455
-
-SUMMARY:
-
-## NCT06339957
-Title of Study: Eating Habits and Symptom Severity in Autoimmune Diseases: a Patient Survey
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06339957
 
 SUMMARY:
 

@@ -1399,15 +1399,6 @@ Link: https://clinicaltrials.gov/study/NCT07070362
 SUMMARY:
 
 
-## NCT04564781
-A Novel Multiplex Immunoassay for Predicting Intravesical BCG Response in Patients With Intermediate or High-risk Non-muscle Invasive Bladder Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04564781
-
-SUMMARY:
-
-
 ## NCT07423988
 Evaluation of Changes in Sleep Efficiency Among PIC DU MIDI Employees Between Nights Spent at Home (Without Increased Altitude) and Nights Spent in a Professional Environment Under High Altitude Conditions
 

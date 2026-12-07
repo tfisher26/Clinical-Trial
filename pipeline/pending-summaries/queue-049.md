@@ -3362,21 +3362,6 @@ Link: https://clinicaltrials.gov/study/NCT07400536
 
 SUMMARY:
 
-## NCT07400848
-Clinical Laboratory Evaluation, Assessment of Symptoms and Recovery in Patients With Post-COVID-19-Vaccination Syndrome
-
-Intervention: : Blood sampling and analysis — Blood sampling to analyze:
-
-1. Routine laboratory diagnostics including complete blood count, coagulation and inflammation markers (e.g., fibrinogen, von Willebrand Factor, D-dimer, Factor VIII, hsCRP, Troponin-T, NT-proBNP
-2. Platelet function analysis using the Multiplate Analyzer (ADPtest, ASPItest, TRAPtest)
-3. Blood morphology assessment using real-time confocal microscopy
-4. Endothelial activation (Syndecan-1, ICAM-1, PAI-1/tPA complex, Heparan sulfate)
-5. Complement activation (sC5b-9)
-: The continuous Reactive Hyperemia Index (InRHI) measured by EndoPAT — To assess endothelial function, participants undergo a non-invasive measurement using the EndoPAT device. This system evaluates vascular reactivity by continuously recording the peripheral arterial tone (PAT) signal via pneumatic finger probes placed on both index fingers. The total duration of the measurement is approximately 17 minutes. During the first 6 minutes, the baseline vascular tone is recorded at rest. This is followed by a 5-minute arterial occlusion phase, during which a blood pressure cuff on one arm (typically the non-dominant arm) is inflated to suprasystolic pressure to temporarily interrupt arterial blood flow. After the cuff is released, the reactive hyperemia response is recorded for an additional 6 minutes to assess endothelial-dependent vasodilation. The procedure is painless and well-tolerated. Participants may experience a mild tingling sensation in the occluded arm during the occlusion phase. No adverse effects are expected.
-Link: https://clinicaltrials.gov/study/NCT07400848
-
-SUMMARY:
-
 ## NCT07400926
 Clinical In-use Observational Trial to Evaluate the Updated Inserter for the Travoprost Intracameral Implant 75 mcg
 
@@ -6406,35 +6391,6 @@ Incidence, Risk Factors and Surgical Management of Incisional Hernias Following 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07451483
-
-SUMMARY:
-
-## NCT07451496
-PRecision gerOMedicinE: Tailored Healthy agEing With Lifestyle, sUpplements and drugS (PROMETHEUS)
-
-Intervention: : Sleep and dietary counseling — Sleep hygiene education and individualized dietary recommendations delivered throughout the intervention period.
-: Supervised exercise and exergaming program — Supervised dual-task cognitive-physical training with an exergaming component conducted three times per week, 60 minutes per session.
-: Motivational interviewing — Structured motivational interviewing sessions aimed at improving adherence to lifestyle and supplementation interventions conducted two times throughout the study.
-: Whey protein — Daily whey protein supplementation (GOLD STANDARD 100% ISOLATE, Optimum Nutrition) provided using a standard 30 g scoop (\~25 g protein). Dosage based on body weight:
-
-40-59 kg: 1 scoop/day
-
-60-89 kg: 1.5 scoops/day
-
-≥90 kg: 2 scoops/day
-: Creatine Monohydrate — Daily creatine supplementation (Micronized Creatine Monohydrate, Optimum Nutrition; 1.25 g per capsule). Dosage based on body weight:
-
-40-59 kg: 4 capsules/day
-
-60-89 kg: 6 capsules/day
-
-≥90 kg: 8 capsules/day
-: Fucoidan — Daily fucoidan supplementation (SIRT6Activator®, DoNotAge.org) at a dose of 2.4 g/day.
-: Urolithin A — Participants below the 50th percentile for normative muscle mass receive urolithin A (StanYouth™ Urolithin A, Bonerge) at 250 mg/day.
-: Nicotinamide Mononucleotide (NMN) — Participants below the 50th percentile for normative VO₂peak receive NMN (AbinoNutra® NMN, Abinopharm, Inc.) at 300 mg/day.
-: Multivitamin — Participants below the 50th percentile for normative cognitive performance receive a gender-specific multivitamin (Centrum), 1 tablet daily.
-: Ergothioneine — At the midpoint of the intervention (1 month), participants may receive ergothioneine (Dr.Ergo® L-ergothioneine) at 25 mg three times per week based on individual response.
-Link: https://clinicaltrials.gov/study/NCT07451496
 
 SUMMARY:
 

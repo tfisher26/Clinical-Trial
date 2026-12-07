@@ -103970,3 +103970,54 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT06008821
+Bilateral Paravertebral Blockade for Improvement of Quality of Recovery Following Cardiac Surgery (P-QOR): a Randomized Controlled Trial
+Conditions: cardiovascular/heart_diseases, other/postoperative_pain
+
+Inclusion criteria:
+"""
+* All adult (19 years or older)
+* English-speaking patients
+* Scheduled for elective cardiac surgery with full median sternotomy.
+
+Exclusion Criteria
+
+* Patient refusal, inability to provide consent
+* Mini-Cog© Score of 1-2
+* emergent surgery
+* infection at the site of injection
+* empyema
+* neoplastic mass in the paravertebral space
+* known preoperative coagulopathy
+* platelet count \< 50 x 109, INR or aPTT exceeding the upper range of normal in the absence of anticoagulant use, patients receiving anticoagulation medications or non-ASA anti-platelet medications that have not been stopped for the appropriate duration in accordance with American Society of Regional Anesthesia and Pain Medicine guidelines (20)
+* severe kyphoscoliosis or deformed spines or previous thoracic surgery
+* allergy to study medications
+* preoperative liver failure (as defined by Child-Pugh B or C)
+* chronic pain or opioid use history, alcohol or drug use disorders, major psychiatric or neurodevelopmental disorders
+* Moderate to severe pain at baseline.
+* preoperative renal failure (as defined by eGFR \< 30 mL/min/1.73 m2)
+* extremes of weight (BMI \> 40 kg/m2, and weight \< 50 kg)
+* Patients anticipated to require prolonged post-operative ventilation \> 24 hours after surgery
+
+  * High risk by Euroscore II \>=8%) (21-23)
+  * 3 or more major procedures
+  * Procedures requiring deep hypothermic circulatory arrest (DHCA)
+"""
+
+RELATIONSHIP:
+
+## NCT06161129
+Filter Lenses for the Prevention of Migraine Attacks - Effects of Blue Cut and FL-41 Filter Lenses
+Conditions: neurological/ophthalmoplegic_migraine, neurological/vision_disorders, other/headache
+
+Inclusion criteria:
+"""
+* Adult individuals below the age of 66.
+* Diagnosed with migraine by a neurologist.
+* Able to communicate in Danish
+* Able to voluntarily come to the clinic during an untreated migraine attack.
+* Must have had migraine attacks for more than 1 year.
+"""
+
+RELATIONSHIP:
+

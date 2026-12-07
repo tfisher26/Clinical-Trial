@@ -1275,18 +1275,6 @@ Link: https://clinicaltrials.gov/study/NCT06107608
 
 SUMMARY:
 
-## NCT06107673
-A Phase II Randomized, Non-inferiority Study Comparing the Efficacy and Safety of Dalpiciclib Combined With AI With Neoadjuvant Chemotherapy in ER+ HER2- Postmenopausal Breast Cancer Patients
-
-Intervention: : Dalpiciclib — Dalpiciclib: Take 125 mg once daily for 3 weeks, then stop for 1 week. Each cycle is completed in 4 weeks. It is recommended to take the medication approximately at the same time each day, with warm water, preferably on an empty stomach. Fasting for at least 1 hour before and after medication is advised.
-: Aromatase inhibitor — AI: Take according to the instructions provided.
-: Docetaxel injection — Administered as a 75 mg/m2 intravenous infusion over approximately 30 minutes. It is given every three weeks and dose reduction or treatment delay is allowed, up to a maximum delay of 3 weeks from the previous dose calculation. Treatment will be terminated if the delay exceeds this limit.
-: Epirubicin Hydrochloride Injection — Administered as a 75 mg/m2 intravenous infusion. It is given every three weeks and dose reduction or treatment delay is allowed, up to a maximum delay of 3 weeks from the previous dose calculation. Treatment will be terminated if the delay exceeds this limit.
-: Cyclophosphamide injection — Administered as a 500 mg/m2 intravenous infusion. It is given every three weeks and dose reduction or treatment delay is allowed, up to a maximum delay of 3 weeks from the previous dose calculation. Treatment will be terminated if the delay exceeds this limit.
-Link: https://clinicaltrials.gov/study/NCT06107673
-
-SUMMARY: ER positive, HER2 negative breast cancer in postmenopausal women is often treated before surgery. This study compares dalpiciclib with hormone therapy against chemotherapy.
-
 ## NCT06107764
 Cerebellar Modulation of Cognition in Psychosis
 
@@ -2670,14 +2658,6 @@ Intervention: : Bupivacaine Hydrochloride — Each subject will receive allocate
 Link: https://clinicaltrials.gov/study/NCT06146842
 
 SUMMARY:
-
-## NCT06147258
-The Impact of Expressive Emotional Writing on Facilitating Grief Resolution in Adults With Spinal Cord Injury
-
-Intervention: : expressive writing — A typical session will begin with the teaching artist (i.e., writing coach) introducing a new writing theme. Participants will have at least 20 minutes to write, and each session will include post-writing reflections and sharing, an undirected supportive interaction among participants.
-Link: https://clinicaltrials.gov/study/NCT06147258
-
-SUMMARY: People with spinal cord injury often grieve their losses. This study tests expressive emotional writing to help resolve grief.
 
 ## NCT06147973
 Wellness Achieved Through Changing Habits (WATCH): An Acceptance-Based Healthy Lifestyle Intervention for Diverse Adolescents
@@ -5682,14 +5662,6 @@ Link: https://clinicaltrials.gov/study/NCT06224283
 
 SUMMARY:
 
-## NCT06224764
-Assessment of the Impact of the Return Home of Premature Newborns With Intrauterine Growth Retardation Weighing Less Than 2 Kilos (Low Birth Weight) on Short- and Long-term Morbidity/Mortality
-
-Intervention: : Mother and Father questionnaires — Mother and Father questionnaires (on paper or by phone) and data collectionon newborns weighing less than 2 kilos (at discharge from birth to 11 months)
-Link: https://clinicaltrials.gov/study/NCT06224764
-
-SUMMARY:
-
 ## NCT06225050
 A Single-center Pilot Study Using TCRα/β and CD45RA Depleted Stem Cell Grafts From Haploidentical Donors for Hematopoietic Cell Transplantation in Adults(HAPLO2022)
 
@@ -6784,15 +6756,6 @@ Fluid removal will be suspended if severe metabolic disturbance (pH\>7.55 with H
 Haemodynamic status will be every 12 hours to detect side effects attributable to diuretic-induced fluid removal.
 : Usual care — Fluid management will be at the discretion of attending physician, who will be blinded to the patient's VeXUS score status.
 Link: https://clinicaltrials.gov/study/NCT06251713
-
-SUMMARY:
-
-## NCT06252220
-A Phase 1, Randomized, Placebo-Controlled, Double-Blind First in Human, Single and Multiple Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of DA-1726 in Participants With Obesity.
-
-Intervention: : DA-1726 — Active
-: Placebo to DA-1726 — Placebo
-Link: https://clinicaltrials.gov/study/NCT06252220
 
 SUMMARY:
 
@@ -10829,14 +10792,6 @@ Role of Mucosal Impedance Measurement for the Diagnosis of Gastroesophageal Refl
 
 Intervention: : MiVu — All patients will undergo mucosal impedance (MI) measurement using the MiVu™ Mucosal Integrity Testing System (Diversatek Healthcare, Inc.).
 Link: https://clinicaltrials.gov/study/NCT06339801
-
-SUMMARY:
-
-## NCT06339957
-Title of Study: Eating Habits and Symptom Severity in Autoimmune Diseases: a Patient Survey
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06339957
 
 SUMMARY:
 

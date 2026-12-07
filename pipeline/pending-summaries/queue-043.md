@@ -1489,33 +1489,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04560907
-Aquablation vs. Holmium Laser Enucleation of the Prostate in the Treatment of Benign Prostatic Hyperplasia in Medium to Large Size Prostates: A Prospective Randomized Trial
-
-Intervention: : Aquablation — By means of a high-pressure saline stream, parenchymal tissue of the prostate is removed endoscopically through a heat-free mechanism called hydrodissection. The intervention is supported by live ultrasound guidance and the required depth as well as the angle of the resection is planned out prior to the resection. The bladder is accessed using a 24-Fr hand-piece, which accommodates the scope. The handpiece is supported by an articulating arm attached to the operation table. Once placed in the optimal position, the system automatically adjusts the alignment as necessary.
-
-Hemostasis is consecutively achieved through diathermy and post procedure, a threeway catheter is inserted and bladder irrigation is initiated.
-: HoLEP — This is done endoscopically under general anesthesia the three lobes of the prostate that are cored out intact with the laser are pushed into the bladder before being morcellated by a special instrument inserted through the telescopic camera. A catheter is placed into the bladder to drain the urine while the raw surface heals, then left in place for around 24 hours before being removed on the day of discharge from hospital. Sterile saline fluid is also irrigated into the bladder through the catheter to dilute any blood in the urine and prevent clots from forming.
-Link: https://clinicaltrials.gov/study/NCT04560907
-
-SUMMARY: An enlarged prostate can make it hard to urinate. This study compares Aquablation, which removes prostate tissue with a high pressure water jet, with holmium laser surgery in men with medium to large prostates.
-
-## NCT04561518
-ConTTRibute: A Global Observational Multicenter Long-Term Study of Patients With Transthyretin (TTR)-Mediated Amyloidosis (ATTR Amyloidosis)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04561518
-
-SUMMARY:
-
-## NCT04562194
-NEVA ONE One-Pass Reperfusion With the NeVa Stent-Retriever EMEA Registry
-
-Intervention: : NeVa Stent Retriever — mechanical neurothrombectomy
-Link: https://clinicaltrials.gov/study/NCT04562194
-
-SUMMARY:
-
 ## NCT04565795
 URIPRENE: Clinical Study to Evaluate the Safety and Device Performance of the ADVA-Tec Uriprene® Degradable Temporary Ureteral Stent Following Uncomplicated Ureteroscopy
 
@@ -2377,14 +2350,6 @@ Novel Assessment of Synaptic Density in Progressive MS
 
 Intervention: : [F-18]SDM-8 — PET radiopharmaceutical. Subjects will undergo \[F-18\]SDM-8 PET Scanning to measure synaptic density.
 Link: https://clinicaltrials.gov/study/NCT04634994
-
-SUMMARY:
-
-## NCT04636684
-Prevalence and Significance of ATTR Aortic Valve Amyloidosis in Degenerative Aortic Stenosis
-
-Intervention: : Proteomic analysis — Proteomic analysis based on mass spectrometry on the sample of valve tissues.
-Link: https://clinicaltrials.gov/study/NCT04636684
 
 SUMMARY:
 
@@ -10170,15 +10135,6 @@ Intervention: : Spontaneous breathing trial — To perform cardiac and lung echo
 Link: https://clinicaltrials.gov/study/NCT05226247
 
 SUMMARY:
-
-## NCT05226624
-The Alberta Neonatal Abstinence Syndrome Mother-Baby Care ImprovEmeNT (NASCENT) Program: A Stepped Wedge Cluster Randomized Trial of a Hospital-level Neonatal Abstinence Syndrome Intervention
-
-Intervention: : Rooming-in care — Implementation of Rooming-in model of care
-: Baseline standard of care — Baseline standard of care
-Link: https://clinicaltrials.gov/study/NCT05226624
-
-SUMMARY: Babies exposed to opioids before birth can have withdrawal symptoms called neonatal abstinence syndrome. This study tests a hospital level mother and baby care improvement program for these families.
 
 ## NCT05227092
 3D OPTIMIZED WMN MPRAGE Increased Detection of Focal Spinal Cord Lesion in Multiple Sclerosis (WHINUME)

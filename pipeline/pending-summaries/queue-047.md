@@ -10928,14 +10928,6 @@ Link: https://clinicaltrials.gov/study/NCT06919003
 
 SUMMARY:
 
-## NCT06919042
-A Prospective Single-center Study for Evaluation of the Effectiveness of Pulsed Acoustic Cellular Expression Technology on Post-Operative Soft Tissue Fibrosis.
-
-Intervention: : Pulsed Acoustic Cellular Expression therapy — The therapy involves the delivery of targeted acoustic energy that initiates cellular mechanotransduction pathways, inducing beneficial biological responses such as enhanced angiogenesis, modulation of fibroblast proliferation and differentiation, and reorganization of aberrant extracellular matrix components.
-Link: https://clinicaltrials.gov/study/NCT06919042
-
-SUMMARY:
-
 ## NCT06919068
 Colonic Capsule Endoscopy for Screening of Neoplasms in Patients With Anaerobic Bacteremia
 
@@ -14910,16 +14902,6 @@ Link: https://clinicaltrials.gov/study/NCT06973278
 
 SUMMARY:
 
-## NCT06973408
-Switching to a Healthy and Sustainable Diet for Planetary and Human Health
-
-Intervention: : Behavioral Treatment — Behavioral support is designed to help participants adhere to the dietary recommendations through personalized coaching and motivational strategies. Participants engage in weekly or bi-weekly coaching sessions, either online or in person, where they receive guidance on overcoming challenges and maintaining dietary changes. The coaching incorporates evidence-based behavior change techniques, such as goal setting, self-monitoring, feedback on performance, problem-solving, and stimulus control. To further support behavior change, participants receive practical tools, including visual aids, educational videos, and structured meal planning resources. The overall goal of behavioral support is to encourage sustainable dietary habits by providing continuous encouragement and individualized strategies.
-: Food support — Food support, which is provided exclusively to participants in the Optimized Lifestyle Intervention Group, ensures that they have access to key foods required to meet dietary targets. These foods include whole grains such as whole grain bread, oats, and pasta; vegetables in both fresh and frozen forms; fruits and berries, including apples, pears, and frozen berries; legumes such as lentils, beans, and chickpeas; and seafood, including fatty fish, lean fish, and mussels. To facilitate adherence, participants also receive recipes and meal plans that incorporate these foods. Some fresh food items are made available at supermarkets near participants' residences to improve accessibility and convenience. Food support aims to reduce barriers to dietary change by ensuring that participants have the necessary ingredients to follow the SWITCH diet effectively.
-: Dietary Advice — Dietary advice consists of a simple document outlining the SWITCH diet, which is based on European and Nordic dietary guidelines. Participants receive this information in written form without any additional guidance, counseling, or support. The SWITCH diet emphasizes increased consumption of whole grains, vegetables, fruits, legumes, and seafood while limiting processed foods, added sugars, and excessive salt.
-Link: https://clinicaltrials.gov/study/NCT06973408
-
-SUMMARY:
-
 ## NCT06973824
 A Twenty-years' Experience in Pituitary Disease: Identification of Prognostic Factors in Pituitary Tumors
 
@@ -15374,14 +15356,6 @@ Use of a Decision Aid to Resolve Uncertainty About Radioactive Iodine Treatment 
 Intervention: : Decision Aid — The study intervention is a web-based decision aid (DA) developed by the study team. The Radioactive Iodine Decisions decision aid is designed as an educational tool to help patients have information about Radioactive Iodine and encourage them to talk with their medical team about this treatment decision.
 : Usual Care — Patients randomized in the Usual Care Condition arm will receive a link for the American Cancer Society website on Radioactive Iodine (Radioiodine) Therapy for Thyroid Cancer as our comparison.
 Link: https://clinicaltrials.gov/study/NCT06980103
-
-SUMMARY:
-
-## NCT06980116
-A Phase 1 Open-label, Multicenter, Dose Escalation Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of EXS73565 in Participants With Relapsed or Refractory B-cell Malignancies
-
-Intervention: : EXS73565 — EXS73565 oral administration
-Link: https://clinicaltrials.gov/study/NCT06980116
 
 SUMMARY:
 

@@ -11066,15 +11066,6 @@ Link: https://clinicaltrials.gov/study/NCT06666530
 
 SUMMARY:
 
-## NCT06666660
-Centrum; the Effect of Daily Intake of Multivitamin & Mineral Supplementation, on Biological Age in Relatively Healthy Middle-aged Individuals (CEDIRA)
-
-Intervention: : Multivitamin/Mineral supplements — Each participant will be given 180 MVM tablets in bottles at baseline visit, and another 180 tablets at 6-month visit. Participants will be advised to take 1 tablet orally daily, in the morning before food. Participants will be asked to return the remainder of dispensed MVM tablets, along with the bottle when they come for visit 2 and visit 3. This is done for investigational product accounting and checking for adherence to the assigned treatment arm.
-: Placebo — Each participant will be given 180 placebo tablets in bottles at baseline visit, and another 180 tablets at 6-month visit. Participants will be advised to take 1 tablet orally, daily, in the morning before food. Participants will be asked to return the remainder of dispensed placebo tablets, along with the bottle when they come for visit 2 and visit 3. This is done for investigational product accounting and checking for adherence to the assigned treatment arm. The placebo pills and bottles will be identical in appearance as MVM to ensure effective blinding.
-Link: https://clinicaltrials.gov/study/NCT06666660
-
-SUMMARY:
-
 ## NCT06666764
 Adjuvant Normobaric Hyperoxia in Acute Ischemic Stroke Patients Transferred for Thrombectomy
 

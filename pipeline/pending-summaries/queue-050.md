@@ -7101,15 +7101,6 @@ Link: https://clinicaltrials.gov/study/NCT07567625
 
 SUMMARY:
 
-## NCT07567872
-A Phase I Study to Evaluate Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of HRS-9821 Powder for Inhalation Administered as a Single Dose in Healthy Participants and Multiple Doses in Patients With COPD
-
-Intervention: : HRS-9821 Powder for Inhalation — HRS-9821 Powder for Inhalation
-: Placebo — placebo for HRS-9821 Powder Inhalation
-Link: https://clinicaltrials.gov/study/NCT07567872
-
-SUMMARY:
-
 ## NCT07568028
 Examining Multilevel Factors Affecting Participation in Physical Activity Among Adolescents With Type 1 Diabetes Using the Socio-Ecological Model
 
