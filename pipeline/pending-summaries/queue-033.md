@@ -3653,15 +3653,6 @@ Link: https://clinicaltrials.gov/study/NCT07522203
 SUMMARY:
 
 
-## NCT05277558
-Brain Health Across the Metabolic Continuum in Youth at Risk for Type 2 Diabetes (T2D)
-
-Intervention: : Observational — Investigators are observing brain health over time (21 months) in these groups
-Link: https://clinicaltrials.gov/study/NCT05277558
-
-SUMMARY:
-
-
 ## NCT06690593
 Gut Microbiota Profiling in Patients With Monoclonal Gammopathy: Implications for Disease Pathogenesis and Progression
 

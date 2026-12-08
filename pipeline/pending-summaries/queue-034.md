@@ -4396,15 +4396,6 @@ Link: https://clinicaltrials.gov/study/NCT05847465
 SUMMARY:
 
 
-## NCT07237009
-Effects of Personalized Reminiscence Sessions Delivered by a Digital Conversational Agent to Patients With Neurocognitive Disorders
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07237009
-
-SUMMARY:
-
-
 ## NCT06314529
 Long-term Follow-up Study of BHC001 in the Treatment of Transfusion-dependent β-thalassemia
 

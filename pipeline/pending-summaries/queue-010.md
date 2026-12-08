@@ -405,15 +405,6 @@ Link: https://clinicaltrials.gov/study/NCT05866835
 SUMMARY:
 
 
-## NCT06794489
-Longitudinal Biomarkers With Selected Outcome Measures In CMT
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06794489
-
-SUMMARY:
-
-
 ## NCT05531461
 COGNITIVE Study- Cognition and Imaging With Tigertriever
 

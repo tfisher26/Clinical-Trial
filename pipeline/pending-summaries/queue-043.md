@@ -1489,14 +1489,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04565795
-URIPRENE: Clinical Study to Evaluate the Safety and Device Performance of the ADVA-Tec Uriprene® Degradable Temporary Ureteral Stent Following Uncomplicated Ureteroscopy
-
-Intervention: : Uriprene® Degradable Temporary Ureteral Stent — Assess adequate intervention-free drainage during use and the time to complete degradation or the passage of stent fragments/segments from the urinary system by radiological assessment.
-Link: https://clinicaltrials.gov/study/NCT04565795
-
-SUMMARY: A stent is often placed in the ureter, the tube from the kidney to the bladder, after a scope procedure called ureteroscopy. This study tests the safety and performance of a temporary ureteral stent that breaks down on its own.
-
 ## NCT04566744
 NeuroCognitive Bases of Tool Use
 
@@ -9558,14 +9550,6 @@ Link: https://clinicaltrials.gov/study/NCT05187312
 
 SUMMARY:
 
-## NCT05187897
-CHV-NEO: Community-based Digital Communication to Support Neonatal Health
-
-Intervention: : CHV-NEO — CHV-NEO is a two-way SMS platform that supports communication between mothers and community health volunteers between home visits. The platform engages mothers with SMS communication and brings timely information and support - asking critical questions at crucial times in order to assess the needs and health of newborns and assist in care seeking decisions. The CHV-NEO SMS intervention is integrated into the current digital community health toolkit (dCHT) to support CHV workflow.
-Link: https://clinicaltrials.gov/study/NCT05187897
-
-SUMMARY: Newborns need close care and support in their first weeks of life. This study tests CHV-NEO, a two way text message platform that connects mothers with community health workers to support newborn health.
-
 ## NCT05188079
 Effect of Acute Nitrate Supplementation on Vascular Function in Hispanic, Black and White Population
 
@@ -9786,14 +9770,6 @@ Intervention: : Home visits — Home visits entail a visit a children's home eve
 Link: https://clinicaltrials.gov/study/NCT05202106
 
 SUMMARY:
-
-## NCT05203120
-A National Phase II Study of Proton Therapy in Hepatocellular Carcinoma
-
-Intervention: : Proton therapy — All patients will receive proton therapy 67.5Gy/15fx
-Link: https://clinicaltrials.gov/study/NCT05203120
-
-SUMMARY: Hepatocellular carcinoma is the most common type of liver cancer. This study tests proton therapy, a precise form of radiation, given in 15 sessions to people with liver cancer.
 
 ## NCT05203640
 Acute Glycemic Effects of Resistance Exercise in Post-menopausal Women With Type 1 Diabetes

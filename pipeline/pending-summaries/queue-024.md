@@ -1948,15 +1948,6 @@ Link: https://clinicaltrials.gov/study/NCT07516028
 SUMMARY:
 
 
-## NCT06872242
-Italian PheNotypes Obstructive Sleep Apnea Study
-
-Intervention: : Polysomnography — Polysomnography after enrollment for suspected obstructive sleep apnea
-Link: https://clinicaltrials.gov/study/NCT06872242
-
-SUMMARY:
-
-
 ## NCT05012033
 Evaluation of High Dose Prednisolone Pharmacokinetics in the Acute and Chronic Setting
 

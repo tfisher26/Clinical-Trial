@@ -104021,3 +104021,45 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT05448066
+Molecular Allergen Based Diagnosis Impact on Clinical Efficacy of Aeroallergen Immunotherapy- a Pragmatic Randomized Clinical Trial
+Conditions: respiratory/asthma, respiratory/rhinitis_allergic
+
+Inclusion criteria:
+"""
+* Individuals with medical indication for aeroallergen immunotherapy(AIT) for allergic rhinoconjunctivitis or asthma, accordingly to the AIT guidelines;
+* Over 5 years of age;
+* Evidence of IgE-sensitization (positive skin prick tests and / or serum specific-IgE)
+* Patients have indication to AIT to house dust mites and/or grass pollen, association with other allergens is not an exclusion criteria
+"""
+
+RELATIONSHIP:
+
+## NCT05635344
+A Feasibility Window Study of Pembrolizumab Prior to Second Evacuation for Post-molar Gestational Trophoblastic Neoplasia
+Conditions: cancer/gestational_trophoblastic_disease, renal/gestational_trophoblastic_disease
+
+Inclusion criteria:
+"""
+1. Written informed consent prior to initiation of any study procedures and willingness and ability to comply with the study schedule.
+2. Age ≥18yrs
+3. Postmolar GTN defined as recurrence or persistence of histologically confirmed CHM after primary surgical evacuation with no intervening treatment.
+4. Postmolar GTN defined as plateau or rising human chorionic gonadotropin (hCG). Plateaued hCG is defined as four or more equivalent values of hCG over at least 3 weeks. Rising hCG is defined as two consecutive rises in hCG of 10% or greater over at least 2 weeks.
+5. hCG under 20,000 IU/L
+6. Low risk disease as defined by the Federation of Obstetrics and Gynecology (FIGO) 2000 risk scoring criteria (score of 6 or less)
+7. No metastatic disease on chest X-ray.
+8. Eastern Cooperative Oncology Group (ECOG) performance status of 0-1
+9. Disease present within the uterine cavity not within 5mm of the serosal surface.
+10. Adequate bone marrow reserve or organ function as defined by any one of the following parameters:
+
+    * Absolute neutrophil count ≥ 1.5 x 10\^9 /L;
+    * Platelet count ≥ 100 x 10\^9 /L;
+    * Haemoglobin ≥ 9.0 g/dL (may have been blood transfused)
+    * Creatinine clearance ≥ 30 ml/min (Cockcroft-Gault formula)
+    * Serum bilirubin ≤ 1.5 x ULN
+    * AST/ALT ≤ 2.5 X ULN
+11. All patients must agree to a highly effective method of contraception, or to complete abstinence\* for 1 year following second evacuation. This is standard practice following second evacuation of GTN because hCG levels rise in pregnancy thus masking a potential cancer recurrence
+"""
+
+RELATIONSHIP:
+

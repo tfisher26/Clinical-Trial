@@ -702,16 +702,6 @@ Link: https://clinicaltrials.gov/study/NCT06958991
 SUMMARY:
 
 
-## NCT07673458
-A Phase I Clinical Trial to Evaluate the Safety, Tolerability, and Pharmacokinetics of YR001 Topical Ointment in Healthy Chinese Participants: A Randomized, Double-Blind, Parallel-Group, Vehicle-Controlled Study.
-
-Intervention: : PA032 — YR001 ointment containing 2% PA032 (Kv1.3 potassium channel blocker) for topical application
-: Vehicle Ointment — Matching vehicle ointment without active ingredient (identical appearance, packaging, and administration)
-Link: https://clinicaltrials.gov/study/NCT07673458
-
-SUMMARY:
-
-
 ## NCT07620626
 A Real-World Study of Intrasaccular Flow Disruption Devices for the Treatment of Intracranial Aneurysms
 

@@ -1032,15 +1032,6 @@ Link: https://clinicaltrials.gov/study/NCT06860932
 SUMMARY:
 
 
-## NCT06174389
-Physiological Changes Underlying the Weight Loss Plateau in Human
-
-Intervention: : Behavioral Weight Loss Program — Behavioral Weight Loss Program is a modified version of the Diabetes Prevention Program.
-Link: https://clinicaltrials.gov/study/NCT06174389
-
-SUMMARY:
-
-
 ## NCT07576101
 Effect of Low Blood Flow Restriction Training on Nonspecific Low Back Pain Patients
 
@@ -2894,21 +2885,6 @@ Exploring the Influence of GLP-1 Medication on Food Attitudes and Selection in a
 
 Intervention: : GLP-1 Medication Initiation — One visit before starting GLP-1 medication and one visit 3 months after. No other changes administered between visits.
 Link: https://clinicaltrials.gov/study/NCT06843512
-
-SUMMARY:
-
-
-## NCT07084727
-Retinal Biomarkers as a Tool for Early Detection of Endothelial Dysfunction in Women With Preeclampsia
-
-Intervention: : Arterial stiffness — Non-invasive test. A blood pressure cuff and tonometer (a type of pen placed on the neck) are used to measure the speed at which a pressure wave propagates from one place to another.
-
-Every time the heart contracts, a pressure wave is generated that propagates from the heart to the blood vessels at a certain speed. The stiffer the blood vessels, the faster the wave propagates.
-: Flow-meditad dilatation — This study measures the capacity with which blood vessels expand when we briefly cut off blood flow. The endothelium, the inner layer of blood vessels, regulates this expansion. By ultrasound, we measure the difference in diameter of the elbow artery. To cut off the blood flow, we clamp the forearm with a blood pressure cuff for 5 minutes.
-
-When the blood pressure cuff is released, it triggers increased blood flow in the arm, causing the blood vessels to expand. We record this expansion using the above techniques.
-: Dynamic retinal vessel analyzer — Eye imaging measures the capacity with which your blood vessels in the retina can expand in response to a flicker light stimulation.
-Link: https://clinicaltrials.gov/study/NCT07084727
 
 SUMMARY:
 

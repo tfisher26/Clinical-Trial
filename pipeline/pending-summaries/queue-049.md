@@ -899,15 +899,6 @@ Link: https://clinicaltrials.gov/study/NCT07280416
 
 SUMMARY:
 
-## NCT07280455
-The Effectiveness of Gold Fixed Retainers Compared to Conventional Stainless Steel Retainers: A Randomized Clinical Trial
-
-Intervention: : Gold-coated fixed retainer wire — Participants will receive a bonded mandibular fixed retainer extending canine-to-canine. The retainer will be fabricated using a gold-coated retainer wire and bonded to the lingual surfaces of the mandibular anterior teeth using standard orthodontic bonding procedures. After placement, participants will be followed at scheduled visits (baseline and follow-ups at 1 month, 3 months, and 6 months) to evaluate clinical stability and retainer performance. At each follow-up visit, the retainer will be clinically examined for integrity, and any failure/complication events will be recorded (e.g., debonding/loosening, fracture, or need for repair). Clinical outcome assessments will include mandibular anterior alignment/stability (Little's Irregularity Index), periodontal indices, and occlusal assessment, Microbiological sampling will consist of plaque/swab samples collected at each follow-up visit.
-: Stainless steel fixed retainer wire — Participants will receive a bonded mandibular fixed retainer extending canine-to-canine. The retainer will be fabricated using a conventional stainless steel retainer wire and bonded to the lingual surfaces of the mandibular anterior teeth using standard orthodontic bonding procedures. After placement, participants will be followed at scheduled visits (baseline and follow-ups at, 1 month, 3 months, and 6 months) to evaluate clinical stability and retainer performance. At each follow-up visit, the retainer will be clinically examined for integrity, and any failure/complication events will be recorded (e.g., debonding/loosening, fracture, or need for repair). Clinical outcome assessments will include mandibular anterior alignment/stability (Little's Irregularity Index), periodontal indices, and occlusal assessment. Microbiological sampling will consist of plaque/swab samples collected at each follow-up visit.
-Link: https://clinicaltrials.gov/study/NCT07280455
-
-SUMMARY:
-
 ## NCT07280702
 Deucravacitinib-TNFi Combination Therapy for Difficult-to-Control Psoriatic Disease
 
@@ -2003,17 +1994,6 @@ A Phase 1/2, Multi-Center, Open-Label Study to Evaluate the Safety, Tolerability
 Intervention: : LNTH2403 Phase 1 dose — LNTH-2403 administered once every 8 weeks, with the potential to explore other dosing schedules based on observed radiation dosimetry and PK parameters and safety and tolerability data.
 : Phase 2; LNTH2403 a single agent recommended phase 2 dose (RP2D). — Once the RP2D is selected, phase 2 will commence
 Link: https://clinicaltrials.gov/study/NCT07357519
-
-SUMMARY:
-
-## NCT07357610
-An Open-Label Drug Interaction Clinical Study to Evaluate Itraconazole, Rifampin, Midazolam and SIM0270 in Chinese Healthy Adult Participants
-
-Intervention: : SIM0270 — oral
-: itraconazole — oral
-: Rifampin — oral
-: midazolam — oral
-Link: https://clinicaltrials.gov/study/NCT07357610
 
 SUMMARY:
 
@@ -6562,15 +6542,6 @@ Link: https://clinicaltrials.gov/study/NCT07453992
 
 SUMMARY:
 
-## NCT07454070
-Efficacy of Transcutaneous Auricular Vagus Nerve Stimulation on Alleviating Major Depressive Disorder in Patients With Acute Coronary Syndrome After Percutaneous Coronary Intervention:A Prospective, Double-Blind,Randomized Controlled Study
-
-Intervention: : Transcutaneous Auricular Vagus Nerve Stimulation (taVNS) Intervention — Transcutaneous auricular vagus nerve stimulation (taVNS) is delivered to the cymba conchae of the ear using a dedicated stimulator device, with parameters set as 20 Hz frequency, 0.5-3mA intensity, 20 minutes per session, twice daily for 8 weeks.
-: sham Transcutaneous Auricular Vagus Nerve Stimulation (taVNS) Control — sham Transcutaneous Auricular Vagus Nerve Stimulation Control treatment with the same device of active stimulation group, wearing method, and parameter adjustments as active stimulation group However, stimulation will only be delivered for the first 5 seconds, with no subsequent electrical output. Treatment frequency will be identical to that of active stimulation group.
-Link: https://clinicaltrials.gov/study/NCT07454070
-
-SUMMARY:
-
 ## NCT07454161
 Bleeding Disorder of Unknown Cause In the Netherlands (BDUC-iN Study)
 
@@ -8182,14 +8153,6 @@ Intervention: : ALT001 — "ALT001" is a nerve repair protein developed by Darwi
 
 Intravenous administration of ALT001 was given to each MSA patient in the intervention group, with intravenous administration on days 1 to 14, 31 to 44±3 and 61 to 74±5, and treatment was given once a day. Intravenous administration: ALT001 (130 μg/branch) was dissolved in 100 ml sodium chloride injection, which was completed in about 30-40 minutes.
 Link: https://clinicaltrials.gov/study/NCT07476352
-
-SUMMARY:
-
-## NCT07476365
-A Multi-omic Approach to the Identification of Novel Biomarkers in Early Charcot-Marie-Tooth 1A Disease (CMT1A) (CMT-MODs)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07476365
 
 SUMMARY:
 

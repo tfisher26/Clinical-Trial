@@ -724,16 +724,6 @@ Link: https://clinicaltrials.gov/study/NCT05546138
 SUMMARY:
 
 
-## NCT07227883
-Blinded, Randomized, Controlled, Trial to Evaluate the Efficacy and Safety of Autologous Hair Follicle Secretome for Facial Rejuvenation
-
-Intervention: : Autologous Hair Follicle-Derived Secretome — This interventional product is a secretome derived from the stem cells that reside in the hair follicle.
-: Control Saline — Saline solution will be the placebo control. The active is diluted with saline so this is an appropriate control.
-Link: https://clinicaltrials.gov/study/NCT07227883
-
-SUMMARY:
-
-
 ## NCT07338370
 Relation Between Prostaglandin E2 Metabolite Levels and the Development of Hemodynamically Significant Patent Ductus Arteriosus in Preterm Neonates
 

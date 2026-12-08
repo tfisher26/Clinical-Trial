@@ -107,15 +107,6 @@ Link: https://clinicaltrials.gov/study/NCT06997055
 
 SUMMARY:
 
-## NCT06997627
-An Open(Part 1), Single-arm(Part 1), Randomized(Part 2), Double-blind(Part 2), Active-controlled(Part 2) Phase I/II Clinical Trial to Evaluate the Safety and Efficacy (Immunogenicity) of GC3111B in Healthy Adults
-
-Intervention: : GC3111B — 0.5 mL, Intramuscular injection
-: Boostrix® — 0.5 mL, Intramuscular injection
-Link: https://clinicaltrials.gov/study/NCT06997627
-
-SUMMARY:
-
 ## NCT06997809
 ENDometriosis: Evaluation of Detection and Need for ALGOlogic Care Before Surgery
 
@@ -637,15 +628,6 @@ Effectiveness and Cost-effectiveness of a Community-based Nine-week Multi-compon
 Intervention: : Cycle Nation — Participants will be asked to attend nine weekly 90-minute face-to-face sessions, delivered by trained facilitators at community cycling organisations. Sessions include off road cycling skills and on-road group rides, behaviour change techniques (e.g. goal setting), and bicycle maintenance training. Two extra group rides will be offered during the programme for additional practice, along with two catch-up sessions at the end for those who missed any content. Participants will be added to a WhatsApp group to encourage peer communication. Bicycles, helmets, and locks will be loaned to participants for 10-12 weeks to support participation.
 : Cycling Scotland standard cycling session — Participants will be asked to participate in Cycling Scotland's 'Introduction to On-Road Cycling' a single 2-2.5-hour session that is offered as standard. The session covers key cycling skills such as hazard awareness, road positioning, and communicating with other road users. Activities are tailored to participants' needs and may include navigating junctions, using shared infrastructure, and performing U-turns. Bicycles and helmets will be provided for the session.
 Link: https://clinicaltrials.gov/study/NCT07005674
-
-SUMMARY:
-
-## NCT07005713
-A Phase 1b Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Multiple- Ascending Doses of BGB-16673 in Patients With Chronic Spontaneous Urticaria and in Healthy Participants
-
-Intervention: : Tacabrutideg — Administered orally
-: Placebo — Administered orally
-Link: https://clinicaltrials.gov/study/NCT07005713
 
 SUMMARY:
 
@@ -2698,15 +2680,6 @@ Evaluating Immune Responses to Dengue and Sepsis in Hospitalized Patients in Cam
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07040202
-
-SUMMARY:
-
-## NCT07042126
-A Multi-Center, Randomized, Double-Blind, Placebo-Ccontrolled Phase Ⅲ Clinical Trail， to Evaluate the Efficacy and Safety of 611 (Recombinant Humanized Anti-interleukin-4 Receptor Alpha IgG4 Monoclonal Antibody) in Chinese Adolescents (12 Years Old≤Age < 18 Years Old) With Moderate to Severe Atopic Dermatitis (AD)
-
-Intervention: : 611 — Double blind treatment period : 611 600 mg/450 mg at day 1，then 300 mg subcutaneous injection Q2W thereafter until week 16 Maintenance treatment period : 611 300 mg subcutaneous injection Q2W/Q3W until week 52.（The subjects in the placebo group during the double-blind treatment period need to be given a loading dose at week 16.）
-: Matching placebo — Double blind treatment period : placebo subcutaneous injection Q2W until week 16.
-Link: https://clinicaltrials.gov/study/NCT07042126
 
 SUMMARY:
 

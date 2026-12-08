@@ -15521,14 +15521,6 @@ Link: https://clinicaltrials.gov/study/NCT06982339
 
 SUMMARY:
 
-## NCT06982469
-Magnetic Resonance Imaging (MRI)/ Positron Emission Tomography (PET) Prostate-specific Membrane Antigen (PSMA) -Based Phase I-II Study of Salvage HDR Brachytherapy and External Beam Irradiation In Isolated Tumor Bed Relapses After Radical Prostatectomy
-
-Intervention: : Brachytherapy — HDR brachytherapy
-Link: https://clinicaltrials.gov/study/NCT06982469
-
-SUMMARY:
-
 ## NCT06982885
 Clinical Study on the Diagnosis of Colorectal Lesions by Real-time Artificial Intelligence Assisted Endocytoscopy Combined With Narrow Band Imaging
 

@@ -1632,15 +1632,6 @@ Link: https://clinicaltrials.gov/study/NCT06346639
 SUMMARY:
 
 
-## NCT04564989
-LCCC 2044: Prospective Observational Study to Validate Circulating HPVDNA and Prognostic Genomic Biomarkers in HPV-associated OPSCC
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04564989
-
-SUMMARY:
-
-
 ## NCT07419633
 The Effects of Beta-Hydroxy-Beta-methylbutyrate (HMB) and/or 2-hydroxybenzylamine (2-HOBA) on Markers of Health Span in Older Adults. A Randomized Control Trial.
 

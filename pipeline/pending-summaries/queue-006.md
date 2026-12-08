@@ -254,15 +254,6 @@ Link: https://clinicaltrials.gov/study/NCT06724315
 SUMMARY:
 
 
-## NCT07623252
-A Multicenter Prospective Diagnostic Accuracy Study of the 2022 International Criteria for Optic Neuritis and an Antibody-Stratified Adjunct in Acute or Subacute Visual Loss When Optic Neuritis Is Suspected in China
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07623252
-
-SUMMARY:
-
-
 ## NCT07017842
 PREDICT-H Study: Prospective Research on Essential Determinants Influencing Complication Trends in Hypospadias - a Landmark Prospective Multicenter Cohort Study Aimed at Improving Outcome Prediction in Hypospadias Surgery
 
@@ -5313,17 +5304,6 @@ Intervention: : Computed Tomography — Undergo CT scan
 : Gallium Ga 68-DOTA-FAPI-04 — Given IV
 : Positron Emission Tomography — Undergo PET scan
 Link: https://clinicaltrials.gov/study/NCT07132645
-
-SUMMARY:
-
-## NCT07132762
-The Effect of Extracorporeal Shock Wave Therapy (ESWT) Added to Conservative Treatment on Pain, Disability, and Ultrasonographic Outcomes in Chronic Low Back Pain: A Randomized Controlled Trial
-
-Intervention: : Radial Extracorporeal Shock Wave Therapy — A total of 6 sessions of ESWT, applied twice a week. Each ESWT session will last approximately 15 minutes. ESWT will be administered with the patient in the prone position, using an energy density of 0.15 mJ/mm², at 4 Hz frequency, and 1,500 shock waves per session.
-
-The ESWT application will be performed on the right and left paravertebral muscles between the L3 and S1 segments.
-: Conventional rehabilitation — A total of 15 sessions of conventional physical therapy will be administered, five times per week. Each session will include 20 minutes of hot pack application, 20 minutes of conventional transcutaneous electrical nerve stimulation (TENS), 5 minutes of ultrasound therapy at 1.5 W/cm², and core stabilization exercises performed under the supervision of a physiotherapist. The treatment will be applied over a total period of 3 weeks.
-Link: https://clinicaltrials.gov/study/NCT07132762
 
 SUMMARY:
 
@@ -18215,15 +18195,6 @@ Link: https://clinicaltrials.gov/study/NCT07250633
 
 SUMMARY:
 
-## NCT07250672
-Examining the Effect of Action Observation Training Using Patient-Specific 3D Records in Parkinson's Patients
-
-Intervention: : Patient-Specific VR Action Observation Training — Participants will receive immersive VR action observation training using their own 3D motion recordings captured with an Insta360 camera (Arashi Vision Inc., Shenzhen, China). In Parkinson's patients, only the initial movement sequences without bradykinetic slowing will be selected, and these will be extended to the desired duration using loop playback or ping-pong loop playback in the device's proprietary software. The action observation protocol will consist of the following one-minute tasks: (1) total finger abduction and adduction, (2) fist making and opening, (3) wrist flexion and extension, (4) forearm pronation and supination, and (5) rhythmic striking of the dorsal and palmar surfaces of one hand against the palm of the other. A 1-minute rest will be given between each video. Training will be provided in addition to conventional therapy (35 minutes, 3 days per week for 6 weeks) tailored to individual needs.
-: Healthy-Model VR Action Observation Training — Participants will receive immersive VR action observation training using 3D video recordings of the same activities performed by healthy individuals, captured with an Insta360 camera (Arashi Vision Inc., Shenzhen, China). Recordings will not require editing or adjustments. The action observation protocol will consist of the same one-minute tasks: (1) total finger abduction and adduction, (2) fist making and opening, (3) wrist flexion and extension, (4) forearm pronation and supination, and (5) rhythmic striking of the dorsal and palmar surfaces of one hand against the palm of the other. A 1-minute rest will be given between each video. Training will be provided in addition to conventional therapy (35 minutes, 3 days per week for 6 weeks) tailored to individual needs.
-Link: https://clinicaltrials.gov/study/NCT07250672
-
-SUMMARY:
-
 ## NCT07250698
 Postprandial Walks for Glucose Control in Type 2 Diabetes in Pregnancy
 
@@ -18525,6 +18496,31 @@ Distribution Characteristics of Helicobacter Pylori in Different Gastritis and E
 
 Intervention: : immunohistochemical testing — Immunohistochemical results were reviewed independently by two experienced pathologists, with disagreements resolved by a third. Immunohistochemical staining was performed using an anti-H. pylori antibody (Beijing Zhongshan Golden Bridge Biotechnology Co., Ltd, Beijing, China). Positive results were graded as mild (1+): occasional bacteria or colonization in \<1/3 of the specimen length; moderate (2+): colonization exceeding 1/3 but \<2/3 of the specimen, or continuous but sparse distribution on the epithelial surface; and severe (3+): clusters of H. pylori distributed across the full length of the specimen. The gastric body and antrum were assessed separately, and distribution patterns were classified as gastric antrum \> gastric body, gastric antrum = gastric body, or gastric body \> gastric antrum. The distribution of H. pylori across subgroups was compared, and multivariate analyses were performed to identify risk factors associated with the development of early gastric cancer.
 Link: https://clinicaltrials.gov/study/NCT07253948
+
+SUMMARY:
+
+## NCT03497143
+Bariatric Surgery and Pharmacokinetics Lamotrigine: BAR-MEDS Lamotrigine
+
+Intervention: : Lamotrigine — Patients are tested for their normal prescription lamotrigine medication
+Link: https://clinicaltrials.gov/study/NCT03497143
+
+SUMMARY:
+
+## NCT04451473
+The Short Term and Long Term Comparison of Lung Surgery With or Without Enhanced Recovery
+
+Intervention: : Enhanced Recovery After Surgery (ERAS ) — the treatment of procedure according to Guidelines for enhanced recovery after lung surgery: recommendations of the ERAS Society and the ESTS
+: Traditional perioperative management without Enhanced Recovery After Surgery (ERAS ) — the treatment of procedure not abiding Guidelines for enhanced recovery after lung surgery
+Link: https://clinicaltrials.gov/study/NCT04451473
+
+SUMMARY:
+
+## NCT01694940
+North American Mitochondrial Disease Consortium Patient Registry and Biorepository (NAMDC)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01694940
 
 SUMMARY:
 

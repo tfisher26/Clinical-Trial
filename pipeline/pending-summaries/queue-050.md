@@ -3396,15 +3396,6 @@ Link: https://clinicaltrials.gov/study/NCT07521462
 
 SUMMARY:
 
-## NCT07521475
-EVOLVE: Evaluation of the Fully Closed Loop Omnipod® System for Safety and Efficacy in Adults With Type 2 Diabetes
-
-Intervention: : Device: Omnipod M System with study CGM — The Omnipod M system with the study CGM
-: Standard Therapy plus study CGM — Standard therapy is continuation of pre-study insulin regimen and study CGM.
-Link: https://clinicaltrials.gov/study/NCT07521475
-
-SUMMARY:
-
 ## NCT07521800
 Remote ECG Monitoring as a Diagnostic Tool for Therapeutic Strategies After Transcatheter Aortic Valve Replacement: Rationale and Design of the DRAGON-TAVI Trial.
 
@@ -7832,15 +7823,6 @@ Link: https://clinicaltrials.gov/study/NCT07581717
 
 SUMMARY:
 
-## NCT07581808
-PCSK9-DUO Trial: Dual PCSK9 Inhibition With Inclisiran and Alirocumab in Patients With High Cardiovascular Risk in Secondary Prevention
-
-Intervention: : Inclisiran — Participants receive inclisiran 284 mg administered subcutaneously at baseline (Day 0) and at Month 3.
-: Alirocumab — Participants receive alirocumab 300 mg administered subcutaneously every four weeks in a supervised clinical setting for 9 months.
-Link: https://clinicaltrials.gov/study/NCT07581808
-
-SUMMARY:
-
 ## NCT07581938
 Early Dental Risk Screening for Pediatric Sleep-Disordered Breathing
 
@@ -8446,17 +8428,6 @@ Safety and Efficacy of Adjunctive Minocycline After Successful Endovascular Thro
 Intervention: : Minocycline hydrochloride capsule — 50 mg per capsule, containing 50mg of Minocycline Hydrochloride.
 : Placebo capsules of Minocycline hydrochloride capsules — 50 mg per capsule, containing 0mg of Minocycline Hydrochloride.
 Link: https://clinicaltrials.gov/study/NCT07594301
-
-SUMMARY:
-
-## NCT07594444
-Whey Protein and Adaptogenic Herb Supplementation in Physically Active Females: A Randomised Controlled Trial
-
-Intervention: : Whey protein — Participants will consume a whey protein supplement daily for 6 weeks. The supplement will be provided in identical blank tubs. Participants will be instructed to maintain their usual diet and training habits throughout the intervention period.
-: Whey Protein With Adaptogenic Blend — Participants will consume a whey protein supplement containing ashwagandha KSM-66® root extract (250 mg) and shatavari SRI-81™ root extract (300 mg) daily for 6 weeks. Supplements will be provided in identical blank tubs. Participants will maintain usual diet and training habits during the study.
-: Plant Protein Supplement — Participants will consume a plant-based protein supplement daily for 6 weeks. The supplement will be provided in identical blank tubs. Participants will be instructed to maintain their usual diet and training habits throughout the intervention period.
-: Plant Protein With Adaptogenic Blend — Participants will consume a plant-based protein supplement containing ashwagandha KSM-66® root extract (250 mg) and shatavari SRI-81™ root extract (300 mg) daily for 6 weeks. Supplements will be provided in identical blank tubs. Participants will maintain usual diet and training habits during the study.
-Link: https://clinicaltrials.gov/study/NCT07594444
 
 SUMMARY:
 

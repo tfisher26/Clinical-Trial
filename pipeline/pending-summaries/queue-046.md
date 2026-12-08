@@ -14952,15 +14952,6 @@ Link: https://clinicaltrials.gov/study/NCT06726187
 
 SUMMARY:
 
-## NCT06726200
-A Randomized Controlled Trial Examining Extended-Release Injectable Buprenorphine in Those Who Use High Potency Synthetic Opioids
-
-Intervention: : Buprenorphine + naloxone (Suboxone) — Participants randomized to sublingual buprenorphine naloxone will initiate treatment based on clinical guidelines/standard of care
-: Buprenorphine Injection — Participants randomized to injectable buprenorphine naloxone will receive a 300mg injection after receiving/tolerating a single 4/1 mg sublingual buprenorphine/naloxone dose
-Link: https://clinicaltrials.gov/study/NCT06726200
-
-SUMMARY: People using fentanyl and other powerful synthetic opioids often struggle to start and stay on treatment. This study compares monthly extended release buprenorphine injections with daily buprenorphine naloxone tablets.
-
 ## NCT06726291
 Akynzeo as Antiemetic Treatment in Patients With Endometrial Cancer Treated With Taxane- Platinum Combination Chemotherapy. NOEME Study.
 

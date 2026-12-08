@@ -2484,17 +2484,6 @@ Link: https://clinicaltrials.gov/study/NCT06942221
 SUMMARY:
 
 
-## NCT06665594
-Does TXA Reduce Bruising After Hyaluronic Acid Filler Injection? A Prospective Half Face Study
-
-Intervention: : Hyaluronic Acid (HA) — Injectable gel
-: Tranexamic Acid (TXA) — Injection of TXA
-: Saline (placebo) — Injection of saline
-Link: https://clinicaltrials.gov/study/NCT06665594
-
-SUMMARY:
-
-
 ## NCT06933004
 Long-term Clinical Follow-up Analysis of Patients With Lumbar Disease.
 

@@ -399745,3 +399745,651 @@ Link: https://clinicaltrials.gov/study/NCT07979218
 
 HEADLINE:
 
+## NCT04493645
+Official name: Optimizing Clinical Outcomes for Patients With Chronic Ankle Instability Using Foot Intensive Rehabilitation
+Link: https://clinicaltrials.gov/study/NCT04493645
+
+HEADLINE:
+
+## NCT05448066
+Official name: Molecular Allergen Based Diagnosis Impact on Clinical Efficacy of Aeroallergen Immunotherapy- a Pragmatic Randomized Clinical Trial
+Link: https://clinicaltrials.gov/study/NCT05448066
+
+HEADLINE:
+
+## NCT05635344
+Official name: A Feasibility Window Study of Pembrolizumab Prior to Second Evacuation for Post-molar Gestational Trophoblastic Neoplasia
+Link: https://clinicaltrials.gov/study/NCT05635344
+
+HEADLINE:
+
+## NCT05842564
+Official name: Autophagic Activity Characterization in Pediatric Crohn's Disease
+Link: https://clinicaltrials.gov/study/NCT05842564
+
+HEADLINE:
+
+## NCT05969249
+Official name: Investigating the Effects of Vibration Approach on Improving Motor, Perception and Functions in Upper Extremities for People After Stroke
+Link: https://clinicaltrials.gov/study/NCT05969249
+
+HEADLINE:
+
+## NCT06255093
+Official name: You & Me Healthy: Youth Empowered Self-Care Substudy (YES)
+Link: https://clinicaltrials.gov/study/NCT06255093
+
+HEADLINE:
+
+## NCT06560931
+Official name: Defining, Recognising and Escalating Maternal Early Deterioration (DREaMED): Decreasing Inequality Through Improved Outcomes.
+Link: https://clinicaltrials.gov/study/NCT06560931
+
+HEADLINE:
+
+## NCT06749327
+Official name: Ultra-processed Foods, Diet Quality, and Cardiometabolic Health
+Link: https://clinicaltrials.gov/study/NCT06749327
+
+HEADLINE:
+
+## NCT06950619
+Official name: A Clinical Investigation Into the Co-occurrence of Dental Anomalies With Ocular and Cutaneous Features
+Link: https://clinicaltrials.gov/study/NCT06950619
+
+HEADLINE:
+
+## NCT06968364
+Official name: Evaluation of the Safety and the Preterm Birth Predictive Capacity of the Clinical Investigation Device 'Cervisense TPTL': A Prospective, Multi-centre Study Comprising a Randomized, Dual-arm, Open-label Pilot Study in Spain, and a Single-arm, Non-randomized, Open-label International Pivotal Study
+Link: https://clinicaltrials.gov/study/NCT06968364
+
+HEADLINE:
+
+## NCT06989996
+Official name: Study of Human Ocular Hemodynamics by Holography Dopple
+Link: https://clinicaltrials.gov/study/NCT06989996
+
+HEADLINE:
+
+## NCT07011550
+Official name: Phase 2, Single-arm Trial of BMS-986340 in Association With Nivolumab, Trifluridine/Tipiracil and Bevacizumab for Patients Refractory to Standard of Care Treatment and With Microsatellite-stable Colorectal Cancer
+Link: https://clinicaltrials.gov/study/NCT07011550
+
+HEADLINE:
+
+## NCT07020624
+Official name: Comparison of the Analgesic Effects of Serratus Posterior Superior Intercostal Plane Block (SPSIPB) and Serratus Anterior Plane Block (SAPB) on Postoperative Analgesia in Video-Assisted Thoracoscopic Surgery (VATS)
+Link: https://clinicaltrials.gov/study/NCT07020624
+
+HEADLINE:
+
+## NCT07042061
+Official name: Out-of-Hospital Cardiac Arrest Care Through Empowered and Equipped Community First Responders: Mobile External Defibrillation Investigation for Cardiac Arrest in Singapore (MEDICS).
+Link: https://clinicaltrials.gov/study/NCT07042061
+
+HEADLINE:
+
+## NCT07105241
+Official name: Virtual Reality in Electrophysiological Procedures and Device Implantation: the VR inEP Trial
+Link: https://clinicaltrials.gov/study/NCT07105241
+
+HEADLINE:
+
+## NCT07132658
+Official name: PROJECT#2: MRI-guided Local SBRT Prostate Program
+Link: https://clinicaltrials.gov/study/NCT07132658
+
+HEADLINE:
+
+## NCT07132671
+Official name: MRI-guided Brachytherapy + Salvage SBRT Program for Patients With Prostate Bed Relapses After Radical Prostatectomy
+Link: https://clinicaltrials.gov/study/NCT07132671
+
+HEADLINE:
+
+## NCT07217990
+Official name: Neoadjuvant Complete Response Customized Treatment Approach for Definitive Management of Breast Cancer
+Link: https://clinicaltrials.gov/study/NCT07217990
+
+HEADLINE:
+
+## NCT07252648
+Official name: Effect of Peri-Operative Music Therapy on Anxiety, Pain Catastrophising, and Pain in Chronic Pain Patients Undergoing Interventional Pain Procedures - A Randomised Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07252648
+
+HEADLINE:
+
+## NCT07396974
+Official name: Increasing Treatment Access in Trauma Exposed Children: Developing an Adapted Step One Intervention (RCT)
+Link: https://clinicaltrials.gov/study/NCT07396974
+
+HEADLINE:
+
+## NCT07411989
+Official name: Shape-sensing Versus Electromagnetic Robotic Bronchoscopy for Evaluation of PulmoNary LEsions: the SERENE Trial
+Link: https://clinicaltrials.gov/study/NCT07411989
+
+HEADLINE:
+
+## NCT07433218
+Official name: The Influence of Electrical Acupoint Stimulation at Different Frequencies on Hemodynamics During Anesthesia Induction
+Link: https://clinicaltrials.gov/study/NCT07433218
+
+HEADLINE:
+
+## NCT07527819
+Official name: Evaluating Ovarian Toxicity Outcomes Following Immunotherapy in Patients With Triple-Negative Breast Cancer (TNBC)
+Link: https://clinicaltrials.gov/study/NCT07527819
+
+HEADLINE:
+
+## NCT07583173
+Official name: A Multicenter, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Effect of Finerenone on Myocardial Fibrosis and Cardiac Structure and Function in Heart Failure Patients With Mildly Reduced or Preserved Ejection Fraction
+Link: https://clinicaltrials.gov/study/NCT07583173
+
+HEADLINE:
+
+## NCT07594145
+Official name: Accelerating Breakthrough Targeted New Therapies for Cardio-Renal Complications in People With T1D (Precision T1D Platform)
+Link: https://clinicaltrials.gov/study/NCT07594145
+
+HEADLINE:
+
+## NCT07606027
+Official name: Postpartum Remote Monitoring and Integration of Mobile Health With Engagement From Community Health Workers for Regulating Elevated Blood Pressure
+Link: https://clinicaltrials.gov/study/NCT07606027
+
+HEADLINE:
+
+## NCT07611552
+Official name: The Effect of Inulin on Cardiometabolic Risk Factors in Individuals Using Glucagon-like Peptide-1 Receptor Agonists (GLP-1 RA) Medications for Weight Loss: a Randomized Double-blind Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07611552
+
+HEADLINE:
+
+## NCT07617649
+Official name: Laboratory Based Identification of Heat Stress Biomarkers and Effective Cooling Interventions
+Link: https://clinicaltrials.gov/study/NCT07617649
+
+HEADLINE:
+
+## NCT07625774
+Official name: A Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group Phase III Study to Evaluate the Efficacy and Safety of HRS-7535 in Participants With Chronic Kidney Disease
+Link: https://clinicaltrials.gov/study/NCT07625774
+
+HEADLINE:
+
+## NCT07626723
+Official name: The Effect of ESWT Session Count on Clinical Parameters in the Treatment of Chronic Plantar Fasciitis; Randomized Controlled Study
+Link: https://clinicaltrials.gov/study/NCT07626723
+
+HEADLINE:
+
+## NCT07653438
+Official name: In Vivo Fluorescence Molecular Bronchoscopy of Durvalumab-680LT in Patients With Unresectable Stage III Non-small Cell Lung Cancer (NSCLC) After Chemoradiotherapy - PulmoPrint
+Link: https://clinicaltrials.gov/study/NCT07653438
+
+HEADLINE:
+
+## NCT07670936
+Official name: Effects of Cerebellar Fastigial Nucleus Electrical Stimulation Combined With Sling Exercise Therapy on Motor Function in Hemiplegic Patients After Stroke
+Link: https://clinicaltrials.gov/study/NCT07670936
+
+HEADLINE:
+
+## NCT07713992
+Official name: Efficacy and Safety of Mazdutide in Patients With Type 2 Diabetes Mellitus and Moderate to Severe Nonalcoholic Fatty Liver Disease Previously Treated With Semaglutide: A Multicenter, Prospective, Randomized Controlled Trial (IIT)
+Link: https://clinicaltrials.gov/study/NCT07713992
+
+HEADLINE:
+
+## NCT07719127
+Official name: A Window-of-Opportunity Study of Disulfiram to Reduce Myeloid Immunosuppression and Steroid Dependence in Resectable High-Grade Glioma
+Link: https://clinicaltrials.gov/study/NCT07719127
+
+HEADLINE:
+
+## NCT07720258
+Official name: Sacituzumab Tirumotecan (MK-2870) Monotherapy in Patients With Advanced or Metastatic Small Bowel Adenocarcinoma Refractory or Intolerant to Platinum-Based Combination Therapy: A Multicenter, Phase II Investigator-Initiated Registration-directed Trial (METROPOLIS；NCCH2503/MK018)
+Link: https://clinicaltrials.gov/study/NCT07720258
+
+HEADLINE:
+
+## NCT07734714
+Official name: Chronic Low Back Pain Comorbidities: Unravelling Impaired Glucose Metabolism
+Link: https://clinicaltrials.gov/study/NCT07734714
+
+HEADLINE:
+
+## NCT07752056
+Official name: Low-Sodium Diet for Postpartum Blood Pressure Control in Hypertensive Disorders of Pregnancy: A Randomized Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07752056
+
+HEADLINE:
+
+## NCT07758504
+Official name: Comparison of Performing V-Notes Hysterectomy Under Spinal Anesthesia and General Anesthesia
+Link: https://clinicaltrials.gov/study/NCT07758504
+
+HEADLINE:
+
+## NCT07760922
+Official name: Efficacy and Safety of Tirofiban Combined With Aspirin in Moderate Ischemic Stroke: A Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07760922
+
+HEADLINE:
+
+## NCT07764016
+Official name: Drug-coated Balloon Angioplasty After Non-Compliant Balloon Vessel Preparation With or Without Scoring for Femoropopliteal Arterial Disease: A Randomized Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07764016
+
+HEADLINE:
+
+## NCT07786805
+Official name: Masseter Activity, Clinical Performance, and Parental Satisfaction of Bioflx Versus Stainless-Steel Crowns: A Randomized Clinical Trial
+Link: https://clinicaltrials.gov/study/NCT07786805
+
+HEADLINE:
+
+## NCT07789977
+Official name: Effect Of An Intervention Combining Adapted Physical Activity Based On Trunk Stabilization And Pelvic Floor Education For Female Pelvic Floor Disorders
+Link: https://clinicaltrials.gov/study/NCT07789977
+
+HEADLINE:
+
+## NCT07797803
+Official name: High-Resolution Assessment of California Table Grape Consumption on the Human Gut Microbiome-Immune Axis
+Link: https://clinicaltrials.gov/study/NCT07797803
+
+HEADLINE:
+
+## NCT07827508
+Official name: Assessment of Childbirth-Related Post-Traumatic Stress Disorder: A Single-Center Prospective Study
+Link: https://clinicaltrials.gov/study/NCT07827508
+
+HEADLINE:
+
+## NCT07834372
+Official name: Risk Evaluation With AI-CPA to Reduce Progression and Improve Lifetime Care for Patients With Known Coronary Artery Disease
+Link: https://clinicaltrials.gov/study/NCT07834372
+
+HEADLINE:
+
+## NCT07850648
+Official name: The CANadian EXAcerbation of COPD Trial (CAN-EXACT)
+Link: https://clinicaltrials.gov/study/NCT07850648
+
+HEADLINE:
+
+## NCT07854509
+Official name: A Phase II Clinical Study to Evaluate Sacituzumab Tirumotecan (SKB264) in Combination With SKB118 for the Treatment of EGFR-mutant Locally Advanced or Metastatic Non-squamous Non-small Cell Lung Cancer in Participants Who Have Failed Epidermal Growth Factor Receptor Tyrosine Kinase Inhibitor (EGFR-TKI) Therapy
+Link: https://clinicaltrials.gov/study/NCT07854509
+
+HEADLINE:
+
+## NCT07864714
+Official name: Clinical Pilot Study of UltraTrac-determined Cardiac Output With Standard Measures of Cardiac Output
+Link: https://clinicaltrials.gov/study/NCT07864714
+
+HEADLINE:
+
+## NCT07869589
+Official name: Effectiveness of LI4 and SP6 Acupuncture for Acute Postoperative Pain After Cesarean Delivery: A Sham-Controlled Randomized Clinical Trial
+Link: https://clinicaltrials.gov/study/NCT07869589
+
+HEADLINE:
+
+## NCT07872046
+Official name: A Phase 3a Observer-blind, Randomized, Placebo-controlled, Multi-country Study to Evaluate the Impact of Recombinant Zoster Vaccine on Major Adverse Cardiovascular Events in Adults >=50 Years of Age With Established Cardiovascular Disease or With >=2 Cardiovascular Risk Factors
+Link: https://clinicaltrials.gov/study/NCT07872046
+
+HEADLINE:
+
+## NCT07874880
+Official name: First-in-Human, Phase 1, Open-label Study to Evaluate the Safety, Clinical Activity, Pharmacokinetics, and Pharmacodynamics of MTX-531, a Dual EGFR/PI3K Inhibitor, as Monotherapy in Adults With Advanced Solid Tumors
+Link: https://clinicaltrials.gov/study/NCT07874880
+
+HEADLINE:
+
+## NCT07878143
+Official name: Effect of Trochanteric Bursa Repair on Early Lateral Hip Pain in Patients Undergoing Hemiarthroplasty for Femoral Neck Fracture: A Prospective Randomized Assessor-Blinded Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07878143
+
+HEADLINE:
+
+## NCT07884864
+Official name: A Phase 1 Clinical Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of AHB-121 Injection in Healthy and Chronic Hepatitis B Participants
+Link: https://clinicaltrials.gov/study/NCT07884864
+
+HEADLINE:
+
+## NCT07885956
+Official name: A PHASE 3, RANDOMIZED, OPEN-LABEL STUDY TO EVALUATE THE SAFETY AND TOLERABILITY OF A SECOND DOSE OF RESPIRATORY SYNCYTIAL VIRUS (RSV) PREFUSION F SUBUNIT VACCINE GIVEN 5 YEARS AFTER THE INITIAL DOSE IN OLDER ADULTS
+Link: https://clinicaltrials.gov/study/NCT07885956
+
+HEADLINE:
+
+## NCT07896265
+Official name: A Phase 3, Double-Blind, Placebo-Controlled Study to Investigate the Efficacy and Safety of Olatorepatide, a GLP-1/GIP Receptor Agonist, in Participants Living With Overweight or Obesity Without Diabetes (RISE-1)
+Link: https://clinicaltrials.gov/study/NCT07896265
+
+HEADLINE:
+
+## NCT07896473
+Official name: Evaluation of the Integrated Mindfulness Walking (I'M Walking) Program for Older Primary Care Patients With Knee Osteoarthritis
+Link: https://clinicaltrials.gov/study/NCT07896473
+
+HEADLINE:
+
+## NCT07904143
+Official name: Comparison Between Povidone-Iodine and Ozonated Distilled Water Irrigation in the Management of Maxillofacial Space Infections (Randomized Controlled Clinical Trial)
+Link: https://clinicaltrials.gov/study/NCT07904143
+
+HEADLINE:
+
+## NCT07904351
+Official name: Toward Biomarker-Guided Fibromyalgia Treatment With Non-Invasive Vagus Nerve Stimulation
+Link: https://clinicaltrials.gov/study/NCT07904351
+
+HEADLINE:
+
+## NCT07905560
+Official name: A First-In-Human, Randomised, Double-Blind, Placebo-Controlled, Single and Multiple Ascending Dose and Limited Duration Treatment, Phase 1 Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of SUN-0864 in Healthy Adult Participants and Participants Who Are Overweight and/or Obese, Otherwise Healthy
+Link: https://clinicaltrials.gov/study/NCT07905560
+
+HEADLINE:
+
+## NCT07910942
+Official name: A Phase 1 Trial to Evaluate Safety, Tolerability, and Engraftment of KAN-001 in Combination With Pembrolizumab, With or Without Chemotherapy, in Participants With PD-L1-Positive Non-Small Cell Lung Cancer
+Link: https://clinicaltrials.gov/study/NCT07910942
+
+HEADLINE:
+
+## NCT07919041
+Official name: Plyometric Training Versus Calisthenic Techniques for Improving Jump Performance and Patellofemoral Function in Karate Athletes
+Link: https://clinicaltrials.gov/study/NCT07919041
+
+HEADLINE:
+
+## NCT07922291
+Official name: Effect of Bispectral Index (BIS) Monitoring on Postoperative Recovery Profile and Complications in Patients Undergoing Endoscopic Retrograde Cholangiopancreatography (ERCP) Under Deep Sedation: A Randomized Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07922291
+
+HEADLINE:
+
+## NCT07927179
+Official name: Effects of Different IASTM Force Applications on Ankle Stiffness and Dorsiflexion
+Link: https://clinicaltrials.gov/study/NCT07927179
+
+HEADLINE:
+
+## NCT07929805
+Official name: A Multicenter, Randomized, Open-label Phase Ib Clinical Trial to Evaluate the Safety and Efficacy of ACT201 Injection in Participants With Chronic Hepatitis B Receiving Nucleos(t)Ide Analog Therapy
+Link: https://clinicaltrials.gov/study/NCT07929805
+
+HEADLINE:
+
+## NCT07941609
+Official name: A Global, Multicentre, Phase II Platform Study of Datopotamab Deruxtecan (Dato-DXd)-Based Combinations in Adult Participants With TROP2 NMR-positive Non-small Cell Lung Cancer (NSCLC) (PATAGONIA)
+Link: https://clinicaltrials.gov/study/NCT07941609
+
+HEADLINE:
+
+## NCT07944430
+Official name: Association of Clinician-Selected FSH Starting Dose With Mature Oocyte Yield in Women With Predicted Poor Ovarian Response: The OPTIMAL-DOSE Prospective Cohort Study
+Link: https://clinicaltrials.gov/study/NCT07944430
+
+HEADLINE:
+
+## NCT07962903
+Official name: Ultrasound Guided Thoracolumbar Fascia Block (TLFB) With or Without Methylprednisolone in Chronic Non-specific Low Back Pain (cnsLBP) - A Randomized Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07962903
+
+HEADLINE:
+
+## NCT07965737
+Official name: Stratification of Treatment Response in Individuals With Varying Endothelial Dysfunction - A Biomarker-Guided Approach to Mild Hypertension in Pregnancy
+Link: https://clinicaltrials.gov/study/NCT07965737
+
+HEADLINE:
+
+## NCT07967050
+Official name: A Single-Center, Randomized, Controlled, Single-Blind Clinical Trial of 16G Needle as a Needle-Over-Needle Introducer in Single-Operator Real-Time Ultrasound-Guided Spinal Anesthesia in Elderly Patients
+Link: https://clinicaltrials.gov/study/NCT07967050
+
+HEADLINE:
+
+## NCT07967063
+Official name: External Tracheal Manipulation-Assisted Fiberoptic Bronchoscopy-Guided Bronchial Blocker Placement: A Single-Center, Prospective, Randomized, Parallel-Controlled, Assessor-Blinded Clinical Trial
+Link: https://clinicaltrials.gov/study/NCT07967063
+
+HEADLINE:
+
+## NCT07970352
+Official name: Predictive Value of the Preoperative Endothelial Activation and Stress Index (EASIX) and Systemic Immune-Inflammation Index (SII) for Spinal Anesthesia-Induced Hypotension During Elective Cesarean Delivery: A Prospective Observational Study
+Link: https://clinicaltrials.gov/study/NCT07970352
+
+HEADLINE:
+
+## NCT07970391
+Official name: Exercise Effect on Life Quality in Tinniuts Older Patients With Vitamin-D Deficiency
+Link: https://clinicaltrials.gov/study/NCT07970391
+
+HEADLINE:
+
+## NCT07973849
+Official name: Left Ventricular Global Longitudinal Strain in Men With Moderate-to-Severe Lower Urinary Tract Symptoms Associated With Benign Prostatic Enlargement: A Prospective Cross-Sectional Speckle-Tracking Echocardiography Study
+Link: https://clinicaltrials.gov/study/NCT07973849
+
+HEADLINE:
+
+## NCT07974317
+Official name: Randomized Clinical Trial Comparing Urine Collection Using an Adhesive Urine Bag vs a Sterile Gauze Pad in Non-Toilet-Trained Children
+Link: https://clinicaltrials.gov/study/NCT07974317
+
+HEADLINE:
+
+## NCT07976306
+Official name: Single-Dose Crossover Pharmacokinetic Study of MINX Versus Immediate-Release Oral Minoxidil
+Link: https://clinicaltrials.gov/study/NCT07976306
+
+HEADLINE:
+
+## NCT07979348
+Official name: Ambulation and Cognition After Cardiac Surgery
+Link: https://clinicaltrials.gov/study/NCT07979348
+
+HEADLINE:
+
+## NCT07979439
+Official name: Genes, Brain and Behavior in Neurofibromatosis Type 1, Noonan Syndrome, and Other RASopathies
+Link: https://clinicaltrials.gov/study/NCT07979439
+
+HEADLINE:
+
+## NCT07979504
+Official name: LUMEN: Light-based Urological Malignancy Evaluation Using Nonlinear Microscopy - Prostate Cancer Cohort
+Link: https://clinicaltrials.gov/study/NCT07979504
+
+HEADLINE:
+
+## NCT07979582
+Official name: Diet and Activity Intervention StudY in PostPartum Women
+Link: https://clinicaltrials.gov/study/NCT07979582
+
+HEADLINE:
+
+## NCT07979608
+Official name: Efficacy of an Exercise Snack Program Versus a Conventional Exercise Program in People With Chronic Low Back Pain: A Randomized Controlled Trial
+Link: https://clinicaltrials.gov/study/NCT07979608
+
+HEADLINE:
+
+## NCT07979647
+Official name: Utility of Cerebrospinal Fluid Biomarkers and Cranial Morphometry for Differential Diagnosis of Idiopathic Normal Pressure Hydrocephalus and Neurodegenerative Dementias
+Link: https://clinicaltrials.gov/study/NCT07979647
+
+HEADLINE:
+
+## NCT07979712
+Official name: Polysomnography-Based Characterization of Sleep Disorders in Patients With Essential Tremor: A Multicenter Prospective Cohort Study
+Link: https://clinicaltrials.gov/study/NCT07979712
+
+HEADLINE:
+
+## NCT07979738
+Official name: Myocardial Injury After Liver Transplantation: Association With Long-term All-cause Mortality and Risk Factors
+Link: https://clinicaltrials.gov/study/NCT07979738
+
+HEADLINE:
+
+## NCT07979777
+Official name: Investigation of the Effects of Residual Limb Length and Lower Limb Muscle Thickness on Spatiotemporal Gait Parameters, Pelvic Kinematics, and Balance in Individuals With Lower Limb Amputation
+Link: https://clinicaltrials.gov/study/NCT07979777
+
+HEADLINE:
+
+## NCT07979803
+Official name: IMplementation and Outcome Evaluation of Population Health Rural-Focused Care Model for Type 1 Diabetes - IMPACT1D
+Link: https://clinicaltrials.gov/study/NCT07979803
+
+HEADLINE:
+
+## NCT07979842
+Official name: A Prospective Parallel Controlled Clinical Trial of Hysteroscopic Adhesiolysis Combined With Silymarin Oil, Pine Pollen and Ginseng Dietary Supplement Gummies for Intrauterine Adhesions
+Link: https://clinicaltrials.gov/study/NCT07979842
+
+HEADLINE:
+
+## NCT07979907
+Official name: A Multicenter, Retrospective, Observational, Real-World Study of Second-Line Treatment Strategies After Progression on First-Line Chemoimmunotherapy in Patients With Stage IVB Esophageal Squamous Cell Carcinoma
+Link: https://clinicaltrials.gov/study/NCT07979907
+
+HEADLINE:
+
+## NCT07980102
+Official name: Impact of Chemotherapy-induced Frailty on Short- and Long-term Outcomes in Gastric Cancer Patients Undergoing Gastrectomy
+Link: https://clinicaltrials.gov/study/NCT07980102
+
+HEADLINE:
+
+## NCT07980167
+Official name: Timed Epidural Modulation to Promote Overground Walking in People With Chronic Spinal Cord Injury: A Feasibility Study of Brain-Controlled Spinal Stimulation and Cortical-Spinal Pairing
+Link: https://clinicaltrials.gov/study/NCT07980167
+
+HEADLINE:
+
+## NCT07980180
+Official name: A Multicenter Randomized Parallel-Group Trial Comparing TTC (Two Tooth Clips) and Conventional Clips for Endoscopic Plication Retention After Endoscopic Radial Compression Gastroplasty
+Link: https://clinicaltrials.gov/study/NCT07980180
+
+HEADLINE:
+
+## NCT07980284
+Official name: Effectiveness of a Self-management Program in Stroke Survivors: A Pragmatic Randomized Controlled Mixed-Methods Trial
+Link: https://clinicaltrials.gov/study/NCT07980284
+
+HEADLINE:
+
+## NCT07980336
+Official name: Biomechanical Behavior and Clinical Assessment of Lithium Di-Silicate Anterior Cantilever Fixed Dental Prosthesis: Impact of Different Retainer and Connector Designs
+Link: https://clinicaltrials.gov/study/NCT07980336
+
+HEADLINE:
+
+## NCT07980414
+Official name: A Prospective, Non-Randomized, Controlled, Single-Center Study to Evaluate the Efficacy and Safety of the "CNS-26/100" Protocol, Including Glofitamab in the First-Line Therapy for Patients With Primary Diffuse Large B-Cell Lymphoma of the CNS and Primary Vitreoretinal Lymphoma.
+Link: https://clinicaltrials.gov/study/NCT07980414
+
+HEADLINE:
+
+## NCT07980427
+Official name: Comparison Between Transperineal Laser Ablation of Prostate Versus Prostatic Artery Embolization in Management of Benign Prostatic Enlargement
+Link: https://clinicaltrials.gov/study/NCT07980427
+
+HEADLINE:
+
+## NCT07980479
+Official name: LyceroAI: Adaptive Learning With a Conversational Tutor Versus a Fixed Learning Pathway in Practicum I
+Link: https://clinicaltrials.gov/study/NCT07980479
+
+HEADLINE:
+
+## NCT07980505
+Official name: Non-invasive Transcutaneous Vagus Nerve Stimulation (tVNS) in Acute Stroke Neurorehabilitation: Enhancing Motor Recovery and Cortical Repair
+Link: https://clinicaltrials.gov/study/NCT07980505
+
+HEADLINE:
+
+## NCT07980518
+Official name: School Health Education Program in Pakistan (SHEPP) - A Feasibility Trial for Non-communicable Diseases Risk Prevention in Preadolescent Children in Malir Karachi
+Link: https://clinicaltrials.gov/study/NCT07980518
+
+HEADLINE:
+
+## NCT07980544
+Official name: The Tidal Occlusion Pressure (Pocc) to Maximal Inspiratory Pressure (MIP) Ratio to Predict Liberation From Mechanical Ventilation
+Link: https://clinicaltrials.gov/study/NCT07980544
+
+HEADLINE:
+
+## NCT07980622
+Official name: Comparison of Tulip and I-gel Laryngeal Masks in Terms of Hemodynamic Responses and Insertion Times in Endobronchial Ultrasound (EBUS) Procedure: A Prospective Observational Study
+Link: https://clinicaltrials.gov/study/NCT07980622
+
+HEADLINE:
+
+## NCT07980869
+Official name: A Comparison of the Postoperative Analgesic Efficacy and Adverse Effect Profiles of 100 µg and 150 µg Intrathecal Morphine Doses in Patients Undergoing Total Knee Arthroplasty Under Spinal Anesthesia
+Link: https://clinicaltrials.gov/study/NCT07980869
+
+HEADLINE:
+
+## NCT07980986
+Official name: A Phase 2a, Randomized, Double-Blind, Placebo-Controlled, Within-Subject Proof-of-Concept Study to Evaluate the Efficacy, Safety, and Tolerability of NLS-156
+Link: https://clinicaltrials.gov/study/NCT07980986
+
+HEADLINE:
+
+## NCT07981025
+Official name: An International, Multicenter, Open-label, Extension Clinical Study on the Efficacy and Safety of Goflikicept and the Second-line Therapy Olokizumab in Participants With Still's Disease
+Link: https://clinicaltrials.gov/study/NCT07981025
+
+HEADLINE:
+
+## NCT07981077
+Official name: A Multicenter, Dose-Escalation and Dose-Finding, First-in-Human Study to Investigate Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of Subcutaneously Administered RO7871996 in Participants With Active Systemic Lupus Erythematosus
+Link: https://clinicaltrials.gov/study/NCT07981077
+
+HEADLINE:
+
+## NCT07981103
+Official name: Predictive Value of Serum Cell-Free DNA Levels for Successful Sperm Retrieval During Microdissection Testicular Sperm Extraction in Men With Non-Obstructive Azoospermia: A Prospective Observational Cohort Study
+Link: https://clinicaltrials.gov/study/NCT07981103
+
+HEADLINE:
+
+## NCT07981155
+Official name: Effectiveness of Selective Caries Removal (SCR) Technique Using Biomaterials on Primary Molar Teeth: An Uncontrolled Clinical Trial
+Link: https://clinicaltrials.gov/study/NCT07981155
+
+HEADLINE:
+
+## NCT07981194
+Official name: Development and Validation of Artificial Intelligence-Based Models for the Diagnosis and Management of Brain Diseases
+Link: https://clinicaltrials.gov/study/NCT07981194
+
+HEADLINE:
+
+## NCT07981467
+Official name: Clinical and Biomarker-Based Evaluation of Peri-Implant Mucositis: The Role of Odontogenic Ameloblast-Associated Protein (ODAM) in Junctional Epithelium Integrity
+Link: https://clinicaltrials.gov/study/NCT07981467
+
+HEADLINE:
+
+## NCT07981753
+Official name: Evaluation of the Effects of a Precision Nutrition and Exercise Program for Cardiovascular Disease Prevention in Police Officers
+Link: https://clinicaltrials.gov/study/NCT07981753
+
+HEADLINE:
+
