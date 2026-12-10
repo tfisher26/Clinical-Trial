@@ -11092,15 +11092,6 @@ Link: https://clinicaltrials.gov/study/NCT06666881
 
 SUMMARY:
 
-## NCT06666985
-Intrathecal Morphine for Postoperative Analgesia in Major Laparoscopic Abdominal Surgery (IMPACT-Scope): a Randomised, Sham-controlled, Blinded, Multicentre Clinical Trial
-
-Intervention: : ITM + Usual Care — The participants allocated to this group will receive ITM (Intrathecal Morphine) in addition to usual care with opioid-based PCA(Patient-Controlled Analgesia). ITM consists of an intrathecal injection of 300 micrograms (0.3mg) of preservative-free morphine.Usual care involves postoperative analgesia with opioid-based PCA without postoperative continuous infusion of opioids. No other drugs other than opioids are allowed in the PCA.
-: Sham ITM + Usual Care — The sham ITM mimics the ITM procedure, but the dura is not breached.
-Link: https://clinicaltrials.gov/study/NCT06666985
-
-SUMMARY: Pain after major keyhole abdominal surgery is often treated with opioids that have side effects. This study tests a single injection of morphine into the spinal fluid before surgery against a sham procedure to see whether it improves recovery.
-
 ## NCT06667141
 ACR-2316-101: Phase 1/2 Study of ACR-2316 in Subjects With Advanced Solid Tumors
 
@@ -15182,14 +15173,6 @@ Intervention: : ultrasound-guided thermal ablation — radiofrequency ablation, 
 Link: https://clinicaltrials.gov/study/NCT06729762
 
 SUMMARY: Benign thyroid nodules can grow and cause symptoms or cosmetic concerns. This study tests destroying the nodules with heat using radiofrequency, microwave or laser energy guided by ultrasound.
-
-## NCT06730230
-Partners in Control, Phase II: Using Remote Monitoring Technology With Community Health Workers to Support Hypertension Management for Latinx Patients
-
-Intervention: : Remote Patient Monitoring (RPM)-enabled Community Health Worker (CHW) Support — CHWs will implement RPM by being provided with training modules and implementing electronic health record (EHR) support tools for HTN management.
-Link: https://clinicaltrials.gov/study/NCT06730230
-
-SUMMARY:
 
 ## NCT06730243
 To Evaluate the Impact of Retzius-sparing Robot-assisted Radical Prostatectomy With "Sandwich" Technique of Total Urethral Reconstruction on Early Recovery of Urinary Continence (UC) Compared to the Conventional Approach (Anterior Approach) and Laparoscopic Radical Prostatectomy for the Treatment of Clinically Localized Prostate Cancer (PCa).

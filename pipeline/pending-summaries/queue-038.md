@@ -765,17 +765,6 @@ Link: https://clinicaltrials.gov/study/NCT05880537
 SUMMARY:
 
 
-## NCT05324475
-Maintaining Immune and Mitochondrial Functions in Old Adults With SAfe Nutrition: the MIMOSA Study.
-
-Intervention: : BCAA — daily administration of oral nutritional supplements (ONS) 1) providing whole proteins together with dietary advice according with the ESPEN nutrition guidelines. All the patients will receive the standard commercially available product used at CHUV (Resource protein ®, nestle) and nutritional counselling (SC) and 4 gram per day of BCAAs mixture. Ratio between the BCAAs will be Leucine/Isoleucine/Valine=2:1:1
-: Micronutriments — daily administration of oral nutritional supplements (ONS) 1) providing whole proteins together with dietary advice according with the ESPEN nutrition guidelines. All the patients will receive the standard commercially available product used at CHUV (Resource protein ®, nestle ) and nutritional counselling (SC) and Vitamin A 1200 mg RE, Vitamin D3 2000 IU, Thiamine B1 100 mg, Cobalamin B12 10 mcg, Ascorbic acid C 200 mg, Iron 30 mg, Selenium 100 mcg, Zinc 20 mg, Omega-3 PUFA 1 g
-: standard treatment + placebo — daily administration of oral nutritional supplements (ONS) 1) providing whole proteins together with dietary advice according with the ESPEN nutrition guidelines. All the patients will receive the standard commercially available product used at CHUV (Resource protein ®, nestle ) and nutritional counselling (SC) and maltodextrin 4 g as placebo
-Link: https://clinicaltrials.gov/study/NCT05324475
-
-SUMMARY:
-
-
 ## NCT05927688
 Assessment of Physician Consideration of Electronic Patient Reported Outcomes, from Patients with Gout, Rheumatoid Arthritis, Sjogren's Syndrome or Systemic Lupus Erythematosus, on the Frequency of Therapeutic Adjustments
 

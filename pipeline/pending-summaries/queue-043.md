@@ -9824,14 +9824,6 @@ Link: https://clinicaltrials.gov/study/NCT05206500
 
 SUMMARY:
 
-## NCT05207046
-Role of ACCESsory Muscles in Mechanically Ventilated Patients After Spinal Cord Injury and Trauma: a Physiological Study - The ACCESSIT Study
-
-Intervention: : Mechanical Ventilation — Patients will be assessed and measurements will be taken during controlled ventilation (most likely \<72 hours of ICU admission), during partially assisted ventilation, and until spontaneous unassisted breathing is reached.
-Link: https://clinicaltrials.gov/study/NCT05207046
-
-SUMMARY:
-
 ## NCT05207358
 Minimizing Glucocorticoid Administration in Patients With Proliferative Lupus Nephritis During the Induction of Remission Period-EUROLUPUS vs. RITUXILUP Regimen: A Randomized Study
 

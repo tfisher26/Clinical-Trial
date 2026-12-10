@@ -1775,15 +1775,6 @@ Link: https://clinicaltrials.gov/study/NCT06273800
 SUMMARY:
 
 
-## NCT07755384
-A Prospective Cohort Study on Endoscopic Features of Upper Gastrointestinal Tract at High Altitude --Zaduo County
-
-Intervention: : Sedated gastroscopy — All enrolled patients underwent sedated gastroscopy.
-Link: https://clinicaltrials.gov/study/NCT07755384
-
-SUMMARY:
-
-
 ## NCT06651554
 Harnessing Technology-assisted Methods to Advance Suicide Prevention Among Youth in Colombian School Settings
 
@@ -3652,15 +3643,6 @@ Link: https://clinicaltrials.gov/study/NCT04575935
 SUMMARY:
 
 
-## NCT07637357
-The Effects of Total Intravenous Anesthesia and Inhalational Anesthesia on Postoperative Cognitive Functions in Patients Undergoing Sleeve Gastrectomy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07637357
-
-SUMMARY:
-
-
 ## NCT07398352
 Comparison Of The Effect Of Interscalene Block Alone And The Combination Of Interscalene Block And Superficial Cervical Block On Brain Oxygenation And Carotid Artery Diameter In Shoulder Surgery
 
@@ -4127,16 +4109,6 @@ Mechanisms of Dynamic Airway Resistance Monitoring and Machine Learning for Asse
 Intervention: : The dynamics of airway resistance — Monitoring the dynamic changes in airway resistance in patients can be used to reflect the progression of pulmonary inflammation and determine the optimal timing for suctioning.
 : conventional suctioning — The timing for suctioning is determined based on clinical signs such as rhonchi and an elevated peak pressure.
 Link: https://clinicaltrials.gov/study/NCT07375667
-
-SUMMARY:
-
-
-## NCT07084363
-Quantitative Versus qUAlitative NeuromoniToring of neUroMuscular Block for Non-cardiothoracic Surgery (The QUANTUM Trial): Single-center Cluster Randomized Multiple Crossover Trial
-
-Intervention: : Quantitative monitoring — The TetraGraph TOF monitor will be used to quantitatively assess the TOF-ratio. Quantitative monitoring includes objective measurement of the TOF-ratio, as defined by the ratio between the first and the fourth muscular responses and is quantified by acceleromyography. A TOF twitch response ratio equal or greater to 95% (TOF0.95) will be targeted prior to extubation. If TOF0.95 is not reached within 10 min of administering the initial dose of the respective reversal agent, redosing is recommended.
-: Qualitative monitoring — Clinicians will assess the TOF-ratio. Qualitative monitoring includes subjective assessment of the count and the amplitude of the muscular responses related to neuromuscular block depth. A TOF twitch response count of 4 similarly strong twitches will be targeted prior to extubation. If 4 similarly strong TOF twitch responses are not reached within 10 min of administering the initial dose of the respective reversal agent, redosing is recommended.
-Link: https://clinicaltrials.gov/study/NCT07084363
 
 SUMMARY:
 

@@ -1496,17 +1496,6 @@ Link: https://clinicaltrials.gov/study/NCT06937398
 SUMMARY:
 
 
-## NCT07491367
-Pilot Exploration of Platelet Characterization of Platelet Rich Plasma Created by Two Different Systems
-
-Intervention: : Platelet Rich Plasma — The Platelet Rich Plasma (PRP) participants will receive in this study will be made by Emcyte PurePRP Supraphysiologic Concentrating System or the APEX Biologix XCELL PRP System.
-: Emcyte PurePRP Supraphysiologic Concentrating System — Platelet Rich Plasma (PRP) will be made by the Emcyte PurePRP Supraphysiologic Concentrating System.
-: APEX Biologix XCELL PRP System — Platelet Rich Plasma (PRP) will be made by APEX Biologix XCELL PRP System.
-Link: https://clinicaltrials.gov/study/NCT07491367
-
-SUMMARY:
-
-
 ## NCT05846763
 Efficacy and Safety of Obinutuzumab in Combination With Lenalidomide in Patients With Relapsed and Refractory Follicular Lymphoma (R/R FL): A Prospective Observational Study
 

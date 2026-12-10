@@ -3111,15 +3111,6 @@ Link: https://clinicaltrials.gov/study/NCT06868888
 SUMMARY:
 
 
-## NCT07411222
-The Mediating Role of Emotional Eating and Sleep Quality in the Relationship Between Mental State and Metabolic Syndrome in Individuals With Schizophrenia and Bipolar Disorder
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07411222
-
-SUMMARY:
-
-
 ## NCT05371808
 An Economic Analysis of Early vs Delayed Therapy in Newly Diagnosed Asymptomatic High-Risk Patients With Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma: A Companion Analysis to CCTG CLC.3/SWOG 1925 Randomized Phase III Clinical Trial
 

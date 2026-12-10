@@ -4235,15 +4235,6 @@ Link: https://clinicaltrials.gov/study/NCT06764693
 SUMMARY:
 
 
-## NCT07156903
-Qualitative Erhebung Zur Erfassung Der Bedürfnisse Von Patienten Und Deren Angehörigen während Und Nach Einer Strahlentherapie Bei Prostatakarzinomerkrankung Und Deren Einstellung Und Wünsche bezüglich Einer Prähabilitationsmaßnahme
-
-Intervention: : Interview — Patients and their care-givers will be asked to participate in interviews
-Link: https://clinicaltrials.gov/study/NCT07156903
-
-SUMMARY:
-
-
 ## NCT05186623
 Establishment of Prediction Model of Biologics and Small Molecular Agent for Patients With Ulcerative Colitis Using Longitudinal Data
 

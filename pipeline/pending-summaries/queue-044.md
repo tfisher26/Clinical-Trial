@@ -7796,14 +7796,6 @@ Link: https://clinicaltrials.gov/study/NCT05796375
 
 SUMMARY:
 
-## NCT05796388
-A Pilot Study to Evaluate the Efficacy and Safety of Virtual Reality in Combination With Linaclotide for the Treatment of Adults With IBS and Constipation Predominance
-
-Intervention: : Virtual Reality — Both groups will receive standard of care linaclotide 290 mcg.
-Link: https://clinicaltrials.gov/study/NCT05796388
-
-SUMMARY: Irritable bowel syndrome with constipation causes belly pain and hard stools. This pilot study tests virtual reality combined with linaclotide.
-
 ## NCT05796401
 PsyCARE Trial - "Efficiency of a Composite Personalised Care on Functional Outcome in Early Psychosis : A Prospective Randomised Controlled Trial "
 
@@ -14211,14 +14203,6 @@ Munich Cohort Study With Biobank for Children, Adolescents, and Young Adults Wit
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06005246
-
-SUMMARY:
-
-## NCT06005272
-Mothers Working to Prevent Early Stillbirth Study 20-28
-
-Intervention: : Questionnaire — Interviewer assisted completion of questionnaire.
-Link: https://clinicaltrials.gov/study/NCT06005272
 
 SUMMARY:
 

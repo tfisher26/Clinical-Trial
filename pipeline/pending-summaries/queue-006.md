@@ -4342,16 +4342,6 @@ Link: https://clinicaltrials.gov/study/NCT07122245
 
 SUMMARY:
 
-## NCT07122336
-Optimized Ablation of the Posterior Wall in Persistent Atrial Fibrillation
-
-Intervention: : PVI — PVI
-: PWI — PWI
-: EGM — EGM
-Link: https://clinicaltrials.gov/study/NCT07122336
-
-SUMMARY:
-
 ## NCT07122414
 A Phase I/II, Open-Label, Multicenter Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Anti-Tumor Activity of Intravesical FL115 Alone or in Combination With BCG in Subjects With Non-Muscle Invasive Bladder Cancer, Including Dose Escalation and Cohort Expansion
 
@@ -11904,24 +11894,6 @@ Link: https://clinicaltrials.gov/study/NCT07193329
 
 SUMMARY:
 
-## NCT07193355
-Effects of Motor Imagery Training on Kinesiophobia, Gait, and Balance in Parkinson's Disease Patients
-
-Intervention: : Mental Imagery Application Protocol — Before the GYKO test, the patient will be asked to perform mental imagery to visualize a 3-meter distance for five cycles, and the time will be recorded. The TKYT will be administered according to standard protocols.
-
-Mental Imagery Application Protocol:
-
-1. Awareness:
-
-   The therapist will show a video of a typical normal gait for an adult male or female without pathology and compare it with a video of the patient's own gait.
-2. Problem Identification/Explanation In the EG, subjects will identify gait problems and compare their gait with their typical gait. They will then use the comparative information for feedback.
-3. Progressive Relaxation
-4. Mental Imagery of Gait
-5. Physıcal Performance Of The gait This protocol will be implemented the day after the initial assessment and will be conducted in 12 training sessions of no more than 90 minutes, three times per week for 4 weeks.
-Link: https://clinicaltrials.gov/study/NCT07193355
-
-SUMMARY:
-
 ## NCT07193459
 A Phase 3, Randomized, Double-blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Efficacy and Safety of HDM1002 Tablets in Subjects With Type 2 Diabetes Mellitus Inadequately Controlled With Diet and Exercise Only
 
@@ -18499,28 +18471,48 @@ Link: https://clinicaltrials.gov/study/NCT07253948
 
 SUMMARY:
 
-## NCT03497143
-Bariatric Surgery and Pharmacokinetics Lamotrigine: BAR-MEDS Lamotrigine
+## NCT03516708
+Phase I/II Study of Epacadostat (INCB024360) Added to Preoperative Chemoradiation in Patients With Locally Advanced Rectal Cancer
 
-Intervention: : Lamotrigine — Patients are tested for their normal prescription lamotrigine medication
-Link: https://clinicaltrials.gov/study/NCT03497143
-
-SUMMARY:
-
-## NCT04451473
-The Short Term and Long Term Comparison of Lung Surgery With or Without Enhanced Recovery
-
-Intervention: : Enhanced Recovery After Surgery (ERAS ) — the treatment of procedure according to Guidelines for enhanced recovery after lung surgery: recommendations of the ERAS Society and the ESTS
-: Traditional perioperative management without Enhanced Recovery After Surgery (ERAS ) — the treatment of procedure not abiding Guidelines for enhanced recovery after lung surgery
-Link: https://clinicaltrials.gov/study/NCT04451473
+Intervention: : Epacadostat — Drug provided.
+: Short-course radiation therapy — Short-course pelvic radiation therapy, 5 Gy x 5 fractions over 1 week
+: CAPOX chemotherapy — Standard of care
+: FOLFOX chemotherapy — Standard of care
+Link: https://clinicaltrials.gov/study/NCT03516708
 
 SUMMARY:
 
-## NCT01694940
-North American Mitochondrial Disease Consortium Patient Registry and Biorepository (NAMDC)
+## NCT07984249
+Modifying the Tumor Microbiome and Immune Microenvironment in Patients With Resectable Head and Neck Squamous Cell Carcinomas: A Window of Opportunity Study
 
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT01694940
+Intervention: : Chlorhexidine Gluconate 0.12% Oral Rinse — Chlorhexidine gluconate is a broad spectrum cationic bis-biguanide antiseptic oral antimicrobial rinse.
+: Metronidazole — Metronidazole 500mg Oral Tablets
+Link: https://clinicaltrials.gov/study/NCT07984249
+
+SUMMARY:
+
+## NCT07984327
+Early Feasibility of the uLink Remote Hemodynamic Monitoring System
+
+Intervention: : uLink Remote Hemodynamic Monitoring System — The uLink sensor is implanted in the interatrial septum to autonomously measure and store left atrial pressure waveforms. The external handheld transducer, placed on the chest, uses ultrasound to download the stored data and recharge the sensor's battery.
+Link: https://clinicaltrials.gov/study/NCT07984327
+
+SUMMARY:
+
+## NCT03258567
+Phase 2 Trial of Nivolumab in Epstein-Barr Virus (EBV)-Positive Lymphoproliferative Disorders and EBV-Positive Non-Hodgkin Lymphomas
+
+Intervention: : Nivolumab — Nivolumab, 480 mg IV every 4 weeks for up to 2 years in subjects with responding disease with clinical benefit if they are tolerating treatment
+Link: https://clinicaltrials.gov/study/NCT03258567
+
+SUMMARY:
+
+## NCT04415853
+Lerotinib Versus Investigator's Choice Single-agent Chemotherapy in Patients With Locally Advanced/Metastatic Esophageal Squamous Cell Carcinoma and EGFR Overexpression That Progressed After Second-line Therapy:Phase 3 Study
+
+Intervention: : Lerotinib — Specification: 50 mg/capsule and 150 mg/capsule
+: Irinotecan/Tegafur — Irinotecan:Specification: 2mL: 40mg;5mL:0.1g Tegafur:20mg/capsule
+Link: https://clinicaltrials.gov/study/NCT04415853
 
 SUMMARY:
 

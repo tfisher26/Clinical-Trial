@@ -424,15 +424,6 @@ Link: https://clinicaltrials.gov/study/NCT07016542
 SUMMARY:
 
 
-## NCT05833360
-Prospective Study of oncRNA Stratification of Cancer by Size and Stage
-
-Intervention: : Exai oncRNA blood test — A phlebotomist will collect approximately 40 ml (about 2-3 tablespoons) of blood from the subjects after consent. The Exai oncRNA blood test will be run on the blood samples.
-Link: https://clinicaltrials.gov/study/NCT05833360
-
-SUMMARY:
-
-
 ## NCT05973539
 Investigating Blood Lipid Responses to Dietary Macronutrient Content
 

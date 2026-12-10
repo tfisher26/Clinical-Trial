@@ -126,15 +126,6 @@ Link: https://clinicaltrials.gov/study/NCT06479837
 SUMMARY:
 
 
-## NCT06954675
-Bacterial Responses to Enteric Alterations After Ketones
-
-Intervention: : Exogenous ketone ester — 25g Bis-octanoyl-(R)-1,3-butanediol (C8)
-Link: https://clinicaltrials.gov/study/NCT06954675
-
-SUMMARY:
-
-
 ## NCT07388966
 Prospective Longitudinal Multicentric Study to Measure Limb Movement in Patients With FGFR3-related Skeletal Dysplasia Using Syde®
 

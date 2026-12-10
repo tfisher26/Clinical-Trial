@@ -894,15 +894,6 @@ Link: https://clinicaltrials.gov/study/NCT06722391
 SUMMARY:
 
 
-## NCT07013019
-Reference Values for Knee Rotational Amplitudes in a Population of Athletes
-
-Intervention: : Measures of overall (internal+external) knee rotational amplitudes — Measures of overall (internal+external) knee rotational amplitudes by Dyneelax
-Link: https://clinicaltrials.gov/study/NCT07013019
-
-SUMMARY:
-
-
 ## NCT07082829
 A Randomized, Double-blind, Sponsor-open, Placebo-controlled Study of the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Food Effect of Single and Multiple Ascending Doses of ORX142 in Healthy Adults, Single Doses of ORX142 in Healthy Older Adults, and a Single Dose Crossover, Proof-of-concept Study of ORX142 in Acutely Sleep-deprived Healthy Subjects
 

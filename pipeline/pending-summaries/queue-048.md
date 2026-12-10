@@ -2899,14 +2899,6 @@ Link: https://clinicaltrials.gov/study/NCT07059936
 
 SUMMARY:
 
-## NCT07059962
-Sensor-based Congestion Alert for Events in Peritoneal Dialysis (SCALE-PD)
-
-Intervention: : Bodyport Cardiac Scale — The Bodyport Cardiac Scale captures several physiological signals, which are used to derive multiple biomarkers that reflect a user's hemodynamic and fluid status.
-Link: https://clinicaltrials.gov/study/NCT07059962
-
-SUMMARY:
-
 ## NCT07059988
 The Effect of Nutrition on Endogenous Energy Substrate Production in the Early and Late Acute Phase of Critical Illness
 
@@ -3300,14 +3292,6 @@ Walnut as a First Food During Complementary Feeding on Gut Microbiota and Immuni
 
 Intervention: : Infant walnut intake — The intervention group will receive walnuts at 10 g/day, and the control group will be advised to avoid walnuts/tree nuts during the intervention. The purpose of this research is to learn more about how walnuts as a first food in infants impact immunity and the development of bacteria living in your baby's gut.
 Link: https://clinicaltrials.gov/study/NCT07081698
-
-SUMMARY:
-
-## NCT07082062
-Exploring the Effects of GLP-1 Formula on GLP-1 Secretion and Postprandial Glucose Regulation
-
-Intervention: : GLP-1 formula Group — Participants in the intervention group will consume a single dose of GLP-1 formula drink (50 mL) on the study day. The formula includes Bifidobacterium breve (probiotic), ClpB formula (prebiotic), and Rocket Apple extract. The ClpB formula consists of kombucha, soy peptide powder, L-arabinose and erythritol.
-Link: https://clinicaltrials.gov/study/NCT07082062
 
 SUMMARY:
 

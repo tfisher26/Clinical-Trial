@@ -104063,3 +104063,64 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT04746547
+An Open-label, Sequential Non-randomised Pharmacokinetics Study of DTG Plasma Exposure When Given as Twice or Once Daily DTG in the Presence of Rifampicin in Children With HIV and TB Between 20-35kgs in SA
+Conditions: infectious/latent_tuberculosis, renal/hiv_enteropathy
+
+Inclusion criteria:
+"""
+* Children \<18 years with confirmed HIV-1 infection weighing 20-35kg ART-naive or experienced, with plans to use DTG for HIV treatment
+* Diagnosis of TB disease with clinician initiating rifampicin-containing first-line therapy
+* Parents/legal guardians/caregivers and children give informed written consent (or assent, where applicable) to be in the study
+* Girls who have reached menses must have a negative pregnancy test at screening and be willing to adhere to two effective methods of contraception (barrier and a non-barrier form of contraception during the study, starting at least 14 days prior to enrolment) if sexually active. The parents/caregivers will be counselled together with the child if the child tests positive in order to reduce any social harm which may arise.
+"""
+
+RELATIONSHIP:
+
+## NCT05477381
+Assessment of Cervical SofTening and the Prediction of Preterm Birth'
+Conditions: renal/obstetric_labor_premature, renal/premature_birth
+
+Inclusion criteria:
+"""
+* Age 18 years or above.
+* Ability to understand Dutch or English (both spoken and written).
+* Ultrasound-based gestational age determined by measurement of crown rump length (CRL) determined between 9 and 11 weeks of gestation.
+* Singleton and twin pregnancies.
+
+Cohort A-STIPP specific:
+
+\- Medical history of spontaneous preterm birth before 34 weeks of gestation
+
+Cohort S-STIPP specific:
+
+* Threatened Preterm birth between 24 and 34 weeks of gestation.
+* Threatened preterm birth is defined as:
+
+  * abdominal pain
+  * (Braxton Hicks) contractions
+  * vaginal blood loss.
+"""
+
+RELATIONSHIP:
+
+## NCT05902702
+Isotonic Saline for Children With Bronchiolitis - a Randomized Controlled Non-inferiority Trial
+Conditions: infectious/bovine_respiratory_disease_complex, infectious/virus_diseases, respiratory/bronchiolitis
+
+Inclusion criteria:
+"""
+* Children aged 0-12 months, whose parents give informed consent to participate, with symptoms of bronchiolitis including at least one of:
+
+  * Runny nose
+  * Dry and persistent cough
+  * Labored breathing (tachypnea, retractions, nasal flaring)
+  * Grunting
+  * Cyanosis or apnea
+  * Wheezing or crackles on auscultation
+  * O2 saturations below 92 %
+  * Difficulties feeding
+"""
+
+RELATIONSHIP:
+

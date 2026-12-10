@@ -574,21 +574,6 @@ Link: https://clinicaltrials.gov/study/NCT06831123
 SUMMARY:
 
 
-## NCT06249282
-A Phase I Clinical Trial of Carfilzomib in Combination With Sotorasib in Patients With KRASG12C Mutated Advanced Non-Small Cell Lung Cancer
-
-Intervention: : Biopsy — Undergo biopsy
-: Biospecimen Collection — Undergo collection of blood samples
-: Carfilzomib — Given IV
-: Computed Tomography — Undergo CT
-: Echocardiography — Undergo ECHO
-: Magnetic Resonance Imaging — Undergo MRI
-: Sotorasib — Given PO
-Link: https://clinicaltrials.gov/study/NCT06249282
-
-SUMMARY:
-
-
 ## NCT05234723
 Epidemiological Burden of and Risk Factors for Ganciclovir Resistant/Refractory Cytomegalovirus in Solid Organ Transplant and Hematopoietic Stem Cell Transplant Patients: Multicentre Cohort Study
 

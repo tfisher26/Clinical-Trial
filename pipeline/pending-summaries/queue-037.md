@@ -246,15 +246,6 @@ Link: https://clinicaltrials.gov/study/NCT05082961
 SUMMARY:
 
 
-## NCT07504510
-Effectiveness and Safety of Exclusive Enteral Nutrition in Adults With Active and Complicated Crohn's Disease: A Single-Center Prospective Cohort Study
-
-Intervention: : Exclusive Enteral Nutrition — Exclusive enteral nutrition (EEN) consists of a nutritionally complete enteral formula used as the sole source of nutrition during the treatment period, without regular solid food intake except for water and protocol-permitted fluids. Caloric intake is individualized according to body weight, nutritional status, and clinical requirements. EEN is administered to induce disease remission and improve nutritional and inflammatory status in adults with active Crohn's disease, including those with complicated disease such as intestinal strictures or enteric fistulas.
-Link: https://clinicaltrials.gov/study/NCT07504510
-
-SUMMARY:
-
-
 ## NCT07480057
 Assessment of Changes in Bone Mineral Metabolism After Liver Transplantation by Bone Mineral Densitometry
 
@@ -2161,16 +2152,6 @@ Predicting Postoperative Chemotherapy Efficacy in Patients With Esophageal Squam
 
 Intervention: : Fluoro Uracil — Esophageal cancer chemotherapy（First line treatment)
 Link: https://clinicaltrials.gov/study/NCT06490003
-
-SUMMARY:
-
-
-## NCT06972537
-Model-Guided Dose Optimization vs. Empirical Dosing of Piperacillin-Tazobactam in the Treatment of Pneumonia in Elderly Patients: A Study on Superiority
-
-Intervention: : Increase the frequency and extended infusion time of Piperacillin Sodium and Tazobactam Sodium for Injection (Bonda) 4.5g — Piperacillin Sodium and Tazobactam Sodium for Injection (Bonda) 4.5g administered four times a day (QID), with each infusion lasting for 4 hours.
-: Extended Infusion Time of Piperacillin Sodium and Tazobactam Sodium for Injection (Bonda), 4.5g — Piperacillin Sodium and Tazobactam Sodium for Injection (Bonda), 4.5g administered three times a day (TID), with each infusion lasting for 3 hours.
-Link: https://clinicaltrials.gov/study/NCT06972537
 
 SUMMARY:
 

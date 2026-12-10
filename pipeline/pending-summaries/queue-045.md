@@ -8213,15 +8213,6 @@ Link: https://clinicaltrials.gov/study/NCT06282588
 
 SUMMARY:
 
-## NCT06282848
-Pharmacological (0.05% Atropine) and Non-pharmacological (Defocused Incorporated Multiple Segments Lens) Treatment Effects on the Children With Different Predicted Myopia Progression Rate Measured by Modified Multifocal Electroretinogram
-
-Intervention: : Atropine 0.05% — Topical application
-: DIMS lens — Spectacle wear
-Link: https://clinicaltrials.gov/study/NCT06282848
-
-SUMMARY: Myopia, or nearsightedness, gets worse in many children as they grow. This study compares 0.05% atropine eye drops with DIMS defocus lenses for slowing myopia.
-
 ## NCT06283199
 The Importance of Ecological Momentary Assessment to Capture the Whole Patient's Symptoms Experience in Musculo-skeletal Conditions
 
@@ -10348,22 +10339,6 @@ Intervention: : Radiation therapy — Patients with Dupuytren's Contacture will 
 Link: https://clinicaltrials.gov/study/NCT06330545
 
 SUMMARY: Dupuytren's contracture causes fingers to curl into the palm, and it often returns after treatment. This study gives radiation therapy after the fingers are released by surgery or injection to see whether it keeps the contracture from coming back.
-
-## NCT06330584
-Administration of Intranasal Midazolam for Anxiety in Palliative Care - a Double-blind, Randomized, Placebo-controlled Multicenter Exploratory Pilot Study With a Nested Pharmacokinetic Analysis
-
-Intervention: : Placebo Nasal Spray 0 mg/spray — A unit-dose nasal spray will be used for the intervention.
-
-1 spray (= 0.1 μl = 0 mg midazolam/spray) in each nostril, i.e., no active compound
-: Midazolam Nasal Spray 0.45 mg/spray — A unit-dose nasal spray will be used for the intervention.
-
-1 spray (= 0.1 μl = 0.45 mg midazolam/spray) in each nostril, i.e., total dose of midazolam 0.9 mg
-: Midazolam Nasal Spray 0.9 mg/spray — A unit-dose nasal spray will be used for the intervention.
-
-1 spray (= 0.1 μl = 0.9 mg midazolam/spray) in each nostril, i.e., total dose of midazolam 1.8 mg
-Link: https://clinicaltrials.gov/study/NCT06330584
-
-SUMMARY:
 
 ## NCT06330870
 Evaluation of Brain Metastasis Development Mechanism in Patients With Breast Cancer With Brain Metastasis(BCBM)
