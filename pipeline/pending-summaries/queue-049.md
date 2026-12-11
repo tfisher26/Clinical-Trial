@@ -5634,15 +5634,6 @@ Link: https://clinicaltrials.gov/study/NCT07438002
 
 SUMMARY:
 
-## NCT07438522
-Effects of Targeted Isometric and Isotonic Hand Strengthening on Hand Function, Dexterity, Grip Strength and Grip Endurance in Competitive Female Badminton Athletes
-
-Intervention: : Isometric hand strengthening program — Participants in this group will receive a structured targeted isometric hand strengthening program performed three sessions per week for six weeks
-: Isotonic hand strengthening program — Participants in this group will receive a structured isotonic hand strengthening program performed three sessions per week for six weeks
-Link: https://clinicaltrials.gov/study/NCT07438522
-
-SUMMARY:
-
 ## NCT07438535
 Comparative Effects of High-Load, Low-Load, and Passive Blood Flow Restriction Training on Strength and Sprint Performance in Competitive Sprinters
 
@@ -6092,14 +6083,6 @@ Chemogenomic Profiling in Hematological Malignancies (HEM-Profiling 2021)
 
 Intervention: : Genetic, molecular and/or omics analyses — The focus of our scientific approach is based on genetic, molecular and/or omics analyses performed with new technologies (Nanostring, NGS, single cell technologies, radiomics)
 Link: https://clinicaltrials.gov/study/NCT07445984
-
-SUMMARY:
-
-## NCT07446101
-An Adaptive Two-Stage Bioequivalence Study of Subcutaneous Injections of Mirikizumab Solution in Healthy Participants
-
-Intervention: : Mirikizumab — Administered SC
-Link: https://clinicaltrials.gov/study/NCT07446101
 
 SUMMARY:
 

@@ -965,15 +965,6 @@ Link: https://clinicaltrials.gov/study/NCT07446608
 SUMMARY:
 
 
-## NCT06156774
-SARcopenia and Simplified Geriatric Assessment in Lymphoma Patients Undergoing CAR-T Cell Therapy: the FIL_SAR-CAR Project
-
-Intervention: : Chimeric Antigen Receptor T-cells (CAR-T) therapy — Patients will be treated with CAR-T cell product as per routine clinical practice.
-Link: https://clinicaltrials.gov/study/NCT06156774
-
-SUMMARY:
-
-
 ## NCT06538610
 Feasibility Study of Ambulatory Holter Monitoring While Receiving Infusional Fluorouracil (5-FU) Chemotherapy
 

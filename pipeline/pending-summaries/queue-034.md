@@ -3357,17 +3357,6 @@ Link: https://clinicaltrials.gov/study/NCT05578235
 SUMMARY:
 
 
-## NCT05783401
-Digital Voice Analysis as a Measure of Frailty and Distress. A Feasibility Study (DIVAN)
-
-Intervention: : Data acquisition: Speech acquisition — Speech test with synchronized audio and video recording. The speaking exercises and the audio and video recording will be done using a tablet computer and an application developed in-house. Freely available images showing different scenes will be integrated and displayed on the tablet to be described by the patient. The goal is to have at least two and maximum four of them described with several sentences by each patient per session. Parameters will be extracted from the patient's audio data to estimate the changes in distress and frailty.
-: Data acquisition: G8 Screening tool — The G8 screening tool consists of seven items dealing with food intake, weight loss, mobility, neuropsychological problem, body mass index, prescription drug, and self-perception of health, from the Mini-Nutritional Assessment (MNA) questionnaire and was developed specifically for elderly cancer patients. The total G-8 score lies between 0 and 17. A higher score indicates a better health status.
-: Data acquisition: Distress Thermometer — The distress thermometer (DT) is a measure of psychological distress in cancer patients. The instrument is a self-reported tool using a 0-to-10 rating scale.
-Link: https://clinicaltrials.gov/study/NCT05783401
-
-SUMMARY:
-
-
 ## NCT05417490
 Research Into Factors Determining Participation in Two Interventions Modifying the Care Pathways of Patients With Heart Failure in Eastern Occitanie: PRADO-IC and Telemedicine
 

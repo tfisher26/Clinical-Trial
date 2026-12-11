@@ -1489,22 +1489,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04566744
-NeuroCognitive Bases of Tool Use
-
-Intervention: : fRMI — The measurements performed will be the participant's brain activity, as well as behavioral measurements associated with the tasks performed (response time, correctness of the response). Brain activity measurements will be performed on the Siemens 3T system of the MRI department of CERMEP. The subject will perform the task under study while the level of brain activity is recorded. The functional examination will be subdivided into several parts according to its total length in order to spare the subject. The total duration of MRI acquisitions will be approximately 1 hour regardless of the axis.
-Link: https://clinicaltrials.gov/study/NCT04566744
-
-SUMMARY:
-
-## NCT04567056
-Validation of Specific Methylation Profiles Ind Head and Neck Cancer - a Cohort Study
-
-Intervention: : Blood sample — A separate blood sample will be taken for methylation-analyses
-Link: https://clinicaltrials.gov/study/NCT04567056
-
-SUMMARY:
-
 ## NCT04567511
 Prospective, Single-Arm, Open-Label Use of Hemlibra (Emicizumab) in the Treatment of Mild Hemophilia A
 
@@ -3546,14 +3530,6 @@ Link: https://clinicaltrials.gov/study/NCT04751409
 
 SUMMARY:
 
-## NCT04752293
-Pediatric Hypertension and the Renin-Angiotensin SystEm (PHRASE): The Role of Angiotensin-(1-7) in Hypertension and Hypertension-Induced Heart and Kidney Damage
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04752293
-
-SUMMARY:
-
 ## NCT04753996
 Characterization of Biliary Cell-derived Organoids From Bile of PSC and Non-PSC Patients
 
@@ -4507,14 +4483,6 @@ Intervention: : PP-MI Intervention — The 12-week PP-MI intervention focuses on
 Link: https://clinicaltrials.gov/study/NCT04829617
 
 SUMMARY: People with heart failure often find it hard to stick with physical activity and other self care. This study tests a 12 week program that combines positive psychology with motivational interviewing to boost well-being and adherence.
-
-## NCT04830137
-A Phase 1, Dose Escalation, Safety and Tolerability Study of NX-2127, a Bruton's Tyrosine Kinase (BTK) Degrader, in Adults With Relapsed/Refractory B-cell Malignancies
-
-Intervention: : NX-2127 — Oral NX-2127
-Link: https://clinicaltrials.gov/study/NCT04830137
-
-SUMMARY: B cell cancers that have come back or stopped responding need new options. This study tests a pill that breaks down the BTK protein, given at increasing doses to adults with relapsed or refractory B cell malignancies.
 
 ## NCT04831970
 POst-Prostatectomy Ablative Radiation Therapy
@@ -8085,14 +8053,6 @@ Link: https://clinicaltrials.gov/study/NCT05084196
 
 SUMMARY: Some antibiotics can harm the kidneys. This study tests melatonin taken at bedtime against a placebo to see if it prevents kidney injury in people receiving antibiotics.
 
-## NCT05084339
-Glucose Homeostasis, Metabolomics and Pregnancy Outcomes After Bariatric Surgery
-
-Intervention: : CGM — blinded CGM used at 4 different time points in pregnancy
-Link: https://clinicaltrials.gov/study/NCT05084339
-
-SUMMARY:
-
 ## NCT05085028
 A Randomised Open-label Phase III Trial of REduced Frequency Pembrolizumab immuNothErapy for First-line Treatment of Patients With Advanced Non-small Cell Lung Cancer (NSCLC) Utilising a Novel Multi-arm Frequency-response Optimisation Design
 
@@ -11566,15 +11526,6 @@ Link: https://clinicaltrials.gov/study/NCT05309395
 
 SUMMARY:
 
-## NCT05309460
-Labetalol or Nifedipine for Control of Postpartum Hypertension: A Randomized Controlled Trial
-
-Intervention: : Labetalol Oral Tablet — See Labetalol arm.
-: NIFEdipine ER — See Nifedipine arm.
-Link: https://clinicaltrials.gov/study/NCT05309460
-
-SUMMARY: High blood pressure after giving birth needs treatment to keep mothers safe. This study compares two blood pressure pills, labetalol and nifedipine, for controlling postpartum hypertension.
-
 ## NCT05309850
 Primary Disease Prevention With the Lifestyle Tool
 
@@ -14556,21 +14507,6 @@ Intervention: : Transcranial Magnetic Stimulation — Transcranial magnetic stim
 Link: https://clinicaltrials.gov/study/NCT05460468
 
 SUMMARY: Working memory often declines with aging and dementia. This study tests transcranial magnetic stimulation that adapts to brain activity to improve working memory.
-
-## NCT05460520
-Developing Robust Treatment Options for Mal de Débarquement Syndrome
-
-Intervention: : VOR Readaptation — The stimulus will be a combination of horizontal visual motion and a head maneuver. The subject will sit in a stationary chair, and a treatment provider will stand behind the subject. While the subject views the slow horizontal motion up to 10°/s of vertical stripes, the provider will gently hold the head of the subject above the ears and tilt the head in the roll (side-to-side) or pitch (up-down) plane by approximately ±20° at the frequency of 0.2 to 0.05 Hz for up to 10 min. The treatment will be repeated with breaks of approximately 5 min. A treatment session will last no longer 120 min including the breaks.
-
-In Groups 1, 3, and 4, subjects will sit in a chair placed in the center of a cylindrical enclosure of a 95 cm radius, and full-field visual motion will be generated with light projected on the wall of this chamber. In Group 2, visual motion will be presented on the screen of a VR headset. Unlike groups 3 and 4, groups 1 and 2 do not receive any complementary treatment.
-: VOR Habituation — The subject will sit in a chair placed in the center of a cylindrical enclosure of a 95 cm radius. Physical motion will be generated by rotating the chair sinusoidally to the left and right, and full-field visual motion will be generated with light projected on the wall of this chamber. Velocity storage will be weakened by inducing a conflict between physical and visual motions. Subjects will be first treated with a stimulus with a peak speed of 5°/s. The stimulus speed will be gradually increased from 5°/s on Day 1 to 40°/s on Day 5. In total, the subjects are expected to undergo 200-280 min of treatment over the five days, broken up into several 10-20 min sessions per day with a 10-min break in between. If signs or symptoms of motion sickness are reported by the subject (nausea, sweating), the session will be immediately paused. Treatment may be continued after a short rest if the discomfort is alleviated or on the following day.
-: Visual Motion Desensitization — The subject will be situated in darkness and view the movement of a visual pattern presented on a disk, sized 1 m in diameter and placed 1 m away from the subject with its center at the eye level. The disk will be rotated clockwise and counter-clockwise for up to 10 min at a fixed maximal speed within a treatment session but varying across sessions between 5 to 60°/s. Within a single session, the visual stimulus will be first presented with the subject sitting upright in a chair, and then the treatment will be repeated with the subject standing. The disk will be mounted on a vertical sled, so the center of rotation can be kept at the eye level when sitting and standing. A treatment session will be repeated or conducted with an increased visual motion speed up to 60°/s according to the subject's readiness. In total, the subjects are expected to undergo up to 300 min of treatment over the five days, broken up into several sessions per day with a 10-min break in between
-: Opposing visual motion stimulus — The investigators characterize gravitational pull as a misaligned sense of upright in the velocity storage mechanism, and hypothesize that that this misalignment can be corrected with an opposing visual motion stimulus, e.g., backward pulling will be corrected with upward visual motion.
-
-Patients in Group 5 will undergo view visual motion in a physical setting, and those in Group 6 under a VR setting. In total, the subjects are expected to undergo up to 300 min of treatment over the five days, broken up into several sessions of 1-10 min per day with an approximately 5-min break in between.
-Link: https://clinicaltrials.gov/study/NCT05460520
-
-SUMMARY: Mal de debarquement syndrome causes a lasting feeling of rocking or swaying, often after travel. This study tests a readaptation treatment that combines visual motion with head movements.
 
 ## NCT05460611
 A Pilot Study Evaluating the Safety and Efficacy of a 1470nm Laser for the Treatment of Androgenetic Alopecia and Scarring Alopecia

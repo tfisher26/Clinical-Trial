@@ -3597,31 +3597,6 @@ Link: https://clinicaltrials.gov/study/NCT05654012
 
 SUMMARY:
 
-## NCT05655156
-Post Market Clinical Follow-Up of OrthoPureXT for the Treatment of Multiligament Injured Knee: a Case Series
-
-Intervention: : OrthoPure XT — Indication: reconstruction of knee ligaments to restore knee function and stability
-
-The following device sizes are available for use in this indication:
-
-* Size 5
-
-  \- Multi-ligament reconstruction (recommended for extra-articular ligament reconstruction)
-* Size 6
-
-  \- Multi-ligament reconstruction (recommended for extra-articular ligament reconstruction)
-* Size 8
-
-  * Primary ACL reconstruction where autograft tissue is not suitable
-  * Revision ACL reconstruction
-  * Multi-ligament reconstruction (recommended for extra-articular ligament reconstruction)
-* Size 10
-
-  * Multi-ligament reconstruction (recommended for posterior cruciate ligament (PCL) reconstruction)
-Link: https://clinicaltrials.gov/study/NCT05655156
-
-SUMMARY:
-
 ## NCT05655195
 Chronic Treatment of Alzheimer's Disease With Gamma Frequency Stimulation
 

@@ -2463,14 +2463,6 @@ Link: https://clinicaltrials.gov/study/NCT06381362
 
 SUMMARY:
 
-## NCT04567056
-Validation of Specific Methylation Profiles Ind Head and Neck Cancer - a Cohort Study
-
-Intervention: : Blood sample — A separate blood sample will be taken for methylation-analyses
-Link: https://clinicaltrials.gov/study/NCT04567056
-
-SUMMARY:
-
 ## NCT05252312
 Perception of Nonverbal Acoustic Signals and Resulting Physiological Responses SINOVE-PER
 
@@ -2791,14 +2783,6 @@ Intervention: : Iron oxide nanoparticles — Submucosal injection of nanoparticl
 : Iron oxide nanoparticles — Submucosal injection in rectum : 56 mg Fe (14 mg Fe/mL)
 : Iron oxide nanoparticles — Submucosal injection in rectum 112 mg Fe (14 mg Fe/mL)
 Link: https://clinicaltrials.gov/study/NCT06693375
-
-SUMMARY:
-
-## NCT04566744
-NeuroCognitive Bases of Tool Use
-
-Intervention: : fRMI — The measurements performed will be the participant's brain activity, as well as behavioral measurements associated with the tasks performed (response time, correctness of the response). Brain activity measurements will be performed on the Siemens 3T system of the MRI department of CERMEP. The subject will perform the task under study while the level of brain activity is recorded. The functional examination will be subdivided into several parts according to its total length in order to spare the subject. The total duration of MRI acquisitions will be approximately 1 hour regardless of the axis.
-Link: https://clinicaltrials.gov/study/NCT04566744
 
 SUMMARY:
 

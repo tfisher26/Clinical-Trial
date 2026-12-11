@@ -8673,15 +8673,6 @@ Link: https://clinicaltrials.gov/study/NCT06881745
 
 SUMMARY:
 
-## NCT06881784
-RASolve 301: Phase 3 Multicenter, Open Label, Randomized Study of RMC-6236 Versus Docetaxel in Patients With Previously Treated Locally Advanced or Metastatic RAS[MUT] NSCLC
-
-Intervention: : daraxonrasib — oral tablets
-: docetaxel — intravenous (IV) infusion
-Link: https://clinicaltrials.gov/study/NCT06881784
-
-SUMMARY:
-
 ## NCT06882096
 Tracing the Metabolic Flux of Orally Administered NAD+ Precursors in Healthy Young and Older Adults
 
@@ -16030,17 +16021,6 @@ Operant Conditioning of the Wrist Extensor Motor Evoked Potential to Target Cort
 
 Intervention: : Up-conditioning of the wrist extensor motor evoked potential — At the beginning of each session, EMG recording and nerve stimulating electrodes are placed over the arm. In all sessions, MEPs will be measured while the sitting subject provides a pre-set level of background muscle EMG with joint angles fixed. In 225 control trials of each baseline sessions and the first 20 trials of conditioning sessions the subject will receive no feedback as to MEP size (i.e., control MEPs). In 225 conditioning trials of each conditioning session, the subject will be encouraged to increase the target muscle MEP, and will receive immediate feedback as to whether MEP size was above a criterion (i.e., whether the trial was a success).
 Link: https://clinicaltrials.gov/study/NCT06989905
-
-SUMMARY:
-
-## NCT06989957
-Psilocybin and MDMA for Post-traumatic Stress Disorder (PTSD)
-
-Intervention: : Psilocybin — Experimental Psilocybin (exact dosages not disclosed)
-: Psilocybin — Comparator Psilocybin (exact dosages not disclosed)
-: MDMA — Experimental MDMA (exact dosages not disclosed)
-: MDMA — Comparator MDMA (exact dosages not disclosed)
-Link: https://clinicaltrials.gov/study/NCT06989957
 
 SUMMARY:
 

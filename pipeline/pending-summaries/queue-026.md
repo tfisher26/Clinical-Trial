@@ -67,15 +67,6 @@ Link: https://clinicaltrials.gov/study/NCT06658886
 SUMMARY:
 
 
-## NCT06997276
-A Phase 1 Open-Label Study to Assess the Pharmacokinetics of Mirdametinib and Its Metabolite PD-0315209 in Participants With Impaired Hepatic Function and Participants With Normal Hepatic Function
-
-Intervention: : Mirdametinib (MEK Inhibitor) — Mirdametinib will be administered as a single, oral, 4 mg dose in the morning on Day 1 for each study participant enrolled in the study.
-Link: https://clinicaltrials.gov/study/NCT06997276
-
-SUMMARY:
-
-
 ## NCT07489417
 Impact of Sleep Restriction on Blood Pressure Reactivity
 

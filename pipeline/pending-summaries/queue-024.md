@@ -2573,16 +2573,6 @@ Link: https://clinicaltrials.gov/study/NCT04900493
 SUMMARY:
 
 
-## NCT05619705
-Effectiveness of Health Coaching to Reduce Cardiometabolic Risk in Early Home Visiting Services
-
-Intervention: : Healthy for Two-Health Coaching (H42) — The H42-HV intervention includes health coaching calls, H42 web based app, mobile phone-based tracking.
-: Maintain Healthy in Pregnancy and Postpartum(mHIPP) — A brief video on maternal warning signs that is available in English or Spanish.
-Link: https://clinicaltrials.gov/study/NCT05619705
-
-SUMMARY:
-
-
 ## NCT07649733
 Projecte Benestar 2026: Multicenter Study of the Effectiveness and Implementability of an Immersive Educational Program for Workers in Healthcare Settings
 

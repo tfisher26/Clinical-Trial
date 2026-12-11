@@ -899,15 +899,6 @@ Link: https://clinicaltrials.gov/study/NCT04714892
 SUMMARY:
 
 
-## NCT06561971
-Evaluating the Effect of Smoking Amount on Determining Salivary High Sensitive C-Reactive Protein(Hs-CRP) Values by Centrifuging the Saliva of the Same Individuals at Different Rpm and Time.
-
-Intervention: : saliva obtaining — The patient was asked to sit upright and tilt his/her head forward to collect saliva samples. İn this way, unstimulated saliva was allowed to accumulate in the floor of the mouth. The accumulated saliva was collected in a sterile container. It was then transferred to a propylene tube. The tubes were centrifuged and the clear part at the top of the tube was taken with a sterile syringe and transferred to a different propylene tube with 0.5 ml in each tube. Tubes were stored at -80ºC until the day of analysis.
-Link: https://clinicaltrials.gov/study/NCT06561971
-
-SUMMARY:
-
-
 ## NCT06074536
 Impact of Training in the Patient-centered Approach on Shared Decision-making in the Colorectal Cancer Screening: a Cluster Randomized Trial
 

@@ -1757,16 +1757,6 @@ Link: https://clinicaltrials.gov/study/NCT05576974
 SUMMARY:
 
 
-## NCT04567121
-Internet Technology Based Life-style and Care Intervention for Risk Factors of Non Communicable Diseases（NCD）-a Randomized, Controlled Trial in Communities Following Up for 50 Years
-
-Intervention: : Intensive intervention group — Establish a team of chronic disease prevention managers (5 people), with each educator responsible for the intervention of 200 people. For sub-health population and chronic disease patients, there would be conducted health education interview twice, 4 calls, online communication 50 times once a year, controlling risk factors and making treatment plan.
-: standard intervention group — Conduct general health education without active management
-Link: https://clinicaltrials.gov/study/NCT04567121
-
-SUMMARY:
-
-
 ## NCT05785546
 Wheelchair Seating Users With Neuromuscular Diseases: Elaboration of a Pronostic Score of Changes on the Seating System of the Wheelchair
 

@@ -1190,17 +1190,6 @@ Link: https://clinicaltrials.gov/study/NCT07519109
 SUMMARY:
 
 
-## NCT07756658
-The Effects of Tyrosol and Creatine on Exercise Performance and Cognition in Healthy Adults: A Randomized, Double-Blind, Placebo-Controlled Trial
-
-Intervention: : Tyrosol — phenolic compound found in olive oil
-: Creatine Monohydrate — chemical produced naturally by the body used to rapidly regenerate ATP
-: Resistant Dextrin — A type of soluble dietary fiber that is resistant to digestion in the small intestine. It is a byproduct of the starch hydrolysis process, where starch is broken down into smaller chains of glucose molecules
-Link: https://clinicaltrials.gov/study/NCT07756658
-
-SUMMARY:
-
-
 ## NCT06560424
 Cardiovascular and Metabolic Sciences Biorepository
 

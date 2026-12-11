@@ -299,17 +299,6 @@ Link: https://clinicaltrials.gov/study/NCT05865782
 SUMMARY:
 
 
-## NCT07465965
-A Phase I Clinical Study to Evaluate the Safety, Tolerability and Pharmacokinetic (PK) of Single-dose Administration of Semaglutide Nasal Spray (WL1006) in Adult Overweight or Obese Participants
-
-Intervention: : Semaglutide Nasal Spray — WL1006
-: Placebo — WL1006
-: Semaglutide Injection — Wegovy®
-Link: https://clinicaltrials.gov/study/NCT07465965
-
-SUMMARY:
-
-
 ## NCT07407959
 Clinical Evidence Generation of AI Enabled Fast, Accurate and Precise Screening and Staging of Benign vs Malignant Pelvic Abnormalities
 

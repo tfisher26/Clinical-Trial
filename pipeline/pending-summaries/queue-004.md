@@ -3536,14 +3536,6 @@ Link: https://clinicaltrials.gov/study/NCT07880925
 
 SUMMARY:
 
-## NCT07894484
-Lactium Premedication to Prevent Emergence Agitation: A Dose-Finding Study in Children Undergoing Adenotonsillectomy
-
-Intervention: : Lactium — Lactium solution will be prepared by dissolving each one lentra sachet (150 mg lactium per sachet) in 50 ml of water so that each ml will contain 3 mg of lactium. Oral lactium will be initiated at a dose of 4 mg/kg in the first patient. Dose in subsequent cases will be determined by response to lactium in previous patient using absence or presence of emergence agitation as our primary outcome. A dosing interval of (1 mg/kg) will be used. If the child has no agitation, the subsequent one will receive the same dose with a probability of 0.89 or a reduced dose by 1 mg/kg with a probability of 1/9 (0.11). If the child develops agitation, the subsequent dose will be increased by 1 mg/kg with 100% certainty. If the child responds to the dose of 4 mg/kg, the dose for the next child will remain the same, since this is our minimum dose.
-Link: https://clinicaltrials.gov/study/NCT07894484
-
-SUMMARY:
-
 ## NCT07895602
 The Effect of Custom 3D Printed Insoles and Short Foot Exercises on Foot Posture, Balance, and Gait Parameters in Individuals With Pes Planus
 
@@ -7505,16 +7497,6 @@ Link: https://clinicaltrials.gov/study/NCT07927244
 
 SUMMARY:
 
-## NCT07927283
-Evaluation of Fulvic Acid Supplementation for the Attenuation of Symptoms Associated With Metabolic Syndrome
-
-Intervention: : fulvic acid — 50 mg
-: fulvic acid — 100 mg
-: Placebo — cornstarch
-Link: https://clinicaltrials.gov/study/NCT07927283
-
-SUMMARY:
-
 ## NCT07927296
 Examining the Efficacy of Vinegar for Reducing Heartburn Symptoms Related to Gastroesophageal Reflux Disease (GERD)
 
@@ -7530,23 +7512,6 @@ Effectiveness and Safety of TachoSil® Fibrin Sealant Patch in Comparison to a H
 Intervention: : TachoSil® — TachoSil® is an absorbable fibrin sealant patch consisting of equine collagen coated with human fibrinogen and thrombin.
 : DuraSeal® — DuraSeal® sealants are polyethylene glycol (PEG) based hydrogel.
 Link: https://clinicaltrials.gov/study/NCT07927413
-
-SUMMARY:
-
-## NCT07927426
-The Effects of Laughter Yoga and Progressive Muscle Relaxation Exercises on Pregnancy Symptoms and Pregnancy-Related Anxiety in Primiparous Women in the First Trimester: A Randomized Controlled Trial
-
-Intervention: : Laughter Yoga — Laughter yoga is a structured intervention combining simulated laughter exercises, breathing techniques, rhythmic clapping, light warm-up movements, and playful activities. Participants will attend live online group sessions via Zoom, conducted by a researcher certified in laughter yoga. The first session will include brief information about laughter yoga, its principles, and breathing techniques. Each session will last approximately 30 minutes and will consist of deep breathing exercises (10 minutes), clapping and warm-up exercises (5 minutes), playful activities (5 minutes), and laughter exercises followed by relaxation (10 minutes). The intervention will be delivered twice weekly for four weeks, comprising eight sessions in total. Participants will be organized into groups of 5 to 25 individuals. Attendance will be monitored, and reminder messages will be sent via WhatsApp and/or SMS before sessions.
-: Progressive Muscle Relaxation — Progressive muscle relaxation is a structured relaxation technique involving the sequential tensing and relaxing of different muscle groups to help participants recognize and reduce muscle tension. Participants will attend live online group sessions via Zoom, guided by the researcher. The first session will include brief information about the purpose, benefits, and application steps of the technique. Participants will also receive a written and illustrated educational brochure. During sessions, participants will be guided through exercises involving the hand, arm, shoulder, face, neck, back, abdominal, hip, leg, and foot muscle groups. Each muscle group will be tensed for approximately 5-7 seconds and then relaxed for 10-15 seconds, accompanied by slow and controlled breathing. Each session will last approximately 30 minutes. The intervention will be delivered twice weekly for four weeks, comprising eight sessions in total. Participants will be organized into groups of 5 to 25 individu
-Link: https://clinicaltrials.gov/study/NCT07927426
-
-SUMMARY:
-
-## NCT07927439
-Investigating the Acute and Long-term Effects of Treadmill-integrated Virtual Reality (VR) Training on Real-World Mobility and Fall-Related Outcomes in People With Multiple Sclerosis
-
-Intervention: : Treadmill-integrated virtual reality gait training — 6-week training program with 2 training sessions each week
-Link: https://clinicaltrials.gov/study/NCT07927439
 
 SUMMARY:
 
@@ -7568,54 +7533,12 @@ Link: https://clinicaltrials.gov/study/NCT07927465
 
 SUMMARY:
 
-## NCT07927530
-Efficacy of Ultrasound-Guided Thoracolumbar Fascia Injection in the Treatment of Chronic Low Back Pain in Patients With Type 2 Diabetes Mellitus: A Randomized Controlled Trial
-
-Intervention: : Ultrasound-Guided Thoracolumbar Fascia Injection — A single ultrasound-guided thoracolumbar fascia injection will be performed with the patient in the prone position under aseptic conditions. Using an in-plane technique, a 22-gauge needle will be advanced into the middle layer of the thoracolumbar fascia between the quadratus lumborum and erector spinae muscles at the L4 level. Correct needle placement will be confirmed by hydrodissection using approximately 2 mL of local anesthetic. Subsequently, 10 mL of 0.25% bupivacaine and 40 mg of methylprednisolone acetate will be administered into the interfascial plane.
-: Standard Conservative Treatment — Standard conservative treatment will consist of structured patient education and a home-based exercise program. The exercise program will include lumbopelvic and core stabilization exercises, abdominal and paraspinal muscle strengthening, hip muscle strengthening, lower extremity stretching, and aerobic activity as tolerated. Participants will receive instructions on correct exercise techniques, maintaining daily activities, and avoiding prolonged bed rest. The program will be recommended for regular home practice throughout the study period.
-Link: https://clinicaltrials.gov/study/NCT07927530
-
-SUMMARY:
-
-## NCT07927569
-RESTORE: A Prospective Observational Study of Perfusion-Metabolism Recoupling and Functional Network Recovery After Recanalization of Non-Acute Atherosclerotic Middle Cerebral Artery Occlusion Using Integrated PET/MR
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07927569
-
-SUMMARY:
-
-## NCT07927595
-A Prospective, Longitudinal, Multi-Institutional, Observational Study to Correlate Quantitative Changes of the Human Structural and Functional Connectome in Adults Undergoing Neurosurgical Resection of WHO II-IV Glioma
-
-Intervention: : Connectome MRI — Advanced MRI imaging done preoperatively, immediately following surgery, one month after surgery, and 3 months after surgery, then every 2 to 3 months for the duration of the study. These images are being done as standard of care and include functional MRI resting state (rs-fMRI) and the anatomic MRI using diffusion-weighted MRI to develop a comprehensive map of the brain.
-: Neuropsychological testing — Neuropsychological test that will be administered on an iPad, and should take no more than one hour to complete. Subjects will first complete a mini mental state exam to assess their mental status. This will only take 5-10 minutes to complete. Based on the results they may undergo all or some of the following neuropsychological tests which will be completed on an iPad:
-
-* Reaction Time
-* Rapid Visual Information Processing
-* Paired Associates Learning Delayed Matching to Sample
-* Verbal Recognition Memory
-* Multitasking Test
-* Spatial Working Memory
-* Emotion Recognition Task
-Link: https://clinicaltrials.gov/study/NCT07927595
-
-SUMMARY:
-
 ## NCT07927660
 Effect of Nurse-Led Interventions Addressing Physical Exercise and Psychological Needs on Enhancing Outcomes in Patients With Chronic Renal Failure
 
 Intervention: : Conventional hospital care — Patients were received routine conventional hospital care and standard department instructions. This includes standard medical management, routine nursing check-ins, and any pre-existing educational brochures standard to the ward.
 : Dual-component intervention — Patients were received a dual-component intervention, meticulously scheduled to align with their clinical status.
 Link: https://clinicaltrials.gov/study/NCT07927660
-
-SUMMARY:
-
-## NCT07927751
-Support for Recovery and Return to Life After a Cardiovascular Event - 'E' and 'M' Cardiac Rehabilitation Program
-
-Intervention: : The HEART application — The HEART application is designed to support the implementation of secondary prevention, as well as the second and third (lifelong) phases of cardiac rehabilitation, in a broad spectrum of patients with chronic coronary syndromes following cardiovascular events (including acute myocardial infarction, angina pectoris, and coronary interventions).
-Link: https://clinicaltrials.gov/study/NCT07927751
 
 SUMMARY:
 
@@ -7644,54 +7567,11 @@ Link: https://clinicaltrials.gov/study/NCT07927868
 
 SUMMARY:
 
-## NCT07927907
-A Clinical Trial to Evaluate the Effects of a Supplement on Gut Health
-
-Intervention: : Intervention Probiotics, Fibruline® Inulin Powder — All participants will use the test product. Participants will answer questionnaires at Baseline, Week 4, Week 8, and Week 12.
-Link: https://clinicaltrials.gov/study/NCT07927907
-
-SUMMARY:
-
-## NCT07927933
-Assessing the Effect of Infant-directed Unidirectional Feeding Valves on Milk Volume Intake in Infants With Cleft Palate- A Randomized Controlled Trial
-
-Intervention: : Unidirectional feeding valve — Two common cleft-adapted bottle that feature unidirectional valves are the Dr. Brown's® Zero-Resistance Specialty Feeding System® (Dr. Brown's® SFS) and the Pigeon Baby Cleft Palate Bottle. The Dr. Brown's® SFS is currently the most used and recommended cleft-adapted bottle in North America. These bottles feature a unidirectional "check valve" that is inserted into the nipple of the bottle. This unidirectional valve allows milk to flow into the nipple but not back into the bottle, creating a compression nipple that extracts milk when the infant compresses the nipple with their lips, gums, or tongue
-Link: https://clinicaltrials.gov/study/NCT07927933
-
-SUMMARY:
-
 ## NCT07927998
 A Phase II Trial Evaluating Personalized Anal Squamous Cell Carcinoma Treatment Escalation Using Real-Time ctDNA Surveillance (PACER)
 
 Intervention: : Retifanlimab — IV Retifanlimab every 4 weeks for 6 cycles
 Link: https://clinicaltrials.gov/study/NCT07927998
-
-SUMMARY:
-
-## NCT07928141
-Improving Sleep for Older Adults in the Emergency Department
-
-Intervention: : Fitbit Sense 2 wearable monitoring — Participants will wear a wrist-worn Fitbit Sense 2 during their ED/hospital stay for approximately 24 hours. The device will continuously collect physiological and activity data, including heart rate, step count, and sleep/wake patterns. The device will be applied by the study team with instructions for use and will be removed and collected at the end of the monitoring period. The wearable is used for passive data collection and does not provide treatment or alter routine clinical care.
-Link: https://clinicaltrials.gov/study/NCT07928141
-
-SUMMARY:
-
-## NCT07928167
-A Randomized Phase 2 Trial of Lenvatinib Plus Pembrolizumab With or Without Stereotactic Radiation Therapy in Patients With Clear-cell Metastatic Renal Cell Carcinoma, Low Tumor Burden, and Stable Disease.
-
-Intervention: : Lenvatinib — 20 mg orally once daily.
-: Pembrolizumab — 200 mg intravenously every 3 weeks
-: Stereotactic Body Radiation Therapy (SBRT) — The dosage regimen is determined by a radiation oncologist and depends on the location of the lesion.
-Link: https://clinicaltrials.gov/study/NCT07928167
-
-SUMMARY:
-
-## NCT07928232
-Exercise Therapy and Physical Activity Modification for Patients With Sever's Disease: A Randomized Controlled Trial
-
-Intervention: : Exercise — Therapeutic Achilles-tendon loading exercise; Activity modification using a Pain Monitoring Model
-: Active Control — Conventional Clinician advice for pediatric overuse injury management.
-Link: https://clinicaltrials.gov/study/NCT07928232
 
 SUMMARY:
 
@@ -7703,36 +7583,11 @@ Link: https://clinicaltrials.gov/study/NCT07928388
 
 SUMMARY:
 
-## NCT07928453
-Cardiovascular And Dementia Risk in diabeTes Experimental and Clinical Study: Investigation on Nox2- Related Oxidative Stress (CARTESIO).
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07928453
-
-SUMMARY:
-
-## NCT07928531
-Impact of Acute Blood Flow Restriction Walking on Immune Cell Phenotype and Function in Adults withT2D
-
-Intervention: : Exercise with BFR — Participants will complete 32 minutes of treadmill walking at a speed and grade that elicit 40-50% heart rate reserve. The cuffs will be inflated based on each participants individualized limb occlusion pressure (LOP). The cuffs will remain inflated for the entire session but will deflate for 1 minute every 10 minutes based on safety recommendations. The percentage of LOP will 60%.
-: Exercise — Participants will complete 32 minutes of treadmill walking at a speed and grade that elicit 40-50% heart rate reserve.
-Link: https://clinicaltrials.gov/study/NCT07928531
-
-SUMMARY:
-
 ## NCT07928661
 Open Label Evaluator Blind,The Effect of Proliverenol Supplementation on the Visceral Adiposity Index, HOMA-IR, C-Peptide, and Controlled Attenuation Parameter (CAP) in Patients With Type 2 Diabetes at Dr. Mohammad Hoesin General Hospital in Palembang.
 
 Intervention: : Proliverenol — This is the first study to evaluate Proliverenol specifically in patients with type 2 diabetes."
 Link: https://clinicaltrials.gov/study/NCT07928661
-
-SUMMARY:
-
-## NCT07928687
-Development and Implementation of Resistance Training Programs in Community-dwelling Older Adults Using Outdoor Activity Benches: a Feasibility and Pilot Study.
-
-Intervention: : 6-week outdoor strength training program using activity benches and a smartphone application — 2x/week, 35-45min sessions at the outdoor activity bench
-Link: https://clinicaltrials.gov/study/NCT07928687
 
 SUMMARY:
 
@@ -7753,57 +7608,6 @@ Link: https://clinicaltrials.gov/study/NCT07928986
 
 SUMMARY:
 
-## NCT07929090
-Comparison of the Effects of Pectoral Nerve Block and Serratus Posterior Superior Intercostal Plane Block on Acute and Persistent Postoperative Pain After Mastectomy: A Prospective, Double-Blind, Randomized Controlled Trial
-
-Intervention: : Ultrasound-Guided Serratus Posterior Superior Intercostal Plane Block — A single ultrasound-guided block will be performed on the surgical side before induction of general anesthesia. With the participant seated and the hand on the opposite shoulder, a high-frequency linear ultrasound probe will be positioned along the medial scapular border to identify the third rib and serratus posterior superior muscle. A 50-mm block needle will be advanced in-plane in a caudal-to-cranial direction. After confirming the plane with 5 mL of saline, 30 mL of 0.25% bupivacaine with epinephrine will be injected between the serratus posterior superior and intercostal muscles.
-: Ultrasound-Guided Pectoral Nerve Block Type II — A single ultrasound-guided PECS II block will be performed on the surgical side before induction of general anesthesia, with the participant supine. A high-frequency linear ultrasound probe will be used to identify the pectoralis major, pectoralis minor, and serratus anterior muscles. A 50-mm block needle will be advanced using an in-plane approach. After confirming each injection plane with 5 mL of saline, 10 mL of 0.25% bupivacaine with epinephrine will be injected between pectoralis major and pectoralis minor, followed by 20 mL of the same solution between pectoralis minor and serratus anterior.
-Link: https://clinicaltrials.gov/study/NCT07929090
-
-SUMMARY:
-
-## NCT07929116
-Gryrotonic Training in Behcet-diseased Elders With Breast Cancer
-
-Intervention: : exercise — twnety Behcet-diseased elders who survived from breast cancer will receive gyrotonic exercise three session weekly for 12 week. the session will last for 45 min
-Link: https://clinicaltrials.gov/study/NCT07929116
-
-SUMMARY:
-
-## NCT07929311
-Developing a Biopsychosocial Prediction Model for Running-Related Injuries
-
-Intervention: : running activities — Running activities include running training and marathon participation.
-Link: https://clinicaltrials.gov/study/NCT07929311
-
-SUMMARY:
-
-## NCT07929415
-Single Vs Double Stapling Technique & Intracorporeal Vs Transanal Purse-String in Low Anterior Resection for Rectal Cancer: An Adjusted Comparative RCT Evaluating Anastomotic Leak, Oncological and Patient-Reported Outcomes
-
-Intervention: : Double-Stapled Anastomosis — Following low anterior resection with total mesorectal excision, a linear stapler will be used to transect and close the rectal stump. A circular stapler introduced through the anus will then be used to construct the colorectal or coloanal anastomosis.
-: Single-Stapled Anastomosis With Intracorporeal Purse-String — Following low anterior resection with total mesorectal excision, the rectum will be transected using scissors or an energy device without linear stapling. A manual intracorporeal purse-string suture will be placed around the open rectal stump. A circular stapler introduced through the anus will then be used to construct the colorectal or coloanal anastomosis.
-: Single-Stapled Anastomosis With Transanal Purse-String — Following low anterior resection with total mesorectal excision, the rectum will be transected abdominally without linear stapling. A purse-string suture will be placed transanally around the open rectal stump. A circular stapler introduced through the anus will then be used to construct the colorectal or coloanal anastomosis.
-Link: https://clinicaltrials.gov/study/NCT07929415
-
-SUMMARY:
-
-## NCT07929519
-Clinical Characteristics, Treatment, Diagnostic Findings, and Outcomes of Tuberculous Meningitis: A Retrospective Cohort Study in Indonesia, 2022-2025
-
-Intervention: : No intervention (observational study) — No intervention (observational study)
-Link: https://clinicaltrials.gov/study/NCT07929519
-
-SUMMARY:
-
-## NCT07929584
-Development of a Molecular Assay to Diagnose Malignant Pleural Effusions
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07929584
-
-SUMMARY:
-
 ## NCT07929636
 Tracking Outcomes by Secondary Diagnoses in Patients Prescribed Intravenous Lidocaine for Chronic Pain
 
@@ -7812,69 +7616,11 @@ Link: https://clinicaltrials.gov/study/NCT07929636
 
 SUMMARY:
 
-## NCT07929779
-Differential Granulosa Cell Transcriptome Profiling as a Predictive Tool of Ongoing Pregnancy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07929779
-
-SUMMARY:
-
-## NCT07929792
-An Early Feasibility Study of a Robotically Implanted Brain-Computer Interface for Neural Control of External Devices in Spinal Cord Injury, Amyotrophic Lateral Sclerosis, and Chronic Ischemic Stroke
-
-Intervention: : N1 Implant — The N1 Implant is a type of implantable brain-computer interface
-: R1 Robot — The R1 Robot is a robotic electrode thread inserter that implants the N1 Implant.
-Link: https://clinicaltrials.gov/study/NCT07929792
-
-SUMMARY:
-
 ## NCT07929831
 Uncovering the Impact of Incretins on Fat-free Mass, Muscle Strength and Functional Capacity: an Observational Prospective Cohort
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07929831
-
-SUMMARY:
-
-## NCT07929909
-A Phase 1, Open-Label, Single-Arm, Dose-Escalation and Dose-Expansion Study of YN003 Injection in Patients With Glioma
-
-Intervention: : YN003 Injection — YN003 is an investigational liposome injection designed to deliver the drug preferentially to specific glioma tissue. Part A will evaluate ascending doses of YN003 administered by intravenous infusion once every 4 weeks to determine the maximum tolerated dose (MTD) and recommended Phase 2 dose (RP2D). The dose-limiting toxicity (DLT) observation period is 28 days. Approximately 21 to 30 DLT-evaluable subjects will be enrolled in Part A. Part B will enroll approximately 10 to 20 additional subjects at the RP2D to further evaluate safety, pharmacokinetics, and preliminary efficacy. The study will be conducted in the United States and China.
-Link: https://clinicaltrials.gov/study/NCT07929909
-
-SUMMARY:
-
-## NCT07929922
-Arthrocentesis Study for Perioperative Intervention on Reducing Arthritis and Trauma-related Effects
-
-Intervention: : Knee Aspiration — Aspiration is a minimally invasive medical procedure in which a sterile needle and syringe are inserted into the intra-articular space of the knee joint to extract excess synovial fluid that is built up around the knee space.
-Link: https://clinicaltrials.gov/study/NCT07929922
-
-SUMMARY:
-
-## NCT07929974
-Efficacy and Safety of B-cell Clearance in Preventing Early Epstein-Barr Virus Activation After Allogeneic Hematopoietic Stem Cell Transplantation: A Multicenter, Prospective, Randomized Controlled Clinical Study
-
-Intervention: : CD20 monoclonal antibody — The experimental group will receive prophylactic CD20 monoclonal antibody treatment (dose of 375mg/m2, intravenous application, once) 5 days after transplantation; If medication cannot be administered on time due to special clinical circumstances, it can be completed within 5 to 30 days after transplantation.
-Link: https://clinicaltrials.gov/study/NCT07929974
-
-SUMMARY:
-
-## NCT07930026
-Impact of Autologous Platelet-Rich Plasma on Promoting Bone Regeneration in Maxillary and Mandibular Fractures: A Randomized Controlled Trial
-
-Intervention: : Autologous Platelet-Rich Plasma (PRP) — Twelve ml of venous blood is collected into sodium citrate tubes and processed at room temperature by double centrifugation (1200 rpm for 20 minutes, then 2000 rpm for 15 minutes). The platelet-rich fraction is retained and platelet-poor plasma discarded; platelet count and smear are checked. Immediately before use, PRP is activated with calcium chloride and bovine thrombin to form a gel, which is applied once along the fracture line after fixation and before wound closure.
-: Open Reduction and Internal Fixation With Titanium Miniplates — Under general anaesthesia, the fracture is exposed through a vestibular incision, manually reduced, and fixed with two titanium miniplates and screws. The wound is closed with Vicryl sutures. All procedures are performed by the same surgical team.
-Link: https://clinicaltrials.gov/study/NCT07930026
-
-SUMMARY:
-
-## NCT07930169
-A Multi-center, Prospective, Observational Study to Evaluate the Safety and Efficacy of Kremezin IDT/Fine Gran in Progressive Chronic Kidney Disease Patients.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07930169
 
 SUMMARY:
 
@@ -7902,23 +7648,6 @@ Randomized, Controlled, Multi-center Trial to Evaluate the Efficacy, Tolerabilit
 Intervention: : S-Ibuprofen Gel 5% — Topical gel containing active ingredient S-ibuprofen
 : Vehicle Topical Gel — Placebo gel matching the active comparator in conposition and appearance without the active ingredient
 Link: https://clinicaltrials.gov/study/NCT07930559
-
-SUMMARY:
-
-## NCT07932327
-Prospective Cohort Study of Patients Undergoing Coronary Angiography in Vorarlberg, Austria
-
-Intervention: : Coronary Angiography — Coronary angiography performed as part of routine clinical care for the evaluation of suspected or established stable coronary artery disease. The procedure is clinically indicated and is not assigned by the study protocol.
-Link: https://clinicaltrials.gov/study/NCT07932327
-
-SUMMARY:
-
-## NCT07932691
-A Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase I Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single and Multiple Ascending Doses of VDJ010 for Subcutaneous Injection in Healthy Chinese Subjects and Patients With Ulcerative Colitis
-
-Intervention: : Recombinant Human Interleukin-2 Fusion Protein with Human Serum Albumin (VDJ010) — VDJ010 is a recombinant fusion protein consisting of human interleukin-2 (IL-2) genetically fused to human serum albumin (HSA), produced using Chinese hamster ovary (CHO) cells through DNA recombinant technology. The fusion protein selectively binds to the high-affinity IL-2 receptor (IL-2Rαβγ) constitutively expressed on regulatory T cells (Treg), thereby promoting Treg expansion and restoring immune tolerance in autoimmune diseases such as ulcerative colitis. The HSA moiety extends the plasma half-life of IL-2 to enable less frequent subcutaneous dosing.
-: Placebo — This is a matching placebo formulation containing no active pharmaceutical ingredient (API). The placebo is manufactured to be identical in appearance, color, shape, size, and packaging to the investigational product VDJ010 to maintain the integrity of the double-blind design. It is utilized solely as a control intervention for the purpose of this randomized, double-blind, placebo-controlled Phase I clinical trial.
-Link: https://clinicaltrials.gov/study/NCT07932691
 
 SUMMARY:
 
@@ -8863,16 +8592,6 @@ Link: https://clinicaltrials.gov/study/NCT07926880
 
 SUMMARY:
 
-## NCT07930221
-The Effects of Yoga Practice on Exercise Capacity, Arterial Stiffness, Respiratory Function, Peripheral Muscle Strength, Posture and Quality of Life in Children With Cystic Fibrosis
-
-Intervention: : aerobic exercises + yoga — Patients will be performed online in groups of 3-4 participants supervised aerobic exercises and yoga sessions. Aerobic exercises will be applied for 8 weeks, for 30-45 minutes, at 65-75% of the maximum heart rate, 3 days a week, on the days when yoga sessions are not performed. The yoga sessions will consist of 30-40-minute sessions, with three sessions per week for eight weeks. The yoga sessions will consist of three core components - asana (postures), pranayama (breathing) and meditation (focus).
-: aerobic exercises — Patients will be performed online in groups of 3-4 participants supervised only aerobic exercises Aerobic exercises will be applied for 8 weeks, for 30-45 minutes, at 65-75% of the maximum heart rate, 3 days a week.
-: Physical activity recommendations — Patients will be informed of the benefits of physical activity and appropriate physical activity recommendations will be provided.
-Link: https://clinicaltrials.gov/study/NCT07930221
-
-SUMMARY:
-
 ## NCT07930247
 A Multicenter, Prospective, Observational Study to Evaluate Blood Pressure Control Rates and Safety of Ex-one Tablet or Ex-one Plus Tablet in Patients With Essential Hypertension in Real-world Clinical Practice
 
@@ -8889,23 +8608,6 @@ Link: https://clinicaltrials.gov/study/NCT07930260
 
 SUMMARY:
 
-## NCT07930325
-The Impact of Peanut Intake on Mental Health, Stress, Sleep Quality, & Brain Activity: A Randomized, Controlled, Single-Blinded Clinical Trial
-
-Intervention: : Peanuts — 56 g of redskin unsalted peanuts
-: Pretzels — 56 g of sourdough unsalted pretzels
-Link: https://clinicaltrials.gov/study/NCT07930325
-
-SUMMARY:
-
-## NCT07930364
-Low-cost Wearable Heart Rate Variability Biofeedback as a Nurse-led Intervention to Reduce Stress in Informal Caregivers of People With Dementia: a Prospective Controlled Non-randomized Interventional Trial
-
-Intervention: : Heart rate variability biofeedback — Nurse-delivered behavioral self-regulation training combining individualized resonance-frequency paced breathing with real-time HRV feedback from a low-cost wrist- or chest-worn sensor capable of recording interbeat intervals, paired with a compatible training application. Dose: four supervised sessions of approximately 60 minutes in weeks 1-4, delivered individually or in small groups, followed by supported home practice in weeks 5-8 (target 10 minutes twice daily, or at least 70 accumulated minutes per week), plus one booster contact at month 3. Training frequency is set per participant during an initial paced-breathing assessment across approximately 4.5-6.5 breaths per minute. A brief positive-emotion self-regulation strategy is included. The device model, firmware, and application version are prespecified before recruitment and held constant where possible. Adherence is derived from device and application logs and a participant practice log.
-Link: https://clinicaltrials.gov/study/NCT07930364
-
-SUMMARY:
-
 ## NCT07930559
 Randomized, Controlled, Multi-center Trial to Evaluate the Efficacy, Tolerability, and Safety of an S-Ibuprofen Gel vs. Placebo in the Local Symptomatic and Short-Term Treatment of Pain in Acute Contusions of the Soft Tissues Following Blunt Trauma
 
@@ -8915,43 +8617,11 @@ Link: https://clinicaltrials.gov/study/NCT07930559
 
 SUMMARY:
 
-## NCT07930572
-A Phase 1/2a, Randomized, Double-Blind, Placebo-Controlled (With an Open-Label Part B-1 Cohort), Single Dose and Multiple Dose Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy of NN2802, in Healthy Participants and in Participants With Chronic Spontaneous Urticaria (CSU) Who Remain Symptomatic Despite Treatment With Antihistamines
-
-Intervention: : NN2802 — Investigational product
-Link: https://clinicaltrials.gov/study/NCT07930572
-
-SUMMARY:
-
 ## NCT07930793
 A Longitudinal Cohort Study of Aplastic Anemia Across the Disease Course
 
 Intervention: : A combined retrospective and prospective observational follow-up — Data collected will include: demographic characteristics; medical history and environmental exposures; comorbidities and concomitant medications; medical records; treatment regimens; treatment-related adverse events; treatment outcomes; clonal hematopoiesis and clonal evolution; immune reconstitution; platelet transfusion refractoriness; clonal T-cell populations; quality of life; and health economic outcomes, including healthcare costs and length of hospital stay.
 Link: https://clinicaltrials.gov/study/NCT07930793
-
-SUMMARY:
-
-## NCT07930832
-Multicenter Performance Study Using a Non-CE-marked in Vitro Diagnostic Medical Device (IVD) for the Standardization and Comparative Evaluation of Traditional and Emerging Methods for the Analysis of Structural Variants in Prenatal, Postnatal, and Oncohematological Samples
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07930832
-
-SUMMARY:
-
-## NCT07930884
-Continuous Glucose Monitoring Parameter and Oral Glucose Tolerance Testing (OGTT) Parameters in Children and Young Adults With Cystic Fibrosis (CF)
-
-Intervention: : Continuous Glucose Monitor — Continuous glucose monitors, such as Dexcom, have been established as a standard component of clinical care for continuous blood glucose monitoring. These devices are widely utilized in diabetes management clinics and demonstrate a robust safety and efficacy profile. The intervention also includes administration of a patient preference survey as outlined in the study protocol.
-Link: https://clinicaltrials.gov/study/NCT07930884
-
-SUMMARY:
-
-## NCT07930897
-Post-Discharge Pain Management Following Fractures in Adults in the Emergency Department: The POST-PAIN Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07930897
 
 SUMMARY:
 
@@ -8968,60 +8638,6 @@ Typhoid Conjugate Vaccine Introduction in Madagascar (TyMA): Evaluation of the R
 
 Intervention: : Biological/Vaccine - Vi-CRM197 TCV — Single-dose Vi-CRM197 typhoid conjugate vaccine administered intramuscularly to age-eligible individuals during a mass vaccination campaign. The vaccine is WHO-prequalified and intended to prevent infection with Salmonella enterica serovar Typhi.
 Link: https://clinicaltrials.gov/study/NCT07930988
-
-SUMMARY:
-
-## NCT07931001
-Longitudinal Assessment of Biomarkers Among Patients With MDD
-
-Intervention: : No Intervention: Observational Cohort — This is an observational study. There is no active treatment that is examined.
-Link: https://clinicaltrials.gov/study/NCT07931001
-
-SUMMARY:
-
-## NCT07931014
-CArdiac STereotactic Radiation Treatment for Ablation of ventRicular Tachycardia
-
-Intervention: : Stereotactic body radiation therapy (SBRT) — Stereotactic body radiation therapy (SBRT): a single radiation dose of 25 Gy is delivered to the VT target.
-Link: https://clinicaltrials.gov/study/NCT07931014
-
-SUMMARY:
-
-## NCT07931040
-Efeitos da Realidade Virtual na Função Motora e Cognitiva de Pacientes Com Doença de Parkinson: Um Ensaio Clínico Randomizado
-
-Intervention: : Stationary Cycling — Participants will perform stationary cycling for 30 minutes per session, twice weekly for six weeks, totaling 12 sessions. Each 40-minute session will include 5 minutes for vital sign assessment before exercise and 5 minutes for vital sign reassessment after exercise.
-: Stationary Cycling Combined with Virtual Reality — Participants will perform stationary cycling while wearing a Meta Quest 3S virtual reality headset, which will provide an immersive virtual environment with visual cues guiding changes in pedaling speed. Participants will independently increase or decrease their pedaling speed according to the visual cues presented in the virtual environment, without verbal instructions. The intervention will consist of 30 minutes of cycling combined with virtual reality per session, twice a week for six weeks, totaling 12 sessions. Each 40-minute session will include 5 minutes for vital sign assessment before exercise, 30 minutes of cycling combined with virtual reality, and 5 minutes for vital sign reassessment after exercise.
-Link: https://clinicaltrials.gov/study/NCT07931040
-
-SUMMARY:
-
-## NCT07931131
-One Session Treatment for Dental Phobia in an Underserved Population
-
-Intervention: : One-Session Treatment for Dental Phobia (OSTD) — OSTD is a single-session behavioral intervention designed to reduce dental phobia in children and adolescents. The intervention uses individualized, graduated exposure to feared dental situations and procedures. Exposure activities are guided by a participant-specific fear hierarchy and cognitive-behavioral assessment developed before treatment. During the treatment session, participants engage in exposure exercises intended to help them confront feared dental situations and develop new learning about anticipated negative outcomes.
-: Psychoeducation and Relaxation Training (RELAX) — RELAX is a single-session behavioral comparison intervention consisting of psychoeducation and relaxation training for children and adolescents with dental phobia. The intervention includes information about dental-related fear and anxiety and instruction in relaxation strategies, including progressive muscle relaxation. Participants receive guided relaxation training intended to support the management of anxiety associated with dental situations.
-Link: https://clinicaltrials.gov/study/NCT07931131
-
-SUMMARY:
-
-## NCT07931170
-Pediatric Longitudinal Glomerular Disease: a PNRC Multi-Institutional Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07931170
-
-SUMMARY:
-
-## NCT07931300
-Multicenter Real-world Study of SIS Reinforcement Patch in High-risk Colorectal Anastomosis and Exploration of the Mechanism Promoting Anastomotic Healing
-
-Intervention: : SIS Patch Intervention for High - Risk Colorectal Anastomosis — This intervention uses a Small Intestinal Submucosa (SIS) patch (a medical device) to reinforce anastomosis during gastrointestinal anastomosis surgery, targeting patients with high-risk factors for colorectal anastomotic leakage.
-
-Preoperatively, subjects are screened for high-risk factors (e.g., abdominopelvic abscess from gastrointestinal perforation, ulcerative colitis history, hormone therapy within 6 months, etc.). On Study Day 0 (surgery day), the SIS patch is applied during colorectal anastomosis, with intraoperative observation of immediate stapling effect (e.g., seromuscular dehiscence, bleeding).
-
-Postoperatively, subjects are followed up at 1, 3, 6 months to monitor anastomotic leakage, healing and adverse events. It differs from conventional anastomosis by focusing on high-risk populations, with intraoperative and long-term assessments to prevent anastomotic leakage.
-Link: https://clinicaltrials.gov/study/NCT07931300
 
 SUMMARY:
 
@@ -9054,51 +8670,12 @@ Link: https://clinicaltrials.gov/study/NCT07931456
 
 SUMMARY:
 
-## NCT07931482
-A Prospective, Open-Label, Single-Arm Clinical Study to Evaluate the Effects and Safety of Croma Revitalis for Improvement of Midface (Cheek Area) Skin Smoothness
-
-Intervention: : Croma revitalis — Croma revitalis is a hyaluronic acid-based injectable gel for soft tissue implantation and intradermal aesthetic use.
-
-1 mL per cheek side per treatment session, distributed across 4 intradermal injection points (0.25 mL each) using a standardized injection technique with a sterile needle at baseline Week 0, Week 3, and Week 6. After week 6 a follow up period until week 30 is performed at week 9, 12, 16, 20, 24 and 30.
-Link: https://clinicaltrials.gov/study/NCT07931482
-
-SUMMARY:
-
-## NCT07931664
-An Investigator Initiated Study to Evaluate the Safety and Efficacy of Aminolevulinic Acid 20% Topical Solution (Levulan® Kerastick®) (ALA) With Blue Light Model 4170E in the Treatment of Cutaneous Squamous Cell Carcinoma in Situ (isSCC) Located on the Face, Upper Extremities and Trunk.
-
-Intervention: : Aminolevulinic Acid 20% Topical Solution with Blue Light (dose 20 J/cm2) — Participants will have their isSCC lesions prepped then treated with Aminolevulinic Acid 20% Topical Solution (Levulan® Kerastick® Applicators) (ALA), followed by Blue Light therapy administered for 16 minutes and 40 seconds to deliver the total desired light dose to the isSCC lesion.
-: Aminolevulinic Acid 20% Topical Solution with Blue Light (dose 10 J/cm2) — Participants will have their isSCC lesions prepped then treated with Aminolevulinic Acid 20% Topical Solution (Levulan® Kerastick® Applicators) (ALA), followed by Blue Light therapy administered for 8 minutes and 20 seconds to deliver the total desired light dose to the isSCC lesion.
-Link: https://clinicaltrials.gov/study/NCT07931664
-
-SUMMARY:
-
-## NCT07931768
-Perioperative Tissue Oxygenation Monitoring and Clinical Outcomes During Lower Extremity Revascularization in Patients With Chronic Limb-Threatening Ischemia
-
-Intervention: : Near-infrared spectroscopy (NIRS, Medtronic, INVOS) tissue oxygenation monitoring — NIRS tissue oxygenation monitoring is the only intervention.
-Link: https://clinicaltrials.gov/study/NCT07931768
-
-SUMMARY:
-
 ## NCT07931781
 Effects of Transcranial Direct Current Stimulation for Enhancing Cognitive Function in Individuals With Autism Spectrum Disorder - A Pilot fMRI Study
 
 Intervention: : Active-tDCS with computerized cognitive training — Participants will receive active-tDCS over 10 sessions in 2 weeks (20 minutes per session, once per day, for 10 consecutive working days), with concurrent computerized cognitive training. The training comprises of 10 games targeting multiple executive functions.
 : Sham-tDCS with computerized cognitive training — Participants will receive sham-tDCS over 10 sessions in 2 weeks (20 minutes per session, once per day, for 10 consecutive working days), with concurrent computerized cognitive training. The training comprises of 10 games targeting multiple executive functions.
 Link: https://clinicaltrials.gov/study/NCT07931781
-
-SUMMARY:
-
-## NCT07931898
-Use of an AI-powered Mobile Health App in Assessing and Training Oral Motor Functions
-
-Intervention: : Feasibility and user acceptance of mobile app for oral motor training — Feasibility Study:
-
-Participants wi l first complete a demographic form that collects information such as age, occupation, gender, housing type, and dental history.
-
-This study will be conducted in a controlled environment, such as a quiet room at SIT, clinics, and participants' homes, under the guidance of SLT students. Participants wi l complete three 4-item measures of implementation outcomes - Acceptability of Intervention Measure (AIM), Intervention Appropriateness Measure (IAM), and Feasibility of Intervention Measure (FIM; Weiner et al., 2017). Subsequently, they will be given 30 minutes to explore and experiment with the app's different features. Following this, participants will complete the AIM, IAM, and FIM again, as well as participate in a semi-structured interview with the SLT student on their experience using the app and feedback about the app. The app wil be available in Mandarin (Simplified) and English.
-Link: https://clinicaltrials.gov/study/NCT07931898
 
 SUMMARY:
 
@@ -9110,14 +8687,6 @@ Link: https://clinicaltrials.gov/study/NCT07932002
 
 SUMMARY:
 
-## NCT07932054
-Analysis of Immune Reconstitution Characteristics and Related Influencing Factors in Patients After Umbilical Cord Blood Transplantation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07932054
-
-SUMMARY:
-
 ## NCT07932093
 Unveiling Maternal-fetal BRAin-body Interactions in Pregnant WOmen Affected by Depression
 
@@ -9125,46 +8694,6 @@ Intervention: : Multimodal MRI and EEG-ECG/PPG recordings — Study-specific, no
 : Biological sampling — Maternal peripheral blood sampling at 22, 26 and 32 gestational weeks (plasma aliquots stored at -80 °C); umbilical venous cord blood sampling at birth; placental tissue sampling in a subgroup of about 10 participants per group with elective cesarean delivery (Milan only). Proteomic analysis by LC-MS/MS; placental RNA sequencing and histology. Residual samples stored in the Policlinico biobank with specific consent.
 : Clinical and neurodevelopmental assessments — Maternal clinician-rated scales (HDRS, HARS, GAF) and self-rated questionnaires (EPDS, STAI Y1-2, SCL-90-R, CES-D) from screening to 6 months postpartum; bonding, couple and family scales (MPAS, PBQ, ECR-R, RQI, DAS, FES, PSI-SF) at 1 and 6 months postpartum; neonatal Hammersmith Neonatal Neurological Examination and visual function assessment after birth; Bayley Scales of Infant and Toddler Development, Third Edition at 6 months.
 Link: https://clinicaltrials.gov/study/NCT07932093
-
-SUMMARY:
-
-## NCT07932132
-Immunogenicity and Safety of Freeze-Dried Human Rabies Vaccine (Vero Cell) in Patients Infected With Human Immunodeficiency Virus (HIV)
-
-Intervention: : Rabies Vaccine (Vero Cell) for Human Use, Freeze-dried — 0.5mL for each dose, manufactured by Liaoning Chengda Biotechnology CO., LTD, administered by intramuscular injection into the deltoid muscle of the lateral upper arm.
-Link: https://clinicaltrials.gov/study/NCT07932132
-
-SUMMARY:
-
-## NCT07932249
-The Effect of Sleep on Human Tendon Cellular Remodeling: a ex Vivo Pilot Study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07932249
-
-SUMMARY:
-
-## NCT07932275
-Long-term Complications in Patients With Previous Endoscopic Papillary Large Balloon Dilation: a Nationwide Retrospective Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07932275
-
-SUMMARY:
-
-## NCT07932314
-Prognostic Performance of Quantitative Myocardial Perfusion Imaging Using H2[15O] Positron Emission Tomography in Coronary Artery Disease - The AQUA COR Trial
-
-Intervention: : Oxygen-15 Water — Oxygen-15 water enables absolute quantification of myocardial blood flow at rest and during pharmacological stress using PET. In the main basket, participants will undergo a single quantitative myocardial perfusion imaging examination using oxygen-15 water PET at rest and during pharmacological stress (adenosine or regadenoson). In the additional baskets, the same examination will be performed twice, at baseline and at follow-up. In all baskets, blood samples will be collected when feasible and stored in a biobank for future research.
-Link: https://clinicaltrials.gov/study/NCT07932314
-
-SUMMARY:
-
-## NCT07932327
-Prospective Cohort Study of Patients Undergoing Coronary Angiography in Vorarlberg, Austria
-
-Intervention: : Coronary Angiography — Coronary angiography performed as part of routine clinical care for the evaluation of suspected or established stable coronary artery disease. The procedure is clinically indicated and is not assigned by the study protocol.
-Link: https://clinicaltrials.gov/study/NCT07932327
 
 SUMMARY:
 
@@ -9185,37 +8714,11 @@ Link: https://clinicaltrials.gov/study/NCT07932418
 
 SUMMARY:
 
-## NCT07932457
-Evaluation of the Outcomes of Kidney Biopsies in Deceased Donors in the Emilia-Romagna Region
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07932457
-
-SUMMARY:
-
-## NCT07932470
-Challenges in Diagnosis and Treatment of Fungal Malignant Otitis Externa
-
-Intervention: : Culture and Microbial Identification — Microbiological culture of appropriate clinical specimens to identify bacterial and fungal pathogens. Further identification and susceptibility testing will be performed when applicable.
-Link: https://clinicaltrials.gov/study/NCT07932470
-
-SUMMARY:
-
 ## NCT07932561
 Evaluation of Expiratory Muscle Strength Training in Parkinson's Disease - A Randomized Controlled Trial
 
 Intervention: : Expiratory Muscle Strength Training (EMST) — Expiratory Muscle Strength Training (EMST) will be performed using a CE-marked, calibrated handheld threshold device that provides a fixed expiratory resistance. Participants will complete 5 sets of 5 forceful expiratory breaths per day, 5 days per week, for 5 weeks. The training load will be individually calibrated and adjusted weekly based on each participant's performance to maintain an appropriate training intensity. The intervention is designed to strengthen expiratory and submental muscles involved in respiration, phonation, speech, and swallowing.
 Link: https://clinicaltrials.gov/study/NCT07932561
-
-SUMMARY:
-
-## NCT07932626
-Virtual Doctor's Assistant: A Study of Virtual Reality Education Before Treatment to Improve Understanding in Patients With Prostate Cancer Undergoing CyberKnife Radiotherapy
-
-Intervention: : VR-assisted education — VR-assisted education will be provided for study subjects randomised in this intervention group.
-: Standard education — Standard education will be provided for study subjects randomised in this intervention group.
-: Stereotactic radiosurgery — Stereotactic radiosurgery is a non-surgical radiation therapy that uses precisely focused beams of high-dose radiation to treat small tumors, lesions, or functional abnormalities
-Link: https://clinicaltrials.gov/study/NCT07932626
 
 SUMMARY:
 
@@ -9230,31 +8733,11 @@ Link: https://clinicaltrials.gov/study/NCT07932639
 
 SUMMARY:
 
-## NCT07932652
-Increasing Human Milk Feeding in the Neonatal ICU
-
-Intervention: : Motivational Interviewing (MI) and Acceptance and Commitment Therapy (ACT) (MIACT) — MIACT interventions will occur within conventional lactation visits, during which specialists often guide, observe, and troubleshoot with mothers. The lactation service consults mothers in \<24 hours, again \<48 hours, and at 1-week and 2-weeks post-delivery, and additional lactation consults at common periods of MOM decline (e.g., 1 month) will be offered.
-
-Sessions span 10-60 minutes and lactation specialists will use MIACT strategies, based on each mothers' needs to: (1) assess current MOM-feeding motivation (via R-I-C rulers \[see Table 1\]), (2) discuss challenges; (3) identify obstacles (e.g., lack of perceived control); (4) foster learning/practice of acceptance and willingness (i.e., alternative skills); and, (5) encourage value-based goals (i.e., initiate/sustain MOM feeding). Follow-up consults will revisit content and obstacles, review progress, re-assess motivation, practice alternative skills, identify new strategies, and affirm value-based action.
-: Usual Lactation Support — Conventional lactation visits, during which specialists often guide, observe, and troubleshoot with mothers. The lactation service consults mothers in \<24 hours, again \<48 hours, and at 1-week and 2-weeks post-delivery.
-Link: https://clinicaltrials.gov/study/NCT07932652
-
-SUMMARY:
-
 ## NCT07932665
 TELE-ASD-PEDS-Preschool (TAP-P) Psychometrics and Decision Support for Preschool Autism Tele-Assessment
 
 Intervention: : Tele-assessment using the TAP-P — The TAP-P was developed specifically for telemedicine-based autism assessment of preschool-aged children. It has distinct administration and scoring procedures for children with less verbal language (TAP-P Form 1) and those with more verbal language (TAP-P Form 2). All children first complete an initial set of clinician-guided, caregiver-mediated activities, including independent play, interactive play with caregiver, turn-taking, and bids for social responding. TAP-P Form 1 procedures include activities that elicit a child's social play, requesting strategies, and response to caregiver interference in play. TAP-P Form 2 procedures include additional caregiver-mediated activities (i.e., caregiver-led play) and clinician-mediated activities (i.e., drawing and show-and-tell activities; prompts for conversation). Following TAP-P administration, clinicians score observed child behaviors associated with possible autism.
 Link: https://clinicaltrials.gov/study/NCT07932665
-
-SUMMARY:
-
-## NCT07932691
-A Multicenter, Randomized, Double-Blind, Placebo-Controlled Phase I Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single and Multiple Ascending Doses of VDJ010 for Subcutaneous Injection in Healthy Chinese Subjects and Patients With Ulcerative Colitis
-
-Intervention: : Recombinant Human Interleukin-2 Fusion Protein with Human Serum Albumin (VDJ010) — VDJ010 is a recombinant fusion protein consisting of human interleukin-2 (IL-2) genetically fused to human serum albumin (HSA), produced using Chinese hamster ovary (CHO) cells through DNA recombinant technology. The fusion protein selectively binds to the high-affinity IL-2 receptor (IL-2Rαβγ) constitutively expressed on regulatory T cells (Treg), thereby promoting Treg expansion and restoring immune tolerance in autoimmune diseases such as ulcerative colitis. The HSA moiety extends the plasma half-life of IL-2 to enable less frequent subcutaneous dosing.
-: Placebo — This is a matching placebo formulation containing no active pharmaceutical ingredient (API). The placebo is manufactured to be identical in appearance, color, shape, size, and packaging to the investigational product VDJ010 to maintain the integrity of the double-blind design. It is utilized solely as a control intervention for the purpose of this randomized, double-blind, placebo-controlled Phase I clinical trial.
-Link: https://clinicaltrials.gov/study/NCT07932691
 
 SUMMARY:
 
@@ -9275,31 +8758,12 @@ Link: https://clinicaltrials.gov/study/NCT07932717
 
 SUMMARY:
 
-## NCT07932808
-A Beat Childhood Cancer Research Consortium Phase II Trial of Transplant-Free Chemo-immunotherapy Consolidation Regimen With Naxitamab for High-Risk Neuroblastoma
-
-Intervention: : Naxitamab and GM-CSF in combination with irinotecan and temozolomide — anti-GD2 chemo-immunotherapy (naxitamab/irinotecan/temozolomide/GM-CSF) as consolidation
-: Dinutuximab. Immunotherapy — Dinutuximab + GM-CSF + Isotretinoin (or Dinutuximab-Beta) for 5 cycles plus Isotretinoin alone in Cycle 6
-: DFMO — DFMO Monotherapy: DFMO for 730 days (2 years)
-Link: https://clinicaltrials.gov/study/NCT07932808
-
-SUMMARY:
-
 ## NCT07932821
 A Prospective Controlled Study Comparing Electrical Muscle Stimulation (EMS) Versus Standard Physiotherapy for Post-Operative Quadriceps Recovery Following Total Knee Replacement Surgery
 
 Intervention: : Electrical Muscle Stimulation — Electrical muscle stimulation is delivered to the quadriceps using a portable Regen EMS device alongside standard post-operative physiotherapy. Participants receive training in home use, with electrode pads positioned on the thigh approximately 20 cm above the surgical wound. Participants complete five 10-minute sessions daily using the manufacturer's recommended parameters and record their device use. Treatment may be adjusted, paused or stopped if discomfort or skin irritation occurs.
 : Standard Physiotherapy — Standard post-operative physiotherapy following knee surgery, provided according to the rehabilitation recommendations of the treating surgeon and physiotherapy team. Participants in both study groups receive standard physiotherapy as part of their routine post-operative care.
 Link: https://clinicaltrials.gov/study/NCT07932821
-
-SUMMARY:
-
-## NCT07932860
-Comparison Between Ultrasound Guided Pericapsular Nerve Block And Suprainguinal Fascia Iliaca Nerve Block in Hip Surgery
-
-Intervention: : PENG — patients receiving Peng block.
-: Fascia iliaca — patients receiving suprainguinal Fascia iliaca block
-Link: https://clinicaltrials.gov/study/NCT07932860
 
 SUMMARY:
 
@@ -9330,38 +8794,6 @@ Link: https://clinicaltrials.gov/study/NCT07933055
 
 SUMMARY:
 
-## NCT07933094
-Comparative Effects of Combined TECAR Radiofrequency and Electrical Muscle Stimulation Therapy Versus Standard Manual Therapy for Pelvic Pain in Women With Endometriosis
-
-Intervention: : Winback BACK4 - hands-on TECAR+EMS — Winback BACK4 combined RET/Hi-EMS/Hi-TENS delivered hands-on by the treating clinician (conductive electrode technique) together with manual therapy. 8 sessions over 6 weeks.
-: Winback BACK4 - hands-free Pelvic+ — Winback BACK4 combined RET/Hi-EMS/Hi-TENS delivered hands-free via adhesive electrode pads, with the clinician present for matched session time. 8 sessions over 6 weeks.
-: Hands-on manual pelvic floor physical therapy — Standard-of-care hands-on manual pelvic floor physical therapy without the device, with matched session time. 8 sessions over 6 weeks.
-Link: https://clinicaltrials.gov/study/NCT07933094
-
-SUMMARY:
-
-## NCT07933172
-Exercise Metrics and Perfusion Indices in CoRonary Microvascular Dysfunction: A Multimodal Correlative Study in ANOCA and HFpEF Patients (EMPIRE-Trial)
-
-Intervention: : All participants will undergo cardiopulmonary exercise testing (CPET), transthoracic echocardiography, and invasive coronary angiography with functional microvascular assessment (IMR, cFR, RFR). No in — This is a prospective, observational, controlled cohort study including patients with suspected coronary microvascular dysfunction (CMD) presenting as ANOCA or HFpEF and asymptomatic control individuals without evidence of coronary or myocardial disease, microvascular dysfunction or heart failure with preserved ejection fraction. All participants will undergo cardiopulmonary exercise testing (CPET), transthoracic echocardiography, and invasive coronary angiography with functional microvascular assessment (IMR, cFR, RFR). No interventions outside of standard clinical care will be performed. Comparative analyses will focus on correlations between CPET parameters, echocardiographic markers, and invasive microvascular indices, as well as differences between symptomatic patients and controls.
-
-The study will include:
-
-* Patients with angina and/or exertional dyspnea without obstructive coronary artery disease (ANOCA or HFpEF phenotype).
-* Control individuals without evidence of coronary or my
-Link: https://clinicaltrials.gov/study/NCT07933172
-
-SUMMARY:
-
-## NCT07933185
-Evaluation of Eggshell-Derived Hydroxyapatite Enhanced With Platelet-Rich Fibrin for Alveolar Bone Regeneration Following Cyst Enucleation
-
-Intervention: : Eggshell-Derived Hydroxyapatite With Platelet-Rich Fibrin Grafting — Following surgical enucleation of the odontogenic jaw cyst, the residual bone defect is filled with locally prepared eggshell-derived hydroxyapatite combined with autologous platelet-rich fibrin (PRF). The PRF is obtained from the patient's venous blood by centrifugation without anticoagulants. The combined graft is placed into the bone cavity before surgical wound closure.
-: Eggshell-Derived Hydroxyapatite Grafting Alone — Following surgical enucleation of the odontogenic jaw cyst, the residual bone defect is filled with eggshell-derived hydroxyapatite without platelet-rich fibrin. The graft is placed directly into the bone cavity before surgical wound closure.
-Link: https://clinicaltrials.gov/study/NCT07933185
-
-SUMMARY:
-
 ## NCT07933198
 MicrobIal Metabolites and Gut Leakiness assessmeNT in Patients With sevEre Tricuspid reGuRgItation Undergoing Transcatheter Tricuspid Valve inTervention: a Multidimensional analYsis (INTEGRITY-Trial)
 
@@ -9379,55 +8811,12 @@ Link: https://clinicaltrials.gov/study/NCT07933289
 
 SUMMARY:
 
-## NCT07933458
-A Post-Marketing, Open-Label, Single-Arm Observational Study to Evaluate the Safety and Vaccination Influencing Factors of Subunit Influenza Vaccine in Individuals Aged 6 Months and Older
-
-Intervention: : Group A — Participants will receive one dose of Subunit Influenza Vaccine
-: Group B — Participants will receive one dose of Subunit Influenza Vaccine
-Link: https://clinicaltrials.gov/study/NCT07933458
-
-SUMMARY:
-
-## NCT07933471
-A Multicenter, Prospective Study of Total Neoadjuvant Immunotherapy Combined With Chemotherapy in Patients With Locally Advanced Gastric or Gastroesophageal Junction Adenocarcinoma: The TNICE-1 Study
-
-Intervention: : Serplulimab — Anti-PD-1 monoclonal antibody administered as neoadjuvant immunotherapy in combination with the SOX regimen, given entirely before surgery (total neoadjuvant approach).
-: SOX regimen — Combination chemotherapy of oxaliplatin plus S-1 (tegafur/gimeracil/oteracil), administered before surgery in combination with serplulimab.
-Link: https://clinicaltrials.gov/study/NCT07933471
-
-SUMMARY:
-
 ## NCT07933653
 Thalidomide for Prevention of Radiation-Induced Dermatitis in Breast Cancer Patients After Breast-Conserving Surgery Receiving Radiotherapy: A Randomized Controlled Study
 
 Intervention: : Thalidomide tablets — Patients receive thalidomide 75 mg orally once every night at bedtime, starting from the first fraction of radiotherapy until completion of the last fraction of radiotherapy.
 : Standard supportive care — All patients receive uniform standard skin care education and guidance for radiation field skin: wear loose fitting 100% cotton tops; avoid direct sunlight exposure to irradiated skin; keep irradiated skin dry, clean and well ventilated; avoid friction and scratching.
 Link: https://clinicaltrials.gov/study/NCT07933653
-
-SUMMARY:
-
-## NCT07933692
-A Multicenter Randomized Controlled Trial Study of the Effect of Edaravone and Dexcamphan on the Repair of Blood-brain Barrier Injury in Acute Infarction of Anterior Circulation
-
-Intervention: : Edaravone — Edaravone 30 mg administered by intravenous drip twice daily (BID) for 9±2 days, in addition to standard guideline-based treatment for acute ischemic stroke.
-: Edaravone Dexborneol — Edaravone dexborneol (30 mg/7.5 mg) administered by intravenous drip twice daily (BID) for 9±2 days, in addition to standard guideline-based treatment for acute ischemic stroke.
-Link: https://clinicaltrials.gov/study/NCT07933692
-
-SUMMARY:
-
-## NCT07933822
-Therapy for Adverbial Clauses
-
-Intervention: : Recast therapy — Children will listen to examples of adverbial clauses in stories and generate sentences containing these clauses, then hear clinician recasts of their sentences
-Link: https://clinicaltrials.gov/study/NCT07933822
-
-SUMMARY:
-
-## NCT07933861
-Sustaining and Expanding the Canadian Emergency Department Research Network (CEDRN) to Improve Pandemic and Health Emergencies Preparedness
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07933861
 
 SUMMARY:
 
@@ -9439,28 +8828,12 @@ Link: https://clinicaltrials.gov/study/NCT07933926
 
 SUMMARY:
 
-## NCT07933952
-Potential Regulatory Mechanisms Underlying the Progression of Pancreatic Ductal Adenocarcinoma and Clinical Significance: A Multicenter Exploratory Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07933952
-
-SUMMARY:
-
 ## NCT07934082
 Yoga to Support Emotion Regulation: Exploring the Effects of Trauma Adapted Yoga on Psychiatric Symptoms for Adolescents and Young Adults in Outpatient Treatment
 
 Intervention: : Trauma Adapted Yoga — Participants will participate in twice weekly hour long yoga in a group setting for 6 weeks. The yoga protocol is designed to support nervous system regulation, help participants feel safe and empowered in their body and enhance interoception through specific language, sequencing and support.
 : Physical Activity Control — Participants will be reminded twice weekly at same time as TAY group to do physical activity of their choice on their own.
 Link: https://clinicaltrials.gov/study/NCT07934082
-
-SUMMARY:
-
-## NCT07934108
-Impact of Community-based Non-contact Boxing Exercise on Individuals With Chronic Stroke - a Pilot Study
-
-Intervention: : Community-based non-contact boxing group exercise — The non-contact boxing exercise in delivered as a group once per week at a community-based setting for 8 weeks
-Link: https://clinicaltrials.gov/study/NCT07934108
 
 SUMMARY:
 
@@ -9994,489 +9367,11 @@ Link: https://clinicaltrials.gov/study/NCT07925437
 
 SUMMARY:
 
-## NCT07934446
-Treatment of Cutaneous Leishmaniasis: Serial Evaluation by High-Resolution Ultrasonography
-
-Intervention: : Serial High-Frequency Cutaneous Ultrasonography — Serial B-mode and color Doppler skin ultrasonography performed with the Clarius L20 (8-20 MHz) at days 0, 15, 30, 45, and 90 after initiation of clinically indicated treatment. This imaging procedure is for observation and does not determine drug allocation.
-Link: https://clinicaltrials.gov/study/NCT07934446
-
-SUMMARY:
-
-## NCT07934485
-Feasibility Of Sleep Treatment Education in Stroke Rehabilitation Settings
-
-Intervention: : Sleep education package — Staff and patients will receive sleep resources and staff will receive sleep training
-Link: https://clinicaltrials.gov/study/NCT07934485
-
-SUMMARY:
-
-## NCT07934537
-A Prospective, Single-Arm, Single-Center Study on the Efficacy and Safety of Chidamide Combined With PD-1 Inhibitor as Maintenance Therapy Following CAR-T Cell Treatment in Patients With TP53-Mutated Large B-Cell Lymphoma (LBCL)
-
-Intervention: : chidamide+PD-1 inhibitor — Chidamide is an oral subtype-selective histone deacetylase (HDAC) inhibitor. Participants will take chidamide orally at the dose of 20mg twice week and schedule specified in the protocol, starting after CAR T-cell infusion, and continuing until disease progression, unacceptable toxicity, or completion of the planned maintenance duration.
-
-Sintilimab is a humanized anti-programmed death-1 (PD-1) monoclonal antibody administered by intravenous infusion. Participants will receive it at the dose of 200mg/21days, in combination with oral chidamide, until disease progression, unacceptable toxicity, or completion of the planned maintenance duration.
-Link: https://clinicaltrials.gov/study/NCT07934537
-
-SUMMARY:
-
-## NCT07934654
-LITTLE OWLS Children's Health Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07934654
-
-SUMMARY:
-
-## NCT07934862
-Effects of Strength Training During Pregnancy on Maternal and Fetal Health: A Randomized Controlled Trial
-
-Intervention: : Exercise — The intervention will consist of three supervised strength training sessions per week, conducted in person at the Universidad Europea Miguel de Cervantes. Each session will include two exercise circuits targeting major muscle groups through anterior-chain, posterior-chain, pulling, pushing, and core exercises. Exercise intensity will be individualized using repetitions in reserve (RIR), progressing from 4-6 RIR during the first three weeks to 2-3 RIR thereafter. Training loads will be adjusted according to individual performance and tolerance. Sessions will be supervised by qualified professionals, and exercises will be adapted to the participants' gestational stage and physical condition. The intervention will continue until delivery.
-Link: https://clinicaltrials.gov/study/NCT07934862
-
-SUMMARY:
-
-## NCT07934927
-A Prospective, Single-Arm, Phase II Study of Nab-Paclitaxel Combined With Retlirafusp Alfa Injection and Apatinib Mesylate for Advanced Mucosal Melanoma
-
-Intervention: : Retlirafusp Alfa Injection — Drug: Nab-paclitaxel Injection Nab-paclitaxel 200 mg/m² IV infusion Q3W
-
-Drug: Retlirafusp Alfa Injection Retlirafusp Alfa diluted in 250 mL normal saline IV, administered 30 minutes before chemotherapy, Q3W
-
-Drug: Apatinib Mesylate Tablet Apatinib Mesylate 250 mg PO QD
-
-Regimen: Nab-paclitaxel + Retlirafusp Alfa + Apatinib Mesylate, Q3W × 6 cycles (combination phase); maintenance: Apatinib Mesylate + SHR-1701 until disease progression or unacceptable toxicit
-Link: https://clinicaltrials.gov/study/NCT07934927
-
-SUMMARY:
-
-## NCT07934953
-Double-Blind, Placebo-Controlled, Crossover Trial to Evaluate the Effect of Diamine Oxidase (DAO) on the Response to Oral Histamine Challenge
-
-Intervention: : Diamine Oxidase (DAO) — Oral diamine oxidase (DAO) dietary supplement administered before a standardized oral histamine challenge in a randomized, double-blind, crossover study.
-: Placebo — Matching placebo capsule administered before a standardized oral histamine challenge in a randomized, double-blind, crossover study.
-Link: https://clinicaltrials.gov/study/NCT07934953
-
-SUMMARY:
-
-## NCT07935018
-A Prospective Randomized Controlled Study of Robot-Assisted Versus Conventional Free-Hand CT-Guided Preoperative Flexible Guidewire Localization of Pulmonary Nodules
-
-Intervention: : Robotic puncture navigation and positioning system — The uInterv C550-A robotic puncture navigation and positioning system is used for CT-guided preoperative flexible guidewire localization of pulmonary nodules. CT images are used for three-dimensional reconstruction and trajectory planning. The physician confirms the target, skin entry point, puncture angle, and depth, and inserts the needle with robotic trajectory guidance. CT confirms satisfactory needle-tip placement before the flexible guidewire is deployed. A final CT scan assesses guidewire position and procedure-related complications. The same type of flexible guidewire localization needle is used in both groups.
-: Free-Hand CT-Guided Flexible Guidewire Localization — Percutaneous placement of a flexible guidewire localization needle using conventional manual trajectory planning and CT guidance before thoracoscopic resection. The physician inserts and adjusts the needle as needed. CT confirms satisfactory needle-tip placement before guidewire deployment, followed by final CT assessment.
-Link: https://clinicaltrials.gov/study/NCT07935018
-
-SUMMARY:
-
-## NCT07935031
-A Clinical Study of IMS001 Injection (Human Embryonic Stem Cell-Derived Mesenchymal-Like Stem Cells) for the Treatment of Multiple Sclerosis
-
-Intervention: : IMS001 — IMS001 is a human embryonic stem cell-derived mesenchymal-like stem cell product. Each participant will receive a single intravenous infusion at a dose of 1 × 10\^6 cells/kg on Day 1.
-Link: https://clinicaltrials.gov/study/NCT07935031
-
-SUMMARY:
-
-## NCT07935070
-Written Exposure Therapy (WET) for the Treatment of Childbirth-related Post-Traumatic Stress: A Pilot Study
-
-Intervention: : Written Exposure Therapy — Written exposure therapy (WET) is a highly protocolized evidence-based brief psychotherapeutic intervention for the treatment of post-traumatic stress disorder (PTSD).
-Link: https://clinicaltrials.gov/study/NCT07935070
-
-SUMMARY:
-
-## NCT07935109
-Management of Severe Plasmodium Falciparum Malaria With Oral Artemisinin Derivatives
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07935109
-
-SUMMARY:
-
-## NCT07935174
-In Vivo Visualization of Immune Cell Effector Functions Using ^68Ga-grazytracer PET: An Exploratory Study of Cancer and Autoimmune Diseases
-
-Intervention: : ^68Ga-grazytracer PET/CT — Participants will undergo whole-body \^68Ga-grazytracer PET/CT imaging following intravenous administration of \^68Ga-grazytracer according to the study protocol. PET/CT imaging will be performed before treatment initiation and during the predefined treatment period to noninvasively assess granzyme B expression and immune cell effector function in vivo. Imaging findings will be analyzed in conjunction with clinical characteristics, treatment response, disease activity, and other study assessments.
-Link: https://clinicaltrials.gov/study/NCT07935174
-
-SUMMARY:
-
-## NCT07935187
-Cardiopulmonary Exercise Active Health Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07935187
-
-SUMMARY:
-
-## NCT07935278
-Repurposing Insulin With Intranasal Administration to Improve Function After Mild Traumatic Brain Injury
-
-Intervention: : Insulin (Humulin) — Intranasal regular insulin
-: Placebo — Intranasal saline
-Link: https://clinicaltrials.gov/study/NCT07935278
-
-SUMMARY:
-
-## NCT07935356
-SOLARA: A Phase 3 Study of the Efficacy and Safety of Sutacimig in Participants With Glanzmann Thrombasthenia
-
-Intervention: : Sutacimig — Sutacimig will be administered by subcutaneous injection.
-Link: https://clinicaltrials.gov/study/NCT07935356
-
-SUMMARY:
-
-## NCT07935408
-The Secondary Preventive Effect of Long-term Sequential Dual Antiplatelet Therapy Based on Cilostazol in Cerebral Infarction Patients With Symptomatic Moderate to Severe Intracranial Arterial Stenosis: A Real-World Cohort Study (SPDACSIS-COH)
-
-Intervention: : Cilostazol-Based Dual Antiplatelet Therapy — Participants receive cilostazol 50 mg twice daily in combination with aspirin 100 mg once daily, clopidogrel 75 mg once daily, or ticagrelor 90 mg twice daily according to routine clinical practice.
-: Single Antiplatelet Therapy — Participants receive single antiplatelet therapy with aspirin 100 mg once daily, clopidogrel 75 mg once daily, or ticagrelor 90 mg twice daily according to routine clinical practice.
-Link: https://clinicaltrials.gov/study/NCT07935408
-
-SUMMARY:
-
-## NCT07935421
-Presence of Periodontitis in Patients With Osteoarthritis
-
-Intervention: : No Interventions — This is an observational study, and participants did not receive any study-specific intervention measures.
-Link: https://clinicaltrials.gov/study/NCT07935421
-
-SUMMARY:
-
-## NCT07935473
-Effects of "Exercise Snack" on Physical Fitness,Vbody Composition, Enjoyment and Quality of Life in Outpatients With Obesity
-
-Intervention: : Exercise snack — 10-week-home-based training protocol to improve cardiorespiratory fitness, muscular strength and stability performed through a short bout of physical activity called "exercise snack". The programme consists of high-intensity home-based exercises performed in five 2-minute bouts per day, spaced 2 hours apart, for 7 days (10 minutes of exercise per day).
-: Conventional exercise training — 10-week-home-based training protocol to improve cardiorespiratory fitness, muscular strength and stability performed through a circuit-training mode. The programme consists of home-based exercises performed in a circuit-training format (time of work per set 20 s, time of rest between each exercise 10 s, time of rest between sets 2 min, total volume 3 sets) for a duration of 35 min with a frequency of 3 days per week while performing traditional strength and postural control exercises.
-Link: https://clinicaltrials.gov/study/NCT07935473
-
-SUMMARY:
-
-## NCT07935616
-Investigation of Zileuton as a Novel Treatment to Prevent Anaphylaxis for Children and Adolescents With Food Allergies
-
-Intervention: : Zileuton extended release — Zileuton is available in 600 mg strength yellow-colored oval tablets. A single dose of 1200 mg zileuton ER (two 600 mg zileuton tablets) will be administered to each participant.
-Link: https://clinicaltrials.gov/study/NCT07935616
-
-SUMMARY:
-
-## NCT07935629
-Implementing Brain Health PRO - A Dementia Risk Reduction Program - Across Diverse Settings, With Emphasis on Rural and Underserved Communities: Phase 2
-
-Intervention: : Brain Health PRO (BHPRO) — A 6-month, web-based dementia-risk-reduction program consisting of eight modules addressing modifiable risk factors: physical activity, diet, cognitive engagement, sleep, social and psychological health, vascular health, and vision/hearing health. Upon registration, participants complete baseline lifestyle questionnaires that generate a personalized risk profile. Participants are instructed to prioritize three risk domains based on their profile and receive tailored content accordingly. Materials include narrated educational content, visual aids, quizzes, interactive exercises, and evidence-based recommendations. Content is delivered gradually (four 10-minute chapters per week). All modules remain accessible throughout participation. Program engagement metrics, including chapter completion, are automatically captured through the platform.
-Link: https://clinicaltrials.gov/study/NCT07935629
-
-SUMMARY:
-
 ## NCT07935668
 Association Between Primary Dysmenorrhea Severity and Plantar Pressure Distribution in Post-Pubertal Females
 
 Intervention: : primary Dysmenorrhea Severity — The exposure of interest is the severity of primary dysmenorrhea, quantified using the self-reported WaLIDD scale. The instrument evaluates working ability, pain location, pain intensity, and duration of pain. Each domain contributes 0-3 points to a total score ranging from 0 to 12. Higher scores indicate greater severity. Dysmenorrhea severity will be examined for its association with objectively measured plantar pressure distribution and weight-bearing characteristics during standing. This is an observed characteristic and not an investigator-assigned intervention.
 Link: https://clinicaltrials.gov/study/NCT07935668
-
-SUMMARY:
-
-## NCT07935681
-The Effect of Foley Catheter Versus Foley Plus Extra-amniotic Saline Infusion on Bishop Progression, Labor Parameters, and Perinatal Outcomes in Pregnancies at 41 Weeks and Beyond: A Randomized Controlled Trial"
-
-Intervention: : Foley Catheter with Extra-amniotic Saline Infusion (EASI) — A single-balloon Foley catheter (16-18 French) is inserted through the internal os of the cervix into the extra-amniotic space under aseptic conditions. The balloon is inflated with 30-50 ml of sterile saline. Following placement, a continuous extra-amniotic saline infusion (EASI) is administered through the catheter at a constant rate of 30 ml per hour using an infusion pump. The procedure aims to induce cervical ripening through both mechanical pressure and biochemical stimulation.
-: Foley Catheter Alone — A single-balloon Foley catheter (16-18 French) is inserted through the internal os of the cervix into the extra-amniotic space under aseptic conditions. The balloon is inflated with 30-50 ml of sterile saline. The catheter is then taped to the inner thigh of the patient to maintain tension. No saline infusion is administered in this group. The catheter remains in place until spontaneous expulsion or for a maximum duration of 12 hours.
-Link: https://clinicaltrials.gov/study/NCT07935681
-
-SUMMARY:
-
-## NCT07935733
-Integration of a Blood Biomarker Panel for Prognostic Stratification in Guillain-Barré Syndrome: A Mexico-Spain Collaborative Study (BioGBS)
-
-Intervention: : Blood Biomarker Panel Assessment (EGR1, EGR2, GBP1, miR-29c, and Piccolo) — Peripheral blood samples will be collected from patients with Guillain-Barré syndrome and healthy controls to evaluate a panel of molecular biomarkers. Expression levels of EGR1, EGR2, GBP1, and miR-29c will be quantified in peripheral blood mononuclear cells using quantitative reverse transcription polymerase chain reaction (qRT-PCR). Serum Piccolo concentrations will be measured using ELISA or validated immunoassays. Patients with Guillain-Barré syndrome will undergo longitudinal assessments at predefined clinical stages, whereas healthy controls will undergo a single baseline assessment. No experimental treatment will be administered, and routine clinical management will remain unchanged.
-Link: https://clinicaltrials.gov/study/NCT07935733
-
-SUMMARY:
-
-## NCT07935759
-Efficacy and Safety Exploration of Short Course Radiotherapy Followed by Surufatinib and Toripalimab in Neoadjuvant Treatment of Locally Advanced Rectal Cancer
-
-Intervention: : radiotherapy — Short-course preoperative radiotherapy (SCRT) for locally advanced rectal cancer.
-: Toripalimab — Toripalimab 200 mg will be administered intravenously once every 21 days for 4 cycles.
-: Surufatinib 250mg/d qd once daily — Surufatinib 250 mg will be orally administered once daily during the first 3 cycles concurrently with toripalimab.
-Link: https://clinicaltrials.gov/study/NCT07935759
-
-SUMMARY:
-
-## NCT07935915
-Prospective Imaging-based Assessment of Skeletal Deterioration After Kidney Transplantation Using DXA and HR-pQCT (DXACT Study)
-
-Intervention: : DXA and HR-pQCT — Dual-energy X-ray absorptiometry of the lumbar spine (L1-L4), hip and distal radius (33%) and high-resolution peripheral quantitative computed tomography of the distal radius and distal tibia, performed at baseline (10 +/- 7 days after kidney transplantation) and at 12 months, with an optional 6-month visit. Imaging is used for research only; no treatment is assigned.
-: Blood and urine sampling — Blood and urine samples at each study visit, taken together with routine blood draws, for markers of bone and mineral metabolism and storage in a biobank.
-Link: https://clinicaltrials.gov/study/NCT07935915
-
-SUMMARY:
-
-## NCT07935980
-Intradialytic Benson's Relaxation Technique on Dialysis Adequacy and Sleep Quality in Patients With Chronic Kidney Disease
-
-Intervention: : Benson's relaxation technique — Research has shown that the Benson Relaxation Technique (BRT) is an effective strategy for decreasing sleep disruptions in older persons and hemodialysis patients with hypertension focuses on deep rhythmic breathing and mental focusing rather than physical muscle tensing. Steps :
-
-1\. Find a quiet environment: Sit or lie down in a comfortable, quiet space where you will not be disturbed. 2. Close your eyes: Gently close your eyes to block out visual distractions.3. Relax your muscles: Release all tension from your body, moving progressively from your feet up to your face (or top of your head).4. Breathe through your nose: Become aware of your natural breathing. As you exhale, silently repeat a chosen focus word or phrase-such as "one", "calm", or "peace"-to yourself (e.g., inhale... exhale, "one").5. Maintain a passive attitude: When distracting thoughts drift into your mind, do not fight them or judge yourself.6.Practice for 10 to 20 minutes7.Transition slowly
-: Control group — Aerobic ex by using mini pedal exerciser without involving benson's relaxation technique.
-
-for 12 weeks , 30 minutes in the first 2 hours of dialysis session
-Link: https://clinicaltrials.gov/study/NCT07935980
-
-SUMMARY:
-
-## NCT07936006
-Effects of Hypoxia or Caffeine on 4km Time-trial Morning Cycling.
-
-Intervention: : Caffeine (300mg) — 300 mg of caffeine ingested in form of 3 100 mg capsules 60 minutes prior to testing.
-: Placebo (caffeine, paracetamol, cephalexin, or ibuprofen) — Placebo capsules made to resemble caffeine. 3 pills the same size as caffeine but filled with maltodextrin (\~1.6 g)
-: Control — No pill control intended to act as a comparator for both Hypoxia and caffeine analysis
-: Hypoxia 1000 — Hypoxia intervention ran in a controlled environmental chamber on site. Set oxygen partial concentration to similar levels at 1000 m altitude.
-: Hypoxia 2000 — Hypoxia intervention ran in a controlled environmental chamber on site. Set oxygen partial concentration to similar levels at 2000 m altitude.
-Link: https://clinicaltrials.gov/study/NCT07936006
-
-SUMMARY:
-
-## NCT07936045
-Comparative Efficacy and Safety of Anterior Versus Posterior Levator Aponeurosis Advancement for Eyelid Ptosis Correction
-
-Intervention: : Anterior levator aponeurosis advancement — Surgical correction of aponeurotic ptosis by advancement and reattachment of the levator aponeurosis through an anterior transcutaneous approach. The aponeurosis is accessed through the upper eyelid skin and orbicularis muscle to restore upper eyelid height. The procedure is performed under local anesthesia by a surgeon experienced in both study techniques.
-: Posterior levator aponeurosis advancement — Surgical correction of aponeurotic ptosis by advancement and reattachment of the levator aponeurosis through a posterior transconjunctival approach (white-line advancement). The aponeurosis is accessed through the inner surface of the upper eyelid to restore upper eyelid height. The procedure is performed under local anesthesia by the same surgeon performing the anterior approach.
-Link: https://clinicaltrials.gov/study/NCT07936045
-
-SUMMARY:
-
-## NCT07936110
-Comparative Analysis of Breathing Intervention Types on Neural Activation in Young Adults With Chronic Ankle Instability: An fNIRS-EEG Randomized Controlled Trial
-
-Intervention: : Diaphragmatic Breathing Training — Participants assigned to this intervention will perform diaphragmatic breathing training in a single session. Participants will be guided to breathe using the diaphragm, and the training will be delivered under the supervision of a trained researcher.
-: VR-based Breathing Meditation — Participants assigned to this intervention will perform breathing meditation delivered through a virtual reality environment in a single session. Participants will wear a VR headset and follow the breathing meditation content presented in the virtual environment.
-: Neurofeedback Brain Relaxation Training — Participants assigned to this intervention will perform brain relaxation training based on EEG neurofeedback in a single session. Participants will receive real-time feedback on their EEG activity and will be trained to achieve a relaxed brain state.
-Link: https://clinicaltrials.gov/study/NCT07936110
-
-SUMMARY:
-
-## NCT07936162
-A Prospective Study on Immune Reconstitution and Clinical Prognosis in Patients After Umbilical Cord Blood Transplantation
-
-Intervention: : Composite Immune Risk Score Stratification Notification Group — Attending physicians will receive immune reconstitution risk stratification results of patients calculated by the composite immune risk score model to guide patient health monitoring.
-Link: https://clinicaltrials.gov/study/NCT07936162
-
-SUMMARY:
-
-## NCT07936214
-Factors Associated With a Positive Post-Treatment Test for Sexually Transmitted Infections Caused by Chlamydia Trachomatis and/or Neisseria Gonorrhoeae in Relation to Sexual Knowledge, Attitudes, Behaviors and Practices (KABP): A Prospective Longitudinal Single-Center Study
-
-Intervention: : Sexual Health KABP Questionnaire — Participants will complete a structured questionnaire assessing sexual health knowledge, attitudes, behaviors, and practices (KABP) at baseline, week 4, and week 8. The questionnaire will explore factors potentially associated with positive post-treatment tests, including sexual behaviors and possible re-exposure to infection.
-Link: https://clinicaltrials.gov/study/NCT07936214
-
-SUMMARY:
-
-## NCT07936227
-Pilot Study of Sirolimus for Cycle Priming to Improve Oocyte Quality in Women Undergoing IVF
-
-Intervention: : Sirolimus (aka rapamycin) — Ovarian priming with Sirolimus 1 mg orally daily in late luteal phase (from cycle-day 19-21 until menstrual period, hence for a total of 7-10 days), immediately preceding ovarian stimulation for embryo banking and later embryo transfer (after at least 12 weeks).
-Link: https://clinicaltrials.gov/study/NCT07936227
-
-SUMMARY:
-
-## NCT07936266
-A Phase I Open-label, Multicenter Trial of Asciminib (ABL001) Added to Inotuzumab Ozogamicin (Besponsa®) in Patients With Relapsed or Refractory Philadelphia Chromosome-positive B-cell Acute Lymphoblastic Leukemia
-
-Intervention: : Asciminib — Asciminib is a first-in-class STAMP (Specifically Targeting the ABL Myristoyl Pocket), and is an approved TKI in newly-diagnosed and previously-treated chronic myeloid leukemia (CML). It is a non-chemotherapeutic, oral agent which specifically and potently targets the mutant Philadelphia chromosome driven by t(9;22). Due to its novel mechanism of action as a STAMP, asciminib is active in the setting of mutations in the BCR-ABL ATP-binding pocket including the T315I gatekeeper mutations, which confers resistance to first- and second-generation tyrosine kinase inhibitors (TKIs). Asciminib has not yet been studied in Philadelphia-chromosome positive B-ALL.
-: Inotuzumab ozogamicin — Inotuzumab ozogamicin (INO) is an antibody-drug conjugate which targets CD22, an antigen present in \>90% of B-ALL cases. INO is FDA approved and a standard-of-care treatment in relapsed/refractory B-ALL. The drug is approved and active in Ph-positive and -negative disease.
-Link: https://clinicaltrials.gov/study/NCT07936266
-
-SUMMARY:
-
-## NCT07936279
-Predictive Value of Modified Frailty Index-5 for Postoperative Intensive Care Unit Requirement and 30-Day Mortality in Geriatric Hip Fracture Patients
-
-Intervention: : Preoperative mFI-5 Assessment and Standard Surgical/Anesthetic Care — Preoperative frailty assessment using the Modified Frailty Index-5 (mFI-5) in the preoperative period. Standard perioperative care, including general or regional anesthesia tailored to the patient's clinical indications, intraoperative hemodynamic monitoring (every 5 minutes), and standard postoperative follow-up for ICU admission and 30-day mortality.
-Link: https://clinicaltrials.gov/study/NCT07936279
-
-SUMMARY:
-
-## NCT07936461
-Pilot Feasibility Study of an Occupation-Based Immersive Virtual Reality Intervention for Upper-Limb Rehabilitation After Stroke
-
-Intervention: : Occupation-Based Immersive Virtual Reality Rehabilitation — The intervention consists of 12 supervised immersive virtual reality (IVR) sessions using two occupation-based applications: Virtual Gardening and Virtual Painting. Each session is planned to include approximately 30 minutes of virtual activities: 10 minutes of structured Gardening, 10 minutes of structured Painting, 5 minutes of free Gardening, and 5 minutes of free Painting.
-
-Gardening activities include reaching toward leaves, harvesting virtual olives, planting seeds, and watering plants. Painting activities include tracing geometric and representational shapes and creating drawings using virtual brushes and colours.
-
-The applications provide graded task difficulty, affected-hand interaction, mirrored control using the unaffected hand, and free exploration. Participants interact with the virtual environment using a Meta Quest 2 head-mounted display and controllers while seated, under therapist supervision. Rest breaks and assistance are provided according to individual needs.
-Link: https://clinicaltrials.gov/study/NCT07936461
-
-SUMMARY:
-
-## NCT07936526
-Differences in FGF2 Levels in Patients With Non-Obstructive Azoospermia According to Sperm Retrieval Success: Associations With Hormonal Profiles, Semen Parameters, Testicular Histology, and the Germ Cell Biomarkers OCT4 and VASA
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07936526
-
-SUMMARY:
-
-## NCT07936630
-Implementing the 6th Generation Cardiac Troponin T: A Stepped Wedged Cluster-randomized Trial
-
-Intervention: : Use of the 6th generation of cardiac troponin T assay — The change will be in a stepped-wedge cluster randomised design
-: Standard arm (5th generation of troponin T) — Regular use of the 5th generation troponin T assay
-Link: https://clinicaltrials.gov/study/NCT07936630
-
-SUMMARY:
-
-## NCT07936812
-Effect of Topical Corticosteroid Application on Early Wound Healing After Periodontal Flap Surgery: A Randomized Split-Mouth Clinical Trial
-
-Intervention: : Triamcinolone Acetonide 0.1% Oral Paste — A single topical application of 0.1% triamcinolone acetonide will be administered to the randomly assigned experimental surgical site following completion of open flap debridement and suturing.
-: Open Flap Debridement — Open flap debridement (OFD) will be performed at the periodontal surgical site. The surgical procedure will be performed at both the experimental and control sites in separate surgical sessions.
-Link: https://clinicaltrials.gov/study/NCT07936812
-
-SUMMARY:
-
-## NCT07936877
-Effects of Intragastric Balloon and Time-Restricted Intermittent Fasting Diet on Weight Loss and Metabolic Parameters in Adults With Overweight and Obesity
-
-Intervention: : Standard Hypocaloric Nutrition Therapy — Individualized balanced diet with approximately 25% energy restriction from the estimated daily energy requirement (typically 1000 to 1400 kcal/day; protein 1.0 to 1.5 g/kg/day, carbohydrate 35 to 50% and fat 25 to 35% of energy), with regular dietitian follow-up, behavioral education, and advice to walk 7,500 to 10,000 steps per day.
-: Time-Restricted Eating (16:8) — Daily food intake limited to an 8-hour eating window with a 16-hour fast. The recommended fasting period is 18:00 to 10:00; alternative 16-hour periods (such as 19:00 to 11:00 or 20:00 to 12:00) are allowed. Water and non-caloric beverages are permitted during the fasting period. Energy and macronutrient targets are identical to standard nutrition therapy. Duration: 6 weeks.
-: Intragastric Balloon — Endoscopically placed intragastric balloon, performed as part of routine clinical care based on physician indication and patient preference; placement is not assigned by the study. Diet after placement progresses through clear liquid, full liquid, pureed, and solid stages according to routine clinical practice.
-Link: https://clinicaltrials.gov/study/NCT07936877
-
-SUMMARY:
-
-## NCT07936929
-Role of the Holdemanella Biformis-Related Amino Acid Metabolic Guild and Intestinal Barrier Injury in Cardiopulmonary Bypass-Associated Delayed Neurocognitive Recovery: A Prospective Observational Cohort Study
-
-Intervention: : Longitudinal Biospecimen Collection and Cognitive Assessment — Observational collection of paired stool and blood samples and administration of neuropsychological test batteries at T0 and T2 during routine perioperative care for cardiac surgery with CPB. No experimental therapeutic intervention is administered.
-Link: https://clinicaltrials.gov/study/NCT07936929
-
-SUMMARY:
-
-## NCT07937007
-Clinical and Dermoscopic Evaluation of Efficacy and Safety of Intralesional Injection of Vitamin D3 Versus Intralesional Injection of Methotrexate in Plantar Warts
-
-Intervention: : Cholecalciferol (Vit D3) — Cholecalciferol will be administered by intralesional injection into the base of each treated plantar wart using a 27-gauge insulin syringe. The injection volume will be 0.2-0.4 mL per lesion, with a maximum of five warts treated per session. Treatment will be administered weekly until complete clearance or a maximum of six sessions.
-: Methotrexate — Methotrexate injection, supplied as 50 mg/2 mL and used at a concentration of 25 mg/mL, will be administered into the base of each treated plantar wart using a 27-gauge insulin syringe until blanching occurs. A maximum of five warts will be treated per session. Treatment will be administered weekly until complete clearance or a maximum of six sessions.
-: Saline Placebo — Saline will be administered as a placebo by intralesional injection into the base of plantar warts using a 27-gauge insulin syringe. Treatment will be administered weekly until complete clearance or a maximum of six sessions.
-Link: https://clinicaltrials.gov/study/NCT07937007
-
-SUMMARY:
-
-## NCT07937020
-Efficacy and Safety of Combined Topical Lactoferrin and Luliconazole Therapy Versus Topical Luliconazole Monotherapy in Egyptian Patients With Tinea Corporis: A Double-Blind Randomized Controlled Trial
-
-Intervention: : Lactoferrin 2% Cream — Topical cream containing lactoferrin 2% w/w, prepared in the Pharmaceutics Laboratory, Faculty of Pharmacy, Kafrelsheikh University. Applied to the affected areas twice daily for four weeks, before luliconazole cream or its matching placebo, according to treatment allocation.
-: Luliconazole 1% Cream — Topical cream containing luliconazole 1% w/w. Applied to the affected areas twice daily for four weeks, after lactoferrin cream or its matching placebo, according to treatment allocation.
-: Lactoferrin-Matching Placebo Cream — Vehicle cream without lactoferrin, matching the active lactoferrin cream in appearance, consistency, packaging, and labeling. Applied to the affected areas twice daily for four weeks before luliconazole 1% cream.
-: Luliconazole-Matching Placebo Cream — Vehicle cream without luliconazole, matching the active luliconazole cream in appearance, consistency, packaging, and labeling. Applied to the affected areas twice daily for four weeks after lactoferrin 2% cream.
-Link: https://clinicaltrials.gov/study/NCT07937020
-
-SUMMARY:
-
-## NCT07937098
-Effects of Instrument-Assisted Soft Tissue Mobilization (IASTM) Along With Conventional Physical Therapy on Upper Limb Function, Strength, Range of Motion, and Spasticity in Patients With Subacute Stroke.
-
-Intervention: : IASTM + Conventional Physical Therapy — 5-10 minutes per session applied to affected upper limb muscles (biceps brachii, brachialis, flexor carpi radialis, flexor carpi ulnaris, thenar and hypothenar muscles) using stainless steel instruments
-
-* Technique: Multidirectional strokes at 30-60 second intervals
-* Intensity: Moderate pressure causing mild erythema without bruising
-* Frequency: 3 sessions/week for 6 weeks
-* Conservative Physical Therapy: 45-minute session including
-* Passive stretching of spastic muscles (15 min)
-* Active-assisted ROM exercises (10 min)
-* Strengthening exercises (10 min) - including isometric holds, concentric/eccentric contractions as tolerated
-* Task-oriented Training of upper limb, {Reaching activities, Grasping \& releasing objects, Object manipulation tasks (stacking blocks, turning objects), Simulated ADL tasks (feeding, grooming) (10 min)}
-: Conventional Physical Therapy — 45-minute session.
-
-* Passive stretching of spastic muscles (15 min)
-* Active-assisted ROM exercises (10 min)
-* Strengthening exercises (10 min)-including isometric holds and concentric/eccentric contractions as tolerated
-* Task-oriented Training of upper limb, {Reaching activities, Grasping \& releasing objects, Object manipulation tasks (stacking blocks, turning objects), Simulated ADL tasks (feeding, grooming)} (10 min)
-Link: https://clinicaltrials.gov/study/NCT07937098
-
-SUMMARY:
-
-## NCT07937111
-COMPARATIVE ANALYSIS OF DUAL-TASK COGNITIVE-MOTOR TRAINING AND ACTION OBSERVATION THERAPY ON UPPER LIMB FUNCTIONAL RECOVERY AND HAND DEXTERITY IN PATIENTS WITH SUBACUTE STROKE
-
-Intervention: : Dual-Task Cognitive-Motor Training — Week 1: Simple Cognitive + Motor Tasks Motor Tasks
-
-* Reaching
-* Ball transfer
-* Cone stacking
-* Block moving Cognitive Tasks Performed simultaneously
-* Counting forward
-* Naming colors
-* Saying weekdays
-* Simple word recall Week 2: Moderate Cognitive Loading Motor Tasks
-* up stacking
-* Object sorting
-* Arm elevation tasks Cognitive Tasks
-* Counting backward
-* Simple calculations
-* Memory recall Progression
-* Increase movement repetitions
-* Reduce rest periods Week 3: Functional Dual Tasks
-
-Motor Tasks ADL-based:
-
-* Folding towel
-* Carrying objects
-* Simulated feeding Cognitive Tasks
-* Responding to questions
-* Word generation
-* Sequencing activities Week 4: Complex Real-Life Dual Tasks
-
-Motor Tasks Complex upper limb activities:
-
-* Tray carrying
-* Multi-step object transfer
-* Kitchen simulation
-* Dressing simulation Cognitive Tasks
-* Serial subtraction
-* Problem solving
-* Delayed recall
-* Following multistep commands
-: Action Observation Therapy — Week 1: Basic Gross Motor Tasks
-
-Observation Tasks Patient watches videos or therapist demonstrations of:
-
-* shoulder flexion
-* elbow flexion/extension
-* reaching movements
-* grasp and release activities Execution Patient imitates observed movements using affected upper limb. Functional Tasks
-* Reaching cone
-* Picking up cup
-* Moving blocks
-* Table wiping Week 2: Bilateral Functional Activities Observation
-* Bilateral reaching
-* Holding objects
-* Cup transfer
-* Folding towel Execution Patient repeats observed activities. Progression
-* Increase repetitions
-* Add object manipulation
-* Encourage movement accuracy Week 3: Fine Motor and Dexterity Tasks Observation
-* Peg placement
-* Buttoning
-* Spoon use
-* Writing simulation
-* Coin transfer Execution Focused practice after each observation clip. Progression
-* Faster task completion
-* Reduced verbal cueing
-* More affected side involvement Week 4: Complex Functional ADL Tasks Observation
-* Drinking from glass
-* Opening container
-* Dressing-relate
-Link: https://clinicaltrials.gov/study/NCT07937111
-
-SUMMARY:
-
-## NCT07937215
-A Randomized, Controlled Clinical Study to Investigate the Efficacy and Safety of a Physically Active SiO2-Aerosil Mixture (Curi01) in Addition to Standard of Care Versus Standard of Care Only in the Treatment of Chronic, Exudating Foot Wounds in Diabetic Patients (DFU)
-
-Intervention: : Curi01 — Sterile, powder-based wound exudate adsorbing agent composed of two types of silicon dioxide particles. Applied topically to the target wound evenly and generously (layer of approx. 3-5 mm) until the wound surface is completely covered, then covered with a sterile dressing. Applied at each study visit for up to 12 weeks; may be stopped once the wound is dry and restarted if exudation resumes. Class IIb medical device, not CE-marked (investigational).
-: Standard of Care — Standard wound care as defined in the protocol: debridement (sharp/surgical or mechanical) as needed, wound cleansing with sterile saline or an approved antiseptic (polyhexanide, octenidine or chlorhexidine), non-active wound dressings without antimicrobial, pharmacologic or biological agents, offloading if applicable, and compression therapy if indicated.
-Link: https://clinicaltrials.gov/study/NCT07937215
 
 SUMMARY:
 
@@ -11194,51 +10089,6 @@ Link: https://clinicaltrials.gov/study/NCT07910864
 
 SUMMARY:
 
-## NCT07929688
-La Restriction de l'Usage Des réseaux Sociaux et Ses Effets Sur l'anxiété Sociale, la Peur de Passer à côté et la qualité de Vie liée à la santé : un Essai contrôlé randomisé
-
-Intervention: : Social media restriction — Participants in the intervention group will be instructed to restrict their total daily use of the social media platforms to one hour for one week. This limit applies to the total time spent on all included platforms, not to each platform separately. This limit of one hour per day is based on Davis and Goldfield's (2025) RCT, in which restricting use of seven social media platforms to one hour per day for three weeks was found to significantly reduce symptoms of anxiety, depression, and FoMO. We expect that our short intervention would be more feasible and acceptable for students, thus improving adherence. It will provide additional evidence of the potential benefits of short-term interventions.
-Link: https://clinicaltrials.gov/study/NCT07929688
-
-SUMMARY:
-
-## NCT07937254
-A Single-Center, Randomized, Double-Blind, Placebo-Controlled, Single-Dose Escalation Phase I Clinical Trial to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Subcutaneous Administration of JAR-2203 in Healthy Participants
-
-Intervention: : JAR-2203 — JAR-2203 solution for injection given as a single subcutaneous injection; planned dose levels are 7.5, 30, 75, 150, 225, and 300 mg.
-: Placebo — Placebo for injection given as a single subcutaneous injection at a volume matched to the active treatment.
-Link: https://clinicaltrials.gov/study/NCT07937254
-
-SUMMARY:
-
-## NCT07937267
-Cytological Evaluation of the Effects of Different Donor-Site Interventions on Healing After Free Gingival Graft Surgery
-
-Intervention: : Free gingival graft — Free gingival graft surgery
-: Chitosan sponge — Suturing of chitosan sponge to the palatal donor site
-Link: https://clinicaltrials.gov/study/NCT07937267
-
-SUMMARY:
-
-## NCT07937345
-Effect of Eccentric Versus Concentric Ankle Dorsiflexor Training on Dynamic Plantar Pressure Parameters During Walking in Patients With Multiple Sclerosis
-
-Intervention: : Eccentric Ankle Dorsiflexor Elastic-Band Training — Participants will begin with the ankle positioned in dorsiflexion. A graded elastic resistance band attached to the forefoot will apply a plantarflexion-directed force. Participants will slowly control movement toward plantarflexion against band resistance, producing eccentric contraction of the ankle dorsiflexor muscles. Return to the starting position will be passive or assisted to minimize concentric dorsiflexor activity. Training will consist of three sets of ten repetitions per session, with one to two minutes of rest between sets. Sessions will occur three times weekly for six weeks. Band resistance will progress weekly according to participant tolerance and movement quality.
-: Concentric Ankle Dorsiflexor Elastic-Band Training — Participants will begin with the ankle positioned in plantarflexion. A graded elastic resistance band attached to the forefoot will oppose active dorsiflexion. Participants will actively move the ankle from plantarflexion toward dorsiflexion against resistance, producing concentric contraction of the ankle dorsiflexor muscles. Return toward plantarflexion will be assisted or performed with minimal resistance to minimize the eccentric training component. Training will consist of three sets of ten repetitions per session, with one to two minutes of rest between sets. Sessions will occur three times weekly for six weeks, with weekly progression based on tolerance and movement control.
-: standardized Conventional Physical Therapy for Multiple Sclerosis — Both groups will receive identical conventional physical therapy consisting of upper-limb strengthening for shoulder and elbow muscle groups; flexibility exercises with 20-60-second stretching holds; postural correction; abdominal and trunk-extensor strengthening; relaxation and controlled breathing; and education on fatigue management and energy conservation. Upper-limb and trunk exercises will generally involve 5-10 repetitions with progression according to tolerance. Conventional therapy and ankle-specific resistance exercises will be delivered within 45-minute treatment sessions, three times weekly for six weeks.
-Link: https://clinicaltrials.gov/study/NCT07937345
-
-SUMMARY:
-
-## NCT07937410
-The Effect of Dextrose 5% in 0.225% Sodium Chloride (D5 ¼NS) on Postoperative Chronic Subdural Hematoma Size and Recurrence Rate: a Prospective, Randomized, Double-blinded, Placebo Controlled Clinical Trial
-
-Intervention: : Dextrose solution — D5 ¼NS solutions
-: Saline — normal saline
-Link: https://clinicaltrials.gov/study/NCT07937410
-
-SUMMARY:
-
 ## NCT07937462
 A Randomized, Double-Blind, Parallel, Placebo Controlled, Dose-Ranging Study to Evaluate The Efficacy and Safety of DLBS1442 in Patients With Primary Dysmenorrhea
 
@@ -11255,124 +10105,11 @@ Link: https://clinicaltrials.gov/study/NCT07937462
 
 SUMMARY:
 
-## NCT07937540
-Effects of Primary Physician Presence in SGLT2 Inhibitor-Focused Heart Failure Educational Videos During Outpatient Waiting Time on Patient Satisfaction and Educational Effectiveness : A Randomized 2x2 Factorial Study
-
-Intervention: : SGLT2 Inhibitor Educational Video — Participants will watch a standardized, AI-synthesized educational video focusing on SGLT2 inhibitors and heart failure management during their outpatient waiting time. The core educational content and video duration are identical across all study groups. Depending on the assigned arm, the video will feature the AI-synthesized face and voice of either Doctor A or Doctor B. Prior to viewing, the research assistant will introduce the physician in the video either as the patient's actual attending physician or as a general cardiologist(non-attending physician), according to the 2x2 factorial randomization.
-Link: https://clinicaltrials.gov/study/NCT07937540
-
-SUMMARY:
-
-## NCT07937553
-An Open-label, Multicenter, Phase 2 Study of First-line Lenvatinib Plus Pembrolizumab and Later-line Lenvatinib Plus Everolimus in Patients With Metastatic Chromophobe Renal Cell Carcinoma.
-
-Intervention: : Lenvatinib — tablets
-: Pembolizumab — solution
-: everolimus — tablets
-Link: https://clinicaltrials.gov/study/NCT07937553
-
-SUMMARY:
-
-## NCT07937631
-Checkpoint+: Improving Access to HIV Prevention and Early Diagnosis Among Migrant Men Who Have Sex With Men, Trans People, and Non-binary People
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07937631
-
-SUMMARY:
-
-## NCT07937735
-Generational Differences Between Generation Z and Millennials in Health-Seeking Behavior, AI Trust, and Information Verification: A Study of the MUST Community
-
-Intervention: : Survey Questionnaire — A structured cross-sectional survey designed to evaluate generational differences in health-seeking behavior, trust in artificial intelligence health tools, and medical information verification practices among the university community.
-Link: https://clinicaltrials.gov/study/NCT07937735
-
-SUMMARY:
-
-## NCT07937800
-Clinical Outcomes of Different-Diameter Metallic Biliary Stents in Patients With Malignant Distal Biliary Obstruction
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07937800
-
-SUMMARY:
-
-## NCT07937839
-A Point-of-care, Label-free Platform Technology Profiling the Immune Response - With Sepsis as the Initial Indication
-
-Intervention: : Microfluidic device for assessment of biophysical properties of white blood cells — Point-of-care label-free immune profiling assay from 20 µL of unprocessed blood using unconventional L and Inverse-L shaped pillars of deterministic lateral displacement microfluidic technology to characterize immune cell size, deformability, distribution, and cell counts.
-Link: https://clinicaltrials.gov/study/NCT07937839
-
-SUMMARY:
-
-## NCT07937930
-A Prospective Single-Arm Cohort Study of Exercise and Nutritional Intervention in Older Adults With Sarcopenia (Spleen-Kidney Deficiency Pattern)
-
-Intervention: : nutritional intervention — Provide protein and vitamin D supplementation.
-: Exercise — Receive standardized Baduanjin training with unified movements; the training is conducted 3 times weekly, starting 3 hours after meals, with a duration of 30 minutes per session.
-
-Intervention
-Link: https://clinicaltrials.gov/study/NCT07937930
-
-SUMMARY:
-
-## NCT07937943
-Pharmacokinetic (PK) Study of Phytochemicals in Whole Grains (WGs)- Barley
-
-Intervention: : Whole-Grain Barely — Participants will consume two servings of cooked whole-grain barely (46 g raw grain per serving; 92 g total) during the pharmacokinetic study visit.
-: Refined Barely — Participants will consume two servings of cooked refined barely (46 g raw grain per serving; 92 g total) during the pharmacokinetic study visit.
-Link: https://clinicaltrials.gov/study/NCT07937943
-
-SUMMARY:
-
-## NCT07937969
-Taiwan Blue Zone Pilot Study
-
-Intervention: : Exercise — 50 minutes of exercise (different types of exercise included every week to introduce different options)
-: Cooking classes — Weekly cooking workshops that trains skills in preparing healthy plant-based foods to enhance adherence to EAT-Lancet Planetary Health Diet
-Link: https://clinicaltrials.gov/study/NCT07937969
-
-SUMMARY:
-
-## NCT07938034
-A Phase I Clinical Trial to Evaluate the Pharmacokinetics, Pharmacodynamics, and Safety of SYH2053 Injection in Participants With Normal Renal Function and Renal Impairment: A Non-randomized, Open-label, Parallel-Controlled, Single-Dose Study
-
-Intervention: : SYH2053 — subcutaneous injection
-Link: https://clinicaltrials.gov/study/NCT07938034
-
-SUMMARY:
-
-## NCT07938086
-Functional, Clinical, and Predictive Validation Study of the EMILY AI Device in Patients With Acute and Chronic Respiratory Failure: Exercise Substudy (Six-Minute Walk Test) in Ambulatory Patients
-
-Intervention: : EMILY.AI automatic oxygen titration — Investigational smart oxygen valve with an embedded fuzzy-logic algorithm that adjusts oxygen flow every second from pulse-oximetry SpO2, heart rate and respiratory rate during walking and recovery. Other names: EMILY.AI Smart Valve
-: Fixed-flow oxygen — Standard care: constant oxygen flow set by the physician, delivered through the EMILY.AI device in fixed mode so that the participant cannot distinguish it from automatic titration.
-Link: https://clinicaltrials.gov/study/NCT07938086
-
-SUMMARY:
-
-## NCT07938164
-A Randomized, Multi-Center, Double-blind, Efficacy and Safety Study of Two Dose Levels of Purified Cortrophin® Gel in Patients With Acute Gouty Arthritis Flares
-
-Intervention: : Purified Cortophin Gel, 40 U — One injection of Purified Cortrophin Gel, 40 U
-: Purified Cortophin Gel 80 U — One injection of Purified Cortrophin Gel, 80 U
-Link: https://clinicaltrials.gov/study/NCT07938164
-
-SUMMARY:
-
 ## NCT07938177
 A Prospective Longitudinal Cohort Study of Individuals at Clinical High Risk for Psychosis
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07938177
-
-SUMMARY:
-
-## NCT07938190
-Eating Habits and Behavior in People Affected by Lipodystrophy: Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07938190
 
 SUMMARY:
 
@@ -11385,110 +10122,11 @@ Link: https://clinicaltrials.gov/study/NCT07938242
 
 SUMMARY:
 
-## NCT07938268
-Study of the Effects of Periodic Cycles of the Fasting-mimicking Diet or Recommendations for a Continuous Mediterranean Longevity Diet on Body Composition and Health Markers in Adolescents: a Randomized Controlled Trial
-
-Intervention: : MLD — Adolescents follow a Mediterranean Longevity Diet for 12 months, based on the traditional Mediterranean diet and adapted to adolescents: protein intake of 0.9 g/kg of ideal body weight (half plant-based, half from fish and limited animal sources), predominantly unsaturated fats, complex carbohydrates from vegetables, whole grains and legumes with limited starchy and sugary foods, 1-3 servings of fruit and 30 g of nuts per day, and all food eaten within a 12-hour daily window. Portions are individualized and no food group is eliminated. Participants receive written instructions and monthly nutritionist follow-up.
-: FMD — Adolescents follow their usual diet, except for a 5-day Fasting Mimicking Diet cycle at baseline and then every 3 months for 12 months (up to 5 cycles). The FMD is a plant-based, low-calorie program (about 1000 kcal on day 1 and about 700 kcal on days 2-5) that provides vitamins, minerals and essential fatty acids, delivered in individually boxed daily kits. Participants receive urinary ketone strips for adherence monitoring, a safety call during the first cycle, and monthly nutritionist follow-up.
-Link: https://clinicaltrials.gov/study/NCT07938268
-
-SUMMARY:
-
-## NCT07938320
-A Study to Determine Participant Puffing Topography of Vuse Pro Electronic Nicotine Delivery Systems in Adult Smokers Within an Ambulatory Setting
-
-Intervention: : FT254421 — Non-Tobacco Non-Mint/Menthol SKU
-: FT25631 — Tobacco SKU
-: FT25625 — Device Two
-: FT25629 — Device Four
-: FT25628 — Device Four (fixed)
-Link: https://clinicaltrials.gov/study/NCT07938320
-
-SUMMARY:
-
-## NCT07938333
-Impact of Vitamin D on Gut Microbiome and Metabolome Among Pediatric Oncology Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07938333
-
-SUMMARY:
-
-## NCT07938385
-Characterisation of Immunological and Molecular Changes Evolving in Patients Undergoing Radiotherapy (CHIMERA)
-
-Intervention: : Tissue and blood sample collection — Tissue and blood sample collection
-Link: https://clinicaltrials.gov/study/NCT07938385
-
-SUMMARY:
-
-## NCT07938489
-Comparison of the Mean Hospital Length of Stay After Single High Dose of Vitamin D3 Versus Placebo in Children Presenting With Severe Pneumonia at DHQ Mirpur Azad Kashmir
-
-Intervention: : Vitamin D3 Group — Participants allocated to the vitamin D3 group will receive a single oral dose of 200,000 IU of vitamin D3 dissolved in a 10 mL peanut oil solution. The intervention will be administered to children presenting with severe pneumonia. Participants will be followed during their hospital stay, and hospital length of stay will be recorded from admission until discharge.
-: Placebo (Peanut Oil Solution) — Participants allocated to the placebo group will receive 10 mL of peanut oil solution orally. The placebo preparation will be identical to the vitamin D3 preparation in color, taste, smell, consistency, and container. Participants will be followed during their hospital stay, and hospital length of stay will be recorded from admission until discharge.
-Link: https://clinicaltrials.gov/study/NCT07938489
-
-SUMMARY:
-
-## NCT07938515
-A Study to Evaluate the Pharmacokinetics, Safety, and Tolerability of DA-302168S Tablets in Trial Participants With Varying Degrees of Renal Impairment and in Those With Normal Renal Function
-
-Intervention: : DA-302168S — Small molecule GLP-1RA tablet
-Link: https://clinicaltrials.gov/study/NCT07938515
-
-SUMMARY:
-
-## NCT07938541
-Device Impact on the Efficacy of Serum Product Study
-
-Intervention: : Beauty device combined with test skincare product — Short-term: 1.48 g test product applied on half-face \& half-neck, massaged by beauty device for about 5 min 50 sec at study site. Long-term: Subjects follow standardized home skincare routine between visits. On-site visits: treatment side receives beauty device and test product.
-: Test skincare product alone — Short-term: 0.45 g test product manually applied on half-face by staff, no beauty device. Long-term: same full-face home skincare routine. On-site visits: only test product is applied on this control side without beauty device treatment.
-Link: https://clinicaltrials.gov/study/NCT07938541
-
-SUMMARY:
-
-## NCT07938593
-Preventing Mood Disorders in High-risk Offspring: Protocol for the Randomized Controlled Trial of the MARIO Online Preventive Intervention Platform
-
-Intervention: : KOPPsupport — KOPPsupport is an existing psycho-educational program for COPMI, developed by the Trimbos institute for participants aged 16 to 25 years (Woolderink et al., 2010). It is designed to strengthen protective factors to prevent mental health issues. Registration occurs via the MARIO platform, after which participants are redirected to the KOPPsupport website (https://www.koppsupport.nl/) where they can sign up for a specific starting date. Depending on group start dates, participants may wait for up to 4 weeks before starting the intervention. The intervention itself consists of eight weekly online chat group meetings, guided by mental health professionals. The sessions cover topics including thoughts and feelings, questions about addictions and mental problems, roles in the family, and different styles of behavior. Before each session, participants are also required to carry out homework assignments about the topic that will subsequently be discussed in that session.
-: Moodpep — Moodpep is an online preventive intervention with CBT-based elements (VUmc; Garnefski \& Kraaij, 2023). While Moodpep is developed for individuals aged 18 years and older, participants younger than 18 can still select it on the MARIO intervention platform. It consists of 7 different modules in a fixed order that participants are instructed to complete within 8 weeks. The CBT-based modules aim to encourage new activities, improve relaxation, reduce negative thoughts, and assist in working towards personal goals. Tasks within the modules include the completion of a daily diary, different psychoeducational exercises, and suggestions for COPMI to develop ideas about reaching personal goals. Users are also in regular online contact with a trained coach who is a member of the MARIO research team. The coach gives asynchronous feedback within 3 working days about the participants' completed modules, is available to talk about potential problems, and encourages continued participation.
-: Grow It! — Grow It! is a gamified smartphone app for youth between the ages of 10 and 25 years. The app consists of three major components: 1) Increasing affective awareness via ESM surveys; 2) improving emotional reflection via a personalized visual mood profile; and 3) improving adaptive coping through daily CBT-based challenges.
-
-To improve app interactivity, fun, and user friendliness, the app includes the choice for an avatar and other ways to personalize the app. Participants use the Grow It! app for four weeks. There must be at least 4 people available to build a team for the intervention to start. If less than 4 people sign up over the course of these four weeks, the remaining spots are filled by members of the research team who are instructed to also use Grow It! regularly during the intervention period.
-Link: https://clinicaltrials.gov/study/NCT07938593
-
-SUMMARY:
-
 ## NCT07938684
 The Effect of an Artificial Intelligence-Supported Clinical Case Simulation and an Interactive Learning Tool on Nursing Students' Infection Control Knowledge, Motivation, and Self-Efficacy: A Randomized Controlled Trial
 
 Intervention: : Interactive training — Interactive education for nursing students
 Link: https://clinicaltrials.gov/study/NCT07938684
-
-SUMMARY:
-
-## NCT07938697
-Development and Application of the Breakthrough Cancer Pain Assessment (BCPA) Tool for Cancer Patients in Taiwan
-
-Intervention: : Fentanyl buccal soluble film — Fentanyl buccal soluble film (Painkyl) will be used for breakthrough cancer pain in patients whose current medication does not provide meaningful relief within 15 minutes and/or whose medication administration route requires adjustment. The dose will be individually titrated by the physician, starting at 200 mcg. The protocol specifies a maximum dose of 1,200 mcg per breakthrough pain episode. Patients will receive education on proper use and will be reassessed with the BCPA one to two weeks later.
-Link: https://clinicaltrials.gov/study/NCT07938697
-
-SUMMARY:
-
-## NCT07938710
-Incidence, Risk Factor and Clinical Features of PHACE Syndrome
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07938710
-
-SUMMARY:
-
-## NCT07938723
-The Incidence, Risk Factors, and Clinical Characteristics of Infantile Hemangiomas
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07938723
 
 SUMMARY:
 
@@ -11500,87 +10138,11 @@ Link: https://clinicaltrials.gov/study/NCT07938736
 
 SUMMARY:
 
-## NCT07938775
-Swiss Pilot Screening Study for Unruptured Intracranial Aneurysms to Prevent Subarachnoid Hemorrhage in Smokers
-
-Intervention: : 3T-MRI scan — After obtaining the signed informed consent, demographics, risk factors for SAH / UIA, QoL (15-D questionnaire), and nicotine dependence, will be assessed in an online questionnaire. The 3T-MRI examination will be performed. The time for acquiring the necessary TOF-angiography sequence is approximately 5 minutes. Within seven days after the examination, participants will be contacted by the study team via telephone and findings of the examination will be communicated. If a UIA or an incidental finding is detected, the patients will be called to a consultation in the outpatient clinic outside of the study and will be managed based on the finding with standard care. 30 (±14) days after the MRI examination, QoL, changes in smoking habits, and nicotine dependence will again be collected via an online questionnaire. Furthermore, planned or completed interinterventions and consequences of the screening findings will be collected.
-Link: https://clinicaltrials.gov/study/NCT07938775
-
-SUMMARY:
-
-## NCT07938879
-The Effect of Structured Breathing Exercises on Perceived Stress, Psychological Resilience, and Sleep Quality in Students During the Transition to University
-
-Intervention: : 4-7-8 Breathing Exercise — A structured relaxation technique where the individual exhales completely through the mouth, inhales quietly through the nose for 4 seconds, holds their breath for 7 seconds, and exhales completely through the mouth for 8 seconds. This cycle is repeated four times per session.
-Link: https://clinicaltrials.gov/study/NCT07938879
-
-SUMMARY:
-
-## NCT07938918
-Prediction of Embryo Aneuploidy Using Non-invasive Morphokinetics and Culture Media Readouts
-
-Intervention: : No Intervention: Observational Cohort — This is an observation cohort. There are no interventions in this study.
-Link: https://clinicaltrials.gov/study/NCT07938918
-
-SUMMARY:
-
-## NCT07938996
-Exploring the Trajectory of Physical Function After Discharge in People With Spinal Cord Injury
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07938996
-
-SUMMARY:
-
-## NCT07939061
-Peroneal Transcutaneous Neuromodulation in Children With Overactive Bladder: A Prospective, Randomized, Sham-Controlled Clinical Trial
-
-Intervention: : Active peroneal transcutaneous neuromodulation (URIS I, Stimvia) — Bilateral peroneal transcutaneous electrical neuromodulation with the URIS I system. A neutral self-adhesive electrode is placed on the lower abdomen; the optimal stimulation point at the lateral edge of the popliteal fossa is identified by a rhythmic motor response of the leg, and the stimulation voltage is set to the lowest value that evokes this response. Stimulation lasts 30 minutes, once a week for 12 weeks (12 sessions). The device emits a 4 Hz acoustic signal.
-: Sham peroneal transcutaneous neuromodulation (URIS I, Stimvia) — Identical preparation, electrode placement and duration as active stimulation, but the stimulation voltage is set to 0 V bilaterally so that no stimulation is delivered. Exposure to active stimulation is limited to the minimum needed to locate the stimulation point. 30 minutes, once a week for 12 weeks (12 sessions). The device emits the same 4 Hz acoustic signal.
-Link: https://clinicaltrials.gov/study/NCT07939061
-
-SUMMARY:
-
 ## NCT07939139
 OnkoBot: Prospective Shadow-Mode Evaluation of a Locally Operated, Source-Grounded Large Language Model System for Drafting Multidisciplinary Tumor Board Recommendations
 
 Intervention: : OnkoBot (shadow mode) — A locally operated, source-grounded large language model system drafts a tumor board recommendation with justification and verified citations for each case before the board meeting. The draft is not shown to the board and does not influence patient care.
 Link: https://clinicaltrials.gov/study/NCT07939139
-
-SUMMARY:
-
-## NCT07939152
-Prospective Randomized Trial Protocol for Duration of Post-Operative Tazocin Treatment After Whipple Operation
-
-Intervention: : piperacillin-tazobactam — Intravenous piperacillin-tazobactam. All participants receive 4.5 g (dose and interval adjusted for renal function) within 60 minutes before incision, with additional intraoperative doses every 2-4 hours until the end of surgery. After surgery, participants receive 4.5 g three times daily (or a reduced dose according to renal function) for either 5 days or 24 hours, according to randomization.
-Link: https://clinicaltrials.gov/study/NCT07939152
-
-SUMMARY:
-
-## NCT07939191
-Effects of Consuming Processed Meat Products With Improved Sodium on Profiles on Cardiometabolic Risk Biomarkers
-
-Intervention: : Alheira - Traditional and Sodium-Reduced Formulations — Participants will consume three formulations of traditional Portuguese alheira: a conventional formulation (traditional sodium content), a reformulated version with a 25% reduction in sodium content, and a reformulated version with a 50% reduction in sodium content. Sodium reduction is achieved through product reformulation, including partial replacement of sodium chloride with potassium chloride. Each formulation will be administered as a separate intervention during the crossover study, with washout periods between intervention periods.
-: Chouriça- Traditional and Sodium-Reduced Formulations — Participants will consume three formulations of traditional Portuguese chouriça: a conventional formulation (traditional sodium content), a reformulated version with a 25% reduction in sodium content, and a reformulated version with a 50% reduction in sodium content. Sodium reduction is achieved through product reformulation, including partial replacement of sodium chloride with potassium chloride. Each formulation will be administered as a separate intervention during the crossover study, with washout periods between intervention periods.
-: Butelo- Traditional and Sodium-Reduced Formulations — Participants will consume three formulations of traditional Portuguese butelo: a conventional formulation (traditional sodium content), a reformulated version with a 25% reduction in sodium content, and a reformulated version with a 50% reduction in sodium content. Sodium reduction is achieved through product reformulation, including partial replacement of sodium chloride with potassium chloride. Each formulation will be administered as a separate intervention during the crossover study, with washout periods between intervention periods.
-Link: https://clinicaltrials.gov/study/NCT07939191
-
-SUMMARY:
-
-## NCT07939308
-AI-Empowered Dignity Therapy Intervention Model: Exploring the Effectiveness for the Elderly in Community Integrated Care Centers (C-points) and Daycare Centers
-
-Intervention: : AI-empowered dignity therapy — Dignity therapists use the "Dignity Psychotherapy Question Protocol" to guide patients through life's most important issues, providing them with the opportunity to participate in and discuss the things they would like their families to remember them for. During the process, dignity therapists use audio recording to fully record, transcribe, and AI-assistedly edit the interview material, creating a valuable record that the patient wishes to preserve. The edited document is then returned to the patient, who then gives it to their family members.
-: Routine care in Community Integrated Care Centers (C-points) and Daycare Centers — C-points provide early intervention and social engagement through disability prevention, communal dining, health promotion, and caring visits. Daycare Centers provide structured daytime support, including personal care, health promotion, and social activities.
-Link: https://clinicaltrials.gov/study/NCT07939308
-
-SUMMARY:
-
-## NCT07939503
-Web-Based Training for Pain Management
-
-Intervention: : Web-Based Pain Management Education Program — A web-based, evidence-based pain management education program will be provided separately to nurses/midwives and parents to reduce vaccination-related pain in children. The program includes educational modules consisting of text, visual materials, and videos. The content covers childhood pain, age-specific pain assessment, and evidence-based pharmacological and non-pharmacological pain management approaches. Nurses/midwives will complete approximately 90 minutes of education, while parents will complete approximately 40 minutes of education. Nurses/midwives will complete the program before the post-intervention observation period. Parents will receive the program link and will be asked to complete all modules before vaccination. Module completion will be monitored through the web-based platform.
-Link: https://clinicaltrials.gov/study/NCT07939503
 
 SUMMARY:
 
@@ -11591,128 +10153,6 @@ Intervention: : Toothpaste Containing 20% Hydroxyapatite and 2% Calcium Hypophos
 : Stannous Fluoride Toothpaste — Participants will use a comparator toothpaste containing stannous fluoride, providing 1100 ppm fluoride, twice daily, in the morning and evening, for 56 days. For each use, the toothpaste will be applied to the entire toothbrush head, and participants will brush for 2 minutes. The first use will be performed at the study site under supervision; subsequent use will take place at home.
 : 8% Arginine Toothpaste — Participants will use a comparator toothpaste containing 8% arginine twice daily, in the morning and evening, for 56 days. For each use, the toothpaste will be applied to the entire toothbrush head, and participants will brush for 2 minutes. The first use will be performed at the study site under supervision; subsequent use will take place at home.
 Link: https://clinicaltrials.gov/study/NCT07939620
-
-SUMMARY:
-
-## NCT07939633
-Effects of Omega-3 Fatty Acid Supplementation on Selected Measures of Motor Performance and Bone Turnover Markers in Female Soccer Players and Women With Low Physical Activity: A Randomized, Double-Blind, Placebo-Controlled - Pilot Study
-
-Intervention: : Omega-3 Fatty Acid Supplementation — Participants will take three softgel capsules daily for 10 weeks. The daily dose will provide 3,000 mg of concentrated fish oil containing 2,457 mg of omega-3 fatty acids, including 1,677 mg of EPA and 687 mg of DHA.
-: Placebo - MCT Oil — Participants will take three softgel capsules daily for 10 weeks, providing 3,000 mg of MCT oil per day. The placebo contains neither EPA nor DHA.
-Link: https://clinicaltrials.gov/study/NCT07939633
-
-SUMMARY:
-
-## NCT07939698
-Effects of Individualized Resting-State fMRI-Guided Intermittent Theta-Burst Stimulation on Depressive and Gastrointestinal Symptoms in Patients With Irritable Bowel Syndrome: A Randomized, Double-Blind, Sham-Controlled Trial
-
-Intervention: : Individualized Intermittent Theta-Burst Stimulation — Resting-state fMRI-guided iTBS targeting the individualized left dorsolateral prefrontal cortex at 90% of resting motor threshold, delivering 1,800 pulses per session for 10 sessions over two weeks.
-: Sham Intermittent Theta-Burst Stimulation — A sham stimulation procedure using a coil positioned at 90 degrees, with a treatment schedule comparable to active iTBS.
-Link: https://clinicaltrials.gov/study/NCT07939698
-
-SUMMARY:
-
-## NCT07939854
-A Multicenter, Randomized, Open-Label, Blinded-Endpoint Clinical Trial of Neuronavigation-Guided Stereotactic Aspiration Combined With Tenecteplase for Acute Brainstem Hemorrhage
-
-Intervention: : Neuronavigation-Guided Stereotactic Hematoma Aspiration — Neuronavigation-guided stereotactic hematoma aspiration and catheter drainage will be performed within 6 hours after randomization.
-: Tenecteplase — Tenecteplase (0.155 mg per dose) will be administered into the hematoma cavity through the drainage catheter after postoperative CT confirms hematoma stability, for up to three doses.
-: Standard Medical Treatment — Standard medical treatment includes blood pressure management, intracranial pressure management, respiratory support, nutritional support, and rehabilitation.
-Link: https://clinicaltrials.gov/study/NCT07939854
-
-SUMMARY:
-
-## NCT07939932
-The Impact of Motor Imagery Training During Immobilization on EEG Mu Rhythm and Hand Function in Patients With Upper Limb Injuries
-
-Intervention: : Motor Imagery Training — Participants will practice imagining movements of the affected hand and wrist three times per week during the immobilization period.
-: Patient Education — Participants will receive standard patient education on wound care and care of the immobilization device. Weekly follow-up phone calls will be conducted during the immobilization period.
-Link: https://clinicaltrials.gov/study/NCT07939932
-
-SUMMARY:
-
-## NCT07940010
-Effects of Creatine Monohydrate Versus a Multi-Ingredient Creatine Formulation on Exercise Performance, Cognitive Function, Hydration, and Gastrointestinal Tolerability
-
-Intervention: : Creatine Monohydrate — Participants will consume 5 g/day of creatine monohydrate mixed with sugar-free flavoring for 18 consecutive days. On the final day of supplementation, the supplement will be consumed approximately 60 minutes before laboratory testing. Exercise performance, cognitive function, hydration status, physiological responses, and gastrointestinal tolerability will be assessed before and after the supplementation period.
-: Multi-Ingredient Creatine Formulation — Participants will consume a multi-ingredient dietary supplement containing creatine monohydrate (5 g), sodium (500 mg), potassium (250 mg), magnesium (50 mg), and taurine (1 g) daily for 18 consecutive days. On the final day of supplementation, the supplement will be consumed approximately 60 minutes before laboratory testing. Exercise performance, cognitive function, hydration status, physiological responses, and gastrointestinal tolerability will be assessed before and after the supplementation period.
-Link: https://clinicaltrials.gov/study/NCT07940010
-
-SUMMARY:
-
-## NCT07940075
-A Multicenter, Randomized, Double-blind, Placebo-controlled Phase II Clinical Trial Evaluating the Efficacy and Safety of SYH2062 Injection in Participants With Mild to Moderate Essential Hypertension.
-
-Intervention: : SYH2062 — SYH 2062 Injection
-: Placebo — Placebo Injection
-Link: https://clinicaltrials.gov/study/NCT07940075
-
-SUMMARY:
-
-## NCT07940127
-AI-Driven Hip Exoskeleton Control Framework That Rapidly Generalizes to a Broad Range of Users and Real-World Locomotor Tasks
-
-Intervention: : AI-Driven Hip Exoskeleton Assistance — A lightweight (3.5 kg) research hip exoskeleton developed at Carnegie Mellon University with powered hip flexion/extension joints, a backpack-mounted computer and battery, and thigh and waist interfaces secured with straps. An AI-driven controller estimates the user's gait state from joint angle and wearable sensor data and commands assistive hip torque in real time, limited to \<0.2 Nm/kg (peak device torque 18 Nm). Participants walk on a treadmill with powered assistance, with the device worn at zero torque, and without the device. The device was determined by the UT Austin IRB to be a non-significant risk device.
-Link: https://clinicaltrials.gov/study/NCT07940127
-
-SUMMARY:
-
-## NCT07940153
-Developing an AI-Driven Motor Skill Assessment System for School Children and Children With Developmental Delay
-
-Intervention: : AI-Integrated Motor Assessment System (AIMAS) — The AI-Integrated Motor Assessment System (AIMAS) is a video-based motor assessment system that uses artificial intelligence and pose-estimation analysis to evaluate gross and fine motor performance in children. Participants complete standardized motor tasks while their movements are video-recorded for AI-based analysis. A subset of participants also completes a standardized clinical motor assessment for validation of AIMAS results.
-Link: https://clinicaltrials.gov/study/NCT07940153
-
-SUMMARY:
-
-## NCT07940179
-PSMA-PET: Access Study Assessing the Safety of Prostate-specific Membrane Antigen Radioligands for Positron Emission Tomography
-
-Intervention: : PET PSMA tracer — Administration of a PSMA tracer for PET
-Link: https://clinicaltrials.gov/study/NCT07940179
-
-SUMMARY:
-
-## NCT07940231
-Prospective Observational Validation of a Vision-Based Model for Integrated Histopathological and Molecular Classification of Gliomas From Intraoperative Specimen Photographs
-
-Intervention: : Smartphone Nature-image AI prediction of IDH status (SNAP-IDH) — Consecutive adults undergoing initial surgery for suspected intracranial adult-type diffuse glioma will undergo standardized research imaging of fresh surgical tissue. Locked model outputs will not influence routine surgery, frozen-section assessment, permanent pathology, molecular testing, or treatment.
-Link: https://clinicaltrials.gov/study/NCT07940231
-
-SUMMARY:
-
-## NCT07940296
-A Multicenter, Prospective, Randomized, Comparative, Single-Blind (Subject/Trial Subject), Non-Inferiority Clinical Trial to Evaluate the Safety and Efficacy of 'BioSeal' as a Bioadhesive in Cardiovascular Surgery
-
-Intervention: : BioSeal — Clinical subjects are enrolled after the investigator confirms eligibility, and subjects assigned to the study group receive treatment with BioSeal. BioSeal is applied to the target anastomotic site as an adjunct to standard surgical repair to achieve sealing and control bleeding during cardiovascular surgery.
-: BioGlue — Clinical subjects are enrolled after the investigator confirms eligibility, and subjects assigned to the control group receive treatment with BioGlue. BioGlue is applied to the target anastomotic site as an adjunct to standard surgical repair to achieve sealing and control bleeding during cardiovascular surgery.
-Link: https://clinicaltrials.gov/study/NCT07940296
-
-SUMMARY:
-
-## NCT07940309
-The imPAct of nutritioN on the Outcome of pancrEATic Surgery; Food for Thought.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07940309
-
-SUMMARY:
-
-## NCT07940387
-The Efficacy of Perioperative Intravenous Lidocaine as an Opioid Sparing Adjunct for Patients Undergoing Lower Extremity Orthopedic Trauma Surgery
-
-Intervention: : Lidocaine infusion — A Lidocaine (LID) bolus 2mg/kg followed by an infusion rate of 2 mg/kg/hr.
-: Saline (0.9% NaCl) — Saline infusion
-Link: https://clinicaltrials.gov/study/NCT07940387
-
-SUMMARY:
-
-## NCT07940413
-Efficacy of Bronchial Artery Embolization and Bronchoscopy in The Management of Hemoptysis in Cavitary Tuberculosis Lung Lesions
-
-Intervention: : Bronchial artery embolization — Patients will undergo bronchial artery embolization alone.
-: Bronchial artery embolization combined with bronchoscopy — Patients will undergo bronchial artery embolization combined with bronchoscopy.
-Link: https://clinicaltrials.gov/study/NCT07940413
 
 SUMMARY:
 
@@ -12562,175 +11002,11 @@ Link: https://clinicaltrials.gov/study/NCT07918898
 
 SUMMARY:
 
-## NCT07928947
-Effect of Lactium Versus Midazolam Premedication on Postoperative Negative Behavioral Changes in Children Undergoing Adenotonsillectomy: A Randomized Double-blind Placebo-controlled Trial
-
-Intervention: : Lactium — cases will receive preoperative lactium, each lentra sachet (containing 150 mg Lactium) will be totally dissolved in 60 ml water and 5 mg/kg (2 ml/kg) will be given to cases, 2 hours before surgery with a maximum dose of 300 mg. Also, they will receive volume matched and flavored matched water 30 minutes before surgery. The cups and the syringes will be opaque.
-: Midazolam — cases will receive 2 ml/kg of water dissolved into it a sweet- vanilla flavored powder, 2 hours before surgery. Also, 0.5 mg/kg oral midazolam (maximum 20 mg) will be given 30 minutes before surgery.
-: Flavored oral solution — Cases will receive volume matched and flavored matched oral solution at each corresponding time point.
-Link: https://clinicaltrials.gov/study/NCT07928947
-
-SUMMARY:
-
-## NCT07932080
-Evaluation of the Predictive Value of Microemboli Detected by Robotic Transcranial Doppler for the Occurrence of an Acute Ischemic Stroke or Left Ventricular Thrombus in STEMI Patients With Left Ventricular Dysfunction
-
-Intervention: : Transcranial doppler (TCD) — A TCD with MES detection will be performed the day of the inclusion. Another TCD will be performed at 6 weeks of the inclusion. Patients will then receive a follow-up call at one year, followed by a final visit two years after inclusion, blinded to the results of the TCD.
-Link: https://clinicaltrials.gov/study/NCT07932080
-
-SUMMARY:
-
-## NCT07932522
-The Online Self-Guided Format of Parents of Little Ones-Child Version®: A Randomized Controlled Trial Evaluating Its Effects on Mindful Parenting and Parenting Stress in Parents of Young Children
-
-Intervention: : Parents of Little Ones - Child version® — The self-guided online Parents of Little Ones - Child version® is a psychological intervention program designed for parents of children aged 1-6 years, with the aim of promoting mindful parenting and preventing or reducing parenting stress. The intervention is intended for mothers and fathers seeking to develop strategies to support their psychological well-being and parenting experience, while fostering more positive parent-child relationships. The program comprises eight sessions, each lasting approximately 45 minutes. Although participants can complete the sessions at their own pace, they are encouraged to complete approximately one session per week.
-Link: https://clinicaltrials.gov/study/NCT07932522
-
-SUMMARY:
-
-## NCT07935889
-Stereotactic Advanced-Imaging Guided Radiotherapy for Glioblastoma (SAGA 2.0)
-
-Intervention: : Biospecimen Collection — Undergo blood sample collection
-: Computed Tomography — Undergo FET or FDOPA PET/CT
-: F-18 Fluoroethyltyrosine — Given via injection
-: Fluorodopa F 18 — Given IV
-: Magnetic Resonance Imaging — Undergo MRI
-: Dose-intensified Photon Beam Radiation Therapy — Undergo dose-intensified photon radiation therapy
-: Standard Photon Beam Radiation Therapy — Undergo standard photon radiation therapy
-: Dose-intensified Accelerated Photon Beam Radiation Therapy — Undergo dose-intensified accelerated photon radiation therapy
-: Accelerated Photon Beam Radiation Therapy — Undergo accelerated photon radiation therapy
-: Positron Emission Tomography — Undergo FET or FDOPA PET/CT
-: Proton Beam Radiation Therapy — Undergo dose-intensified proton radiation therapy
-: Proton Beam Radiation Therapy — Undergo standard proton radiation therapy
-: Proton Beam Radiation Therapy — Undergo dose-intensified accelerated proton radiation therapy
-: Proton Beam Radiation Therapy — Undergo accelerated proton radiation therapy
-: Questionnaire Administration — Ancillary studies
-: Temozolomide — Given SOC temozolomide
-Link: https://clinicaltrials.gov/study/NCT07935889
-
-SUMMARY:
-
-## NCT07936968
-Developing a Blended Intervention for Comorbid Pain and Sleep in Adolescents and Young Adults Living Beyond Cancer: a Participatory Action Research Approach - COMPAZzz Project (Workpackage 1)
-
-Intervention: : Blended pain-sleep intervention — Intervention development will involve AYA (10-12 participants), significant others, and oncology clinicians. AYA will attend six co-creation sessions (1.5 hours each) and a seventh on feasibility evaluation. Sessions cover pain and sleep needs (session 1), behavioural and environmental targets and theory-based methods (sessions 2-3), intervention development (sessions 4-5), and testing a preliminary intervention (session 6). Separate focus groups with significant others and oncology clinicians will explore AYA's challenges and care gaps. Approximately three groups per stakeholder category are planned, with 6-8 participants each, depending on data saturation. Joint expert consultations (6-8 participants, equally representing both groups) will refine intervention targets and components, ensure guideline alignment, and assess scientific and practical feasibility. Consultations follow sessions 2 and 5, with feedback informing further development. Focus group participants may also join.
-Link: https://clinicaltrials.gov/study/NCT07936968
-
-SUMMARY:
-
-## NCT07940660
-Efficacy and Mechanisms of Change of Two Brief Treatments for Borderline Personality Disorder: a Randomized Controlled Trial
-
-Intervention: : Good Psychiatric Management — Use of interpersonal hypersensitivity model
-: dialectical behavior therapy — use of chain analyses and emotion regulation strategies according to protocol
-Link: https://clinicaltrials.gov/study/NCT07940660
-
-SUMMARY:
-
-## NCT07940738
-Phase 1 Study of Long-acting Interleukin-7, Efineptakin Alfa, to Enhance Immune Reconstitution After Post-transplantation Cyclophosphamide
-
-Intervention: : Efineptakin Alfa (rhIL-7-hyFc) — Single intramuscular administration on Day +60 after allo-HCT. Dose escalation includes 240 μg/kg, 480 μg/kg, and 720 μg/kg.
-Link: https://clinicaltrials.gov/study/NCT07940738
-
-SUMMARY:
-
-## NCT07940842
-Proactive Conversational Artificial Intelligence Calls Versus Digital Reminders to Collect Patient-Reported Outcomes After Shoulder Arthroplasty: A Randomized Study Within a Multicenter Cohort
-
-Intervention: : SMS and email reminders — Standardized reminder messages sent by the DeepCall platform on behalf of the surgeon: SMS on day 3 and day 5 and email on day 7 (if an email address is available), each with the personal questionnaire link, the AI voice agent phone number and an opt-out option.
-: Proactive conversational AI voice calls — Outbound telephone calls placed by a conversational AI voice agent (DeepCall platform) on day 3, day 5 and day 7, up to three attempts. The agent calls on behalf of the surgeon's team, conducts the same questionnaire orally and records the answers in the same structured fields as the web form.
-Link: https://clinicaltrials.gov/study/NCT07940842
-
-SUMMARY:
-
-## NCT07940868
-Artificial Intelligence-Enhanced Multimodal Cardiovascular Phenotyping for Cardiac Remodeling and Risk Stratification in Ischemic and Nonischemic Acute and Chronic Heart Failure: A Prospective, Multicenter, Observational Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07940868
-
-SUMMARY:
-
 ## NCT07940881
 SI-B037-ST-101: A Multicenter, Open-Label, Phase 1/1b, First-in-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of SI-B037 in Adult Patients With Advanced/Metastatic Solid Tumors That Are Refractory to Standard Therapies
 
 Intervention: : SI-B037 — SI-B037 will be administered by intravenous (IV) infusion on Day 1 every 3 weeks
 Link: https://clinicaltrials.gov/study/NCT07940881
-
-SUMMARY:
-
-## NCT07940920
-Assessment of a Personalised Anti-fatigue Multimodal Program for Community-dwelling People With Chronic Lymphocytic Leukaemia: a Pilot Feasibility Study
-
-Intervention: : LIVE-CLL personalised home-based physical activity program — A 12-week, semi-supervised, home-based aerobic and resistance exercise program prescribed by a Clinical Exercise Physiologist using ACSM guidelines. It targets the physical limitations found at baseline assessment. Sessions are 3 to 5 per week, at low to moderate intensity regulated by rating of perceived exertion (Borg scale). They are delivered through the Physitrack app, with optional live online group classes. A readiness check before each session and a weekly wellbeing form are used to progress, regress or replace sessions.
-Link: https://clinicaltrials.gov/study/NCT07940920
-
-SUMMARY:
-
-## NCT07940972
-Evaluation of Self-Assembling Peptides in Managing Post Bleaching Hypersensitivity
-
-Intervention: : self assembling peptide p11-4 with fluoride — Apply the gel over the entire dentition or targeted teeth using a microbrush.
-
-Leave the gel undisturbed for 1 to 2 minutes.
-
-The patient can spit out any excess residue, but do not rinse immediately with water to allow the active ingredients to maintain contact with the enamel.
-
-For sensitive teeth or professional cleanings/bleaching, apply 2 minutes before and after the procedure
-: Sodium Fluoride and Potassium Nitrate — Dispense a small amount and apply a thin layer of the After Whitening Mousse directly onto the surface of the teeth Allow the mousse to remain on the teeth for 10 to 15 minutes. The patient can often leave the dental practice with the mousse still applied
-Link: https://clinicaltrials.gov/study/NCT07940972
-
-SUMMARY:
-
-## NCT07941063
-Multimodal Ultrasound-Based Intelligent Classification and Treatment Response Prediction in the Dynamic Evolution of Lymphoma
-
-Intervention: : Multimodal Ultrasound Examination — Participants undergo standardized multimodal ultrasound examinations including B-mode ultrasound (BUS), color Doppler flow imaging (CDFI), contrast-enhanced ultrasound (CEUS), super-resolution contrast-enhanced ultrasound (SR-CEUS), and ultrasound viscoelasticity imaging (UVE). Examinations are performed at predefined study time points, including before treatment, after the first treatment cycle, after the fourth treatment cycle, and during follow-up. The imaging findings are collected for lymphoma classification and treatment-response prediction.
-Link: https://clinicaltrials.gov/study/NCT07941063
-
-SUMMARY:
-
-## NCT07941115
-An Open-Label, Multicenter Phase 1/2 Study to Assess the Safety, Tolerability, and Efficacy of Intracochlear Ascending Dose Injections of SENS-601 Followed by Expansion Cohort in Pediatric Population With Hearing Loss Related to Biallelic Pathogenic Variation(s) of GJB2, As Well As to Demonstrate the Performance of the Administration System, Its Safety, Its Clinical Benefit, and Its Usability
-
-Intervention: : SENS-601 administration — Administration of SENS-601 with the SPHYNX injection system
-Link: https://clinicaltrials.gov/study/NCT07941115
-
-SUMMARY:
-
-## NCT07941128
-A Pragmatic Translational Study of AI-Assisted Lung Cancer Diagnosis and Treatment
-
-Intervention: : Revision of Medical Records — The intervention is an Artificial Intelligence (AI)-assisted clinical documentation tool integrated into the daily workflow of healthcare providers. The AI system assists providers by generating and revising clinical notes and double-checking medical orders. The tool functions solely as a documentation and verification aid; it does not make or alter clinical treatment decisions. This intervention is evaluated against standard, routine documentation practices to assess its impact on workflow efficiency, note quality, and order accuracy.
-Link: https://clinicaltrials.gov/study/NCT07941128
-
-SUMMARY:
-
-## NCT07941349
-Prospective Randomized Comparison of Standard Care Versus Continuous Cardiac Rhythm Monitoring of Patients With Significant Myocardial Scar and Moderately Reduced Ejection Fraction After Myocardial Infarction
-
-Intervention: : Implantable cardiac monitor implantation — Implantable cardiac monitor implantation for continuous monitoring
-Link: https://clinicaltrials.gov/study/NCT07941349
-
-SUMMARY:
-
-## NCT07941648
-Placebo-controlled Clinical Trial: an Analysis of Combined Treatments for Somatosensory Tinnitus
-
-Intervention: : Mindfulness — This intervention is part of the G1 intervention group and consists of seven sessions using guided mindfulness recordings. Participants will be instructed to practice once daily. The recordings will be replaced weekly and sent via WhatsApp. Each recording lasts between 3 and 15 minutes.
-: Counseling — Counseling is part of the G1 intervention and will be delivered individually during the first session, lasting 15 minutes. Guidance will be tailored to each participant's needs to encourage adherence to the proposed practices and changes in behaviors and lifestyle habits that may contribute to worsening tinnitus.
-: Myofascial release — Myofascial release is part of the G1 intervention and will be delivered in four sessions. Myofascial trigger points will be treated using gradually increasing, sustained digital pressure until the participant reports no tenderness at the site, followed by manual techniques along the taut muscle band. Target muscles will include the infraspinatus, levator scapulae, upper trapezius, splenius capitis, splenius cervicis, sternal head of the sternocleidomastoid, superficial masseter, anterior temporalis, and lateral and medial pterygoids. Myofascial release will last 30 minutes during the first session, which will also include counseling and an introduction to mindfulness. Each of the remaining three sessions will include 40 minutes of myofascial release.
-: Pilates — Pilates is part of the G1 intervention and will be delivered during the second month of treatment, comprising four weekly 40 minutes sessions at the tinnitus outpatient clinic. Mat-based exercises will use a mat, a small exercise ball, and 1-kg dumbbells, with adaptations for individuals with tinnitus, neck pain, and muscle tension. Each exercise will be performed in one set of 10, 15, or 20 repetitions, adjusted to the participant's fitness level and reported pain and fatigue. Sessions will include preparatory pre-Pilates and breathing exercises, basic exercises incorporating Pilates principles, and final stretching. Participants with temporomandibular disorders will also receive specific temporomandibular joint exercises and instructions to perform them at home once daily until the end of treatment.
-: Auriculotherapy — Auriculotherapy is part of the G1 intervention and will be delivered during the third month of treatment in four weekly 10-minute sessions. Auricular points will be selected based on Traditional Chinese Medicine and previous studies addressing tinnitus and muscle tension in the cervical, thoracic, and temporomandibular regions. Mustard seeds will be secured to the ear with microporous adhesive tape, alternating between the right and left ears each week. Participants will be instructed to keep the seeds in place for up to three days and press each auricular point 15 times, at least three times daily.
-: Dry Needling — Dry needling is part of the G1 intervention and will be delivered during the third month of treatment in four weekly sessions alongside auriculotherapy. Sterile, single-use, disposable acupuncture needles measuring 0.20 × 30 mm (DUX) will be used. The therapist will wear gloves, and the skin will be disinfected with 70% w/w alcohol. Participants will be positioned supine for needling of the upper trapezius, sternocleidomastoid, masseter, and lateral pterygoid; prone for the upper trapezius and infraspinatus; and side-lying for the splenius capitis, splenius cervicis, and levator scapulae.
-: Relaxation Audio Recordings — This intervention is part of the G2 control group and consists of listening to relaxation recordings selected from YouTube during the first and second months of treatment. The recordings will be matched in duration to the mindfulness practices used in the G1 intervention group. Participants will be instructed to listen once daily. The recordings will be replaced weekly and sent via WhatsApp.
-: Manual Manipulation Without Trigger Point Deactivation — This intervention is part of the G2 control group and will be delivered during the first month of treatment in four weekly sessions. Participants will receive manual manipulation without myofascial trigger point deactivation techniques. Session duration will match that of myofascial release in G1: 30 minutes in the first session and 40 minutes in each of the remaining three sessions.
-: Gentle Movements and Stretching — This intervention is part of the G2 control group and will be delivered during the second month of treatment in four weekly 40 minutes sessions. Participants will perform gentle, unloaded movements, including upper limb, lower limb, and spinal stretching, as a comparison intervention to the Pilates exercises performed by the G1 group.
-: Auricular Tape Application Without Stimulation — This intervention is part of the G2 control group and will be delivered during the third month of treatment in four weekly sessions. Microporous adhesive tape will be applied to the ear without seeds or stimulation of auricular points, as a sham comparison to auriculotherapy in the G1 group.
-: Superficial Skin Needling — This intervention is part of the G2 control group and will be delivered during the third month of treatment in four weekly sessions, alongside auricular tape application without stimulation. Participants will receive superficial skin needling in the abdominal, quadriceps, and gastrocnemius regions as a comparison procedure to dry needling in the G1 group.
-Link: https://clinicaltrials.gov/study/NCT07941648
 
 SUMMARY:
 
@@ -12759,103 +11035,6 @@ Link: https://clinicaltrials.gov/study/NCT07941856
 
 SUMMARY:
 
-## NCT07941908
-A Study on the Efficacy Evaluation of Spinal Cord Stimulation Combined With a Brain-Computer Interface for Improving Motor Function in Patients With Post-Stroke Hemiplegia Based on Multi-Source Neurophysiological Data
-
-Intervention: : Spinal Cord Stimulation (SCS) — An epidural SCS system is used, comprising stimulation electrodes, a pulse generator or external stimulator, a programming system, and an event recording system. The clinical team determines the stimulation target according to motor impairments, surgical safety, and the established treatment plan. Standardized SCS OFF and ON comparisons are performed under consistent BCI tasks and robotic assistance settings, with stimulation parameters, motor performance, and related physiological data recorded
-: Brain-Computer Interface Active Rehabilitation System — The BCI active rehabilitation system identifies motor intention during imagery or attempted movement from real-time EEG signals and triggers corresponding assisted movements using upper- and lower-limb rehabilitation robots, forming a closed loop between motor intention, sensory feedback, and limb movement. Rehabilitation continues for four weeks, three to five times per week (preferably five), with 45-60 minutes of effective training per session. At least one standardized SCS ON/OFF comparison is performed weekly
-Link: https://clinicaltrials.gov/study/NCT07941908
-
-SUMMARY:
-
-## NCT07941973
-Effectiveness of Part Time vs Full Time Wear Protocols of Twin Block Appliance on Cephalometric Dental and Skeletal Changes: A Randomized Clinical Trial
-
-Intervention: : part time wear with <20hours — Subjects will be instructed to wear the Twin block appliance for \<20 hours /day, primarily during night-time and selected hours in day-time, except for eating, playing, and oral hygiene maintenance
-: Full time wear with wear time >20hours — Subjects will be instructed to wear the Twin Block appliance for a minimum of 20-22 hours per day, including during eating, and to remove it only during tooth brushing and contact sports
-Link: https://clinicaltrials.gov/study/NCT07941973
-
-SUMMARY:
-
-## NCT07942168
-Phase II Randomized Trial of Doxorubicin Plus Dacarbazine Versus Standard Doxorubicin as First-Line Therapy for Metastatic Uterine Leiomyosarcoma or t Uterine Leiomyosarcoma Recurrent After Surgical Treatment
-
-Intervention: : Doxorubicin — Doxorubicin 75 mg/m² IV infusion, Day 1, Q3W for 6 cycles in first line
-: Doxorubicin — Doxorubicin 15 mg/m²/day IV 24-h continuous infusion, Days 1-4, Q3W for 6 cycles in first line
-: dacarbazine — Dacarbazine 187.5 mg/m²/day IV 24-h continuous infusion, Days 1-4, Q3W for 6 cycles in first line
-Link: https://clinicaltrials.gov/study/NCT07942168
-
-SUMMARY:
-
-## NCT07942181
-Passive Mechanical Stiffness Properties and Active Neuromuscular Function of the Foot and Ankle Complex Influence on Running Biomechanics
-
-Intervention: : Incremental Running Exercise Test — An incremental treadmill test to volitional exhaustion will first be conducted. The test will start at 8 km·h-¹ with speed increasing by 1 km·h-¹ every 3 minutes. Capillary blood samples will be collected at the end of each stage to measure blood lactate concentration. Respiratory gas exchange will be continuously recorded throughout the test to determine ventilatory thresholds and maximal oxygen uptake. LT1 will be identified as the first sustained increase in blood lactate concentration above baseline values. LT2 will be determined using the modified D-max method. A third-order polynomial function will be fitted to the lactate-velocity relationship, and LT2 will be defined as the point of maximal perpendicular distance between the fitted curve and the straight line connecting the first systematic rise in blood lactate concentration and the final lactate value.
-: Running Biomechanics Assessment — Participants will undergo a running biomechanics assessment on an instrumented treadmill at three individualized speeds determined from their lactate thresholds (LT1 and LT2). Running trials will be performed under shod and barefoot conditions. Three-dimensional motion capture, ground reaction forces, plantar pressure distribution, and metabolic measurements will be collected to characterize running mechanics, foot-ankle kinetics, and running economy.
-: Foot-Ankle Neuromuscular Assessment — Participants will undergo a comprehensive neuromuscular assessment of the foot-ankle complex. The testing battery will include maximal voluntary isometric strength of the plantar flexors, dorsiflexors, invertors, evertors, and toe flexors; plantar flexor power; muscular endurance through a heel-rise test; and reactive muscle function through hopping and rebound jump tests. Additional countermovement and drop jump assessments will be performed to characterize lower-limb neuromuscular capacities.
-Link: https://clinicaltrials.gov/study/NCT07942181
-
-SUMMARY:
-
-## NCT07942207
-Spanish Registry of Cardioneuroablation
-
-Intervention: : cardioneuroablation — cardioneuroablation
-Link: https://clinicaltrials.gov/study/NCT07942207
-
-SUMMARY:
-
-## NCT07942350
-AI-Powered Chatbot Integrated With Wearable-Derived Data for Promoting Mental Health Among Finnish Higher Education Students
-
-Intervention: : AI-powered chatbot integrated with wearable-derived data — Daily use of an AI-powered chatbot and a wearable device to collect physiological data related to stress, physical activity and sleep.
-Link: https://clinicaltrials.gov/study/NCT07942350
-
-SUMMARY:
-
-## NCT07942428
-A Fixed-Sequence Crossover Clinical Trial Evaluating Enzymatic Treatment for Mild-to-Moderate Postoperative Nasal Fibrosis After Rhinoplasty
-
-Intervention: : sterile saline solution — A total volume of 3 mL of sterile saline injected into the affected nasal area once at the beginning of the study.
-: Recombinant Lipase, Collagenase, and Hyaluronidase Preparation — A total volume of 3 mL containing recombinant lipase, collagenase, and hyaluronidase, injected into the affected nasal area 2 weeks after the saline injection. The preparation will be made by adding 1.5 mL of high-molecular-weight hyaluronic acid, waiting approximately 5 minutes, and then adding 1.5 mL of sterile saline.
-Link: https://clinicaltrials.gov/study/NCT07942428
-
-SUMMARY:
-
-## NCT07942558
-An Investigation of Fear of Progression Among Cancer Patients
-
-Intervention: : No intervention — This cross-sectional study uses a single assessment to evaluate all study variables through an online questionnaire. No active intervention is performed on participants. Participation involves completing this questionnaire, which comprises the following instruments : FOP-Q-SF, FCRI Severity Scale, CBI-B 2.0, WHOQOL-BREF, and GAD-7.
-Link: https://clinicaltrials.gov/study/NCT07942558
-
-SUMMARY:
-
-## NCT07942571
-Olfactory Profile of Patients With Sinonasal Diseases: A Multicenter Cross-Sectional Observational Study in Brazil
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07942571
-
-SUMMARY:
-
-## NCT07942701
-Generating Medical Discharge Report Drafts Via Artificial Intelligence
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07942701
-
-SUMMARY:
-
-## NCT07942714
-The Effect of Mode of Birth on Maternal Satisfaction Assessed With the Birth Satisfaction Scale-Revised (BSS-R): A Comparison of Spontaneous Vaginal Birth, Planned Cesarean Section, and Intrapartum Cesarean Section
-
-Intervention: : Spontaneous vaginal birth — Vaginal birth without vacuum or forceps assistance. The mode of birth is determined by routine obstetric care and is not assigned by the investigators; it is the exposure of interest in this observational study.
-: Planned cesarean section — Cesarean section scheduled and performed before the onset of labor. The mode of birth is determined by routine obstetric care and is not assigned by the investigators.
-: Intrapartum cesarean section — Cesarean section for which the decision was made during labor, after spontaneous or induced onset of labor. The mode of birth is determined by routine obstetric care and is not assigned by the investigators.
-Link: https://clinicaltrials.gov/study/NCT07942714
-
-SUMMARY:
-
 ## NCT07942727
 The Effect of Smoking on Salivary and Serum Lipidomic Profiles in Patients With Periodontitis
 
@@ -12866,157 +11045,6 @@ Intervention: : Salivary Lipidomic Profiling — Saliva samples will be collecte
 : Bleeding on Probing (BOP) Assessment — Bleeding on probing (BOP) will be assessed at six sites per tooth during periodontal probing. The percentage of sites exhibiting bleeding will be calculated to evaluate gingival inflammation.
 : Plaque Index (PI) Assessment — Plaque index (PI) will be assessed during the clinical periodontal examination to evaluate dental plaque accumulation. Plaque scores will be recorded according to the study protocol.
 Link: https://clinicaltrials.gov/study/NCT07942727
-
-SUMMARY:
-
-## NCT07942740
-Modulatory Effects of Combined TMS-tACS Stimulation on Central Autonomic Coupling and Cognitive Function
-
-Intervention: : TMS Stimulation — Transcranial magnetic stimulation was applied to the dorsolateral prefrontal cortex (DLPFC), targeting the F3 site based on the international 10-20 EEG system. Repetitive transcranial magnetic stimulation (rTMS) was delivered at a frequency of 10 Hz with an intensity of 80% of the resting motor threshold (RMT). The stimulation protocol consisted of 30-second stimulation periods followed by 30-second inter-train intervals, with 15 repeated stimulation cycles and a total of 4,500 pulses. No concurrent tACS stimulation was applied during this condition.
-: tACS Stimulation — Transcranial alternating current stimulation (tACS) was applied to the dorsolateral prefrontal cortex (DLPFC), targeting the F3 site according to the international 10-20 EEG system. The stimulation intensity was set at 1 mA and continuously delivered for 15 minutes, including 5-second ramp-up and ramp-down periods. No concurrent transcranial magnetic stimulation was applied during this condition.
-: TMS-tACS Combined Stimulation — Combined transcranial magnetic stimulation and transcranial alternating current stimulation (TMS-tACS) were applied to the dorsolateral prefrontal cortex (DLPFC) targeting the F3 site according to the international 10-20 EEG system. Repetitive transcranial magnetic stimulation (rTMS) was delivered at a frequency of 10 Hz with an intensity of 80% of the resting motor threshold (RMT). The stimulation protocol consisted of 30-second stimulation periods followed by 30-second intervals, with 15 repeated stimulation cycles and a total of 4,500 pulses. Transcranial alternating current stimulation (tACS) was applied simultaneously with an intensity of 1 mA for 15 minutes, including 5-second ramp-up and ramp-down periods. During combined stimulation, TMS pulses were triggered at the peak phase of the tACS sinusoidal waveform to achieve phase-synchronized neuromodulation.
-: Sham TMS-tACS Stimulation — A sham stimulation condition was applied to simulate the sensory experience of active TMS-tACS stimulation without delivering effective neuromodulation. During sham tACS, electrical current was briefly delivered at the beginning of stimulation to mimic the initial skin sensation, while sham TMS was performed using prerecorded stimulation sounds to reproduce the auditory experience associated with active stimulation. No effective magnetic or electrical stimulation was delivered.
-Link: https://clinicaltrials.gov/study/NCT07942740
-
-SUMMARY:
-
-## NCT07942753
-A Study of the Electrophysiological Mechanisms of Brain-Body Interactions Using Stereo-Electroencephalography
-
-Intervention: : Clinically Indicated Stereoelectroencephalography Monitoring — Participants undergo SEEG monitoring as part of routine clinical evaluation for drug-resistant epilepsy. The research study records and analyzes SEEG together with available gastric, cardiac, respiratory, blood pressure, and glucose signals. The decision to perform SEEG and the placement of electrodes are determined independently by the clinical care team.
-: Clinically Indicated Intracranial Electrical Stimulation and Functional Mapping — Some participants may undergo intracranial electrical stimulation or functional mapping as part of routine clinical care. Stimulation targets, timing, parameters, and clinical indications are determined independently by the treating clinical team. The research protocol does not assign, add, or modify stimulation and only observes associated physiological responses.
-Link: https://clinicaltrials.gov/study/NCT07942753
-
-SUMMARY:
-
-## NCT07942779
-Phase Ia Clinical Trial Evaluating the Safety, Tolerability, and Primary Efficacy of AVL-102 in Patients With High-grade Intraepithelial Lesions Associated With Untreated HPV16/18/52/58 Infection.
-
-Intervention: : AVL-102 Injection — A total of 3 injections of AVL-102 are to be administered, with an interval of three weeks between each. The drug is to be given via intramuscular injection into the lateral aspect of the upper arm, 2-3 finger-widths below the acromion; each dose should be administered into one of the upper arms. Following each injection, the recipient must remain under observation for 60 minutes, during which time a safety assessment will be conducted.
-Link: https://clinicaltrials.gov/study/NCT07942779
-
-SUMMARY:
-
-## NCT07942896
-EFFECT OF CORE STABLITY TRANING VERSUS BALANCE TRAINING ON POSTURAL CONTROL , BALANCE AND FUNCTIONAL OUTCOME IN CHILDREN WITH SPASTIC HEMIPLEGIC CEREBRAL PALSY
-
-Intervention: : Core stability training — Core Stability Training (CST) Participants will receive supervised Core Stability Exercise in 3 levels and Weeks are required for each Levels .
-
-In 1st level includes Mat to Physio ball Exercises(Abdominal Draw ins ,Supine Twists with double knee to chest and supine dra).
-
-In 2nd level includes Variable load phase ( Medicine Ball Twists , Pelvic Bridging ) for 3set of 5repetitions.
-
-In 3rd Level includes Advance dynamic phase.(Prone Physio ball Plank And Head on physio ball bridging (3-5 sec holding for 3 Sets of 10 to 20 repetition for 4 weeks)
-: balance training — Balance training
-
-Balance Training Participants will receive supervised Balance Exercises including
-
-* Positioned on the ball both feet shoulder width apart, with arms forward, open or closed eyes for 20-30 seconds.
-* Therapist tosses and holds a ball as he or she stands in front of them, with feet shoulder-width apart.
-* Balancing on the marked end and throwing/catching the ball.
-* Light jumps on ball.
-* On the ball squatting and picking up things from the ground.
-* On one foot, reaching out in front of self. 3sets of 6 repetitions for 3 days a week for 4 weeks
-Link: https://clinicaltrials.gov/study/NCT07942896
-
-SUMMARY:
-
-## NCT07942922
-Effectiveness of Balance & Proprioceptive Training on Postural Stability & Functional Mobility in Chronic Stroke Patients With Somatosensory Impairment.
-
-Intervention: : balance and proprioceptive training aimed at improving postural control, sensory integration, and functional mobility. Exercises will include static and dynamic balance activities, weight shifting, re — balance and proprioceptive training aimed at improving postural control, sensory integration, and functional mobility. Exercises will include static and dynamic balance activities, weight shifting, reaching, foam/wobble board exercises, ankle strategy training, and functional task training.
-: Conventional therapy group — conventional physical therapy consisting of stretching, ROM exercises, positioning, supported standing, sit-to-stand practice, bed mobility, transfers, and basic functional mobility exercises. Both groups will receive treatment 3 times per week for 6 weeks, with each session lasting 45-60 minutes.
-Link: https://clinicaltrials.gov/study/NCT07942922
-
-SUMMARY:
-
-## NCT07943065
-A Feasibility Study of a Wearable Arrhythmia Monitoring System (PulseON) in Stroke Patients
-
-Intervention: : Wearable Heart rhythm monitoring device (PulseON) — Wearable heart rhythm monitoring device to detect AF
-Link: https://clinicaltrials.gov/study/NCT07943065
-
-SUMMARY:
-
-## NCT07943130
-Exploring the Interplay Between Maternal Stress, Human Milk, and Epigenetic Changes in Preterm Infant's Neurodevelopment
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07943130
-
-SUMMARY:
-
-## NCT07943143
-Histotripsy for Renal Cell Carcinoma: a Pilot Study for a Novel Focused Therapy With an Unmet Need
-
-Intervention: : HistoSonics® Edison System (US) — Patients with be admitted to Gleneages Hospital for histotripsy procedure. Pre-produce anaestetic assessment will occur and patients will be treated under general anasestetic with jet ventilation. Patient will be positioned in the left or right lateral position and a water tank will be placed over the patient's loin area. The histotripsy ultrasound and treatment head will be placed inside the water tank and image-guided histotripsy ablation of the kidney tumor will be performed. The expected length of hospital stay is 1 day after operation. Patient will undergo follow up with regular imaging up to 6 months.
-Link: https://clinicaltrials.gov/study/NCT07943143
-
-SUMMARY:
-
-## NCT07943338
-A Prospective Observational Study on Patients' Assessment of the Quality of Care During Their Treatment for Cholecystectomies at Limoges University Hospital
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07943338
-
-SUMMARY:
-
-## NCT07943390
-A Phase 3, Multicenter, Randomized, Double-blind Study to Evaluate the Efficacy and Safety of BRC-201 in Adult and Adolescent Patients With Acute Uncomplicated Influenza Virus Infection
-
-Intervention: : BRC-201 — BRC-201 (pixavir marboxil) 20 mg capsules administered orally as a single dose of 40 mg (2 capsules) for participants weighing less than 80 kg or 80 mg (4 capsules) for participants weighing 80 kg or more.
-: Placebo — Placebo capsules matching BRC-201, administered orally as a single dose of 2 capsules for participants weighing less than 80 kg or 4 capsules for participants weighing 80 kg or more.
-Link: https://clinicaltrials.gov/study/NCT07943390
-
-SUMMARY:
-
-## NCT07943442
-Novel MRI for an Earlier Diagnosis of Motor Neurone Disease
-
-Intervention: : MRI — MRI of the brain including MRF
-Link: https://clinicaltrials.gov/study/NCT07943442
-
-SUMMARY:
-
-## NCT07943520
-A Phase I Clinical Trial to Evaluate the Pharmacokinetics, Pharmacodynamics, and Safety of SYH2053 Injection in Participants With Mild Hepatic Impairment (Child-Pugh Class A), Moderate Hepatic Impairment (Child-Pugh Class B), and Normal Hepatic Function.
-
-Intervention: : SYH2053 — SYH2053 is a synthetic, chemically modified small interfering ribonucleic acid (siRNA) targeting proprotein convertase subtilisin kexin type 9 (PCSK9) messenger ribonucleic acid (mRNA) with a covalently attached triantennary N-acetylgalactosamine (GalNAc) ligand.
-Link: https://clinicaltrials.gov/study/NCT07943520
-
-SUMMARY:
-
-## NCT07943611
-Laparoscopic Fundoplication With or Without Fixation to the Diaphragm for Gastroesophageal Reflux Disease or Hiatal Hernia: A Multicenter Randomized Controlled Study
-
-Intervention: : During laparoscopic fundoplication, one group secures the esophagus to the diaphragm. — During laparoscopic fundoplication, one group secures the esophagus to the diaphragm.
-Link: https://clinicaltrials.gov/study/NCT07943611
-
-SUMMARY:
-
-## NCT07943637
-Evaluation of the Nutritional Status of Underweight Indonesian Children Receiving 0.89 kcal/mL Milk Powder: An Open-Label, Single-Arm, Prospective Study (GROW Study)
-
-Intervention: : GROPLUS 0.89 kcal/mL Milk Powder — GROPLUS is an energy-dense milk powder providing 0.89 kcal/mL when prepared according to the study instructions. Participants will consume two servings per day for approximately 6 months. The product will be prepared and administered according to standardized study instructions, with product use and compliance monitored throughout the intervention period.
-Link: https://clinicaltrials.gov/study/NCT07943637
-
-SUMMARY:
-
-## NCT07943650
-Evaluation of the Nutritional Status of Underweight Indonesian Children Receiving 0.89 kcal/mL Milk Powder: An Open-Label, Single-Arm, Prospective Study (GROW Study)
-
-Intervention: : GROPLUS 0.89 kcal/mL Milk Powder — GROPLUS is an energy-dense milk powder providing 0.89 kcal/mL when prepared according to the study instructions. Participants will consume two servings per day for approximately 6 months. The product will be prepared and administered according to standardized study instructions, with product use and compliance monitored throughout the intervention period.
-Link: https://clinicaltrials.gov/study/NCT07943650
-
-SUMMARY:
-
-## NCT07943702
-Pre-market Clinical Investigation to Evaluate the Correlation Between Visual Interpretation and Quantitative Analysis Performed by DOlab Software - DaT-SPECT Workflow for the Identification of Neurological Disorders Related to Dopamine Transporter Dysfunction
-
-Intervention: : DOlab software - DaT-SPECT workflow — Investigational software (not CE-marked, class IIa) that automatically quantifies striatal 123I-ioflupane binding using four metrics (SBR, Southampton SBR, Basal Ganglia V3, Volume Fraction) and compares them with a PPMI-based normative database. It is applied retrospectively to existing images, and its output is not used for patient care.
-: Visual interpretation (comparator) — Visual reading of the same 123I-ioflupane images by blinded nuclear medicine physicians, scored 0-3 for the caudate, anterior putamen and posterior putamen of each hemisphere, according to the EANM/SNMMI guidelines.
-Link: https://clinicaltrials.gov/study/NCT07943702
 
 SUMMARY:
 
@@ -14302,52 +12330,6 @@ Link: https://clinicaltrials.gov/study/NCT07921134
 
 SUMMARY:
 
-## NCT07934212
-Acute Effects of L-Theanine, L-Tyrosine, and Combined Supplementation on Cognitive and Archery Performance: A Randomized, Placebo-Controlled Crossover Study
-
-Intervention: : Placebo — Participants will receive a placebo 60 minutes before performance assessments. The placebo will be prepared in a form identical to the active supplementation capsules to maintain blinding.
-: L-Theanine — Participants will receive L-theanine at a dose of 6 mg/kg body weight, administered 60 minutes before performance assessments.
-: L-Tyrosine — Participants will receive L-tyrosine at a dose of 50 mg/kg body weight, administered 60 minutes before performance assessments.
-: L-Theanine + L-Tyrosine — Participants will receive a combination of L-theanine (6 mg/kg body weight) and L-tyrosine (50 mg/kg body weight), administered together 60 minutes before performance assessments.
-: No-Supplement Control — Participants will complete the performance assessments without receiving any supplementation during this condition. This condition will serve as the no-supplement control for comparison with the placebo and active supplementation conditions.
-Link: https://clinicaltrials.gov/study/NCT07934212
-
-SUMMARY:
-
-## NCT07935590
-A Randomized, Double-Blind, Placebo-Controlled, Dose-Finding Study to Evaluate the Efficacy and Safety of Modzatinib (ATI-2138) in Adult Participants With Biopsy-Proven Forms of Lichen Planus Not Adequately Controlled With Topical Therapies (ALPHA)
-
-Intervention: : Modzatinib — Oral tablets
-: Placebo — Oral tablets
-Link: https://clinicaltrials.gov/study/NCT07935590
-
-SUMMARY:
-
-## NCT07944053
-Group Antenatal Healthcare, Education, and Recovery
-
-Intervention: : group prenatal care — Patients will be grouped with other women who are all due to deliver around the same time and receive their routine PNC together during 2-hour group sessions. During the first 30-60 minutes of each group session, patients will measure and record their own weight and blood pressure, and an OB healthcare provider (facilitator) will conduct a brief physical assessment in a private area. This 1-on-1 time is also used for the patient to discuss any private concerns that the patient does not feel to disclose to the group. Following the individual health assessments, the OB provider, co-facilitators, and patients will sit in circle for a discussion. There are a range of educational topics set for each of the ten group sessions, and the content is generally tailored to the participants' gestational age or the age of their infants. Any required blood draws and immunizations will be given at the last 30 minutes of the session, if applicable.
-Link: https://clinicaltrials.gov/study/NCT07944053
-
-SUMMARY:
-
-## NCT07944066
-Multicenter, Randomized, Double-Blinded, Placebo-Controlled Trial to Assess the Efficacy and Safety of Sodium Glucose Cotransporter-2 Inhibitor in Patients With Aortic Valve Stenosis: SAVE-AS (SGLT2i Assessment Valvular Effect in AS)
-
-Intervention: : Enavogliflozin — Sodium-glucose cotransporter-2 inhibitor, 0.3 mg film-coated tablet, taken orally once daily for 24 months.
-: Placebo — Matching placebo tablet identical in appearance to enavogliflozin, taken orally once daily for 24 months.
-Link: https://clinicaltrials.gov/study/NCT07944066
-
-SUMMARY:
-
-## NCT07944170
-Retinal Morpho-functional Evaluation of Patients Affected by Inherited Retinal Dystrophies
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07944170
-
-SUMMARY:
-
 ## NCT07944183
 The PRECISION Partners Platform (P3) Study: a Multi-centre, Multi-sample-type Approach to Establish Alternatives to Sputum Culture for Detecting Lung Infections in Cystic Fibrosis, and Better Understand Host/ Microbe Interactions.
 
@@ -14356,289 +12338,11 @@ Link: https://clinicaltrials.gov/study/NCT07944183
 
 SUMMARY:
 
-## NCT07944196
-Studio Sulla diversità Del Microbiota Intestinale Umano in Pazienti Con Patologie Infiammatorie Cutanee
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07944196
-
-SUMMARY:
-
-## NCT07944235
-Randomized Phase II/III Study Comparing Preoperative Radiosurgery Versus Postoperative Radiosurgery in Patients With Brain Metastases Eligible for Surgery: Correlation With Histopathological Factors and Radiomic Analysis.
-
-Intervention: : SRS — radiosurgery (SRS) in patients with brain metastases who are candidates for surgery
-: metastasectomy: surgical resection — Microsurgical resection of the target brain metastasis, performed either after preoperative SRS or before postoperative SRS depending on treatment arm
-Link: https://clinicaltrials.gov/study/NCT07944235
-
-SUMMARY:
-
-## NCT07944261
-Low-Dose Recombinant Human Tenecteplase Tissue-Type Plasminogen Activator for Injection in Acute Minor Ischemic Stroke With Disabling Deficits: The MILD-EFFECT Multicenter Randomized Controlled Trial
-
-Intervention: : Tenecteplase 0.18 mg/kg — Tenecteplase (rhTNK-tPA) will be administered at 0.18 mg/kg, with a maximum dose of 16 mg, as a single intravenous bolus over 5 to 10 seconds within 4.5 hours after stroke onset. Participants will also receive standard stroke care according to current clinical guidelines.
-: Tenecteplase 0.25 mg/kg — Tenecteplase (rhTNK-tPA) will be administered at 0.25 mg/kg, with a maximum dose of 25 mg, as a single intravenous bolus over 5 to 10 seconds within 4.5 hours after stroke onset. Participants will also receive standard stroke care according to current clinical guidelines.
-Link: https://clinicaltrials.gov/study/NCT07944261
-
-SUMMARY:
-
 ## NCT07944378
 A Phase IV, Multicentre, Non-comparative, Open-label Study Evaluating the Safety and Effectiveness of Lokelma (Sodium Zirconium Cyclosilicate [SZC]) Administered Orally for the Treatment of Indian Patients With Hyperkalaemia
 
 Intervention: : Lokelma — Sodium Zirconium Cyclosilicate SZC Lokelma 5g and 10 g
 Link: https://clinicaltrials.gov/study/NCT07944378
-
-SUMMARY:
-
-## NCT07944417
-Real-Time AI-Guided Bronchoscopy: A Two-Phase Clinical Study Evaluating Usability and Impact on Procedural Performance Metrics of the Broncho AI Navigator
-
-Intervention: : Broncho AI Navigator — The Broncho AI Navigator is an investigational software device designed to provide real-time navigational support during bronchoscopy. The system analyzes live bronchoscopy video using artificial intelligence to identify anatomical landmarks and bronchial segments and displays this information on a monitor to assist navigation through the tracheobronchial tree. The software is evaluated as an adjunct to standard bronchoscopy procedures.
-Link: https://clinicaltrials.gov/study/NCT07944417
-
-SUMMARY:
-
-## NCT07944482
-A Study on the Pharmacokinetics and Safety of GST-HG141 Tablets in Participants With Hepatic Impairment and Normal Liver Function
-
-Intervention: : GST-HG141 — GST-HG141 will be administered as a single oral dose on the morning of day 1
-Link: https://clinicaltrials.gov/study/NCT07944482
-
-SUMMARY:
-
-## NCT07944495
-Safety and Efficacy of Tegileridine in Painless Gastrointestinal Endoscopy
-
-Intervention: : Tegileridine — Tegileridine 0.01 mg/kg will be administered intravenously, followed 3 minutes later by intravenous propofol 1.5 mg/kg to induce sedation. The procedure will begin once the eyelash reflex is absent and the Modified Observer's Assessment of Alertness/Sedation (MOAA/S) score is ≤3. If signs of inadequate anesthesia occur during the examination, such as body movement, coughing, or a heart rate \>100 beats/min, supplemental intravenous propofol 0.5-1.0 mg/kg will be administered at intervals of at least 2 minutes.
-: Sufentanil — Sufentanil 0.1 μg/kg will be administered intravenously, followed 3 minutes later by intravenous propofol 1.5 mg/kg to induce sedation. The procedure will begin once the eyelash reflex is absent and the Modified Observer's Assessment of Alertness/Sedation (MOAA/S) score is ≤3. If signs of inadequate anesthesia occur during the examination, such as body movement, coughing, or a heart rate \>100 beats/min, supplemental intravenous propofol 0.5-1.0 mg/kg will be administered at intervals of at least 2 minutes.
-: Propofol — Tegileridine 0.01 mg/kg or sufentanil 0.1 μg/kg will be administered intravenously, followed 3 minutes later by intravenous propofol 1.5 mg/kg to induce sedation. The procedure will begin once the eyelash reflex is absent and the Modified Observer's Assessment of Alertness/Sedation (MOAA/S) score is ≤3. If signs of inadequate anesthesia occur during the examination, such as body movement, coughing, or a heart rate \>100 beats/min, supplemental intravenous propofol 0.5-1.0 mg/kg will be administered at intervals of at least 2 minutes.
-Link: https://clinicaltrials.gov/study/NCT07944495
-
-SUMMARY:
-
-## NCT07944508
-An Open-Label, Non-randomized, Multi-Center Phase 1 Study Evaluating the Safety, Tolerability, Pharmacokinetics and Preliminary Efficacy of Bi-Ligand Drug Conjugate MVB-101 Injected Into the Prostate of Patients With Localized Cancer of the Prostate Who Are Scheduled for Prostatectomy
-
-Intervention: : MVB-101 — MVB-101 is a bi-ligand peptide-like drug conjugate targeting prostate-specific membrane antigen and folate receptor alpha and carrying monomethyl auristatin E.
-Link: https://clinicaltrials.gov/study/NCT07944508
-
-SUMMARY:
-
-## NCT07944547
-An Exploratory Clinical Study of APL-1702 (Drug-Device Combination) Photodynamic Therapy in Patients With High-Risk HPV-Positive Cervical Intraepithelial Neoplasia Grade 2 or 3 (CIN2/3)
-
-Intervention: : APL-1702 — APL-1702 consists of 5% hexaminolevulinate hydrochloride ointment and a single-use cervical photodynamic light delivery device (CL7). It is placed by a gynecologist in an outpatient setting; the participant leaves after placement and removes the device after treatment as instructed.
-
-Regimen: Q3W x 3.
-: APL-1702 — APL-1702 consists of 5% hexaminolevulinate hydrochloride ointment and a single-use cervical photodynamic light delivery device (CL7). It is placed by a gynecologist in an outpatient setting; the participant leaves after placement and removes the device after treatment as instructed.
-
-Regimen: Q3W x 6.
-: APL-1702 — APL-1702 consists of 5% hexaminolevulinate hydrochloride ointment and a single-use cervical photodynamic light delivery device (CL7). It is placed by a gynecologist in an outpatient setting; the participant leaves after placement and removes the device after treatment as instructed.
-
-Regimen: Q2W x 3.
-: APL-1702 — APL-1702 consists of 5% hexaminolevulinate hydrochloride ointment and a single-use cervical photodynamic light delivery device (CL7). It is placed by a gynecologist in an outpatient setting; the participant leaves after placement and removes the device after treatment as instructed. Regimen: Q2W x 6.
-: APL-1702 — APL-1702 consists of 5% hexaminolevulinate hydrochloride ointment and a single-use cervical photodynamic light delivery device (CL7). It is placed by a gynecologist in an outpatient setting; the participant leaves after placement and removes the device after treatment as instructed.
-
-Regimen: Q1W x 3.
-: APL-1702 — APL-1702 consists of 5% hexaminolevulinate hydrochloride ointment and a single-use cervical photodynamic light delivery device (CL7). It is placed by a gynecologist in an outpatient setting; the participant leaves after placement and removes the device after treatment as instructed.
-
-Regimen: Q1W x 6.
-: APL-1702 — APL-1702 consists of 5% hexaminolevulinate hydrochloride ointment and a single-use cervical photodynamic light delivery device (CL7). It is placed by a gynecologist in an outpatient setting; the participant leaves after placement and removes the device after treatment as instructed. Regimen: Day 0, Month 1, and Month 3 (3 treatments total).
-Link: https://clinicaltrials.gov/study/NCT07944547
-
-SUMMARY:
-
-## NCT07944560
-Development of dEep EndometrioSis Following Acute haemoPerITonEum
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07944560
-
-SUMMARY:
-
-## NCT07944794
-Safety and Effectiveness of Different Interface Models for Non-invasive Ventilation Support for Preterm Newborns With a Gestational Age Greater Than or Equal to 28 Weeks.
-
-Intervention: : Infant Flow — Infant Flow LP non-invasive ventilation interface
-: Ram Cannula — Ram Cnnula non-invasive ventilation interface
-: Baby Flow nasal mask — Baby flow nasal mask non-invasive ventilation interface
-: Conventional binasal prongs — Conventional binasal prongs non-invasive ventilation interface
-: Fanem Flexible Anatomical Binaural Prongs — Fanem Flexible Anatomical Binaural Prongs non-invasive ventilation interface
-Link: https://clinicaltrials.gov/study/NCT07944794
-
-SUMMARY:
-
-## NCT07944833
-Biomechanical Prediction of Preoperative Magnetic Resonance Elastography for Vestibular Schwannoma: Tumor Stiffness, Adhesion and Surgical Outcomes
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07944833
-
-SUMMARY:
-
-## NCT07944846
-A Prospective,Multicenter,Observational Study to Evaluate the Efficacy and Safety of Dexmedetomidine Hydrochloride Nasal Spray for Preoperative Sedation in Children Undergoing General Anesthesia
-
-Intervention: : Dexmedetomidine hydrochloride nasal spray — 1-2.5μg/kg，Preoperative intranasal spray
-Link: https://clinicaltrials.gov/study/NCT07944846
-
-SUMMARY:
-
-## NCT07944859
-The Impact of Selected Advanced Therapies on the Clinical Status of Patients With Parkinson's Disease.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07944859
-
-SUMMARY:
-
-## NCT07944950
-Association of Fear of Childbirth Level, Measured by the Wijma Delivery Expectancy/Experience Questionnaire Version A (W-DEQ-A), With Mode of Delivery, Labor Pain, and Epidural Analgesia Request in Nulliparous Term Pregnant Women: A Prospective Observational Study
-
-Intervention: : Wijma Delivery Expectancy/Experience Questionnaire, Version A (W-DEQ-A) — Self-administered Turkish version of the W-DEQ-A: 33 items rated on a 6-point Likert scale (total score 0-165; higher scores indicate greater fear of childbirth), completed once at enrollment before active labor and before any analgesia. It is used only to measure fear of childbirth and does not change clinical care.
-Link: https://clinicaltrials.gov/study/NCT07944950
-
-SUMMARY:
-
-## NCT07945002
-Robotic Assisted Minimal Invasive Surgery in Adult Spine Deformity
-
-Intervention: : Deformity correction surgery — Deformity correction surgery in patients suffering from adult spine deformity (ASD) according to Minimally Invasive Spinal Deformity Surgery Algorithm 2 (MISDEF-2) criteria and with the use of robotic and/or artificial intelligence (Unique IDentifier, UniD) assisted spine surgery.
-Link: https://clinicaltrials.gov/study/NCT07945002
-
-SUMMARY:
-
-## NCT07945119
-An Open-label, Single-arm Clinical Study to Evaluate the Safety, Tolerability, and Efficacy of a Therapeutic Intervention for HPV Infection in Subjects Who Are Positive for HPV16/18
-
-Intervention: : AVL-1100 — Dosage and administration for the nucleic acid-based therapeutic injection for HPV infection: A total of 3 injections are to be administered, with an interval of three weeks between each dose. The product is to be administered via intramuscular injection into the lateral aspect of the upper arm, 2-3 finger-widths below the acromion; each dose should be administered into one of the upper arms. Following each injection, the subject must remain under observation for 60 minutes, during which time a safety assessment will be conducted. Provided no serious adverse events occur, the subject may proceed with the scheduled follow-up visits.
-Link: https://clinicaltrials.gov/study/NCT07945119
-
-SUMMARY:
-
-## NCT07945158
-Magnetic Resonance Spectroscopic Imaging Evaluation for Understanding Acute Minor Stroke Evolution Study
-
-Intervention: : Magnetic Resonance Spectroscopy Imaging (MRSI) — Magnetic resonance spectroscopy performed during the acute phase of ischemic stroke to assess cerebral metabolic characteristics.
-Link: https://clinicaltrials.gov/study/NCT07945158
-
-SUMMARY:
-
-## NCT07945171
-Role of Perioperative Dexmedetomidine on Intraoperative Hemodynamics and Neuro-endocrine Response in Patients Undergoing Robot-Assisted Gynecological Surgery
-
-Intervention: : Dexmedetomidine — IV loading dose of 1 μg/kg over 10 min prior to induction, then maintenance infusion of 0.2 μg/kg/h until 15 min prior to surgery end.
-: Normal Saline — Equivalent volume of normal saline solution administered as an IV loading dose and continuous infusion matching the study drug timeline.
-Link: https://clinicaltrials.gov/study/NCT07945171
-
-SUMMARY:
-
-## NCT07945197
-Efficacy of Automated Tuina and Acupuncture for Treating Chronic Lower Back Pain: a Randomized Controlled Study
-
-Intervention: : Acupuncture and automated robotic Tuina — Participants receive 30 minute standard acupuncture and automated robotic Tuina using the EMMA device, according to the study's standardized operating procedures. Robotic Tuina is applied to the lumbosacral region, hips and lower limbs. The protocol describes an approximately 30-minute robotic Tuina treatment, with the applied force adjusted according to participant feedback within the specified range.
-: Acupuncture alone — Participants receive acupuncture according to the study's standardized treatment protocol. The protocol describes needle retention for 30 minutes and specifies the acupuncture points and procedures to be used.
-Link: https://clinicaltrials.gov/study/NCT07945197
-
-SUMMARY:
-
-## NCT07945223
-A Randomized Controlled Trial Assessing Triceps Strength Following Olecranon Fracture Fixation Using a Triceps Tendon Sparing Plate vs Triceps Tendon Split Plate
-
-Intervention: : Short Proximal Flange Olecranon Plate — Participants will undergo open reduction and internal fixation of the olecranon fracture using a short proximal flange plate with a triceps-sparing approach.
-: Long Proximal Flange Olecranon Plate — Participants will undergo open reduction and internal fixation of the olecranon fracture using a long proximal flange plate with a triceps-splitting approach.
-Link: https://clinicaltrials.gov/study/NCT07945223
-
-SUMMARY:
-
-## NCT07945275
-A Randomized Superiority Study Comparing Model-Guided Optimized Dosing With Empirical Dosing of Piperacillin/Tazobactam in Elderly Patients With Community-Acquired Pneumonia
-
-Intervention: : Piperacillin Sodium and Tazobactam Sodium for Injection (Bangda®) — Control arm (guideline-based conventional dosing）: Piperacillin Sodium and Tazobactam Sodium for Injection (Bangda®) 4500 mg administered as a 3-hour intravenous infusion every 8 hours (q8h), for a total treatment course of 5-14 days.
-: Piperacillin Sodium and Tazobactam Sodium for Injection (Bangda®) — Intervention arm (model-guided optimized dosing): Piperacillin Sodium and Tazobactam Sodium for Injection (Bangda®) 4500 mg administered as a 4-hour intravenous infusion every 6 hours (q6h), for a total treatment course of 5-14 days. This arm adopts increased dosing frequency and prolonged infusion duration compared with the control arm.
-Link: https://clinicaltrials.gov/study/NCT07945275
-
-SUMMARY:
-
-## NCT07945288
-Safety and Feasibility of an Integrated Fabric- Type Orthosis With Muscle-Mimicking and Proprioception-Enhancing Functions for Improving Gait and Balance in Geriatric Patients: Pilot Clinical Trial
-
-Intervention: : Integrated Fabric-Type Orthosis — A wearable fabric-type lower-limb orthosis integrating muscle-mimicking actuation and proprioception-enhancing vibrotactile stimulation. The device is designed to assist knee and ankle movements during gait and balance activities in older adults with gait and balance impairments. Participants will be evaluated under three conditions: without the orthosis, with the orthosis powered off, and with the orthosis powered on.
-Link: https://clinicaltrials.gov/study/NCT07945288
-
-SUMMARY:
-
-## NCT07945327
-"Three-Dimensional MRI Analysis of Paraspinal Muscle Volume Following Radiofrequency Neurotomy in Chronic Lumbar Facet Syndrome: The Modulating Role of Exercise"
-
-Intervention: : Lumbar Medial Branch Radiofrequency Neurotomy — Conventional lumbar medial branch radiofrequency neurotomy will be performed under fluoroscopic guidance using standard clinical techniques for the treatment of chronic lumbar facet syndrome.
-Link: https://clinicaltrials.gov/study/NCT07945327
-
-SUMMARY:
-
-## NCT07945405
-Pilot Study of the Effect Physiotherapy Led Prehabilitation Has on Hip Function and Strength Following Peri-acetabular Osteotomy for the Management of Idiopathic Adolescent Hip Dysplasia.
-
-Intervention: : Prehabilitation Programme — Strengthening exercises for hip flexors, abductors, adductors, trunk strengthening and lower limb control work. The exercise programme will be tailored to the participants age and current ability. The participant will be reviewed by the physiotherapist and the exercises will be progressed/adapted as needed throughout the process. Advice and education will be given about the post-operative rehabilitation process and use of crutches will be taught prior to surgery.
-Link: https://clinicaltrials.gov/study/NCT07945405
-
-SUMMARY:
-
-## NCT07945470
-SIMulation-free Protocols for Lymphoma RadiotherapY [SIMPLY]
-
-Intervention: : Simulation-Free Single-Fraction Radiation Therapy (4 Gy × 1) — Participants will receive a single 4 gray (Gy) fraction of radiation therapy using a simulation-free workflow. A recent diagnostic computed tomography (CT) scan suitable for contouring and dose calculation will be used for initial treatment planning instead of a separate planning CT simulation. On the treatment day, cone-beam computed tomography (CBCT) imaging will be obtained to confirm positioning and anatomy. The treatment plan may be adapted on the treatment couch and will undergo physician and physics review before radiation is delivered. If a clinically acceptable simulation-free plan cannot be produced, the participant will proceed to the standard CT simulation-based workflow.
-Link: https://clinicaltrials.gov/study/NCT07945470
-
-SUMMARY:
-
-## NCT07945613
-Effect of IoC2-guided Remifentanil Titration on Early Postoperative Pain After Elective Laparoscopic Cholecystectomy: a Single-centre, Patient- and Assessor-blinded, Randomized Superiority Trial
-
-Intervention: : IoC2-guided remifentanil titration — IoC2 displayed on Angel-6000 monitor; target range 35-45; titration step 0.5 ng/mL effect-site concentration
-: Standardized titration with IoC2 concealed — Standardized titration with IoC2 concealed
-Link: https://clinicaltrials.gov/study/NCT07945613
-
-SUMMARY:
-
-## NCT07945639
-Exploring Trauma Plus (ET+): A Brief Intervention for Men and Gender-Diverse Populations
-
-Intervention: : Exploring Trauma Plus (ET+): A Brief Intervention for Men and Gender-Diverse Populations (Covington & Rodriguez, 2016, rev. 2021) — ET+ is an evidence-based 6-session brief intervention with a focus on trauma and PTSD, and techniques for Restorative Justice work with men (and those who identify as men). The rigorously evaluated manualized curriculum is designed for trauma treatment while emphasizing Restorative Justice principles and objectives, e.g., understanding victim impact, personal accountability, and restitution. The intervention is delivered to small groups of 10-12 men and co-led by two specially trained Peer Facilitators. Using a closed group model creates the experience of a prosocial support system based on a new value system and group agreements. This is strengthened by using Peer Facilitators as role models. The group process helps develop empathy and connectedness for other group members.
-Link: https://clinicaltrials.gov/study/NCT07945639
-
-SUMMARY:
-
-## NCT07945704
-Longitudinal Effects of GLP-1 Receptor Agonists on Dietary Intake and Body Composition
-
-Intervention: : GLP-1 RAs — Participants currently taking GLP-1 RAs as part of their care
-Link: https://clinicaltrials.gov/study/NCT07945704
-
-SUMMARY:
-
-## NCT07945730
-Strategic Hormonal Evaluation in Keto-Adaptation
-
-Intervention: : Ketogenic Diet — A high-fat, low-carbohydrate, moderate-protein diet intended to induce and maintain nutritional ketosis over 12 weeks, with an initial 4-week period of controlled feeding support followed by 8 weeks of self-guided adherence with dietitian consultation and educational materials.
-Link: https://clinicaltrials.gov/study/NCT07945730
-
-SUMMARY:
-
-## NCT07945743
-Muscle Synergy-Inspired Functional Electrical Stimulation for Rehabilitating Hand Motor Functions Post-Stroke
-
-Intervention: : Functional electrical stimulation — Apply personalized functional electrical stimulation to upper limb of stroke patients
-Link: https://clinicaltrials.gov/study/NCT07945743
-
-SUMMARY:
-
-## NCT07945795
-Effect and Safety of Renal Denervation in Uncontrolled Hypertension and Chronic Kidney Disease: A Randomized, Sham-control, Blinded, Clinical Trial
-
-Intervention: : Radiofrequency Renal Denervation System — DSA-guided percutaneous renal sympathetic denervation using a RF renal denervation system
-: Parallel control — Sham procedure including femoral artery puncture and selective renal angiography; the radiofrequency generator is connected to a dummy load and produces activation sounds, but no energy is delivered. Minimum table time before sheath removal is 35 minutes.
-Link: https://clinicaltrials.gov/study/NCT07945795
 
 SUMMARY:
 
@@ -14651,179 +12355,11 @@ Link: https://clinicaltrials.gov/study/NCT07945821
 
 SUMMARY:
 
-## NCT07945834
-Effects of Jenga Tower Game on Visual Motor Integration and Hand Writing Skills
-
-Intervention: : Jenga tower game — The experimental group (n=47) will be divided into small groups of four participants. The Jenga Tower Game intervention will be conducted three times weekly for 8 weeks. The game uses 54 rectangular blocks arranged in 18 levels, with three blocks per level in alternating directions. Participants remove and place blocks on top of the tower, requiring controlled grasp, eye-hand coordination, fine motor control, visual perception, and motor planning. The game continues until the tower collapses.
-: Conventional Classroom Fine Motor Activities — The control group (n=47) will receive conventional classroom-based fine motor activities three times weekly for 8 weeks. Each 30-minute session will include play dough manipulation, finger painting, beading, bead gluing, water-drop activities, and pegboard tasks. These activities will promote hand strength, finger coordination, pincer/tripod grasp, bilateral coordination, sensory awareness, and fine motor control as a standard comparison.
-Link: https://clinicaltrials.gov/study/NCT07945834
-
-SUMMARY:
-
-## NCT07945847
-Effects of Cervicothoracic Junction Manipulation on Balance and Postural Alignment Among Individuals With Chronic Neck Pain
-
-Intervention: : Cervicothoracic junction manipulation + Therapeutic Exercises — Restore segmental mobility: CTJ manipulation (HVLA)Cervicothoracic Junction Manipulation (HVLA) in Sitting Position: Participant seated upright with hands clasped behind the neck. Therapist stands behind the participant and contacts the CTJ region (C7-T1). A high-velocity, low-amplitude thrust will be applied in a posterior-anterior and upward direction to restore segmental mobility. Frequency: 1-2 thrusts per session, 3 sessions/week for 4 weeks. 2. Forward head posture correction:Chin Tucks Hold for 5-10 seconds × 10 repetitions × 3 sets.3.Wall Angles 10 repetitions × 3 sets. 4. Balance correction: Single Leg Stance Hold 20-30 seconds × 3 repetitions each leg. 5. Tandem Walking: 10 steps forward and backward × 3 rounds. 6. Band Scapular Retraction: 10-15 repetitions × 3 sets using resistance band.
-: Therapeutic Exercises — Hot pack for 10 to 15 min before exercises. 2. Forward head posture correction:Chin Tucks Hold for 5-10 seconds × 10 repetitions × 3 sets.3.Wall Angles 10 repetitions × 3 sets. 4. Balance correction: Single Leg Stance Hold 20-30 seconds × 3 repetitions each leg. 5. Tandem Walking: 10 steps forward and backward × 3 rounds. 6. Band Scapular Retraction: 10-15 repetitions × 3 sets using resistance band.
-Link: https://clinicaltrials.gov/study/NCT07945847
-
-SUMMARY:
-
-## NCT07945951
-Effects of CHRIST on Endurance and Physical Performance in Wheel Chair Bound Pediatric Athletes
-
-Intervention: : CHRIST Group — Participants in this study underwent a comprehensive upper limb training program combining Comprehensive Hand Repetitive Intensive Strength Training (CHRIST) with endurance and functional power exercises.The intervention was designed to improve upper limb muscle strength, explosive power, and wheelchair propulsion endurance in pediatric wheelchair athletes. The CHRIST program targeted major muscle groups involved in wheelchair propulsion and sports-related upper limb activities included treadmill-training for the upper limb with body weight supporting the using upper limb.
-Link: https://clinicaltrials.gov/study/NCT07945951
-
-SUMMARY:
-
 ## NCT07946003
 Evaluation of the Temperature Difference of Medical Gases Between the Heated Inspiratory Limb and the Tracheal Carina in Patients Undergoing Invasive Mechanical Ventilation With Active Humidification: A Crossover Clinical Study.
 
 Intervention: : temperature drop — Evaluation of the temperature drop from the end of the heated ventilatory tube to the tracheal carina
 Link: https://clinicaltrials.gov/study/NCT07946003
-
-SUMMARY:
-
-## NCT07946094
-Evaluation of the Effect of Comprehensive Myopia Control Interventions on Myopia Prevention and Control
-
-Intervention: : comprehensive myopia control interventions — Participants receive the combined regimen consisting of the five interventions listed below for 12 months
-Link: https://clinicaltrials.gov/study/NCT07946094
-
-SUMMARY:
-
-## NCT07946146
-A Single-Center, Prospective Clinical Cohort Study on Perioperative Management, Exposure, Multiorgan Outcomes, and Functional Recovery in Liver Transplantation
-
-Intervention: : No Intervention: Observational Cohort — No intervention
-Link: https://clinicaltrials.gov/study/NCT07946146
-
-SUMMARY:
-
-## NCT07946302
-A Phase I, First-In-Human, Open-Label, Multicenter, Dose-Escalation and Expansion Study to Evaluate Safety, Pharmacokinetics, and Preliminary Efficacy of CUG279 in Participants With Select Advanced or Metastatic Solid Tumors
-
-Intervention: : CUG279 — CUG279 will be administered intravenously according to the protocol
-Link: https://clinicaltrials.gov/study/NCT07946302
-
-SUMMARY:
-
-## NCT07946367
-Evaluation of Safety, Treatment Response and Biological Effects of DFI205 in Systemic Autoimmune Rheumatic Diseases (SARDs); a Phase 1/2a First-in-Human (FIH) Study
-
-Intervention: : DFI205 bispecific antibody — A bispecific monoclonal antibody that binds to both CD20 and CD40 receptors on cells.
-Link: https://clinicaltrials.gov/study/NCT07946367
-
-SUMMARY:
-
-## NCT07946497
-CAPN12 Gene Expression as a Molecular Discriminator Between Methotrexate Treated Chronic Plaque Psoriasis and Psoriatic Arthritis
-
-Intervention: : Methotrexate — to evaluate CAPN12 gene expression as a potential molecular discriminator between methotrexate-treated chronic plaque psoriasis patients and methotrexate treated psoriatic arthritis patients.
-Link: https://clinicaltrials.gov/study/NCT07946497
-
-SUMMARY:
-
-## NCT07946510
-Mini-RISK in Agder: A Cluster Randomized Controlled Trial of a Low-Threshold School-Based Program for Anxious Students Delivered by School Personnel in the School Setting
-
-Intervention: : Mini-RISK School-based group CBT — Manualized, low-threshold group CBT program for anxious youth, developed at the Department of Child and Adolescent Mental Health, Sørlandet Hospital, as a brief school-based version of the RISK multi-family exposure program. Unlike most CBT programs delivered by health professionals only, Mini-RISK is co-led by school health and school staff (a school nurse and a school social teacher) and actively involves parents and contact teachers. Youth attend sessions 2 to 8, parents sessions 1, 4, 6 and 8, and teachers sessions 1 and 8. Most session time is used for in-session exposure. Parents help each other's children during group exposure, and parents and teachers learn to reduce accommodation and to support exposure at home and at school. Group leaders receive ongoing supervision from experienced RISK therapists and Mini-RISK leaders.
-: Usual School Nurse Support — Individual support from the public school nurse as routinely provided in Norwegian schools to students who seek help for anxiety. Content and frequency are determined by the school nurse according to need and may include supportive counseling, needs assessment, school adjustments, contact with parents and teachers, and referral to other services. Not manualized, time-limited or anxiety-specific. Quality assurance is the responsibility of each school and municipality.
-Link: https://clinicaltrials.gov/study/NCT07946510
-
-SUMMARY:
-
-## NCT07946523
-Development and Evaluation of the Effectiveness of a Psychoeducational Serious Game for People With Schizophrenia Spectrum and Other Psychotic Disorders
-
-Intervention: : Andy's Mind — Analog psychoeducational card game for 2 to 6 players, co-designed with mental health professionals and a person with lived experience of psychosis. Psychotic symptoms are represented as creatures that players stabilize using treatment and protective factors while facing relapse risks. 104 cards in seven categories (symptom, treatment, side effect, protection, attack/relapse, boom and wild cards), with text in Spanish, English and Arabic. Sessions 1-2: introduction to rules and cards. Sessions 3-8: gameplay followed by 5-10 minutes of questions to check understanding.
-: Conventional group psychoeducation — Structured group psychoeducation based on the PIENSA program. Session 1: what is psychosis. Sessions 2-3: symptoms. Session 4: treatments. Session 5: side effects. Session 6: drugs and psychosis. Session 7: relapse prevention, protective and precipitating factors. Session 8: review and questions.
-Link: https://clinicaltrials.gov/study/NCT07946523
-
-SUMMARY:
-
-## NCT07946575
-A Phase 1, Open-Label, Fixed-Sequence, Drug-Drug Interaction Study to Evaluate the Effect of Multiple Doses of Quinidine Sulfate, a P-glycoprotein (P-gp) Inhibitor, on the Pharmacokinetics of Nalbuphine Extended-Release Tablets in Healthy Adult Subjects
-
-Intervention: : NAL ER — Oral tablets
-: Quinidine Sulfate — Oral tablets
-Link: https://clinicaltrials.gov/study/NCT07946575
-
-SUMMARY:
-
-## NCT07946770
-The Effect of Artificial Intelligence-Assisted Education on Quality of Life, Diabetes Management, and Metabolic Control in Children With Type 1 Diabetes
-
-Intervention: : AI-Assisted Video-Based Diabetes Education — Participants in the experimental group receive a 12-minute diabetes education video developed using artificial intelligence tools. The educational content is based on established diabetes management guidelines and covers essential aspects of type 1 diabetes management. The video was prepared using ChatGPT, Gemini, HeyGen, ElevenLabs, and CapCut and is delivered through a Meta Quest 2 virtual reality headset to support attention and engagement. Disposable protective eye pads are used, and the headset is cleaned between participants to reduce the risk of cross-contamination.
-Link: https://clinicaltrials.gov/study/NCT07946770
-
-SUMMARY:
-
-## NCT07946809
-Investigation of the Prevalence, Severity, and Treatment Response of Periodontal Diseases Among Student Groups From Different Countries
-
-Intervention: : Scaling and Root Planing — Participants will receive non-surgical periodontal treatment according to their individual clinical needs. The treatment will include scaling and root planing where clinically indicated. The procedure will be performed based on baseline periodontal examination findings. All participants will be reassessed three weeks after treatment to evaluate changes in periodontal clinical parameters, including plaque index, gingival index, probing pocket depth, clinical attachment level, and tooth mobility.
-Link: https://clinicaltrials.gov/study/NCT07946809
-
-SUMMARY:
-
-## NCT07946861
-Comparative Effectiveness Randomized Controlled Trial of Micromotion vs Non-micromotion Intramedullary Nailing for Femoral Shaft Fractures
-
-Intervention: : Femoral Intramedullary Nail — A rod inserted into the hollow center of a long bone to hold a broken bone in place while it heals.
-: OrthoXel Micromotion Nailing System — An intramedullary nail that allows for controlled axial micromotion.
-Link: https://clinicaltrials.gov/study/NCT07946861
-
-SUMMARY:
-
-## NCT07946952
-A SCAR-Based Pedagogical Framework for Sleep Science Education: Enhancing Sleep Knowledge, Behavioral Change, and Sleep Quality Among University Students
-
-Intervention: : SCAR-based sleep science education course — A 16-week cross-disciplinary general education course built on the SCAR pedagogical framework: (1) Self-awareness: baseline 7-day wrist actigraphy, electronic sleep diaries and validated questionnaires, with guided interpretation of personal sleep reports; (2) Collaborative learning: flipped-classroom micro-lectures on sleep physiology, circadian rhythms and sleep hygiene, interdisciplinary team case discussions and guest lectures by sleep specialists and a psychiatrist; (3) Applied practice: personalized behavioral action plans using a 5W1H framework, self-monitoring across the semester, and interdisciplinary sleep-promotion projects presented at a public showcase; (4) Reflective feedback: structured reflective writing at multiple time points and repeated end-of-semester sleep assessment with instructor, expert and peer feedback.
-Link: https://clinicaltrials.gov/study/NCT07946952
-
-SUMMARY:
-
-## NCT07946991
-Protein and Fibre Impact on Human Surrogate Markers of Health
-
-Intervention: : Isolated pea protein + high pea dietary fibre — Participants will receive a protein-rich snack with high dietary fibre content for 4 weeks as follows:
-
-* Protein in g/day from the snack: up to 40 g.
-* Dietary fibre g/day from the snack: up to 22 g. Participants will consume the intervention snack products for up to 3 times a day while maintaining an isocaloric diet and keeping the diet from the run-in period.
-: Isolated pea protein + low pea dietary fibre — Participants will receive a protein-rich snack with low dietary fibre content for 4 weeks as follows:
-
-* Protein in g/day from the snack: up to 40 g.
-* Dietary fibre g/day from the snack: up to 6 g. Participants will consume the intervention snack products for up to 3 times a day while maintaining an isocaloric diet and keeping the diet from the run-in period.
-Link: https://clinicaltrials.gov/study/NCT07946991
-
-SUMMARY:
-
-## NCT07947043
-An Exploratory Clinical Study on the Safety, Tolerability, and Preliminary Efficacy of Autologous Tumor-Infiltrating Lymphocyte (TIL) Infusion for the Treatment of Recurrent/Metastatic Lung Cancer or Cervical Cancer in Previously Treated Patients.
-
-Intervention: : Autologous Tumor-Infiltrating Lymphocyte Injection — DK008
-Link: https://clinicaltrials.gov/study/NCT07947043
-
-SUMMARY:
-
-## NCT07947056
-A Multi-Centric Parallel Arm Randomized Controlled Clinical Trial to Improve Treatment Outcomes Among Persons With Drug Sensitive Pulmonary TB Treated With 4 or 6 Months of High Dose Rifampicin Containing Regimens With or Without Levofloxacin
-
-Intervention: : Standard 6-month treatment regimen — Two months of daily Rifampicin, Isoniazid, Pyrazinamide and Ethambutol and Four months of Rifampicin, Isoniazid, and Ethambutol
-: High dose Rifampicin (25mg/Kg) — Usage of High dose Rifampicin given for 2 months (only during Intensive Phase) along with other first line anti-TB drugs.
-: High dose Rifampicin (25mg/Kg) — Usage of High dose Rifampicin given for 6 months (Both Intensive and Continuation Phase) along with other first line anti-TB drugs.
-: High dose Rifamipicn (25mg/Kg) & Levofloxacin — Usage of High dose Rifampicin and Levofloxacin for 4 months along with other first line anti-TB drugs.
-Link: https://clinicaltrials.gov/study/NCT07947056
-
-SUMMARY:
-
-## NCT07947186
-Early Feasibility Study of a Novel Male Contraceptive Device: Safety, Usability, and Acceptability Outcomes
-
-Intervention: : Galactic Cap — Use galactic cap four times per week for two weeks
-Link: https://clinicaltrials.gov/study/NCT07947186
 
 SUMMARY:
 
@@ -14835,16 +12371,6 @@ Link: https://clinicaltrials.gov/study/NCT07947264
 
 SUMMARY:
 
-## NCT07947316
-A RANDOMİZED CONTROLLED TRİAL COMPARİNG THE EFFECTİVENESS OF MYOFASCİAL RELEASE, LOW-LEVEL LASER THERAPY, AND PELOİD THERAPY İN PATİENTS DİAGNOSED WİTH MİLD TO MODERATE CARPAL TUNNEL SYNDROME
-
-Intervention: : Low-Level Laser Therapy — Low-level laser therapy administered 5 days a week for 3 weeks (total 15 sessions) using a GaAlAs diode laser.
-: Myofascial Release — Manual myofascial release therapy performed 3 days a week for 5 weeks, including trigger point release and neural/tendon gliding exercises.
-: Peloid Therapy — Medical peloid therapy applied at 45°C for 20 minutes, 5 days a week for 3 weeks (total 15 sessions).
-Link: https://clinicaltrials.gov/study/NCT07947316
-
-SUMMARY:
-
 ## NCT07947329
 Comparison of Efficacy of Clobazam, Acetazolamide and Increased Dose of Antiseizure Medication in Treatment of Catamenial Epilepsy; A Randomized Parallel Clinical Trial
 
@@ -14852,14 +12378,6 @@ Intervention: : Clobazam 10 MG Oral Tablet — clobazam 10 mg tablet every 12 ho
 : Acetazolamide 250Mg Tab — Acetazolamide 250Mg Tab every 12 hours
 : Antiepileptic — A 25% increase in the dose of the baseline antiseizure medication
 Link: https://clinicaltrials.gov/study/NCT07947329
-
-SUMMARY:
-
-## NCT07949695
-An Exploratory Prospective Single-Arm Study of Trastuzumab Rezetecan Combined With Toripalimab and Endocrine Therapy as Neoadjuvant Treatment in Patients With Stage II-III HR-Positive, HER2-Low Primary Breast Cancer
-
-Intervention: : trastuzumab rezetecan (SHR-A1811) Toripalima、Endocrine therapy（ET） — Patients receive 6 cycles of neoadjuvant trastuzumab rezetecan (4.8 mg/kg IV Q3W) plus toripalimab (240 mg IV Q3W) plus daily endocrine therapy (SERM/AI ± OFS; OFS for pre/perimenopausal women), followed by surgery.
-Link: https://clinicaltrials.gov/study/NCT07949695
 
 SUMMARY:
 
@@ -15750,28 +13268,12 @@ Link: https://clinicaltrials.gov/study/NCT07944963
 
 SUMMARY:
 
-## NCT07945418
-Association of Digital Health Literacy and Generative Artificial Intelligence Use With Preoperative Surgical Fear in Elective Surgical Patients: A Cross-Sectional Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07945418
-
-SUMMARY:
-
 ## NCT07948902
 Effect of Ultrasound-Guided Deep Rectus Sheath Block on Postoperative Analgesia in Laparoscopic Radical Prostatectomy: A Randomized, Placebo-Controlled, Double-Blind Clinical Trial
 
 Intervention: : Ultrasound-guided bilateral deep rectus sheath block — Under ultrasound guidance (linear probe placed transversely lateral to the umbilicus), a 22-G needle is advanced in-plane through the posterior rectus sheath into the plane immediately deep to it; after hydrodissection, 20 mL of 0.375% bupivacaine is injected on each side.
 : Sham deep rectus sheath block — Identical ultrasound-guided technique, with 20 mL of 0.9% saline injected on each side.
 Link: https://clinicaltrials.gov/study/NCT07948902
-
-SUMMARY:
-
-## NCT07949994
-The Effect of Salutogenesis-Based Care on Sense of Coherence and Functioning in Individuals With Bipolar Disorder
-
-Intervention: : care based on the salutogenesis model — Care Guide Adapted from the Salutogenesis Model for Patients with Bipolar Disorder
-Link: https://clinicaltrials.gov/study/NCT07949994
 
 SUMMARY:
 
@@ -15793,17 +13295,6 @@ Link: https://clinicaltrials.gov/study/NCT07950085
 
 SUMMARY:
 
-## NCT07950345
-Effect of Front-of-Package Labels on the Intent to Purchase Packaged Foods in the Philippines: A Five-Arm Randomized Controlled Trial
-
-Intervention: : Nutrient Warning Label — Front-of-package warning symbols flagging each nutrient of concern (sugar, sodium, saturated fat) that exceeds the label's nutrient profile threshold, applied to mock packaged food images shown on a tablet during a single study visit.
-: Multiple Traffic Light label — Front-of-package label showing levels of sugar, sodium, and saturated fat color-coded red, amber, or green, applied to mock packaged food images shown on a tablet during a single study visit.
-: Health Star Rating label — Front-of-package summary rating from 0.5 to 5 stars based on an underlying nutrient profile algorithm, applied to mock packaged food images shown on a tablet during a single study visit.
-: Nutri-Grade style label — Front-of-package letter-grade summary label (Nutri-Grade style), applied to mock packaged food images shown on a tablet during a single study visit.
-Link: https://clinicaltrials.gov/study/NCT07950345
-
-SUMMARY:
-
 ## NCT07950358
 A Single-Center, Randomized Controlled Trial of Transcoronary Radiofrequency Ablation Versus Transcoronary Alcohol Ablation for Hypertrophic Obstructive Cardiomyopathy
 
@@ -15822,27 +13313,11 @@ Link: https://clinicaltrials.gov/study/NCT07950371
 
 SUMMARY:
 
-## NCT07950501
-DOminant-TArgeted Stereotactic Ablative Radiotherapy in Localized Prostate Cancer: Single-fraction Phase I/II Pilot Study (DOTA-1)
-
-Intervention: : Single-fraction MR-guided SBRT 20 Gy with simultaneous integrated boost to the dominant intraprostatic lesion 26 Gy — A single fraction of stereotactic body radiotherapy (SBRT) delivered on a 1.5T MR-Linac with daily MRI guidance, using IMRT with a simultaneous integrated boost. Prescribed doses: 26 Gy to the dominant intraprostatic lesion (DIL; PI-RADS 4-5 lesion on multiparametric MRI), 20 Gy to the whole prostate, and 15 Gy to the seminal vesicles. A hydrogel rectal spacer is inserted before CT/MR simulation. Before simulation and treatment, patients follow a bladder protocol (void, then drink 200-300 mL of water) and empty the rectum. No androgen deprivation therapy is given.
-Link: https://clinicaltrials.gov/study/NCT07950501
-
-SUMMARY:
-
 ## NCT07950722
 A Novel Augmented Reality System (ARssist & ARport) for the Assistant Surgeon in Robotic Assisted Surgery: A Pilot Study
 
 Intervention: : ARssist and ARport system — The surgery will follow the same steps of a standard robotic assisted radical prostatectomy procedure, with the addition of the ARssist and/or ARport system used by the patient side surgeon.
 Link: https://clinicaltrials.gov/study/NCT07950722
-
-SUMMARY:
-
-## NCT07950774
-Pulmonary Near-infrared Spectroscopy to Predict the Need for Surfactant in Very Low Birth Weight Infants: a Pilot Study
-
-Intervention: : Pulmonary near-infra-red spectroscopy — Pulmonary near-infrared spectroscopy sensors will be placed in a horizontal position
-Link: https://clinicaltrials.gov/study/NCT07950774
 
 SUMMARY:
 
@@ -18036,810 +15511,2876 @@ Link: https://clinicaltrials.gov/study/NCT07374731
 
 SUMMARY:
 
-## NCT03024671
-Epicutaneous Testing of Cosmetic Products to Determine Skin Compatibility
+## NCT03426579
+Correlation Between Sedation Depth Monitoring and Reflexes During Intravenous Anesthesia With Dexmedetomidine and Remifentanil in Children Undergoing Direct Laryngoscopy for Surgical Procedures
 
-Intervention: : Patch test application — test patch with cosmetic product will be applied to the back
-Link: https://clinicaltrials.gov/study/NCT03024671
-
-SUMMARY:
-
-## NCT03749980
-MyVHL: Patient Natural History Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT03749980
+Intervention: : NeuroSENSE ®in children — Before induction of anesthesia NeuroSENSE ® monitoring will be applied to all subjects.General anesthesia with dexmedetomidine and remifentanil is titrated based on the evaluation of respiratory clinical signs (cough, spasm, movement) and immobility of the vocal cords. The anesthesiologist performing anesthesia will be blinded for the Wavelet-based Anesthetic Value for Central Venous System (WAVCNS) index assessed by NeuroSENSE ® and will adjust dexmedetomidine according to clinical signs, which is standard of care. Retrospectively data obtained by NeuroSENSE ® will be compared to evaluate whether they are useful in predicting upcoming unwanted airway reflexes.
+Link: https://clinicaltrials.gov/study/NCT03426579
 
 SUMMARY:
 
-## NCT03972644
-Danish National Randomized Study on Early Aortic Valve Replacement in Patients With Asymptomatic Severe Aortic Stenosis
+## NCT03681561
+Phase I/II Study of Nivolumab in Combination With Ruxolitinib in Relapsed or Refractory Classical Hodgkin Lymphoma
 
-Intervention: : Aortic valve replacement — Open heart surgery or transcatheter surgery
-Link: https://clinicaltrials.gov/study/NCT03972644
+Intervention: : Ruxolitinib — Phase I: Ruxolitinib at assigned dose\* twice daily by mouth begin Day 1 and continuing daily until study treatment stop.
 
-SUMMARY:
+* Dose Levels:
 
-## NCT02994160
-DExterous Hand Control Through Fascicular Targeting (DEFT) - (Human Subjects)
+  1. (starting) : 10mg twice daily 2: 15mg twice daily 3: 20mg: twice daily
 
-Intervention: : Fast electrode — Implant temporary Fast electrodes and record the nerve signals that control delicate finger motions and play back the nerve signals that give the hand feelings of touch and movement.
-Link: https://clinicaltrials.gov/study/NCT02994160
-
-SUMMARY:
-
-## NCT01950624
-DS-Connect®: The Down Syndrome Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT01950624
+Phase II: Ruxolitinib 20mg twice daily by mouth begin Day 1 and continuing daily until study treatment stop.
+: Nivolumab — Nivolumab 480 mg IV every 4 weeks (Day 1) Until disease progression, unacceptable toxicity, patient refusal or a maximum of 2 years
+Link: https://clinicaltrials.gov/study/NCT03681561
 
 SUMMARY:
 
-## NCT03789916
-Single Versus Dual Antiplatelet Therapy in Patients With Incomplete Revascularization After Coronary Artery Bypass Graft Surgery
+## NCT03851627
+52 Week RCT to Investigate the Effect of Testosterone Undecanoate vs Placebo on Intrahepatic Fat Content in Obese/Overweight Men With T2DM/Prediabetes and Hypogonadism and Subsequent 108 Week Open Label Phase to Investigate Effects on Cardiometabolic Parameters
 
-Intervention: : Ticagrelor — 90 mg bis in die
-: acetylsalicylic acid — 100 mg die
-Link: https://clinicaltrials.gov/study/NCT03789916
-
-SUMMARY:
-
-## NCT04217733
-A Comparative Study to Assess Safety and Effectiveness of Ethosuximide and Pentoxifylline in the Treatment of Abdominal Pain Related to Irritable Bowel Syndrome
-
-Intervention: : pentoxyifylline — Pentoxyifylline two times daily for 3 months
-: Mebeverine — Mebeverine 3 times for 3 months
-: ethosuximide — ethosuximide 3 times for 3 months
-Link: https://clinicaltrials.gov/study/NCT04217733
+Intervention: : Testosterone Undecanoate — 1000mg/4ml i.m. initial, after 6 weeks, every 10 weeks thereafter
+: Placebo — Placebo Arm
+Link: https://clinicaltrials.gov/study/NCT03851627
 
 SUMMARY:
 
-## NCT04286841
-The Real World Study of Neoadjuvant Immunotherapy in Early Stage NSCLC in China
+## NCT04105270
+A Randomized Double Blind Phase II Trial of Restorative Microbiota Therapy (RMT) in Combination With Durvalumab (MEDI4736) and Chemotherapy in Untreated Patients With Advanced or Metastatic Adenocarcinoma Non-Small Cell Lung Cancer
 
-Intervention: : Immunotherapy — Patients in this group should be histologically confirmed potentially resectable NSCLC with stage II-IIIA. Furthermore patients would receive either single agent immunotherapy or immunotherapy combined with chemotherapy.
-Link: https://clinicaltrials.gov/study/NCT04286841
+Intervention: : Oral Restorative Microbiota Therapy (RMT) Capsules — Patients with PD-L1 TC expression will receive sixteen doses of oral RMT capsules weekly
+: Durvalumab 1500 mg IV — Patients with PD-L1 TC expression receive durvalumab 1500 mg IV every 4 weeks (Q4W) until disease progression or for a maximum of two years from the 1st dose of durvalumab
+: Cisplatin/pemetrexed or Carboplatin/pemetrexed — Patients with PD-L1 TC receive cisplatin/pemetrexed or carboplatin/pemetrexed given every 3 weeks (Q3W) for 4 cycles followed by pemetrexed maintenance given Q3W
+: Placebo — Sixteen doses of oral placebo capsules given weekly
+Link: https://clinicaltrials.gov/study/NCT04105270
 
 SUMMARY:
 
-## NCT02945345
-Evaluation of Clinical Responsiveness Using the Cutaneous Dermatomyositis Disease Area and Severity Index (CDASI)
+## NCT03829254
+A Phase I/II, Open-label, Dose-escalation and Expansion Study to Assess the Safety, Pharmacokinetics and Clinical Activity of NUC-7738, a Nucleotide Analogue, in Patients With Advanced Solid Tumours and Lymphoma
+
+Intervention: : NUC-7738 — NUC-7738
+: Pembrolizumab — Pembrolizumab
+Link: https://clinicaltrials.gov/study/NCT03829254
+
+SUMMARY:
+
+## NCT01577251
+Registry and Biosample Repository
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT02945345
+Link: https://clinicaltrials.gov/study/NCT01577251
 
 SUMMARY:
 
-## NCT04004312
-Single Fractions SBRT in the Treatment of Prostate Cancer: A Phase I Study
+## NCT02127398
+Fecal Microbiota Transplantation in Refractory Clostridium Difficile Colitis
 
-Intervention: : Stereotactic Body Radiation Therapy (SBRT) — Shorter radiation therapy means that a higher dose will be offered. To limit side effects of exposure to a high dose, a medical device protecting the rectum will be used. The medical device to be used is called SpaceOAR hydrogel (device). The SpaceOAR hydrogel creates space between the rectum and the prostate, making it much less likely that the rectum is exposed to radiation. It is injected into place prior to the start of radiation treatment using a needle. Patients may be awake or asleep under local anesthesia for the procedure. SpaceOAR hydrogel is not painful, it remains stable during radiation therapy and then is gradually absorbed by the body over the course of approximately six months, once radiation therapy has been completed.
-Link: https://clinicaltrials.gov/study/NCT04004312
-
-SUMMARY:
-
-## NCT04300556
-A Multicenter, Open-Label Phase 1/2 Trial Evaluating the Safety, Tolerability, and Efficacy of MORAb-202, a Folate Receptor Alpha (FRα)-Targeting Antibody-drug Conjugate (ADC) in Subjects With Selected Tumor Types
-
-Intervention: : Farletuzumab ecteribulin — Farletuzumab ecteribulin intravenous infusion.
-: Prednisone — Prednisone administered orally.
-: Prednisolone — Prednisolone administered orally.
-: Dexamethasone — Dexamethasone administered orally.
-: Lenvatinib — Lenvatinib administered orally.
-Link: https://clinicaltrials.gov/study/NCT04300556
+Intervention: : fecal microbiota — fecal microbiota in capsule form
+Link: https://clinicaltrials.gov/study/NCT02127398
 
 SUMMARY:
 
-## NCT04122313
-Efficacy of Post-contracture Release Radiation for the Treatment of Dupuytren's Disease
-
-Intervention: : Evaluation of Dupuytren's Disease Treatment — There are no study interventions. The study interaction will be asking the patients to complete an additional outcome questionnaire and allow a medical record review.
-Link: https://clinicaltrials.gov/study/NCT04122313
-
-SUMMARY:
-
-## NCT03534713
-Phase III Study Comparing Neoadjuvant Chemotherapy With Carboplatin and Paclitaxel Followed by Standard Therapy, With Standard Therapy Alone in Women With Cervical Cancer and Para Aortic Positive Lymph Node.
-
-Intervention: : Carboplatin — carboplatin aera Under curve 5 on day 1, every 21 days during 3 cycles
-: Paclitaxel — paclitaxel 175 mg/m² on day 1, every 21 days during 3 cycles
-: Cisplatin — Cisplatin 40mg/m² given once a week during 5 weeks
-: Radiotherapy — 45 gray to the pelvis and para aortic area over 5 weeks + intracavitary brachytherapy alone or prior to surgery, depending on response to treatment according to the current guidelines
-Link: https://clinicaltrials.gov/study/NCT03534713
-
-SUMMARY:
-
-## NCT03973671
-Flemish Prospective Clinical and Pathological Database for Urothelial Cancer
+## NCT03152617
+BASUN - Risks for Malnutrition, Metabolic Bone Disease and Impaired Oral Health After Obesity Treatment - Interaction With Gastrointestinal Microbiota, Psychiatric Morbidity and Socioeconomics
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT03973671
+Link: https://clinicaltrials.gov/study/NCT03152617
 
 SUMMARY:
 
-## NCT04078243
-Feasibility of Novel Clinical Trial Infrastructure, Design and Technology for Early Phase Studies in Patients With Pulmonary Hypertension.
+## NCT03587480
+Total Mesorectal Excision(TME) With Lateral Lymph Node Dissection Versus TME After Neoadjuvant Chemo-radiotherapy of Lower Rectal Cancer With Suspected Local Lymph Node Metastasis
 
-Intervention: : CardioMEMS HF System — The CardioMEMS HF System is the first and only FDA-approved wireless heart failure monitor. The system is a safe, reliable way to help your patients manage their heart failure.
-Link: https://clinicaltrials.gov/study/NCT04078243
-
-SUMMARY:
-
-## NCT04471987
-A Phase I Study to Evaluate Safety and Early Signs of Efficacy of the Human Monoclonal Antibody-cytokine Fusion Protein IL12-L19L19.
-
-Intervention: : IL12-L19L19 — Part I - The dose escalation is designed with an initial accelerated phase followed by a standard 3+3 design. Cohorts contain one patient until first instance of moderate toxicity or a DLT in the DLT observation period (28 days). With the second occurrence of moderate toxicity or occurrence of a DLT the accelerated phase will be terminated and the dose escalation will continue with a 3+3 dose escalation. Initiation of the study treatment for an individual subject will occur not less than 7 days after initiation of the study treatment for the previous patient. Not more than 2 patients are to be treated simultaneously within their DLT observation period (i.e., Day 1 to Day 28).
-
-Part II - Dose expansion: Once the dose escalation is completed, additional 20 patients will be enrolled at the RD to better understand the safety profile and to explore early signs of efficacy in different disease indications.
-: IL12-L19L19 — Patients initially receive 8 consecutive administrations of IL12-L19L19 every week. At the end of this eight weeks treatment window, a tumor assessment is performed and those patients who achieve a clinical benefit (SD, PR, CR) may continue treatment with IL12-L19L19 as a biweekly maintenance therapy until disease progression, unacceptable toxicity, withdrawal of consent, at the discretion of the investigator or up to 1 year from study treatment start.
-Link: https://clinicaltrials.gov/study/NCT04471987
+Intervention: : TME+LLND — patients in TME+LLND group receive Lateral Lymph Node Dissection (LLND) after Total Mesorectal Excision(TME)
+: TME+nCRT — patients in TME+nCRT group receive Neoadjuvant Chemo-radiotherapy (nCRT) before Total Mesorectal Excision(TME)
+Link: https://clinicaltrials.gov/study/NCT03587480
 
 SUMMARY:
 
-## NCT04339374
-Diagnosis and Risk Assessment of Locally Advanced Rectal Cancer Using Co-registered Ultrasound and Photoacoustic Imaging
-
-Intervention: : Photoacoustic imaging, photoacoustic microscopy — -Emerging technique in which a short-pulsed laser beam penetrates diffusely into a tissue sample, causing the release of acoustic waves due to a transient temperature rise -The transient acoustic waves, or photoacoustic waves, are then measured around the sample by US transducers -The resolution of the devices can be altered by changing the wavelengths of laser light and spectrum analysis of the receiver. In this manner, human colorectal pathology will be examined under multiple types of photoacoustic ranges (broadly termed photoacoustic microscopy and photoacoustic imaging). The study has two phases. In the second phase, the investigators will provide assessments of treated rectum based on clinical information and photoacoustic information after initial training.
-: Endorectal photoacoustic imaging probe — -An endorectal imaging device using coregistered photoacoustic and ultrasound imaging has been constructed. This probe is used to perform in vivo imaging among patients with rectal pathology intraoperatively.
-: Reader Performance — After initial training using Group 1 data, readers will classify lesions as non-clinical complete responders (non-cCR) or clinical complete responders (cCR) based on standard-of-care (SOC) information. Following PAM/US imaging, readers will reassess lesion status using PAM/US data. PAM/US model outputs will be generated for each patient and compared with reader assessments. For patients undergoing surgery, tumor regression scores from surgical specimens will be compared with reader assessments and model outputs. For patients under nonoperative surveillance, clinical response at 2-year follow-up will be compared with model outputs. The study will evaluate whether PAM/US assistance improves residual tumor detection in Group 2 patients. As the model is under development, it will be iteratively retrained and tested as new data become available.
-Link: https://clinicaltrials.gov/study/NCT04339374
-
-SUMMARY:
-
-## NCT02708836
-Limiting Emergence Phenomena After General Anesthesia for Laparoscopic Surgery With Combined Laryngeal Mask Airway and Endotracheal Tube Airway Management Technique
-
-Intervention: : Induction of anesthesia — At the discretion of the primary anesthesiologist. Typically involves the administration of an analgesic agent, hypnotic agent, and neuromuscular blocking agent
-: Placement of LMA [Ambu (R) AuraGain (TM) disposable laryngeal mask] — By standard method. Sizing at the discretion of the primary anesthesiologist.
-: Laryngoscopy and placement of ETT — Via direct or indirect laryngoscopy. Sizing at the discretion of the primary anesthesiologist. Mallinckrodt (TM) Intermediate Hi-Lo cuffed endotracheal tube (Covidien)
-: Ventilation via the ETT — Ventilator mode, tidal volume/ ventilation pressure, respiratory rate, positive end expiratory pressure, inspired to expired ratio at the discretion of the primary anesthesiologist.
-: Removal of the ETT — Either upon emergence of anesthesia after suctioning of the oropharynx and after a positive pressure breath or while deeply anesthetized after release of the pneumoperitoneum in the combined LMA/ETT group.
-: Intubation of the trachea through the LMA — With ETT using fiberoptic bronchoscope guidance.
-: Ventilation via the LMA — After removal of the ETT. Ventilator mode, tidal volume/ ventilation pressure, respiratory rate, positive end expiratory pressure, inspired to expired ratio at the discretion of the primary anesthesiologist.
-: Emergence from anesthesia — At the discretion of primary team. Airway device (either ETT or LMA) will be removed when patient is adequately ventilating and able to respond to commands (such as "open your eyes" or "squeeze my hand").
-Link: https://clinicaltrials.gov/study/NCT02708836
-
-SUMMARY:
-
-## NCT04502511
-Heterogeneity of Critical Illness: Exploring New Risk Factors for Severity of Disease in Intensive Care Patients. A Cohort Study
-
-Intervention: : Standard diagnosis test — Care as usual
-Link: https://clinicaltrials.gov/study/NCT04502511
-
-SUMMARY:
-
-## NCT03532477
-Bariatric Surgery and Pharmacokinetics of Venlafaxine: BAR-MEDS Venlafaxine
-
-Intervention: : Venlafaxine — Patients are tested for their normal prescription metaprolol medication
-Link: https://clinicaltrials.gov/study/NCT03532477
-
-SUMMARY:
-
-## NCT03592290
-Hemodynamics Monitoring During Lower Body Negative Pressure (LBNP) Induced Controlled Hypovolemia
-
-Intervention: : Lower body negative pressure — We will be monitoring the changes in central and peripheral monitors/waveforms during gradual hypovolemia induced by lower body negative pressure in healthy volunteers.
-Link: https://clinicaltrials.gov/study/NCT03592290
-
-SUMMARY:
-
-## NCT03158090
-The Longitudinal Approach to Acromegaly: A Pattern of Treatment and Comparative Effectiveness Research
-
-Intervention: : Transnasal butterfly surgery — The patient will be treated in accordance with the advice of the local doctor in charge, and this study does not interfere with any treatment of the patient.
-: sandostatin — The patient will be treated in accordance with the advice of the local doctor in charge, and this study does not interfere with any treatment of the patient
-: radiotherapy — The patient will be treated in accordance with the advice of the local doctor in charge, and this study does not interfere with any treatment of the patient
-Link: https://clinicaltrials.gov/study/NCT03158090
-
-SUMMARY:
-
-## NCT01218776
-International Survey of Acute Coronary Syndromes
+## NCT02038166
+Chloride Secretagogues for Acquired CFTR Dysfunction in Chronic Rhinosinusitis (NPD Protocol)
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT01218776
+Link: https://clinicaltrials.gov/study/NCT02038166
 
 SUMMARY:
 
-## NCT02773082
-Reclaim™ Deep Brain Stimulation (DBS) Therapy for Obsessive-Compulsive Disorder (OCD)
+## NCT03921931
+Assessment of Retinal Photoreceptor Outer Segment Length With Optical Coherence Tomography Before and After Light Stimulation - a Pilot Study
 
-Intervention: : Reclaim™ DBS Therapy — DBS is indicated for bilateral stimulation of the ventral anterior limb of the internal capsule as an adjunct to medications and as an alternative to anterior capsulotomy for treatment of chronic, severe, treatment-resistant obsessive compulsive disorder (OCD) in adult patients who have failed at least three selective serotonin reuptake inhibitors (SSRIs). Medtronic received humanitarian device exemption (HDE) approval for Reclaim DBS Therapy for the management of OCD on February 19, 2009.
-Link: https://clinicaltrials.gov/study/NCT02773082
-
-SUMMARY:
-
-## NCT02869581
-Institut Paoli-Calmettes Pancreatic Neoplasms Database
-
-Intervention: : Data collection
-Link: https://clinicaltrials.gov/study/NCT02869581
+Intervention: : White light stimulation — Stimulation of the retina with white light
+Link: https://clinicaltrials.gov/study/NCT03921931
 
 SUMMARY:
 
-## NCT00028080
-Evaluation, Treatment, and Follow-up of Patients With Lyme Disease
+## NCT00411060
+Orthopaedic Data Bank; Collection and Storage of Data Relating to Orthopaedic Disorders
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT00028080
+Link: https://clinicaltrials.gov/study/NCT00411060
 
 SUMMARY:
 
-## NCT02609685
-Active Surveillance of Papillary Thyroid Microcarcinoma
+## NCT04211753
+Effectiveness and Security Testing of a Mobile App (B·RIGHT) for Self-managing Emotional Crises in People With Borderline Personality Disorder: A Pragmatic Randomized Controlled Trial
 
-Intervention: : Active Surveillance — Subjects will be actively observed for disease progression (condition worsens) instead of receiving immediate surgery, considered standard of care.
-Link: https://clinicaltrials.gov/study/NCT02609685
-
-SUMMARY:
-
-## NCT03028246
-A Feasibility Safety Study Using the ExAblate 4000 System in the Management of Benign Centrally-Located Intracranial Tumors Which Require Clinical Intervention in Pediatric and Young Adult Subjects
-
-Intervention: : ExAblate 4000 System — Focused ultrasound
-Link: https://clinicaltrials.gov/study/NCT03028246
+Intervention: : Treatment as usual (schema therapy) — weekly group psychotherapy and bimonthly individual psychotherapy
+: Mobile app — Medical device for crisis intervention
+Link: https://clinicaltrials.gov/study/NCT04211753
 
 SUMMARY:
 
-## NCT02099734
-Germ Cell Tumor and Testicular Tumor DNA Registry
+## NCT03907475
+DURVA+ : Evaluation of the Safety and Pharmacodynamics of Anti-PD-L1 Antibody Durvalumab in Combination With Chemotherapy in Patients With Advanced Solid Tumors
 
-Intervention: : Questionnaires
-: sample of blood or saliva — A sample of blood or saliva will be obtained for DNA extraction. Approximately 2-4 tubes of blood will be collected or one tablespoon of saliva. If a participant has already provided a DNA sample for another MSKCC IRB approved protocol, they may not need to provide an additional sample.
-Link: https://clinicaltrials.gov/study/NCT02099734
-
-SUMMARY:
-
-## NCT03932461
-Vacuum Assisted Closure Versus On-demand Relaparotomy in Patients With Fecal or Diffuse Peritonitis: A Multicenter Randomized Controlled Trial
-
-Intervention: : Vacuum assisted closure — The Vacuum assisted closure system consists of an abdominal dressing covering the intra abdominal viscera over the dressing there will be placed a blue sponge which will be covered by drape and connected to a vacuum pump.
-: Relaparotomy "on demand" — Abdomen is closed at the index operation after source of peritonitis is treated. Every 48-hours the patients are evaluated for the need of relaparotomy based on clinical and paraclinical parameters.
-Link: https://clinicaltrials.gov/study/NCT03932461
-
-SUMMARY:
-
-## NCT04493385
-Nationwide Hepatitis C NAT+ Cardiac Transplant Experience
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04493385
+Intervention: : Biopsy Procedure — Undergo tissue biopsy
+: Biospecimen Collection — Undergo blood sample collection
+: Capecitabine — Given PO
+: Carboplatin — Given IV
+: Computed Tomography — Undergo CT
+: Durvalumab — Given IV
+: Echocardiography Test — Undergo ECHO
+: Gemcitabine Hydrochloride — Given IV
+: Nab-paclitaxel — Given IV
+: Paclitaxel — Given IV
+: Pegylated Liposomal Doxorubicin Hydrochloride — Given IV
+Link: https://clinicaltrials.gov/study/NCT03907475
 
 SUMMARY:
 
-## NCT04091724
-Perioperative EEG-Monitoring and Emergence Delirium in Children: a Prospective Observational Study
+## NCT03858777
+Cardiomyocyte Specific Cell Free DNA as a Marker of Cardiac Sarcoidosis
 
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04091724
-
-SUMMARY:
-
-## NCT04234386
-GCC 1926- Phase Ib Dose Escalation of Single-Fraction Preoperative Stereotactic Partial-Breast Irradiation for Early-Stage Breast Cancer
-
-Intervention: : GammaPod Radiation — The basic design is a dose-escalation phase Ib study with 4 predefined dose levels. With this study treatment, participants will receive the dose level assigned treatment of radiation therapy before the lumpectomy surgery.
-Link: https://clinicaltrials.gov/study/NCT04234386
+Intervention: : cell free DNA — All groups will have blood draws and cfDNA measured
+Link: https://clinicaltrials.gov/study/NCT03858777
 
 SUMMARY:
 
-## NCT03183115
-Preemptive Radiofrequency Ablation for Esophageal Speckled Lugol Background Mucosa to Prevent Metachronous Neoplastic Recurrence After Complete Endoscopic Submucosal Dissection ~A Randomized Controlled Study
+## NCT03218345
+Multi-center Prospective Study on EUS-guided Radiofrequency Ablation for Solid Pancreatic Neoplasms
 
-Intervention: : Radiofrequency ablation — HALO360 System (Covidien GI Solutions, Sunnyvale, California, USA), which has been approved by the US Food and Drug Administration (FDA) and is approved for use in Europe (CE mark) and Taiwan (Ministry of Health and Welfare). Because the HALO 360 balloon catheter has been phased out since 2019, a new Barrx™ 360 Express catheter was used thereafter.
-: Endoscopy — The participants will receive meticulous endoscopic examination with Lugol chromoendoscopy and Narrow-band imaging
-: Lugol's Solution (1.5%) — Before the RFA intervention, the participants will received Lugol staining over the esophagus
-Link: https://clinicaltrials.gov/study/NCT03183115
+Intervention: : EUS-guided RFA — EUS-guided RFA would be performed using a 19-gauge RFA electrode and a generator
+Link: https://clinicaltrials.gov/study/NCT03218345
 
 SUMMARY:
 
-## NCT03621839
-New Diagnosis or Prognosis Biomarkers for Alzheimer's Disease: Biobank of CSF Collected as Part of Differential Diagnosis of Dementia
+## NCT04469764
+An Open Label Phase II Study of the Efficacy and Safety of Abemaciclib, a Cyclin Dependent Kinase (CDK4/6) Inhibitor in Selected Patients With Recurrent Ovarian or Endometrial Cancer
 
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT03621839
-
-SUMMARY:
-
-## NCT03875781
-Non Inferiority Multicenter Phase III Randomized Trial Comparing Preoperative Chemotherapy Only to Chemotherapy Followed by Chemoradiotherapy for Locally Advanced Resectable Rectal Cancer (Intergroup FRENCH-GRECCAR- PRODIGE)
-
-Intervention: : Chemotherapy — Arm A : Experimental
-
-* Intervention Type : Drug
-* Intervention Name : Modified FOLFIRINOX (experimental arm)
-* Intervention Description : preoperative chemotherapy: Modified FOLFIRINOX regimen comprised oxaliplatin 85mg/m2 + irinotecan 180mg/m2 + Folinic acid 400 mg/m2 at day1, then 5-FU given as a continuous infusion over 46h every two weeks. Six cycles are planned preoperatively.
-: Radiochemotherapy — Arm B: Active comparator
-
-* Intervention Name : modified FOLFIRINOX followed by preoperative standardized radiochemotherapy (control arm)
-* Intervention Description : preoperative chemotherapy: Modified FOLFIRINOX regimen comprised oxaliplatin 85mg/m2 + irinotecan 180mg/m2 + Folinic acid 400 mg/m2 at day1, then 5-FU given as a continuous infusion over 46h every two weeks. Six cycles are planned preoperatively.followed by preoperative radiochemotherapy with concurrent capecitabine 825 mg/m2/12h 5 days/week and intensity modulated radiation therapy using a simultaneous integrated boost technique with 45 Gy in 25 fractions in pelvic volume and 50 Gy in 25 fractions to the tumor.
-Link: https://clinicaltrials.gov/study/NCT03875781
+Intervention: : Abemaciclib — Given PO
+: Anastrozole — Given PO
+: Letrozole — Given PO
+Link: https://clinicaltrials.gov/study/NCT04469764
 
 SUMMARY:
 
-## NCT04264975
-Utilization of Microbiome as Biomarkers and Therapeutics in Immuno-Oncology
+## NCT04114994
+Longitudinal Cognitive Assessment by BoCA
 
-Intervention: : fecal microbiota transplantation — Fecal microbiota transplantation (FMT) is the administration of a solution of fecal matter from a donor into the intestinal tract of a recipient in order to directly change the recipient's microbial composition and confer a health benefit
-Link: https://clinicaltrials.gov/study/NCT04264975
+Intervention: : Boston Cognitive Assessment (BoCA) — The Boston Cognitive Assessment (BoCA) is a self-administered online test intended for longitudinal cognitive monitoring. BoCA uses random not-repeating tasks to minimize learning effects. BoCA was developed to evaluate the effects of treatment in longitudinal clinical trials and available gratis to individuals and professionals.
 
-SUMMARY:
+BoCA includes eight subtests in the following domains: Memory/Immediate Recall, Memory/Delayed Recall, Executive function/ Visuospatial, Executive function/ Mental rotation, Attention, Mental math, Language/Prefrontal Synthesis, and Orientation. The maximum total score is 30. Higher score indicates better cognitive performance.
 
-## NCT04072042
-A Biomarker Driven, Open Label, Phase II Study of VEGFR2 Inhibitor Apatinib in Patients With Recurrent or Refractory Advanced Bone and Soft Tissue Sarcoma
-
-Intervention: : Apatinib monotherapy — patients will receive Apatinib 250mg tablet by mouth, bid.
-Link: https://clinicaltrials.gov/study/NCT04072042
+After BoCA is completed, the domain scores and total score are provided immediately. Users will also receive an email with the link to the full report with progress charts.
+Link: https://clinicaltrials.gov/study/NCT04114994
 
 SUMMARY:
 
-## NCT02328677
-ColoCare Transdisciplinary Research in Colorectal Cancer Prognosis
+## NCT04416581
+A Multi-centre, Randomized, Double-Blind, Double-Dummy, Parallel-Group, Phase 4 Efficacy and Safety Study of P-CAB (Tegoprazan 50 mg Once Daily) Compared With PPI (Rabeprazole 20 mg Once Daily) to Reduce Upper Gastrointestinal Events Including Bleeding and Symptomatic Ulcer Disease
+
+Intervention: : PPI — rabeprazole 20mg + tegoprazan 50 mg placebo, once daily.
+: P-CAB 50 — tegoprazan 50 mg + rabeprazole 20mg placebo, once daily.
+Link: https://clinicaltrials.gov/study/NCT04416581
+
+SUMMARY:
+
+## NCT01869530
+TARGet Kids!: Measuring Nutrition in Young Preschool Children in the Primary Care Practice Setting
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT02328677
+Link: https://clinicaltrials.gov/study/NCT01869530
 
 SUMMARY:
 
-## NCT00227253
-The Chromosome 18 Clinical Research Center
-
-Intervention: : Determination of growth hormone status — Growth hormone stimulating testing using Arginine and Clonidine, Corticotrophin releasing hormone stimulation test
-: Measurement of growth, thyroid and sex hormone levels — Gonadotrophin releasing hormone stimulation test Thyroid testing - T4, TSH, T3 uptake, and anti-thyroidal antibodies baseline sample - no medication administered
-: Behavior and neuropsychometric evaluations — evaluation by neuropsychologist, standardized testing geared to study participant's age, abilities and past medical history
-: Audiological and ear, nose and throat examination — neurotological exam, behavioral audiometry, immittance audiometry, assessment of the function of the inner ear using otoacoustic emissions, Auditory brain responses
-: Magnetic resonance imaging of the brain — MRI of the brain - standard clinical procedure
-: Dysmorphology evaluation — Genetic evaluation with picture and measurements, physical exam
-: Neurology examination — physical examination including observation of balance, coordination and reflexes.
-: Dental evaluation — Visual detal inspection with panorex X-ray of the entire mouth
-: Speech pathology evaluation — Standardized speech \& language tests and naturalistic assessment procedures.
-: Psychiatric evaluation — Psychiatric interview about history of psychiatric and medical illnesses, family psychiatric and medical history, demographic info also obtained
-: Orthopedic evaluation — Physical exam by orthopedic surgeon and a dysplasia series of radiographs including AP and lateral radiographics of the feet, APs of the knees, pelvis, thoracic lumbar spine and chest, laterals of thoracic lumbar and cervical spine, lateral of the skull, AP and lateral of the forearm, bone age evaluation with radiograph of left hand
-: Ophthalmologic evaluation — exam will determine visual acuity using one of the following: Snellen chart, Allen acuity, target acuity, optokinetic nystagmus (OKN), or Teller acuity depending on study participants ability level. Motility/alignment will also be determined using cover/uncover test. Pupils examined using slit lamp. Dilated fundus exam and cycloplegic refraction which will require dilating drops in both eyes. Cyclogen 1% and NeuSynephrine 2.5% are using. In children less than 6 months old, less potent mydriatrics and cycloplegics are used Cyclogel 0.5% or Tropicamide 1%. Intraocular pressure will be measured in adults and cooperative teens using applanation tonometry. A topical anesthetic will be used to perform this measurement.
-: Gastrointestinal evaluation — physical exam and medical history by board certified gastroenterologist.
-Link: https://clinicaltrials.gov/study/NCT00227253
-
-SUMMARY:
-
-## NCT04491292
-Psychosocial Impact of COVID-19 Pandemic on MD Anderson Workforce
-
-Intervention: : Questionnaire Administration — Complete questionnaires
-Link: https://clinicaltrials.gov/study/NCT04491292
-
-SUMMARY:
-
-## NCT01604395
-An Open, Multi-center, Prospective and Retrospective Observational Study to Evaluate the Long-term Safety and Effectiveness of Growth Hormone (Eutropin Inj. / Eutropin Plus Inj.) Treatment With GHD, TS, CRF, SGA, ISS and PWS in Children
+## NCT00753974
+Cardiovascular Biorepository
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT01604395
+Link: https://clinicaltrials.gov/study/NCT00753974
 
 SUMMARY:
 
-## NCT03653156
-China Cognition and Aging Study: a Multi-center, National-wide, Longitudinal Study in China
+## NCT04073966
+Magnetic Resonance Imaging Biomarkers for Radiation-Induced Neurocognitive Decline Following Stereotactic Radiosurgery of Newly Diagnosed Brain Metastases: An Observational Pilot Study
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT03653156
+Link: https://clinicaltrials.gov/study/NCT04073966
 
 SUMMARY:
 
-## NCT02762175
-3D Volumetric Changes in the Upper Airway After Maxillomandibular Advancement in Obstructive Sleep Apnea Syndrome Patients and the Implication on Quality of Life: A Prospective Registry
+## NCT03923101
+The Homburg Keratoconus Center (HKC) - a Keratoconus Observation Study
+
+Intervention: : Topographic, tomographic and biomechanical analysis. — The study is based upon data obtained during routine medical follow-ups using
+
+1. the Pentacam high resolution (Oculus, Wetzlar, Germany)
+2. the Corvis ST (Oculus, Wetzlar, Germany)
+3. the Anterior-Segment Optical Coherence Tomograph (AS-OCT) Casia 2 (Tomey, Nagoya, Japan)
+4. the Ocular Response Analyzer (Reichert Technologies, New York, USA).
+Link: https://clinicaltrials.gov/study/NCT03923101
+
+SUMMARY:
+
+## NCT04219254
+A Phase 1/2a Clinical Trial of BI-1206, a Monoclonal Antibody to CD32b (FcγRIIB), in Combination With Pembrolizumab in Subjects With Advanced Solid Tumors
+
+Intervention: : BI1206 — BI-1206 administrated either IV or SC every third week. Pembrolizumab 200mg administered IV every third week as a fixed dose will be used in Phase 1 and IIa.
+
+The mTPI2 Design will be used for both the IV and SC cohorts. ivRP2D and scRP2D to be used in Phase
+Link: https://clinicaltrials.gov/study/NCT04219254
+
+SUMMARY:
+
+## NCT00992901
+Hormonal and Neural Control of Insulin Secretion Following Gastric Bypass Surgery
+
+Intervention: : Exendin-(9-39) — A physiological study to evaluate the role of GLP-1 signaling in glucose tolerance and insulin secretion
+: Atropine — A physiological study to evaluate the effect of neural activation on insulin secretion and glucose metabolism
+: GLP-1 and GIP — A physiological study to evaluate the beta-cell sensitivity to different doses of exogenous gut hormones
+Link: https://clinicaltrials.gov/study/NCT00992901
+
+SUMMARY:
+
+## NCT00267501
+Eosinophils and Inflammation, an Expanded Study
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT02762175
+Link: https://clinicaltrials.gov/study/NCT00267501
 
 SUMMARY:
 
-## NCT03759717
-Molecular and Cellular Characterization of Skull Base Tumors
-
-Intervention: : Observation — Understanding the biology of skull base tumors will teach the investigators about the genesis and/or mechanisms of treatment resistance. The investigators hope to ultimately identify new targets which will add to the armamentarium by which to treat these tumors.
-Link: https://clinicaltrials.gov/study/NCT03759717
-
-SUMMARY:
-
-## NCT03953768
-Prospective Non-randomized Single-arm Trial of Efferent Neuromodulation Immune and Gastrointestinal Systems by VNS in the Epilepsy Population
-
-Intervention: : Vagal nerve stimulation (VNS) — Implantation with vagal nerve stimulator for epilepsy
-Link: https://clinicaltrials.gov/study/NCT03953768
-
-SUMMARY:
-
-## NCT02992574
-Post-Mastectomy Radiation Therapy in High Risk, Node Negative Women With Early Breast Cancer (PMRT-NNBC)
-
-Intervention: : Post Mastectomy Radiation therapy — Post mastectomy radiotherapy to the chest wall and ipsilateral supra-clavicular fossa to a dose of 40 Gy in 15 fractions over 3 weeks
-Link: https://clinicaltrials.gov/study/NCT02992574
-
-SUMMARY:
-
-## NCT04370587
-A Phase 1/2a, Open-Label, Dose Escalation and Expansion Study of the Safety and Tolerability of T3011 Administered Via Intratumoral Injection as a Single Agent and in Combination With Intravenous Pembrolizumab in Patients With Advanced or Metastatic Solid Tumors
-
-Intervention: : T3011 — T3011 will be administered up to 4mL as an intratumoral injection given Q2W.
-: T3011 + pembrolizumab — T3011 will be administered up to 4mL as an intratumoral injection in combination with intravenous pembrolizumab given Q3W.
-Link: https://clinicaltrials.gov/study/NCT04370587
-
-SUMMARY:
-
-## NCT02038660
-Evaluation of Effectiveness and Safety of Drug-Eluting Balloon in Routine Clinical Practice; A Multicenter Prospective Observational Cohort Study
-
-Intervention: : Balloon angioplasty
-Link: https://clinicaltrials.gov/study/NCT02038660
-
-SUMMARY:
-
-## NCT02648009
-Metabolic Imaging of the Heart Using Hyperpolarized (13C) Pyruvate Injection
-
-Intervention: : Hyperpolarized (13) Pyruvate Injection — MRI with Hyperpolarized Pyruvate (13) Injection
-: Gadolinium — MRI with Gadolinium
-Link: https://clinicaltrials.gov/study/NCT02648009
-
-SUMMARY:
-
-## NCT03484299
-Chemotherapy and Irreversible Electroporation (IRE) in the Treatment of Advanced Pancreatic Adenocarcinoma
-
-Intervention: : Irreversible Electroporation (IRE) — Non-thermal ablation of tumor
-: Gemcitabine — 25% dose - first 3 enrolled; 50% dose - next 3 enrolled; 75% dose - remaining 4 enrolled
-: FOLFIRINOX — 25% dose - first 3 enrolled; 50% dose - next 3 enrolled; 75% dose - remaining 4 enrolled
-Link: https://clinicaltrials.gov/study/NCT03484299
-
-SUMMARY:
-
-## NCT04040413
-Institutional Bariatric Database Registry
-
-Intervention: : bariatric surgery — All bariatric procedures
-Link: https://clinicaltrials.gov/study/NCT04040413
-
-SUMMARY:
-
-## NCT02804269
-Molecular and Imaging Studies of Cardiovascular Health and Disease
-
-Intervention: : Cardiovascular Magnetic Resonance — For the evaluation of heart function and structure of the cardiovascular system.
-: Fatmass measurement — It utilizes a scale machine to measure the body fat and skeletal muscle percentage
-Link: https://clinicaltrials.gov/study/NCT02804269
-
-SUMMARY:
-
-## NCT02090530
-Precision Cancer Medicine for Advanced Cancer Through High-throughput Sequencing
-
-Intervention: : Biospecimen collection — Specimens to be collected include a fresh tumor biopsy, previously obtained tumor specimens or blocks (if available), whole blood, serum, plasma and buccal smear.
-Link: https://clinicaltrials.gov/study/NCT02090530
-
-SUMMARY:
-
-## NCT03376165
-Longitudinal Study of Patients Undergoing Cardiac Surgery or Implantation of a Percutaneous Valve Prosthesis
+## NCT03807687
+Registry of Subjects Affected by Pancreatic Disease and Evaluated at the Pancreas Institute of Verona
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT03376165
+Link: https://clinicaltrials.gov/study/NCT03807687
 
 SUMMARY:
 
-## NCT02869594
-Institut Paoli Calmettes Prostate Cancer Database
+## NCT02797717
+An International, Multicentre, Randomised Controlled Trial. Treatment for Classical Hodgkin Lymphoma in Children and Adolescents Standard Treatment (Chemotherapy and RT) Compared With Experimental Treatment (Chemotherapy Without RT or Restricted to RT)
 
-Intervention: : Data collection
-Link: https://clinicaltrials.gov/study/NCT02869594
+Intervention: : Radiotherapy: — All patients will have 2 "OPEA"cycles(chemotherapy cycle:Vincristine,Etoposide,Prednisone,doxorubicin) ,After assignment ( by randomization) to one of the arms the patient will be treated accordingly . response assessment will be done after "OPEA" cycles (ERA) and after cycles of "copdac 28" or DECOPDAC 21(LRA).according to the assessments results patients will have radiotherapy or not.
+: Vincristine — ARM A and ARM B
+: Etoposide — ARM B , 100mg/m2/day
+: Prednisone — ARM A and ARM B , 40mg/m2/day p.o
+: Doxorubicin — ARM B , 25mg/m2
+: Dacarbazine — ARM A and ARM B , 250mg/m2 i.v
+: Cyclophosphamide — ARM A and ARM B , 625mg/m2 i.v
+Link: https://clinicaltrials.gov/study/NCT02797717
 
 SUMMARY:
 
-## NCT04214119
-EsophaCap for the Detection of Early Esophageal Carcinoma
+## NCT00588562
+Rare Kidney Stone Consortium Registry for Hereditary Kidney Stone Diseases
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04214119
+Link: https://clinicaltrials.gov/study/NCT00588562
 
 SUMMARY:
 
-## NCT00843375
-Evaluation of Stool Based Markers for the Early Detection of Colorectal Cancers and Adenomas
+## NCT04440514
+Endoscopic Preperitoneal Parastomal Hernia Repair (ePauli Repair)
+
+Intervention: : endoscopic preperitoneal repair of parastomal hernia — repair of parastomal hernia after the Sugarbaker principle with TAR and preperitoneal mesh reinforcement
+Link: https://clinicaltrials.gov/study/NCT04440514
+
+SUMMARY:
+
+## NCT04104126
+Blood Flow Restriction Therapy in Achilles Injury
+
+Intervention: : Standard of Care Physical Therapy — Will receive standard of care physical therapy
+: Blood flow restriction — Blood flow restriction therapy is a blood pressure cuff placed around the desired limb with a handheld device that controls the pressure exerted by the cuff. The cuff is placed around the desired limb before a specific exercise, the physical therapist determines the appropriate pressure and time, and the patient completes the exercise as they normally would. The monitor determines the limb occlusion pressure and has an automatic timer that will deflate after the specified time has elapsed.
+Link: https://clinicaltrials.gov/study/NCT04104126
+
+SUMMARY:
+
+## NCT02889003
+Combination Study of Pioglitazone and Tyrosine Kinase Inhibitors (TKIs) in Chronic Myeloid Leukemia Patients After Failure of a First TKIs Discontinuation Attempt in Order to Prepare a New Stop
+
+Intervention: : Pioglitazone + TKI
+Link: https://clinicaltrials.gov/study/NCT02889003
+
+SUMMARY:
+
+## NCT04187261
+Hip Fractures Surgical Management and Complications: Retrospective Study
+
+Intervention: : hip fracture surgeries — fixation or replacement
+Link: https://clinicaltrials.gov/study/NCT04187261
+
+SUMMARY:
+
+## NCT04042844
+A Phase 2, Double-Blind, Controlled, Randomized Study to Evaluate the Safety and Preliminary Efficacy of a Single Dose Intradiscal Injection of BRTX-100 for Patients With Chronic Lumbar Disc Disease (cLDD)
+
+Intervention: : BRTX-100 — Hypoxic cultured mesenchymal stem cells (MSCs) from autologous bone marrow with autologous platelet lysate.
+: Saline — Sodium Chloride (0.9%) intravenous infusion preparation is a sterile and non-pyrogenic solution
+Link: https://clinicaltrials.gov/study/NCT04042844
+
+SUMMARY:
+
+## NCT03932903
+Using Real Time Mobile Health Approaches to Understand and Promote Oral Chemotherapy Adherence in Adolescents and Young Adults With Leukemia
+
+Intervention: : ADAPTS (ADherence Assessments and Personalized Timely Support). — ADAPTS is a mobile app intervention that integrates contextually-tailored mobile messages and decision rules about when to deliver the messages, with the ultimate goal of improving oral chemotherapy adherence in AYAs with acute lymphoblastic leukemia and lymphoma. AYA participants will be micro-randomized to receive messages on some days that are adapted to their current characteristics (e.g., mood, pain, location) and designed to promote adherence, and no messages (no intervention) on other days. Other features in the app include a medication calendar that syncs with the electronic medication monitor (eCAP) to track daily adherence. A caregiver version of ADAPTS is also available, providing daily surveys (but no randomized mobile messages) and the medication calendar so that dyads can mutually track adherence.
+Link: https://clinicaltrials.gov/study/NCT03932903
+
+SUMMARY:
+
+## NCT02859402
+Allogeneic Stem Cell Transplantation With 3-days Busulfan Plus Fludarabine as Conditioning in Patients With Relapsed or Refractory T-, NK/T-cell Lymphomas
+
+Intervention: : Busulfan — intravenous, 3.2 mg/kg + 5% DW (the diluent quantity should be 10 times the volume of Busulfan, so that the final concentration of busulfan becomes approximately 0.5 mg/mL), once daily for 3 hours for 3 days (days -7 to -5)
+: Fludarabine — intravenous, 30 mg/m2 + 5% DW 100㎖, over 1 hour once daily for 6 days (days -8 to -3)
+Link: https://clinicaltrials.gov/study/NCT02859402
+
+SUMMARY:
+
+## NCT01617382
+Register With Data From Patients With the Diagnosis of a Peritoneal Surface Malignancy, for Which Cytoreductive Surgery and Hyperthermic Intra-Peritoneal Chemotherapy (HIPEC) is Performed
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT00843375
+Link: https://clinicaltrials.gov/study/NCT01617382
 
 SUMMARY:
 
-## NCT03875625
-Change of Adipose Tissues and Triglyceride in Obese Patients With Non-alcoholic Fatty Liver Disease After Bariatric Surgery or Life-style Intervention
+## NCT04258449
+DOvEEgene Fleur: New Uterine Sampling Tool
 
-Intervention: : Bariatric surgery — Use of the normal bariatric surgery procedures commonly conducted in our hospital, such as: Laparoscopic Roux-en-Y gastric bypass (RYGB) and Laparoscopic sleeve gastrectomy (LSG)
-: Dietitian led life style modification intervention — Intensive 6 months life style changes supervised by diatitians.
-: Conventional care (control) — receive routine care
-Link: https://clinicaltrials.gov/study/NCT03875625
+Intervention: : DOvEEgene Fleur Sampling — Patients will undergo uterine sampling with DOvEEgene Fleur endometrial sampling device prior to surgical intervention, in addition to standard of care treatment.
+Link: https://clinicaltrials.gov/study/NCT04258449
 
 SUMMARY:
 
-## NCT02560883
-Clinical Research in Hairy Cell Leukemia: Surveillance and Documentation of Clinical Outcomes in a Rare Form of Adult Leukemia
+## NCT03978078
+Development of a Prospective Clinicobiological Database in Metastatic Digestive Cancers
+
+Intervention: : Biological collection — \- Blood samples collected at different times : Before treatment, during treatment (approximately every other month) through the end of treatment
+Link: https://clinicaltrials.gov/study/NCT03978078
+
+SUMMARY:
+
+## NCT03916302
+Pulmonary Embolism WArsaw REgistry
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT02560883
+Link: https://clinicaltrials.gov/study/NCT03916302
 
 SUMMARY:
 
-## NCT04510363
-Optic Nerve Sheath Diameter, Carotid Duplex and Transcranial Duplex as a Prognostic Predicting Factor in Post-cardiac Arrest Patients
+## NCT03294889
+ONE-SHOT - Single Shot Radiotherapy for Localized Prostate Cancer. A Multicenter, Single Arm, Phase I/II Trial
+
+Intervention: : Stereotactic body radition (SBRT) — Ultra-hypofractionated single-fraction SBRT with urethra-sparing with image-guidance and intra-fractional control motion with the Calypso® system.
+
+* 19 Gy in a single fraction to the whole prostate gland ± proximal seminal vesicles
+* 17 Gy in a single fraction to the urethra planning-risk volume (PRV)
+Link: https://clinicaltrials.gov/study/NCT03294889
+
+SUMMARY:
+
+## NCT02994433
+NMDA Receptor Antagonist Nitrous Oxide Targets Affective Brain Circuits
+
+Intervention: : Nitrous Oxide — Nitrous oxide, an odorless, colorless gas typically used as an induction agent for general anesthesia or for dental sedation, is a known N-methyl-D-aspartate (NMDA) antagonist. It will be given at 50% nitrous oxide/50% oxygen in this study.
+: Placebo gas — Placebo gas given at 50% nitrogen \[inert\]/50% oxygen.
+: MRI — MRIs done on all participants, this is a tool we are using to measure outcomes. No treatment is from an MRI.
+Link: https://clinicaltrials.gov/study/NCT02994433
+
+SUMMARY:
+
+## NCT04454216
+GSD VI and GSD IX Natural History
+
+Intervention: : No intervention — This is an observational study that consists of data abstraction from patient medical records.
+Link: https://clinicaltrials.gov/study/NCT04454216
+
+SUMMARY:
+
+## NCT03663777
+Effects of 12 Weeks of Isometric Handgrip Training in Blood Pressure in Patients With Peripheral Artery Disease
+
+Intervention: : Isometric handgrip training — Intervention period will last 12 weeks. Experimental group will perform three sessions per week of home-based handgrip exercise. The exercise protocol will consist of eight sets of bilateral handgrip contraction of two minutes of isometric contraction, with 30% of maximum voluntary contraction, and two minutes of interval between sets. Patients will receive a diary to record the sessions and report difficulties during the training. The patients be recommended to increase daily physical activity levels, and weekly, there will be phone contacts with the patients to reinforce the exercise recommendations.
+: Control Group — Intervention period will last 12 weeks. Patients will be recommended to increase daily physical activity levels, and weekly, there will be phone contacts to reinforce the recommendations.
+Link: https://clinicaltrials.gov/study/NCT03663777
+
+SUMMARY:
+
+## NCT03854071
+Development of Novel Physiological CMR Methods in Health and Disease
+
+Intervention: : intravenous fluid challenge — Patients will undergo a receive a pre-load increasing stress test with intravenous fluids depending on tolerability
+Link: https://clinicaltrials.gov/study/NCT03854071
+
+SUMMARY:
+
+## NCT04197258
+Evaluation of the Impact of an Individual Peer Support Intervention for Stroke Patients When Returning Home: a Mixed Methods Pilot Study
+
+Intervention: : Peer support — The intervention studied is the psycho-social support by a peer-helper to the patients and their main informal caregiver during the return home following a stay in rehabilitation center for a stroke.
+
+Peer support intervention will be based on evidence, Bandura's social learning and social support theory, and the results of our ongoing study of the needs of patients and their caregivers as a result of returning home (Stroke69). It will include a meeting before the discharge and a regular follow-up for 6 months (face-to-face meetings, virtual or by phone), adapted to the needs of the patient and his caregiver, taking into account the social environment and in connection with the devices existing sanitary and social.
+Link: https://clinicaltrials.gov/study/NCT04197258
+
+SUMMARY:
+
+## NCT02688959
+A Feasibility/Pilot Trial of a Motor Attention Training Intervention for College Students With ADHD
+
+Intervention: : Tai Chi
+: Exercise
+Link: https://clinicaltrials.gov/study/NCT02688959
+
+SUMMARY:
+
+## NCT04232085
+Regenerative Medicine to Restore Hematopoiesis and Immune Function in Immunodeficiencies and Inherited Bone Marrow Failures
+
+Intervention: : Alemtuzumab — Preparative regimen
+: Fludarabine — Preparative regimen
+: Melphalan — Preparative regimen
+: Low Dose Total Body Irradiation — Preparative regimen
+: Cyclophosphamide — GVHD prophylaxis
+: Tacrolimus — GVHD prophylaxis
+: Mycophenolate Mofetil — GVHD prophylaxis
+Link: https://clinicaltrials.gov/study/NCT04232085
+
+SUMMARY:
+
+## NCT02275286
+Phase I-II Prospective Trial, Multicenter, Open Label, Exploring the Combination of Trabectedin Plus Radiotherapy in Soft Tissue Sarcoma Patients
+
+Intervention: : Trabectedin — Escalating or deescalating dose of 1.3 or 1.5mg/m2, i.v 24h, once every 3 weeks.
+
+Cohort A: unlimited cycles. Cohort B: 3 cycles. Cohort C: 3 cycles. Cohort D: cycles of trabectedin will be provided and patients will subsequently be evaluated for surgery.
+: Radiotherapy — 3D conformal radiotherapy (3D-CRT) or intensity modulated radiotherapy (IMRT) providing: Cohort A: 30Gy in 10 fractions (3Gy/fraction). Cohort B: 45Gy in 25 fractions (1.8Gy/fraction). Cohort C: 45Gy in 25 fractions (1.8Gy/fraction). Cohort D: 45Gy in 25 fractions (1.8Gy/fraction).
+Link: https://clinicaltrials.gov/study/NCT02275286
+
+SUMMARY:
+
+## NCT04567446
+Discovery of Microbiome-based Biomarkers for Patients With Cancer Using Metagenomic
+
+Intervention: : Stool — collection at baseline (or before the third injection), at the first evaluation (CT-scan), at ≥ 6 months after the first injection, at toxicity and at relapse, at 1 week after the end of antibiotics treatment
+: Blood sample — 20 mL collection at baseline (or before the third injection), at the first evaluation (CT-scan), at ≥ 6 months after the first injection, at toxicity and at relapse, at 1 week after the end of antibiotics treatment
+Link: https://clinicaltrials.gov/study/NCT04567446
+
+SUMMARY:
+
+## NCT04633525
+A Prospective Study to Define Optimum Cup Orientation in Hip Arthroplasty Accounting for the Individual's Anatomy and Movement Patterns
+
+Intervention: : Optimum Cup Orientation — Participants will have X-rays taken before surgery to determine the target optimal zone for orientation of the cup implant, using EBRA software. The surgeon may or may not implant in this target zone, depending on what they believe is in the patient's best interest. X-rays will be taken at 12 months after surgery to determine if they target cup orientation was achieved.
+Link: https://clinicaltrials.gov/study/NCT04633525
+
+SUMMARY:
+
+## NCT04905771
+Characterizing Follicles From Auto-transplanted Ovarian Tissue
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04510363
+Link: https://clinicaltrials.gov/study/NCT04905771
 
 SUMMARY:
 
-## NCT04087031
-Assistive Robotic in the Elderly: Innovative Models in the Rehabilitation of the Elderly With Parkinson's Disease Through Technological Innovation
+## NCT06201650
+Performance of Serum Neurofilament Light Chain in a Wide Spectrum of Clinical Courses of Amyotrophic Lateral Sclerosis - a Cross-sectional and Longitudinal Multicenter Study
 
-Intervention: : control arm — Each session will include 50 minutes of traditional physical rehabilitation therapy
-: virtual reality games — Each session will include 30 minutes of traditional physical rehabilitation therapy followed by 20 minutes of robotic Tymo system (Tyromotion, Austria), a wireless static and dynamic platform, for evaluating and rehabilitating posture.
-: robotic treadmill — Each session will include 30 minutes of traditional physical rehabilitation therapy followed by 20 minutes of robotic Walker View (TecnoBody, Italy) a treadmill equipped with a sensorized belt with eight load cells and a 3D camera
-Link: https://clinicaltrials.gov/study/NCT04087031
+Intervention: : Neurofilament light chain — Neurofilament light chain as biomarker for amyotrophic lateral sclerosis
+Link: https://clinicaltrials.gov/study/NCT06201650
 
 SUMMARY:
 
-## NCT04389164
-A Multicenter, Randomized, Controlled Clinical Trial of Tissue-engineered Skin Grafts With Autologous Scar Dermal Scaffolds for the Repair of Hypertrophic Scars
+## NCT06217432
+Tendinopathy: Optimal Time for Management Through Exercise (TENDOTIME) - a Randomised Controlled Study Comparing Targeted Training Performed Morning and Late Afternoon in a 12-week Intervention Program on Chronic Patellar Tendinopathy
 
-Intervention: : Tissue-engineered skin grafts of autologous scar dermal scaffolds — 1. scar excision. The thickness of scar tissue in the middle of scar is removed with a roller cutter and the thickness is about 0.01 -- 0.02mm.
-2. take autologous skin slices of the patient with an electric skin knife, cut out a small piece of skin, and prepare autologous epidermal basal cell suspension for use;The rest of the skin should be the same size as the wound.
-3. the prepared autogenous scar dermal stent was grafted onto the scar resection wound surface, and the prepared autoepidermal basal cells were sprayed between the mesh and on the dermal stent, and autologous skin slices were grafted onto the wound surface and fixed with pressure bandaging;
-4. after the operation, the outer dressing should be changed regularly according to the conventional treatment, and the wound surface condition should be observed and recorded according to the experimental scheme.
-Link: https://clinicaltrials.gov/study/NCT04389164
+Intervention: : Resistance training for knee extensors — The exercise will be started at 60% of 1 repetition maximum (RM) and progressed to 75% of 1 RM during the first 3 weeks and maintained throughout the intervention period. The exercise will be performed slowly (6 s/ repetition).
+Link: https://clinicaltrials.gov/study/NCT06217432
 
 SUMMARY:
 
-## NCT04332588
-Monitoring HER2+ Breast Cancer Neoadjuvant Treatment With Advanced PET/MRI
+## NCT06312553
+Remotely Delivered Mindfulness-Based Diabetes Education for Rural Adults With Uncontrolled Diabetes and Elevated Distress
 
-Intervention: : [18F]FMISO PET/MRI imaging — \[18F\]FMISO PET/MRI imaging
-Link: https://clinicaltrials.gov/study/NCT04332588
-
-SUMMARY:
-
-## NCT04261192
-Establishment of Squamous Cell Organoids of the Head and Neck to Assess Their Response to Innovative Therapies
-
-Intervention: : Constitution of tumor and blood samples — Constitution of tumor and blood samples
-Link: https://clinicaltrials.gov/study/NCT04261192
+Intervention: : Remotely delivered Mindfulness-Based Diabetes Education — Remotely delivered Mindfulness-Based Diabetes Education described in study arm
+: Standard Diabetes Self Management Education — Standard Diabetes Self Management Education described in study arm
+Link: https://clinicaltrials.gov/study/NCT06312553
 
 SUMMARY:
 
-## NCT04467944
-Effect of Pre-existing Adjacent Segment Degeneration on Long-term Effectiveness After Lumbar Fusion Surgery: a Prospective Cohort Study
+## NCT06415422
+Platelet Activity Monitoring for Patients Under Adp Medication Using Verify Now in Subdural Hematoma
 
-Intervention: : Pre-existing degenerative factors at adjacent segment — Pre-existing degenerative factors at adjacent segment, including disc factors and canal stenosis factors
-Link: https://clinicaltrials.gov/study/NCT04467944
-
-SUMMARY:
-
-## NCT02901184
-Spironolactone Initiation Registry Randomized Interventional Trial in Heart Failure With Preserved Ejection Fraction, SPIRRIT-HFPEF
-
-Intervention: : Spironolactone — Treatment with Spironolactone tablets on top of standard care
-: Standard care — Standard care does not involve Spironolactone
-Link: https://clinicaltrials.gov/study/NCT02901184
+Intervention: : Biological samples — Biological samples are taken from the patient's catheter inserted upon admission (the usual access route for patients): A daily sample is collected into a dry tube for off-site analysis by VeriFyNow until platelet function normalizes (for example, if platelet function normalizes on Day 2, no further VeriFyNow analysis will be conducted on subsequent days).
+Link: https://clinicaltrials.gov/study/NCT06415422
 
 SUMMARY:
 
-## NCT03603223
-A Phase II Open Label, Single Arm Study to Evaluate the Efficacy of Pembrolizumab for Leukoplakia
+## NCT06575283
+Early Prediction of Cerebral Palsy by MRI in Infants With White Matter Injury: a Multicenter Study
 
-Intervention: : Pembrolizumab — Given IV
-Link: https://clinicaltrials.gov/study/NCT03603223
-
-SUMMARY:
-
-## NCT03656081
-Therapeutic Efficacy Comparison of a Six-month Treatment by Itraconazole and Nebulised Ambisome® Versus Treatment by Itraconazole Alone in Non- or Mildly- Immunocompromised Patients with Chronic Pulmonary Aspergillosis: a Prospective, Randomized, Single Blind Study, (single Aspergilloma Excluded)
-
-Intervention: : inhaled Ambisome® — inhaled liposomal amphotericin B = inhaled LAmB
-: inhaled placebo — inhaled isotonic saline
-: Itraconazole — Itraconazole tablet
-Link: https://clinicaltrials.gov/study/NCT03656081
+Intervention: : No intervention will be performed in this cohort study — Deep learning classification models will be used for automatic prediction of cerebral palsy. Machines will be used to assist doctors in cerebral palsy risk evaluation.
+Link: https://clinicaltrials.gov/study/NCT06575283
 
 SUMMARY:
 
-## NCT02850588
-TransCarotid Revascularization Surveillance Project of the Society for Vascular Surgery Vascular Quality Initiative
+## NCT06599151
+Use of (18F)FTC-146 PET_MRI for Characterizing Chronic Pain Phenotypes in Chronic Pain Patients With Spinal or Peripheral Nerve Origin
 
-Intervention: : Transcarotid artery revascularization — Direct implantation of a stent into the carotid artery via a surgical incision in the neck combined with blood flow reversal in the carotid artery during stent placement
-: Carotid endarterectomy — Removal of carotid atherosclerotic plaque (endarterectomy) via a surgical incision in the neck
-Link: https://clinicaltrials.gov/study/NCT02850588
-
-SUMMARY:
-
-## NCT03907046
-Anticoagulation in Intracerebral Hemorrhage (ICH) Survivors for Stroke Prevention and Recovery
-
-Intervention: : Apixaban — Apixaban is an oral anticoagulant of the Factor Xa inhibitor class.
-: Aspirin — Aspirin is an oral antiplatelet drug.
-Link: https://clinicaltrials.gov/study/NCT03907046
+Intervention: : [18F]FTC-146 — Adult participants will be injected with 5-10 mCi of \[18F\]FTC-146 and undergo a PET/MRI scan.
+Link: https://clinicaltrials.gov/study/NCT06599151
 
 SUMMARY:
 
-## NCT04114084
-Sleep Apnea in Patients With MGUS and MM
+## NCT06661343
+A Multi-Level Integrated Strategy to Optimize PrEP Adherence for Black MSM and Accelerate Implementation at Scale
 
-Intervention: : Bone Marrow Aspirate and Biopsy — The aspirate sample obtained for research at the time a standard-of-care biopsy is taking place will be approximately 40cc. Bone marrow aspiration removes bone marrow fluid and cells through a needle placed into the bone. Usually this sample is taken from the back of the pelvic bone, but it may also be taken from the sternum or the front of the pelvic bone. A bone marrow biopsy removes bone with the marrow inside and is done prior to the aspirate. Each biopsy and aspirate procedure takes approximately 15 minutes total. Bone marrow aspirate may be collected in a separate tube for research or collected from the standard-of-care specimen with left-over aspirate not otherwise needed for clinical purposes, or from previous procedures.
-Link: https://clinicaltrials.gov/study/NCT04114084
-
-SUMMARY:
-
-## NCT03689842
-Feasibility Study of Uterine Transplantation From Living Donors in Terms of Efficacy and Safety in Patients With Mayer-Rokitansky-Küster-Hauser Syndrome (MRKH)
-
-Intervention: : Uterine transplantation — Uterine transplantation from living donor
-Link: https://clinicaltrials.gov/study/NCT03689842
+Intervention: : C4 Program — The C4 intervention is a behavioral program designed to provide care coordination to address structural barriers to PrEP adherence among Black men who have sex with men (MSM). It includes personalized support services, focusing on healthcare access, mental health, and stigma reduction to promote consistent PrEP use. Participants will receive counseling sessions and follow-ups based on their individual needs.
+: C4 + 3MV Program — This intervention combines the C4 care coordination with the 3MV behavioral program. The 3MV program focuses on behavior change, addressing self-efficacy, stigma, and promoting healthy practices. Through this combination, participants receive both structural and behavioral support to maximize their adherence to PrEP.
+Link: https://clinicaltrials.gov/study/NCT06661343
 
 SUMMARY:
 
-## NCT04113759
-Postoperative Blood Flow Restriction Training Following Hip Arthroscopy: A Randomized Clinical Trial
+## NCT06919653
+Promoting Adherence to Chemotherapy Handling Guidelines Among Oncology Nurses
 
-Intervention: : Blood Flow Restriction Rehabilitative Therapy — BFR cuffs placed at the proximal thigh, just inferior to the greater trochanter.
-
-Inflation time not to exceed 20 minutes. One BFR session per treatment. BFR exercise dosage: 4 sets of the following repetitions 30, 15, 15, 15, 30 second rest between sets, 1 min rest between exercises.
-
-Progress exercise if pain \<2/10 on VAS and RPE \<5 on 0-10 scale. (Heerey et al), and no break down in form.
-: Sham BFR Rehabilitative Therapy — The schedule, type of exercises, repetition ranges, and other physical therapy interventions will be the same as the BFR experimental group - however a non-occlusive pressure will be applied with the cuff in the control group.
-Link: https://clinicaltrials.gov/study/NCT04113759
+Intervention: : The Workplace program to Improve the Safe Handling of hazardous drugs (WISH) — The WISH intervention is targeted to promote the adherence to chemotherapy handling guidelines among oncology nurses. The WISH intervention will include two components 1) an individualized online educational component on chemotherapy exposure and the safe handling guidelines with incorporating novel instructional technology tools and 2) reflective discussions on the incidents of chemotherapy exposure.
+Link: https://clinicaltrials.gov/study/NCT06919653
 
 SUMMARY:
 
-## NCT03761446
-The Role of Type 2 Diabetes on Skeletal Muscle Atrophy and Recovery Following Bed Rest in Older Adults
+## NCT07008066
+Exercise-induced Cardioversion in Persistent Atrial Fibrillation (ExPAF): A Feasibility Pilot Study
 
-Intervention: : Bed rest — The participant will remain in bed rest for 10 complete days.
-Link: https://clinicaltrials.gov/study/NCT03761446
-
-SUMMARY:
-
-## NCT03648918
-Genetics Of Autoimmunity In Type I Diabetes
-
-Intervention: : Blood Collection — Blood will be collected via venipuncture and analyzed. Blood samples will be analyzed for HLA haplotype (a genetic sequence related to type 1 diabetes susceptibility), plasma-induced signature, diabetes autoantibodies, complete blood count with differential, and serum and plasma for storage. For family members with diabetes, blood will also be tested for A1c.
-Link: https://clinicaltrials.gov/study/NCT03648918
+Intervention: : Bicycle ergometer excercise — Patients will undergo a symptom-limited ergometer cycling test under medical supervision. If the atrial fibrillation is not converted to sinus rhythm during the exercise test, the patients will be electrically converted.
+: Standard care with electrical cardioversion — Standard care with planned electrical cardioversion without exercise intervention.
+Link: https://clinicaltrials.gov/study/NCT07008066
 
 SUMMARY:
 
-## NCT03340129
-A Phase II, Open Label, Randomised, Controlled Trial of Ipilimumab and Nivolumab With Concurrent Intracranial Stereotactic Radiotherapy Versus Ipilimumab and Nivolumab Alone in Patients With Melanoma Brain Metastases.
+## NCT07018531
+Vertical Soft Tissue Augmentation Using the Tent-Pole Technique With Adjunctive Therapies and Its Influence on Marginal Bone Loss Around Dental Implants: A Randomized Controlled Clinical Trial
 
-Intervention: : Ipilimumab — Ipilimumab 3mg per kg every 3 weeks for 4 doses
-: Nivolumab — Nivolumab 1mg/kg every 3 weeks for 4 doses, then 480mg every 4 weeks.
-: Stereotactic Radiotherapy — The first dose of immunotherapy Must be given prior to the start of radiotherapy. One fraction at between 16 to 22 Gy or 24 to 30 Gy hypofractionated for larger lesions.
-: Salvage therapy — Any form of salvage therapy (surgery or radiotherapy) for intracranial disease progression, further disease control at any site, symptom control or treatment of cerebral haemorrhage or cerebral radionecrosis.
-Link: https://clinicaltrials.gov/study/NCT03340129
+Intervention: : VST augmentation with TPT — For TPT group, vertical soft tissue augmentation will be performed simultaneously with implant placement using a 2 mm healing abutment. Than, to ensure tension-free primary closure, mucoperiosteal flaps will be mobilized through vertical releasing incisions. Wound closure will be achieved using horizontal mattress sutures, followed by simple interrupted sutures for optimal tissue adaptation. The healing abutment will act as a mechanical support to maintain space and prevent soft tissue collapse. This tented space is expected to allow blood to accumulate, clot, and gradually reorganize into connective tissue, thereby promoting an increase in vertical soft tissue thickness around the implant.
 
-SUMMARY:
-
-## NCT04071015
-Comparison of Continuous Non-Invasive Blood Pressure Measurement Using the Wireless Cuffless Biobeat Monitor with an Invasive Arterial Line Catheter
-
-Intervention: : Non-invasive monitoring — Comparing blood pressure measurement using the Biobeat non-invasive monitor to arterial line.
-Link: https://clinicaltrials.gov/study/NCT04071015
+After 2 months , the initial 2-mm healing abutment will be removed, and a 4 mm healing abutment will be placed by mading a small semilunar incision without touching the bone.
+: TPT-PRF — In the PRF group, the same surgical protocol as the TPT group will be followed. However, prior to wound closure, the tented space surrounding the healing abutment will be filled with PRF membranes.
+: TPT-PBM — The PBM group will follow the same surgical protocol as the TPT group. In addition, this group will receive photobiomodulation therapy using red-light irradiation at a wavelength of 630 nm, applied to the occlusal site immediately after surgery and repeated after 7 days.
+: Group control: implant placement without TPT — The negative control group will consist of patients randomly selected from the recruited population, in accordance with the study's inclusion criteria. Participants in this group will not receive any intervention aimed at VST augmentation during implant placement. This will allow for a clear assessment of the effect of the TPT on VST gain and its impact on MBL. In accordance with ethical guidelines, patients in the control group will undergo VST augmentation at a second stage, prior to the initiation of the prosthetic phase.
+Link: https://clinicaltrials.gov/study/NCT07018531
 
 SUMMARY:
 
-## NCT03353467
-A Prospective Clinical Trial of Endoscopic Nasopharyngectomy for Newly Diagnosed Stage I Nasopharyngeal Carcinoma Patients
+## NCT07039630
+A Sustainable Nutrition Security Intervention for Low-Income Households
 
-Intervention: : Endoscopic surgery — Endoscopic nasopharyngectomy included endoscopic resection, with or without posterior pedicle nasal mucoperiosteal flap resurfacing the nasopharyngeal defects.
-: Intensity-modulated radiotherapy — All of the patients were received irradiation by IMRT. The target volumes were delineated according to a previously described institutional treatment protocol, which is in accordance with the International Commission on Radiation Units and Measurements reports 50 and 62.
-Link: https://clinicaltrials.gov/study/NCT03353467
+Intervention: : Food Assistance Programs — Receive enhanced delivery half-price food boxes delivered by a community health worker
+: Food Assistance Programs — Receive the standard half-price produce box delivery delivered by FreshFix staff
+: Health Promotion and Education — Receive nutritional education materials and resources
+: Questionnaire Administration — Ancillary studies
+: Survey Administration — Ancillary studies
+: Telephone-Based Intervention — Receive a dietary recall phone call
+Link: https://clinicaltrials.gov/study/NCT07039630
 
 SUMMARY:
 
-## NCT03986021
-Reproductive Axis Maturation in the Early Post-Menarchal Years: A Pilot Study
+## NCT07142369
+Does Arthrocentesis and PRP For Acute ACL Tears With Hemarthrosis Decrease Inflammatory Cytokines At Time Of Surgery: A Prospective Randomized Control Trial (RCT)
+
+Intervention: : Synovial Fluid withdrawal at the preoperative clinic visit — Synovial Fluid withdrawal at the preoperative clinic visit
+: Platelet-Rich Plasma (PRP) preparation and injection — Platelet-Rich Plasma (PRP) preparation and injection
+: Synovial fluid withdrawal at the time of surgery — Synovial fluid withdrawal at the time of surgery
+: 3mL synovial fluid withdrawn at the preoperative visit — 3mL synovial fluid withdrawn at the preoperative visit
+Link: https://clinicaltrials.gov/study/NCT07142369
+
+SUMMARY:
+
+## NCT07207785
+PirtobrUtinib as Frontline Therapy for Elderly Unfit/Frail Patient With MAntle Cell Lymphoma: a Phase II Study of the Fondazione Italiana Linfomi (FIL)
+
+Intervention: : Pirtobrutinib — Patients will receive pirtrobrutinib at a starting dose of 200 mg once daily (q.d). All treatment will be administered orally and a cycle will be defined as 28 days in length and should be maintained regardless of dose interruptions. Treatment is meant to be administered until tumor progression, unacceptable adverse event, or patient decision for interruption.
+Link: https://clinicaltrials.gov/study/NCT07207785
+
+SUMMARY:
+
+## NCT07249385
+Nudging Provider Adoption of Clinical Decision Support: Implementation of an EHR-Agnostic Pulmonary Embolism Risk Prediction Tool
+
+Intervention: : Clinical Decision Support (CDS) tool with Nudges — The CDS tool with nudges provide information to providers to practice medicine in accordance with CT (computed tomography) ordering guidelines. The tool will only deploy when the provider is going against clinical guidelines and therefore provides a chance for the provider to reconsider their actions.
+Link: https://clinicaltrials.gov/study/NCT07249385
+
+SUMMARY:
+
+## NCT07274449
+Exploratory Clinical Study on Memory NK Cell Therapy for Advanced Metastatic Solid Tumors
+
+Intervention: : Memory-Like NK Cells — The study employs iRGD-modified cytokine-induced memory-like NK cells. These memory NK cells-primed with IL-12, IL-15, and IL-18-exhibit enhanced antitumor functionality, characterized by ↓KIR expression, ↑NKP30 expression, increased IFN-γ/TNF-α secretion, and significantly improved in vitro cytotoxicity. The iRGD modification, applied to cell membranes using our proprietary tumor-penetrating peptide technology, confers active tumor-targeting and tissue-penetrating capabilities to the NK cells.
+Link: https://clinicaltrials.gov/study/NCT07274449
+
+SUMMARY:
+
+## NCT07278492
+Nicotinamide Adenine Dinucleotide Augmentation to Prevent or Reverse the Progression of Alzheimer's Disease in People With Down Syndrome
+
+Intervention: : MIB-626 — MIB-626 tablets will be provided at dose strength of 500mg. Three doses will be studied in ascending order: 500 mg (one tablet) once daily; 1000 mg (two 500 mg tablets once daily) or 1000 mg (two 500 mg tablets) twice daily.
+: Placebo — Matching placebo tablets (number and frequency of tablets will match the active intervention group at each of the three doses)
+Link: https://clinicaltrials.gov/study/NCT07278492
+
+SUMMARY:
+
+## NCT07320222
+A Coordinated Approach to Peri-operative Rehabilitation to Enhance Outcomes in Melanoma: the CARE-Melanoma Pilot Randomized Controlled Trial
+
+Intervention: : Rehabilitation — Includes education on the benefit of exercise and how to exercise safely, rehabilitation to maximize strength, range of motion, and function, set up with a tailored exercise program by a trained physiotherapist or kinesiologist, goal setting and action planning.
+Link: https://clinicaltrials.gov/study/NCT07320222
+
+SUMMARY:
+
+## NCT07503353
+A Phase 1/2 Study of T-cell Expressing a Novel CD19 Chimeric-Antigen Receptor (SHB-02-CD19) in Patients With CD19-expressing B-cell Malignancies
+
+Intervention: : SHB-02-CD19 (anti CD19 CAR-T cells) — Phase 1 of this study includes a dose escalation plan of SHB-02-CD19. Treatment will start at dose level 1. According to safety assessments, dose will increase to next dose level.
+
+Dose level 1: 0.25x10\^6 CAR+ T cells per kilogram Dose level 2: 0.5x10\^6 CAR+ T cells per kilogram Dose level 3: 1x10\^6 CAR+ T cells per kilogram Phase 2 of this study will be a dose expansion phase of the dose recommended based on safety and expected efficacy.
+Link: https://clinicaltrials.gov/study/NCT07503353
+
+SUMMARY:
+
+## NCT07516561
+Phase III Randomized, Multicenter, Double-blind, Parallel Clinical Trial to Evaluate the Efficacy and Safety of APSMNF in the Treatment of Male Androgenetic Alopecia
+
+Intervention: : APSMNF 1 — Administer twice a day during 24 weeks.
+: APSMNF 2 — Administer twice a day during 24 weeks.
+: Eniagor® — Administer twice a day during 24 weeks.
+Link: https://clinicaltrials.gov/study/NCT07516561
+
+SUMMARY:
+
+## NCT07524634
+Dose Schedule Investigation of B-Cell Maturation Antigen (BCMA) Bispecific Antibody, Elranatamab, for Treatment of Newly Diagnosed Light Chain Amyloidosis
+
+Intervention: : BCMA bispecific — All Participants will receive standard step-up dosing (SUD) of BCMA bispecific (elranatamab) in Cycle 1. They will then have 5 additional 28-day cycles on two different dose schedules, for a total duration of 6 months.
+Link: https://clinicaltrials.gov/study/NCT07524634
+
+SUMMARY:
+
+## NCT07536412
+Efficacy of a Patient-facing Decision Aid in Reducing Decision Anxiety and Improving Decision Readiness in Low Risk Thyroid Cancer
+
+Intervention: : Decision Aid — Decision aid utilized in this study was developed by prior group (see citation field in the reference module)
+Link: https://clinicaltrials.gov/study/NCT07536412
+
+SUMMARY:
+
+## NCT07536867
+Comparison of Serratus Posterior Superior Intercostal Plane Block and Rhomboid Intercostal Block for Postoperative Analgesia Following Breast Cancer Surgery With Axillary Lymph Node Dissection: A Randomized Controlled Trial
+
+Intervention: : Serratus posterior superior intercostal plane block — Ultrasound-guided serratus posterior superior intercostal plane block (SPSIPB) performed at the upper thoracic level for postoperative analgesia following breast cancer surgery.
+: Rhomboid intercostal plane block — Ultrasound-guided rhomboid intercostal block (RIB) performed for postoperative analgesia following breast cancer surgery.
+Link: https://clinicaltrials.gov/study/NCT07536867
+
+SUMMARY:
+
+## NCT07552818
+Multicenter, Prospective, Randomized, Placebo-controlled, Double-blind Study to Evaluate the Effect of I-NIC Therapy in Patients With Acute Ischemic Stroke.
+
+Intervention: : Treatment with the I-NIC medical device for neuroprotection — Treatment with low-frequency, low-intensity transcranial magnetic stimulation (ELF-MF) administered using the I-NIC medical device.
+: Treatment with I-NIC sham device — The sham I-NIC device will be connected to a sham solenoid identical to the active solenoid but not emitting any electromagnetic field
+Link: https://clinicaltrials.gov/study/NCT07552818
+
+SUMMARY:
+
+## NCT07589491
+Intertransverse Process Block Versus M-TAPA Block After Laparoscopic Cholecystectomy: A Prospective Randomized Controlled Trial
+
+Intervention: : Intertransverse Process Block — A linear ultrasound probe will be positioned along the medial border of spinous processes level of the T7/T8 thoracic vertebrae.Anatomical landmarks, including the erector spinae muscle, transverse processes, and superior costotransverse ligament complex at the T7/T8 level, will be identified. Using an in-plane approach, a 21 G 0.8x100 mm echogenic insulated needle will be inserted through the erector spinae muscle toward the intertransverse tissue complex located between the superior costotransverse ligament and the transverse processes. Proper needle placement will be confirmed with the injection of 1-2 mmL isotonic saline demonstrating separation within the intertransverse plane. Upon confirmation and negative aspiration, 20 mL of 0.25% bupivacaine hydrochloride will be administered on each side under ultrasound guidance.
+: M-TAPA Block — A linear ultrasound probe will be positioned obliquely along the costal margin at the level of the 10th costal cartilage. Anatomical landmarks, including the costal cartilage, rectus abdominis muscle, transversus abdominis muscle, and internal oblique muscle will be identified. Using an in-plane approach, a 21G 0.8×100 mm echogenic insulated needle will be inserted toward the perichondrial plane beneath the 10th costal cartilage under ultrasound guidance. Proper needle placement will be confirmed with the injection of 1-2 mL isotonic saline. Upon confirmation and negative aspiration, 20 mL of 0.25% bupivacaine hydrochloride will be administered on each side under ultrasound guidance.
+Link: https://clinicaltrials.gov/study/NCT07589491
+
+SUMMARY:
+
+## NCT07602517
+GLOBE-SpA - GuseLkumab for Overlap Inflammatory Bowel DiseasE and Spondyloarthritis
+
+Intervention: : Guselkumab — Guselkumab intravenous or subcutaneous induction.
+Link: https://clinicaltrials.gov/study/NCT07602517
+
+SUMMARY:
+
+## NCT07619352
+A Pilot Study to Evaluate the Effects of Lifestyle Medicine and Mindfulness-based Group Medical Visits on Stress, Microbiome, and Quality of Life in Women Experiencing Perimenopause and Menopause
+
+Intervention: : Navigating Menopause with a Mindfulness-Based Group Medical Visit — Over the course of eight months, the group medical visits will incorporate individual physical assessments, focused education on the foundational elements of Lifestyle Medicine relative to health and well-being, mindfulness practices, and community-building discussions with women experiencing perimenopause or menopause. Each group medical visit will be 120 minutes in length and will include:
+
+1. Check-in/physical assessment/self-report surveys (15 min)
+2. Education/Lifestyle Medicine session (30-45 min)
+3. Mindfulness in Motion (MIM) (30 min)
+4. Goals/Questions and 1:1 visits as needed (30 min)
+Link: https://clinicaltrials.gov/study/NCT07619352
+
+SUMMARY:
+
+## NCT07622862
+An Early Exploratory Clinical Trial Evaluating the Safety, Tolerability, and Preliminary Efficacy of DQ1001-a Universal Allogeneic CAR-T Cell Infusion Targeting Both BCMA and GPRC5D-in Patients With Relapsed or Refractory Multiple Myeloma (RRMM).
+
+Intervention: : Allogeneic, off-the-shelf CAR-T cell injection targeting BCMA and GPRC5D — Patients received fludarabine and cyclophosphamide lymphodepleting preconditioning for three consecutive days-from day -5 (D-5) to day -3 (D-3)-prior to intravenous infusion of DQ1001.
+Link: https://clinicaltrials.gov/study/NCT07622862
+
+SUMMARY:
+
+## NCT07623759
+Early Diagnostic Telehealth Pilot for Moderate- and High-risk Children: Evaluating Protocols for Children in Georgia's Early Intervention Program
+
+Intervention: : Early Diagnostic Response Model Expanded — A telehealth diagnostic protocol for assessing toddlers identified as moderate- or high-risk for autism spectrum disorder (ASD) within Georgia's Babies Can't Wait (BCW) Early Intervention (EI) program. This pilot will evaluate how many of the initial assessments can be completed entirely via a streamlined telehealth protocol and the level of diagnostic confidence achieved.
+Link: https://clinicaltrials.gov/study/NCT07623759
+
+SUMMARY:
+
+## NCT07630610
+Feasibility and Safety of Augmented Reality (AR) Assistance System in Liver Tumor Surgery - a Single-center, Exploratory, Pilot Study
+
+Intervention: : Augmented reality guided liver tumor surgery — This is a first-in-human, clinical trial, using the augmented reality system developed by Navari Surgical
+: Augmented reality (AR) guided liver tumor surgery — This is the first-in-human, clinical trial, for using the augmented reality system in patients undergoing minimally invasive liver surgery for the removal of liver tumors.
+Link: https://clinicaltrials.gov/study/NCT07630610
+
+SUMMARY:
+
+## NCT07633275
+Effects and Neural Mechanisms of Fronto-Parietal Transcranial Alternating Current Stimulation in Children and Adolescents With Attention-Deficit/Hyperactivity Disorder
+
+Intervention: : Active transcranial alternating current stimulation — Active transcranial alternating current stimulation (tACS) will be delivered over the right frontoparietal region using a multi-electrode montage. Electrodes will be placed at F4, F2, AF4, and F6 over the right frontal region, and at P4, CP4, P6, and PO4 over the right parietal region. F4 and P4 will be configured as return electrodes according to the stimulation protocol. The stimulation will be applied as a 5-Hz sinusoidal alternating current with a total current intensity of 2 mA. Each stimulation session will last 12 minutes, including 60-second ramp-up and 60-second ramp-down periods.
+: Sham transcranial alternating current stimulation — Sham transcranial alternating current stimulation will use the same electrode montage, device appearance, and setup procedures as active tACS. Electrodes will be placed at F4, F2, AF4, and F6 over the right frontal region, and at P4, CP4, P6, and PO4 over the right parietal region. F4 and P4 will be configured as return electrodes as in the active stimulation condition. The sham procedure will include brief ramp-up and ramp-down periods of approximately 60 seconds to mimic the sensory experience of active stimulation, with no sustained current delivered.
+Link: https://clinicaltrials.gov/study/NCT07633275
+
+SUMMARY:
+
+## NCT07644104
+Efficacy and Safety of the Visual Bronchial Blocker for Lung Isolation Surgery: A Multicenter Randomized Controlled Trial
+
+Intervention: : Visual Bronchial Blocker — A visual bronchial blocker with an integrated camera, used under direct vision for one-lung ventilation during thoracic surgery. Placement is guided by real-time visualization of the airway anatomy.
+: Conventional Bronchial Blocker — A standard bronchial blocker without built-in visualization. Placement is guided by clinical assessment and confirmed by fiberoptic bronchoscopy, serving as the control for evaluating the visual bronchial blocker.
+Link: https://clinicaltrials.gov/study/NCT07644104
+
+SUMMARY:
+
+## NCT07658339
+A Phase III Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group Clinical Study to Evaluate the Efficacy and Safety of HSK39004 Inhalation Suspension in the Treatment of Chronic Obstructive Pulmonary Disease (COPD)
+
+Intervention: : HSK39004 Inhalation Suspension — Dosage Formulation: HSK39004 Inhalation suspension Dosage 3mg，Twice Daily for 24 weeks
+: Placebo control — Dosage Formulation: Placebo Inhalation suspension Dosage 0mg，Twice Daily for 24 weeks
+Link: https://clinicaltrials.gov/study/NCT07658339
+
+SUMMARY:
+
+## NCT07662473
+The Efficacy and Safety of Trastuzumab Deruxtecan (T-DXd) in Advanced or Metastatic NSCLC With Human Epidermal Growth Factor Receptor2(HER2) Overexpression(OE)：A Single-arm, Multicenter, Prospective Study
+
+Intervention: : Experimental Group — All participants enrolled in the study will receive the study intervention (T-DXd) 5.4 mg/kg as an IV infusion Q3W, on Day 1 of each 3-week cycle
+Link: https://clinicaltrials.gov/study/NCT07662473
+
+SUMMARY:
+
+## NCT07670078
+Comparıson of Analgesıc Effectıveness of Dıfferent Volumes of Serratus Posterıor Superıor Intercostal Plane Block In Patıents Undergoıng Modıfıed Radıcal Mastectomy Surgery
+
+Intervention: : Serratus Posterior Superior Intercostal Plane (SPSIP) block 40 ml of 0.1875% bupivacaine — A Serratus Posterior Superior Intercostal Plane (SPSIP) block will be performed using 40 ml of 0.1875% bupivacaine (15 ml of the drug + 25 ml of isotonic solution).
+: Serratus Posterior Superior Intercostal Plane (SPSIP) 50 ml of 0.15% bupivacaine — A Serratus Posterior Superior Intercostal Plane (SPSIP) block will be performed using 50 ml of 0.15% bupivacaine (15 ml of the drug + 35 ml of isotonic solution).
+: Serratus Posterior Superior Intercostal Plane (SPSIP) 30 ml of 0.25% bupivacaine — A Serratus Posterior Superior Intercostal Plane (SPSIP) block will be performed using 30 ml of 0.25% bupivacaine (15 ml of the drug + 15 ml of isotonic solution).
+Link: https://clinicaltrials.gov/study/NCT07670078
+
+SUMMARY:
+
+## NCT07689071
+Efficacy of a Novel Toothpaste Containing a Bio-Descaling Powder (BDP) in Reducing Dental Calculus: A Double Blind Randomized Controlled Clinical Trial
+
+Intervention: : Bio-Descaling Powder (BDP) Toothpaste — Participants will be provided with the toothpaste (containing Bio-Descaling Powder) and standard advice on tooth brushing for those patients not enrolled in a SPC program (modified Stillman brushing technique, starting with the lower arch, brushing for 2 minutes, twice daily), and the use of 1 gr (pea size) of the assigned toothpaste. Patients' interdental hygiene habits will not be modified. The participant will be asked to mark a calendar each time they brushed their teeth with the allocated toothpaste, and to bring the toothpaste tubes and tooth brushes for assessment at each evaluation session in order to monitor their adherence to the trial instructions. They will be instructed to not use mouthwashes or other toothpastes for the duration of the study.
+: Placebo toothpaste — Participants will receive a placebo toothpaste provided in identical packaging and standard advice on tooth brushing for those patients not enrolled in a SPC program (modified Stillman brushing technique, starting with the lower arch, brushing for 2 minutes, twice daily), and the use of 1 gr (pea size) of the assigned toothpaste. Patients' interdental hygiene habits will not be modified. The participant will be asked to mark a calendar each time they brushed their teeth with the allocated toothpaste, and to bring the toothpaste tubes and tooth brushes for assessment at each evaluation session in order to monitor their adherence to the trial instructions. They will be instructed to not use mouthwashes or other toothpastes for the duration of the study.
+Link: https://clinicaltrials.gov/study/NCT07689071
+
+SUMMARY:
+
+## NCT07693842
+The Effect of Animated Videos and Therapeutic Play Methods on Emotional Expression, Fear and Anxiety in Children Aged 4-8 Years During the Throat Swab Procedure: A Randomised Controlled Trial
+
+Intervention: : Animation video — The animated video will be produced as a short video explaining the process carried out by the researchers.
+: Therapeutic Play — Therapeutic play will be planned to incorporate elements of gamification. The child will be encouraged to carry out the activity using a toy.
+Link: https://clinicaltrials.gov/study/NCT07693842
+
+SUMMARY:
+
+## NCT07701070
+A Multicenter Study to Describe the Frequency and Emergence of ESR1 Mutations in Patients With Hormone Receptor-Positive Human Epidermal Growth Factor Receptor 2-Negative Advanced Breast Cancer Receiving First-Line Endocrine Based Therapy
+
+Intervention: : Blood sampling — Blood sampling for ctDNA-based ESR1 mutation testing, which are associated with minimal additional risk and burden compared with routine clinical practice
+Link: https://clinicaltrials.gov/study/NCT07701070
+
+SUMMARY:
+
+## NCT07702630
+ABCG8, UGT1A1 and Gallstone Disease After Bariatric Surgery: A Genetic Study
+
+Intervention: : blood sampling — Targeted genetic analysis of the ABCG8 D19H variant and the UGT1A1 rs6742078 variant using a blood sample.
+Link: https://clinicaltrials.gov/study/NCT07702630
+
+SUMMARY:
+
+## NCT07709910
+A Multicenter, Randomized, Double-blind, Placebo-parallel-controlled Phase III Clinical Study to Evaluate the Efficacy and Safety of Ribupatide Injection in Participants With Obesity and Knee Osteoarthritis
+
+Intervention: : Ribupatide Injection — Ribupatide Injection
+: Placebo — Placebo
+Link: https://clinicaltrials.gov/study/NCT07709910
+
+SUMMARY:
+
+## NCT07712380
+A Randomized, Observer-blind, Placebo-controlled Exploratory Study to Evaluate Whether Administration of Adjuvanted RZV or RSVPreF3 Vaccine Can Attenuate Coronary Plaque Progression in Individuals 50 Years of Age and Above Who Are at Risk for Cardiovascular Events
+
+Intervention: : Placebo — Placebo will be administered intramuscularly.
+: Adjuvanted RZV vaccine — Adjuvanted RZV vaccine will be administered intramuscularly.
+: Adjuvanted RSVPreF3 vaccine — Adjuvanted RSVPreF3 vaccine will be administered intramuscularly.
+Link: https://clinicaltrials.gov/study/NCT07712380
+
+SUMMARY:
+
+## NCT07715903
+Phase I Study Evaluating Hepatic Artery Infusion of Carfilzomib in Participants With Liver Metastatic Disease Previously Treated With Hepatic Artery Infusion Pump Therapy
+
+Intervention: : Carfilzomib — Variable doses, continuously administered via Hepatic Artery Infusion Pump (HAIP) for up to 6 cycles
+Link: https://clinicaltrials.gov/study/NCT07715903
+
+SUMMARY:
+
+## NCT07723326
+Comparison of Electrocautery and Scalpel Blade Incisions on Postoperative Pain, Intraoperative Blood Loss, and Wound Healing Following Surgical Extraction of Impacted Mandibular Third Molars: A Randomized Controlled Trial
+
+Intervention: : scalpel blade incision — A sterile No. 15 stainless-steel scalpel blade will be used to make the mucoperiosteal flap incision during surgical extraction of the impacted mandibular third molar.
+: electrocautery incision — A fine electrocautery electrode in cutting mode at a standardized effective power setting will be used to make the mucoperiosteal flap incision during surgical extraction of the impacted mandibular third molar.
+Link: https://clinicaltrials.gov/study/NCT07723326
+
+SUMMARY:
+
+## NCT07733648
+Effects of the FIFA 11+ Exercise Program on Injury Incidence, Fear of Reinjury, and Physical Performance in Young Female Volleyball Players
+
+Intervention: : FIFA 11 — Participants will undergo an 8-week non-intervention control period followed by a 2-week washout period and an 8-week FIFA 11+ exercise program in addition to regular volleyball training. The program consists of structured running, strength, balance, plyometric, and agility exercises. Wellness, rating of perceived exertion, dynamic balance, single-leg functional performance, injury incidence, and fear of reinjury will be assessed before and after the relevant study periods.
+Link: https://clinicaltrials.gov/study/NCT07733648
+
+SUMMARY:
+
+## NCT07736508
+Systemic Couple Therapy for Enhancement of Marital Dynamics and Mental Health Among Individuals With Depression: A Mixed Method Approach
+
+Intervention: : Systemic Couple Therapy — Systemic Couple Therapy for Depressive Sample
+Link: https://clinicaltrials.gov/study/NCT07736508
+
+SUMMARY:
+
+## NCT07742540
+The Role of Patent Foramen Ovale on Cardiac Hemodynamics and Exercise Cardiac Reserve in HAPE-susceptible Individuals
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT03986021
+Link: https://clinicaltrials.gov/study/NCT07742540
 
 SUMMARY:
 
-## NCT03250091
-Surveillance Strategies of Patients With Precancerous Conditions and Lesions in the Stomach
+## NCT07743723
+A Phase 1/2, Multicenter, Multi-cohort, Open-label Study of an Autologous Tumor-infiltrating Lymphocytes (TIL) Regimen With IOV-5001 in Participants With Previously Treated Advanced Solid Tumors
 
-Intervention: : Upper endoscopy with biopsies — Upper endoscopy with proper biopsy work-up will be used for identification and stratification of gastric lesions as well as acquisition of biopsies for histopathological examination, including H.pylori detection
-: Plasma/serum sampling — Plasma/serum sampling will be used to obtain information for group stratification, e.g. H.pylori status determination, serum biomarkers
-: Biopsies for gastric microbiota — During upper endoscopy biopsies for gastric microbiota analysis will be obtained
-: Faecal sample acquisition — Faecal samples will be obtained for faecal occult blood testing as well as microbiota analysis
-Link: https://clinicaltrials.gov/study/NCT03250091
+Intervention: : IOV-5001 — IOV-5001 will be administered as 2 infusions, which will be administered in a hospital setting.
+Link: https://clinicaltrials.gov/study/NCT07743723
 
 SUMMARY:
 
-## NCT03655782
-Retraining Neural Pathways Improves Cognitive Skills After A Mild Traumatic Brain Injury
+## NCT07749157
+An Open-Label, Multicenter, Dose Escalation Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Subcutaneously Administered RO7845860 in Participants With Relapsing Multiple Sclerosis
 
-Intervention: : PATH + DigitMemory (DM) neurotraining — Improve visual timing and sensitivity in the dorsal stream. The mTBI subject will sit 57 cm in front of a computer monitor. During the presentation, the bars in the 'fish-shaped' window in the center of the screen formed by a sinusoidal grating, move left or right very briefly. When the screen goes blank, the subject reports which way the center pattern moved by pushing the left or right arrow key. A brief tone is presented after incorrect responses. The program adaptively changes the contrast of the test pattern so that the subject detects motion at lowest contrast possible. A sequence of patterns in each training cycle that are designed to optimally activate magnocellular neurons are shown to the subject. There are two programs, the first measures the contrast needed to see one direction of movement, and the second program measures the contrast needed to see two directions of movement, requiring memory. Both are followed by digit memory exercises.
-Link: https://clinicaltrials.gov/study/NCT03655782
-
-SUMMARY:
-
-## NCT03051464
-A Phase III Study Testing Two Dose Escalation Strategies to Increase the Population of Complete Responders After Radiation Therapy in the Context of Organ Preservation for Patients With Rectal Cancer
-
-Intervention: : Complete responders and Non-complete responders — Patients that are complete responders will not have surgery. Patients that are non-complete responders will have surgery.
-: Chemoradiation + EBRT Boost — 45 Gy in 25 with concomitant 5-FU or Xeloda chemotherapy) and an external beam boost of 9 Gy in 5
-: Chemoradiation + HDRBT Boost — 45 Gy in 25 with concomitant 5-FU or Xeloda chemotherapy) and followed by a brachytherapy boost of 30 Gy in 3 fractions
-Link: https://clinicaltrials.gov/study/NCT03051464
+Intervention: : RO7845860 — Participants will receive RO7845860 as an subcutaneous (SC) injection per the schedule in the protocol.
+Link: https://clinicaltrials.gov/study/NCT07749157
 
 SUMMARY:
 
-## NCT04526587
-The Roswell Park Ciclib Study: A Prospective Study of Biomarkers and Clinical Features of Advanced/Metastatic Breast Cancer Treated With CDK4/6 Inhibitors
+## NCT07755787
+Prospective Evaluation of Ultrasonographic Diagnostics for Monitoring Skeletal Fracture Healing in Pediatric Patients: A Comparative Study With Conventional Radiography
 
-Intervention: : Cytology Specimen Collection Procedure — Undergo collection of blood, tissue, ascites or pleural effusions, and fresh body fluids or fresh biopsy samples
-: Diagnostic Laboratory Biomarker Analysis — Correlative studies
-: Medical Chart Review — Patient's electronic health records are reviewed
-Link: https://clinicaltrials.gov/study/NCT04526587
+Intervention: : Point-of-care ultrasound — Additional ultrasound examination of the fracture site scored using the PLUS protocol, performed alongside standard clinical and radiographic follow-up. The ultrasound assessment is observational only and does not alter treatment decisions.
+Link: https://clinicaltrials.gov/study/NCT07755787
 
 SUMMARY:
 
-## NCT04292080
-Long-Term Analysis of DImethyl Fumarate, to Slow the Growth of Areas of Geographic Atrophy
+## NCT07767019
+Climate Change Trends and Their Impact on the Seasonal Upper Respiratory Tract Disease Burden
 
-Intervention: : Dimethyl Fumarate (TECFIDERA™) — Dimethyl fumarate is a white to off-white powder that is highly soluble in water with a molecular mass of 144.13, containing 120 mg or 240 mg of dimethyl fumarate The starting dose for TECFIDERA is 120 mg twice a day orally. After 7 days, the dose should be increased to the maintenance dose of 240 mg twice a day orally. Body weight, gender, and age do not require dosage adjustment.
-: No active : no treatment — Patients will receive no specific treatment (standard of care) up to 24 months following randomization.
-Link: https://clinicaltrials.gov/study/NCT04292080
-
-SUMMARY:
-
-## NCT04458532
-A Randomized Trial to Minimize Non-Response to Aerobic Training in Post-Menopausal Women With Early Stage Breast Cancer
-
-Intervention: : Aerobic Training — 300 min/wk for 16 weeks
-: Aerobic Training — 150 min/wk for 32 weeks
-: Aerobic Training — 300 min/wk for 32 weeks
-: Aerobic Training — 150 min/wk for 16 weeks
-Link: https://clinicaltrials.gov/study/NCT04458532
+Intervention: : No Intervention: Observational Cohort — No intervention, observational retrospective study.
+Link: https://clinicaltrials.gov/study/NCT07767019
 
 SUMMARY:
 
-## NCT04170491
-The Use of Continuous Electroencephalographic (EEG) Monitoring for Cases of Refractory Status Epilepticus: Does it Affect the Final Patient Outcome
+## NCT07770334
+Procalcitonin as a Prognostic Predictor in Patients With Acute Infectious Disease Hospitalized in the Internal Medicine Department.
 
-Intervention: : Continuous EEG — Continuous EEGs will be performed with 21 electrodes and polygraphy (ECG and EMG) placed according to the international 10-20 system. In case of extensive neurosurgical defects, a reduced montage may be applied in patients from either group. This information will be added in CRF. The reduced montage in these cases is not expected to reduce the diagnostic accuracy and the outcome, as the neurophysiological changes are generally diffuse and will be detected by adjacent electrodes.
-Link: https://clinicaltrials.gov/study/NCT04170491
-
-SUMMARY:
-
-## NCT03948373
-CPAP Effect in Nocturnal Blood Pressure in Normotensive Patients With Dipper Circadian Pattern and Severe Obstructive Sleep Apnea (OSA)
-
-Intervention: : CPAP treatment — In this group of patients (CPAP group) will be prescribed CPAP treatment at an optimal pressure. It will be performed a CPAP titration with an automatic or manual CPAP according to usual clinical practice.
-Link: https://clinicaltrials.gov/study/NCT03948373
+Intervention: : No Interventions — No intervention, retrospective observational study
+Link: https://clinicaltrials.gov/study/NCT07770334
 
 SUMMARY:
 
-## NCT04396223
-TROPHAMET, a Phase I/II Trial of Avelumab and METhotrexate in Low-risk Gestational TROPHoblastic Neoplasias as First Line Treatment
+## NCT07776236
+Study of the Cultural Adaptation, Implementation, and Effectiveness of an Online Group Cognitive-behavioral Skills Training Program to Reduce Anxiety and Depression Among University Students
 
-Intervention: : Avelumab Injection — Avelumab administration at 800mg a 1 hour IV infusion once every 14 days during 4 months ½ (median)
-: Methotrexate 1 GM Injection — methotrexate administration at 1mg/kg/day during 4 months ½ (median)
-Link: https://clinicaltrials.gov/study/NCT04396223
+Intervention: : Remote group cognitive behavioral skills training — 10 weekly group sessions covering 5 core CBT themes delivered online through a videoconferencing platform following a facilitator manual and a fillable participant workbook.
+: Mood monitoring web application — Web app to monitor feelings, thoughts, behaviors and sleep patterns. Weekly and monthly feedback provided.
+Link: https://clinicaltrials.gov/study/NCT07776236
 
 SUMMARY:
 
-## NCT02967822
-Etude de Génétique moléculaire du Syndrome de Mayer-Rokitansky-Kuster-Hauser
+## NCT07794735
+Multicenter, Prospective, Open-Label Trial to Evaluate PK, Safety, and Tolerability of TAK-664 in IG Treatment-Naïve Participants With Primary Immunodeficiency Diseases
 
-Intervention: : Biological samples for patients — Blood samples. Sampling of uterine tissue during surgical intervention (collection of samples for the study only if samples remain after the routine care analyses)
-: Biological samples for healthy relatives — Blood samples.
-Link: https://clinicaltrials.gov/study/NCT02967822
+Intervention: : TAK-664 — Participants will receive TAK-664 infusion.
+Link: https://clinicaltrials.gov/study/NCT07794735
+
+SUMMARY:
+
+## NCT07801027
+A Prospective, Open-label, Phase 4 Study to Evaluate the Safety of Pembrolizumab (KEYTRUDA®) in Combination With Indication-specific Chemotherapy or Chemoradiotherapy in Participants Across Multiple Indications in India (KEYNOTE-G44)
+
+Intervention: : Pembrolizumab — Administered as an IV infusion
+: Cisplatin — Administered as an IV infusion
+: 5-Fluorouracil — Administered as an IV infusion
+: Oxaliplatin — Administered as an IV infusion
+: Capecitabine — Administered as an oral tablet
+: Gemcitabine — Administered as an IV infusion
+: External Beam Radiotherapy — External beam radiation per the Radiation Manual
+: Brachytherapy — Internal radiation - brachytherapy per the Radiation Manual
+Link: https://clinicaltrials.gov/study/NCT07801027
+
+SUMMARY:
+
+## NCT07816289
+A Phase 3, Randomized, Double-masked, Multicenter, Active Comparator-controlled Trial to Investigate the Efficacy and Safety of Monthly Intravitreal OLN324 in Adult Participants With Neovascular (Wet) Age-related Macular Degeneration (nAMD)
+
+Intervention: : OLN324 — OLN324 by intravitreal injection monthly
+: Ranibizumab — Ranibizumab by intravitreal injection monthly
+Link: https://clinicaltrials.gov/study/NCT07816289
+
+SUMMARY:
+
+## NCT07816315
+A Phase 3, Randomized, Double-masked, Multicenter, Active Comparator-controlled Trial to Investigate the Efficacy and Safety of Intravitreal OLN324 in Adult Participants With Neovascular (Wet) Age-related Macular Degeneration (nAMD)
+
+Intervention: : OLN324 — OLN324 by intravitreal injection at protocol-specified dosing intervals
+: Aflibercept — Aflibercept by intravitreal injection at protocol-specified dosing intervals
+Link: https://clinicaltrials.gov/study/NCT07816315
+
+SUMMARY:
+
+## NCT07824960
+Neoadjuvant Avutometinib/Defactinib and mFOLFIRINOX Combination Therapy in Pancreatic Adenocarcinoma: A Phase IB/II Safety and Efficacy Study
+
+Intervention: : Avutometinib (VS-6766) + Defactinib (VS-6063) — Participants will receive avutometinib and defactinib in combination with mFOLFIRINOX (standard of care chemotherapy) in 28-day cycles for up to 6 cycles.
+Link: https://clinicaltrials.gov/study/NCT07824960
+
+SUMMARY:
+
+## NCT07839013
+Brain Function and Cognitive Control Training in Children With Obsessive-Compulsive Symptoms
+
+Intervention: : Cognitive Control Training — Digital, at-home cognitive training program (AKL-T01) delivered on iPad (25 minutes/day, 5 days/week) for 4 weeks. Styled as a child-friendly video game, AKL-T01 cognitive training taps skills like focused attention, response inhibition, and working memory using a series of games with individually titrated difficulty to engage cognitive control processes.
+Link: https://clinicaltrials.gov/study/NCT07839013
+
+SUMMARY:
+
+## NCT07842016
+A Phase 3, Randomized, Double-masked, Multicenter, Active Comparator-controlled Trial to Investigate the Efficacy and Safety of Intravitreal OLN324 in Adult Participants With Diabetic Macular Edema (DME) (GOBI)
+
+Intervention: : OLN324 — OLN324 by intravitreal injection at protocol-specified dosing intervals
+: Aflibercept — Aflibercept by intravitreal injection at protocol specified dosing intervals
+Link: https://clinicaltrials.gov/study/NCT07842016
+
+SUMMARY:
+
+## NCT07843966
+Post-Market Clinical Follow-Up Study to Provide Long-term Safety, Performance and Clinical Benefits Data of the Persona® Revision Knee System (Implants and Instrumentation)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT07843966
+
+SUMMARY:
+
+## NCT07852208
+Trial to Optimize Tolerability and Explore the Pharmacodynamics of Intranasal LMN-1001
+
+Intervention: : LMN-1001 — Intranasal Interferon Lambda
+Link: https://clinicaltrials.gov/study/NCT07852208
+
+SUMMARY:
+
+## NCT07866430
+De-EscaLaTion of Aromatase Inhibitor Therapy: A Randomized Phase II Study of De-escalated Letrozole in Hormone Receptor-Positive Early Breast Cancer (DELTA Trial)
+
+Intervention: : Letrozole — This study is designed as a non-inferiority trial. Prior neoadjuvant endocrine therapy studies have demonstrated that short-term aromatase inhibitor therapy typically produces substantial reductions in tumor proliferation, with Ki-67 reductions of approximately 70-80% after several weeks of treatment.
+Link: https://clinicaltrials.gov/study/NCT07866430
+
+SUMMARY:
+
+## NCT07870343
+Healthcare and Community Service Utilisation in Older Survivors of Critical Illness
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT07870343
+
+SUMMARY:
+
+## NCT07870629
+A Prospective Observational Comparative Study of Maternal Glycemic and Cortisol Responses and Neonatal Outcomes During Epidural Labor Analgesia in Women With and Without Gestational Diabetes Mellitus
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT07870629
+
+SUMMARY:
+
+## NCT07871890
+A Phase 1b/2a, Clinical Trial to Evaluate the Safety, Tolerability, and Exploratory Activity of Small Mobile Stem Cells (SMS) Delivered Into the Lung as a Potential Organ Regeneration Therapy in Moderate to Severe Chronic Obstructive Pulmonary Disease (SORT-COPD Study II)
+
+Intervention: : Stem cells — The suspension of Small Mobile Stem (SMS) cells will be placed into a medical nebulizer machine, commonly used to deliver medicines into the lungs through inhalation. Participants with moderate to severe chronic obstructive pulmonary disease (COPD) will breathe in the mist containing the SMS cells through a mouthpiece. The treatment will be given at the study site on Days 1, 3, and 6. Each treatment will contain 2.4 billion SMS cells and will take approximately 30 minutes to complete. This is a Phase 1b/2a study designed to evaluate the safety, tolerability, and potential effects of SMS cells in people with moderate to severe COPD.
+Link: https://clinicaltrials.gov/study/NCT07871890
+
+SUMMARY:
+
+## NCT07873931
+A Phase 1, Multicenter, Open-Label Study of BMS-986553, CD19 In Vivo Chimeric Antigen Receptor (CAR) T Cells, in Participants With Refractory Autoimmune Diseases
+
+Intervention: : BMS-986553 — Specified dose on specified days
+Link: https://clinicaltrials.gov/study/NCT07873931
+
+SUMMARY:
+
+## NCT07874178
+Effects of Temporal Interference Stimulation in Patients With Severe Acquired Brain Injury and Disorders of Consciousness
+
+Intervention: : Temporal Interference — Participants in the experimental arm will receive bilateral MRI-guided temporal interference (TI) stimulation targeting the thalami bilaterally. The stimulation will be delivered non-invasively through electrodes placed on the scalp. High-frequency electrical currents with slightly different frequencies will be applied simultaneously to generate a low- frequency modulation at the targeted brain region, allowing selective modulation of thalamic activity.
+Link: https://clinicaltrials.gov/study/NCT07874178
+
+SUMMARY:
+
+## NCT07897006
+Efficacy of Safflower (Carthamus Tinctorius L.) Granules in Patients With Sepsis-associated Coagulopathy: a Randomized, Double-blind, Controlled, Three-arm Trial
+
+Intervention: : High-dose safflower granules — Safflower (Carthamus tinctorius L.) granules equivalent to 9 g of raw herb, prepared as a blinded study medication in a sealed coded envelope. Immediately before administration the granules are dissolved in 50 mL of warm water and instilled via nasogastric tube once daily for 7 consecutive days or until clinical stabilization. All participants in this arm also receive standard-of-care sepsis treatment per the Surviving Sepsis Campaign guidelines, including early antimicrobial therapy, goal-directed fluid resuscitation, and organ support as needed.
+: Medium-dose safflower granules — Safflower (Carthamus tinctorius L.) granules equivalent to 6 g of raw herb, prepared as a blinded study medication in a sealed coded envelope. Immediately before administration the granules are dissolved in 50 mL of warm water and instilled via nasogastric tube once daily for 7 consecutive days or until clinical stabilization. All participants in this arm also receive standard-of-care sepsis treatment per the Surviving Sepsis Campaign guidelines, including early antimicrobial therapy, goal-directed fluid resuscitation, and organ support as needed.
+: Placebo granules (one-tenth of medium-dose safflower) — Safflower granules at one-tenth of the medium dose (equivalent to 0.6 g of raw herb), prepared to match the study granules in appearance and odor for blinding, in a sealed coded envelope. Immediately before administration the granules are dissolved in 50 mL of warm water and instilled via nasogastric tube once daily, for the same duration as the safflower arms, plus standard-of-care sepsis treatment per the Surviving Sepsis Campaign guidelines.
+Link: https://clinicaltrials.gov/study/NCT07897006
+
+SUMMARY:
+
+## NCT07897734
+A Phase 1/2, Multicenter, Open-Label Study to Evaluate the Safety, Tolerability, and Antitumor Activity of Vopimetostat in Combination With ERAS-0015 (RAS Inhibitor) in Patients With MTAP-null Pancreatic Cancer and MTAP-null Non-Small Cell Lung Cancer (NSCLC) With RAS Mutation
+
+Intervention: : vopimetostat — MTA-cooperative PRMT5 inhibitor
+: ERAS-0015 — Pan-RAS molecular glue
+Link: https://clinicaltrials.gov/study/NCT07897734
+
+SUMMARY:
+
+## NCT07902024
+Efficacy and Safety of Xuanbai Yiqi Decoction in Patients With Sepsis: a Randomized, Double-blind, Controlled, Four-arm, Prospective Trial
+
+Intervention: : Xuanbai Chengqi Decoction — Xuanbai Chengqi Decoction (raw gypsum 30 g, raw rhubarb 12 g, bitter apricot seed 18 g, Trichosanthes peel 18 g) is decocted in water to 100 mL and administered twice daily on days 1-7 after enrollment, in addition to standard Western medical treatment for sepsis.
+: Xuanbai Chengqi Decoction; Forest-Cultivated Ginseng — Xuanbai Chengqi Decoction is administered on days 1-7 after enrollment. If immunosuppression develops, forest-cultivated ginseng 9 g is added. The modified decoction (raw gypsum 30 g, raw rhubarb 12 g, bitter apricot seed 18 g, Trichosanthes peel 18 g, forest-cultivated ginseng 9 g) is decocted in water to 200 mL and administered once daily, in addition to standard Western medical treatment for sepsis.
+: Xuanbai Yiqi Decoction — Xuanbai Yiqi Decoction (raw gypsum 30 g, raw rhubarb 12 g, bitter apricot seed 18 g, Trichosanthes peel 18 g, forest-cultivated ginseng 3 g) is decocted in water to 200 mL and administered once daily on days 1-7 after enrollment, in addition to standard Western medical treatment for sepsis.
+: Inactive Chinese Herbal Decoction Placebo — An inactive Chinese herbal decoction placebo designed to simulate odor and to ensure physicochemical properties comparable to the investigational drugs, administered with the same route and treatment duration as the active interventions, in addition to standard Western medical treatment for sepsis.
+Link: https://clinicaltrials.gov/study/NCT07902024
+
+SUMMARY:
+
+## NCT07903961
+Pilot Study of Low-Dose Neutral Phosphate Supplementation for Reducing Urine Calcium and Supersaturation in Patients With Recurrent Calcium Oxalate Kidney Stones and Hypophosphatemia
+
+Intervention: : Neutral Phosphate — 250 mg of oral neutral phosphate taken twice daily for 2 weeks (500 mg total per day). The study drug is dispensed by the University of Chicago Investigational Drug Service. Participants take it at home and are assessed for side effects and adherence by a 1-week phone call and again at the 2-week study visit.
+Link: https://clinicaltrials.gov/study/NCT07903961
+
+SUMMARY:
+
+## NCT07903974
+Developing a Multimodal Intervention for Individuals With PTSD and Hazardous Alcohol Use in Federally Qualified Health Centers
+
+Intervention: : Written Exposure Therapy (WET) — WET is a five-session, evidence-based PTSD protocol that can be delivered in as little as 30 minutes.18 Treatment consists of structured writing assignments about the trauma in session, with the support of a clinician. WET does not contain between-session assignments.
+: Clinician Supported PTSD Coach App (CS-PTSD) — CS-PTSD Coach combines the free-to-use PTSD Coach mobile app with clinician support, which has been shown to increase app engagement and lead to greater reductions in PTSD symptom severity.16,22 CS-PTSD Coach will consist of five 30-minute sessions in which therapists work with patients to personalize PTSD Coach's psychoeducational and self-management components.
+: Phone follow up — Phone follow-up, which will occur 2- and 4-weeks after session 5.
+: Primary Care Treatment Integrating Motivation and Exposure (PC-TIME) — PC-TIME consists of five 30-minute sessions, with daily homework assigned between sessions.
+Link: https://clinicaltrials.gov/study/NCT07903974
+
+SUMMARY:
+
+## NCT07911514
+A Phase I, Single-Dose, Randomised, Parallel-Group, Open-Label Trial to Assess the Relative Bioavailability of Different Subcutaneous Formulations of AZD9550 and AZD6234 in Participants Living With Overweight or Obesity
+
+Intervention: : AZD9550 solution for injection — AZD9550 solution for injection will be administered as a single SC injection
+: AZD6234 solution for injection — AZD6234 solution for injection will be administered as a single SC injection
+: Formulation 1 solution for injection — Formulation 1 solution for injection will be administered as a single SC injection
+: Formulation 2 solution for injection — Formulation 2 solution for injection will be administered as a single SC injection
+: Formulation 3 solution for injection — Formulation 3 solution for injection will be administered as a single SC injection
+: Formulation 4 solution for injection — Formulation 4 solution for injection will be administered as a single SC injection
+Link: https://clinicaltrials.gov/study/NCT07911514
+
+SUMMARY:
+
+## NCT07914114
+A Randomized Controlled Trial on the Efficacy of a Polarized Folded Optical Path-based Reading-writing Desk for Myopia Prevention and Control in Pre-myopic Children
+
+Intervention: : Polarized folded optical path reading and writing device — Polarized folded optical path reading and writing device. Through polarized folded optical path, it transforms near-work visual input into a distant virtual image.
+: Eye-care desk lamp and desk posture corrector — Participants in the control group will use an eye-care desk lamp and a desk posture corrector (with a reading and writing distance of 33 cm).
+Link: https://clinicaltrials.gov/study/NCT07914114
+
+SUMMARY:
+
+## NCT07919197
+A Phase 1b, Observer-Blind, Placebo-Controlled Study to Investigate the Safety and Immunogenicity of mRNA-1469 Vaccine to Prevent Ebola-Bundibugyo Virus Disease in African Participants 1 to 65 Years of Age
+
+Intervention: : mRNA-1469 — Sterile liquid for injection
+: Placebo — Sterile liquid for injection
+Link: https://clinicaltrials.gov/study/NCT07919197
+
+SUMMARY:
+
+## NCT07923383
+An Open-label, Single-sequence Drug-drug Interaction Study to Investigate the Effects of Duvakitug on the Pharmacokinetics of Selected Cytochrome P450 Substrates in Adult Participants With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease
+
+Intervention: : Duvakitug — Pharmaceutical form: Solution for injection
+
+Route of administration: Subcutaneous injection
+Link: https://clinicaltrials.gov/study/NCT07923383
+
+SUMMARY:
+
+## NCT07926321
+A Randomised, Double-blind, Placebo-controlled Phase IIa Trial to Evaluate the Efficacy, Pharmacokinetics, Pharmacodynamics, Safety, and Tolerability of BI 3810477 With or Without Standard of Care in Patients With Idiopathic Pulmonary Fibrosis
+
+Intervention: : Placebo — Placebo
+: BI 3810477 — BI 3810477
+Link: https://clinicaltrials.gov/study/NCT07926321
+
+SUMMARY:
+
+## NCT04450758
+Acute Colon Resection Versus Bridge to Colon Surgery With Stent or Stoma: a Prospective Cohort Study
+
+Intervention: : Bridge to Surgery (stent or stoma) — The study is an observational study and patients will not be randomized. Resection is defined as upfront surgical resection, Bridge to Surgery as a two stage procedure.
+Link: https://clinicaltrials.gov/study/NCT04450758
+
+SUMMARY:
+
+## NCT00626496
+Genetic Epidemiology of Lymphoproliferative Disorders
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00626496
+
+SUMMARY:
+
+## NCT04254354
+Masculinizing Testosterone Treatment and Effects on Preclinical Cardiovascular Disease, Muscle Strength and Power, Aggression, Physical Fitness and Respiratory Function in Transgender Men,Body Identity Clinic (BIC)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04254354
+
+SUMMARY:
+
+## NCT03855917
+A Phase IV Open-label Multicentre International Pilot Study of 4-week Treatment With Sofosbuvir (400 mg) Plus Glecaprevir/Pibrentasvir (300mg/120mg) in Chronic HCV Treatment naïve Patients With Early Liver Disease
+
+Intervention: : Sofosbuvir 400mg [Sovaldi] — Four weeks.
+: Glecaprevir/pibrentasvir (300mg/120mg) — Four weeks.
+Link: https://clinicaltrials.gov/study/NCT03855917
+
+SUMMARY:
+
+## NCT03562169
+A Phase III Study to Determine the Role of Ixazomib as an Augmented Conditioning Therapy in Salvage Autologous Stem Cell Transplant (ASCT) and as a Post-ASCT Consolidation and Maintenance Strategy in Patients With Relapsed Multiple Myeloma
+
+Intervention: : Ixazomib, thalidomide, & dexamethasone (ITD) re-induction — 4 - 6 ITD 28-day cycles as follows:
+
+* Ixazomib 4mg capsule on days 1, 8 and 15
+* Thalidomide 100mg capsule on days 1-28
+* Dexamethasone 40mg tablets on days 1, 8, 15 and 22
+: Conventional autologous stem cell transplant (ASCT-con) — Melphalan 200mg/m2 IV infusion on Day -1, followed by ASCT on Day 0.
+: Augmented autologous stem cell transplant (ASCT-aug) — Melphalan 100mg/m2 IV infusion on Day -3 and Day -2 plus ixazomib 4mg capsules on Day -4 and Day -1. ASCT will then be given on Day 0.
+: ITD consolidation and ixazomib maintenance vs. No further therapy — Participants will be randomised to either 'no further therapy' or 'ITD consolidation and ixazomib maintenance'. Participants randomised to 'no further treatment' will not receive any further treatment but will be followed up at 8 weeks post randomisation 2 and at 3-monthly clinic visits until disease progression.
+
+Participants randomised to ITD consolidation and ixazomib maintenance will receive:
+
+Two 28-day cycles of ITD consolidation (same doses as in ITD re-induction). This will be followed by ixazomib maintenance as follows: Ixazomib 4mg capsule on days 1, 8 and 15 of each 28-day cycle until disease progression.
+Link: https://clinicaltrials.gov/study/NCT03562169
+
+SUMMARY:
+
+## NCT03854110
+A Phase 1 Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of Misetionamide (GP-2250) as Monotherapy or in Combination With Gemcitabine in Subjects With Advanced Solid Tumors
+
+Intervention: : misetionamide (also known as GP-2250) — Part 2: misetionamide monotherapy for pharmacokinetics, safety, and tolerability.
+Link: https://clinicaltrials.gov/study/NCT03854110
+
+SUMMARY:
+
+## NCT02617966
+Rod and Cone Mediated Function in Retinal Disease
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02617966
+
+SUMMARY:
+
+## NCT02526901
+The Born in Guangzhou Cohort Study (BIGCS)
+
+Intervention: : No intervention
+Link: https://clinicaltrials.gov/study/NCT02526901
+
+SUMMARY:
+
+## NCT04013282
+Adrenergic Cholinergic Enteric Measures/Mapping
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04013282
+
+SUMMARY:
+
+## NCT04319367
+A Randomised Placebo Controlled Trial of ART Plus Dual Long-acting HIV-specific Broadly Neutralising Antibodies (bNAbs) vs ART Plus Placebo in Treated Primary or Early Stage HIV Infection on Viral Control Off ART
+
+Intervention: : Investigational Medicinal Product — Recombinant human monoclonal antibody (mAb) or placebo
+Link: https://clinicaltrials.gov/study/NCT04319367
+
+SUMMARY:
+
+## NCT02812212
+Cortical Transit Time on Diuretic Renogram as an Early Marker of Significant Obstruction in Antenatally Detected Uretero-pelvic Junction Syndrome
+
+Intervention: : ultrasonography — bilateral ultrasonography to measure the antero-posterior renal pelvic diameter (APRPD) in both positions.
+: diuretic renography — diuretic renography to measure the cortical transit time.
+Link: https://clinicaltrials.gov/study/NCT02812212
+
+SUMMARY:
+
+## NCT04330456
+Combined Treatment of Patients With Soft Tissue Sarcoma Including Preoperative Stereotactic Radiation Therapy and Postoperative Conformal Radiation Therapy
+
+Intervention: : Preoperative stereotactic radiation therapy in hypofractionation mode — At the first step patient undergoes preoperative stereotactic radiation therapy in hypofractionation mode. Radiation therapy plan is based on topometric MRI and CT scans. Radiation therapy plan are performed after MRI and CT fusion, contouring of the target and surrounding normal tissues.
+
+At first step only tumor and, if necessary, the surrounding normal tissues, which will be removed during surgery, are exposed to radiation.
+
+GTV - determined in with the boundaries of the tumor visualised by topometric MRI and CT CTV1 - match GTV CTV2 - formed inward (to the tumor center) from GTV by 0.5-1 cm (depending on the proximity of functionally significant normal tissues (neurovascular bundles, bone tissue, skin and subcutaneous fat, etc.) PTV - 3-5 mm indent from CTV1, taking into account the proximity of functionally significant normal tissues and the planned surgery Preoperative radiation therapy is carried in 5 fractions with a single dose on PTV - 5 Gy, a single dose on CTV2 - 7 Gy.
+: Surgery — In 14-21 days after preoperative stereotactic radiation therapy radical surgery will be performed
+: Postoperative conformal radiation therapy in normofractionation mode — In 25-35 days after the surgery postoperative conformal radiation therapy is performed according to the standard protocol GTV (tumor bed) - based on the volume of the primary tumor, including the swelling zone (T2-weighted images on preoperative MRI) СTV - formed with an indent of 4 cm from GTV (without going beyond the boundaries of the involved compartment), in the transverse direction the indent could be reduced to 2 cm.
+
+PTV - formed with an indent of 0.5-1cm from CTV An important condition for planning radiation therapy is to limit the dose absorbed during both stages of radiation therapy in surrounding normal tissues that are not removed during surgery.
+Link: https://clinicaltrials.gov/study/NCT04330456
+
+SUMMARY:
+
+## NCT00063063
+Generic Database: A Survey of Morbidity and Mortality in Very Low Birth Weight Infants
+
+Intervention: : No Intervention
+Link: https://clinicaltrials.gov/study/NCT00063063
+
+SUMMARY:
+
+## NCT02497534
+Biomarkers in Friedreich's Ataxia
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02497534
+
+SUMMARY:
+
+## NCT01277419
+German Spondyloarthritis Inception Cohort
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01277419
+
+SUMMARY:
+
+## NCT01633489
+An Observational Disease and Clinical Outcomes Registry of Patients With Lysosomal Acid Lipase (LAL) Deficiency
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01633489
+
+SUMMARY:
+
+## NCT04237701
+Retrospective and Real-Time Monitoring of Heart Failure Across the Yale New Haven Health System Via a Live Registry
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04237701
+
+SUMMARY:
+
+## NCT02073708
+A Population-based Investigation of Asthma in the Telemark Region of Norway
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02073708
+
+SUMMARY:
+
+## NCT02791152
+SingHEART: Effects of Physical Activity, Ambulatory Blood Pressure and Calcium Score on Cardiovascular Health in Normal People
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02791152
+
+SUMMARY:
+
+## NCT04066465
+Neurocognitive Function /executive Functions After Proton Therapy in Children and Adolescents.
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04066465
+
+SUMMARY:
+
+## NCT03797495
+Hypoplasminogenemia: An International RetroSpecTive and PrOspective CohoRt StudY (HISTORY)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03797495
+
+SUMMARY:
+
+## NCT02596490
+Couple-Based Meditation for Metastatic Lung Cancer Patients and Their Partners
+
+Intervention: : Questionnaires — Phase 1: At end of second meditation and discussion session, couples complete complete a written review about the program in general and a questionnaire about their general health and well-being.
+
+Phase 2: Couples complete 12 questionnaires before first meditation and discussion session. Questionnaires ask about participant's health, mood, level of fatigue, sleeping habits, their relationship, and quality of life. Same questionnaires completed 1 week after mediation sessions.
+
+Phase 3: Participant complete 13 questionnaires before first mediation session, after last session, and again 3 months later. Questionnaires ask about participant's health, any symptoms they may be having, mood, level of fatigue, sleeping habits, their relationship, and their quality of life. Partners complete 12 questionnaires about their health, mood, level of fatigue, sleeping habits, their relationship, and their quality of life. AC group completes same questionnaires with no intervention.
+: Meditation and Discussion Sessions — Phase 1: Participant and partner attend 2 meditation sessions with a mediation trained instructor. Each session will last about 60-90 minutes.
+
+Phase 2 and 3: Participant and partner attend meditation class with a trained meditation instructor each week for 4 weeks. Each session will last about 60 minutes total. Meditation and discussion sessions videotaped.
+: Cancer-Related Discussion Program — Phase 3: Participant and partner attend 1 discussion session each week for 4 weeks with a trained interventionist. During the discussion sessions, participants discuss issues for couples coping with cancer. Each session will last about 60 minutes.
+Link: https://clinicaltrials.gov/study/NCT02596490
+
+SUMMARY:
+
+## NCT02980640
+Swiss Multiple Sclerosis Registry
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02980640
+
+SUMMARY:
+
+## NCT04557462
+A Multicenter Rollover Extension Program (REP) to Evaluate the Long-term Safety and Tolerability of Open Label Iptacopan in Adult Participants With Primary IgA Nephropathy Who Have Completed Study CLNP023X2203 or CLNP023A2301
+
+Intervention: : LNP023 — Capsule 200 mg (b.i.d.) taken orally twice a day
+Link: https://clinicaltrials.gov/study/NCT04557462
+
+SUMMARY:
+
+## NCT04427462
+Linking Bioenergetic Phenotypes in Circulating Cells with Cardiometabolic Health in School-age Children
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04427462
+
+SUMMARY:
+
+## NCT00640107
+Evaluation and Optimization of Ultrasound and/or MRI Hardware and Software in Existing SUNY Ultrasound and/or MRI Units and Newly Installed Commercially Available Units
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00640107
+
+SUMMARY:
+
+## NCT03981653
+Angiogenic Function at Normal Term on Placenta
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03981653
+
+SUMMARY:
+
+## NCT04518761
+Predictive Modelling of the Intraoperative Train-of-Four (TOF) Ratio
+
+Intervention: : Elective surgery — Any patient who needs to undergo an elective surgery.
+Link: https://clinicaltrials.gov/study/NCT04518761
+
+SUMMARY:
+
+## NCT02146170
+Tissue Procurement and Natural History Study of Patients With Non-Small Cell Lung Cancer, Small Cell Lung Cancer, Extrapulmonary Small Cell Cancer, Pulmonary Neuroendocrine Tumors, and Thymic Epithelial Tumors
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02146170
+
+SUMMARY:
+
+## NCT04525833
+The Association of Liver Disease With Other Systemic Diseases, Focus on Diseases Progression, Treatments, and Clinical Outcomes: Analyses From the Hospital Database of Buddhist Tzu Chi Medical Foundation
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04525833
+
+SUMMARY:
+
+## NCT04455906
+Mechanisms of Increased Disease Severity in AD Patients With the IL-4Ra R576 Polymorphism
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04455906
+
+SUMMARY:
+
+## NCT03473912
+Rheumatologic Biobank for Clinical and Basic Research: Isolation, Extraction and Storage of Protein, DNA and RNA Extracted From Tissues of Patients With Rheumatoid Diseases
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03473912
+
+SUMMARY:
+
+## NCT03030755
+Corneal Elastography and Patient Specific Modeling
+
+Intervention: : Optical coherence tomography
+Link: https://clinicaltrials.gov/study/NCT03030755
+
+SUMMARY:
+
+## NCT04006418
+A Registered Cohort Study on Spastic Paraplegia
+
+Intervention: : 
+Link: https://clinicaltrials.gov/study/NCT04006418
+
+SUMMARY:
+
+## NCT04446273
+Effects of Proximal Priority Versus Distal Priority Robotic Priming Technique With Rehabilitation Therapy of Upper-Limb Functions in Patients With Chronic Stroke
+
+Intervention: : Bi-Manu-Track — The PRI and DRI protocol provide robotic training for 45 minutes and impairment-oriented training for 45 minutes. The PRI group will start from the Bi-Manu-Track proximal mode (i.e., forearm) and then the Bi-Manu-Track distal mode (i.e., wrist). The DRI group will start from the Bi-Manu-Track distal mode (i.e., wrist) and then the Bi-Manu-Track proximal mode (i.e., forearm).In every session of robotic training, the patient will practice bilateral passive range of motion exercise, in which affected upper extremity is assisted by the unaffected side, and bilateral active range of motion exercise. Robotic training will be followed by impairment-oriented training.
+Link: https://clinicaltrials.gov/study/NCT04446273
+
+SUMMARY:
+
+## NCT03882580
+Reporting, Evaluating, Preventing and Treating the Cardiotoxicity Induced by Anticancer Drugs During a Specific Cardio-oncology Consult and Follow up in Routine Care
+
+Intervention: : Anti-Cancer Agents — Drugs and treatments used in cancer inducing cardiovascular and metabolic side effects
+Link: https://clinicaltrials.gov/study/NCT03882580
+
+SUMMARY:
+
+## NCT02012699
+Integrated Cancer Repository for Cancer Research
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02012699
+
+SUMMARY:
+
+## NCT01109368
+The Rogosin Institute Homozygous Familial Hypercholesterolemia Repository
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01109368
+
+SUMMARY:
+
+## NCT04190849
+The European Paediatric Non-alcoholic Fatty Liver Disease Registry (EU-PNAFLD): a Prospective, Longitudinal Follow-up of Children With Non-alcoholic Fatty Liver Disease
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04190849
+
+SUMMARY:
+
+## NCT02329210
+Clinical Registry Investigating Bardet-Biedl Syndrome
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02329210
+
+SUMMARY:
+
+## NCT04562623
+Prospective Study of Immune Alterations in Operable Breast and Ovarian Carcinoma
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04562623
+
+SUMMARY:
+
+## NCT04065438
+Treatment of Drug-resistant Adult and Pediatrc Primary Focal Segmental Glomerulosclerosis and Post -Transplant Recurrence Using the LIPOSORBER® LA-15 System
+
+Intervention: : LIPOSORBER® LA-15 — LIPOSORBER® LA-15 is a blood purification therapy; selectively removes apoprotein B-containing lipoproteins such as LDL from circulating blood and rapidly reduces the plasma cholesterol level. It was originally developed for prevention of coronary atherosclerosis progression in patients with serious hyperlipidemia such as familial hypercholesterolemia.
+
+In the late 1980's, LDL-A was used to improve dyslipidemia in Nephrotic Syndrome, initially to prevent organ damage. LDL-A was found to improve both the dyslipidemic condition and clinical symptoms (proteinuria and hypoproteinemia).
+Link: https://clinicaltrials.gov/study/NCT04065438
+
+SUMMARY:
+
+## NCT04416191
+Muscle Immune Cells During Disuse and Recovery in Aging and Metabolic Disease
+
+Intervention: : Limb immobilization — Participants will undergo a 2-week period of leg immobilization
+Link: https://clinicaltrials.gov/study/NCT04416191
+
+SUMMARY:
+
+## NCT02434445
+Use of Novel Plasma and Urinary Biomarkers to Predict the Development of Hepatorenal Syndrome in Cirrhotic Patients
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02434445
+
+SUMMARY:
+
+## NCT04405583
+A Multicentre, International, Follow-up Study to Monitor the Efficacy and Safety of the Occlutech Atrial Flow Regulator in Heart Failure Patients
+
+Intervention: : Occlutech Atrial Flow Regulator — The Occlutech Atrial Flow Regulator is an interatrial shunt device for transcatheter delivery.
+Link: https://clinicaltrials.gov/study/NCT04405583
+
+SUMMARY:
+
+## NCT00992303
+Tissue Procurement and Outcome Collection for Radiotherapy Treated Patients and Healthy Participants
+
+Intervention: : biologic sample preservation procedure
+: medical chart review
+: questionnaire administration
+Link: https://clinicaltrials.gov/study/NCT00992303
+
+SUMMARY:
+
+## NCT02049658
+The Sensitivity and Specificity of Sniff Dog as a Tool in Diagnosing the Suspected Tumor Patients
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02049658
+
+SUMMARY:
+
+## NCT02838602
+Transnational Randomized Study Comparing Carbon Ions Therapy Versus Conventional Radiotherapy - Including Protontherapy - for the Treatment of Radioresistant Tumors
+
+Intervention: : Carbon ions therapy — External radiotherapy by accelerated carbon nucleus in a specialized hadrontherapy center
+: Advanced external radiotherapy by Xrays or protons — Radiotherapy by any appropriate advance procedure of photontherapy (IMRT, Volumetric Modulated Arc Therapy (VMAT), Tomo, etc.) or when possible by protontherapy or even a combination of both types of radiotherapy
+Link: https://clinicaltrials.gov/study/NCT02838602
+
+SUMMARY:
+
+## NCT04006808
+A Reactogenicity, Safety and Immunogenicity Study of GSK's Paediatric Herpes Zoster Subunit Candidate Vaccine (PED-HZ/su) GSK143713A in Immunocompromised Paediatric Renal Transplant Recipients
+
+Intervention: : PED-HZ/su — GSK's candidate vaccine- PED-HZ/su. is administered intramuscularly in the deltoid of the non-dominant arm, on a two-dose schedule in the two investigational groups.
+Link: https://clinicaltrials.gov/study/NCT04006808
+
+SUMMARY:
+
+## NCT04458584
+Restoration of Thumb Strength and Function in Basal Joint Arthritis: A Comparative Effectiveness Trial (RESTART)
+
+Intervention: : Trapeziectomy with ligament reconstruction (I; LRTI) — Thumb basal joint arthroplasty (surgical) using Trapeziectomy with ligament reconstruction (I; LRTI)
+: Trapeziectomy with suture suspensionplasty (II; SS) — Thumb basal joint arthroplasty (surgical) using Trapeziectomy with suture suspension-lastly (II; SS)
+: Arthroscopic Trapeziectomy (III; AT) — Thumb basal joint arthroplasty (surgical) using Arthroscopic Trapeziectomy (III; AT)
+Link: https://clinicaltrials.gov/study/NCT04458584
+
+SUMMARY:
+
+## NCT00515567
+Utilization of Explanted Lungs for Isolation of Tissue Samples and Primary Cell Lines to Study Pulmonary Fibrosis
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00515567
+
+SUMMARY:
+
+## NCT04045470
+A Pilot of a Microdevice For In Situ Candidate Drug Screening in Cutaneous Lesions of T-Cell Lymphoma
+
+Intervention: : Microdevices — The microdevice was developed as a tool with the ultimate goal to help screen several existing and investigational drugs directly within a patient's tumor to identify what drugs are the most effective for treating a patient's cancer.
+: Standard of care therapy — Participant to receive standard of care therapy as previously determined by participant's treating oncologist and/or dermatologist, which may include a skin-directed or systemic therapy
+: Standard of care systemic therapy — Participant to receive standard of care therapy as previously determined by participant's treating oncologist and/or dermatologist, which must include a systemic therapy.
+Link: https://clinicaltrials.gov/study/NCT04045470
+
+SUMMARY:
+
+## NCT02369770
+Sensory-Motor Rehabilitation Post Stroke
+
+Intervention: : stretching and active movement training — A portable rehabilitation robot will be used to strongly or gently move the impaired ankle joint back and forth. Then subjects will be asked to use muscles to move the ankle with or without the robotic guidance depending on which group the subjects are in.
+Link: https://clinicaltrials.gov/study/NCT02369770
+
+SUMMARY:
+
+## NCT03122197
+A Phase 0/1 Pharmacokinetic and Pharmacodynamics and Safety and Tolerability Study of Letrozole in Combination With Standard Therapy in Recurrent High Grade Gliomas
+
+Intervention: : Letrozole Oral Tablet — Administration: Letrozole will be given orally once daily.
+: Temozolomide — 50 mg/m2 TMZ administered orally once daily
+Link: https://clinicaltrials.gov/study/NCT03122197
+
+SUMMARY:
+
+## NCT03409133
+Feasibility of Neural Feedback for Lower Limb Amputees
+
+Intervention: : Stimulating nerve electrodes and intramuscular recording electrodes — See Arm Description
+Link: https://clinicaltrials.gov/study/NCT03409133
+
+SUMMARY:
+
+## NCT04439552
+Neuroplasticity of Pain Pathways and Corneal Afferent Regeneration Following Corneal Crosslinking (CXL) in Keratoconus
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04439552
+
+SUMMARY:
+
+## NCT02808858
+Rete Italiana Dei Registri Regionali Delle Sindromi Mielodisplastiche (MDS)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02808858
+
+SUMMARY:
+
+## NCT03728673
+A Pilot Study Utilizing Escitalopram to Address Cognitive Dysfunction in Glioma Patients
+
+Intervention: : Escitalopram Oral Capsules — Active capsules will contain 10 mg escitalopram oxalate.
+Link: https://clinicaltrials.gov/study/NCT03728673
+
+SUMMARY:
+
+## NCT03705585
+CVD 38000: Immunity, Microbiome, Epigenetics, and a Systems Biology Approach to the Study of Responses to Vaccination With Typhoid and/or Cholera
+
+Intervention: : Vivotif Typhoid Oral Vaccine — The 4 doses (1 capsule each) will be administered on alternate days, e.g., days 0, 2, 4, and 7 (± 1 day) under the supervision of the study coordinator(s).
+: Vaxchora — One dose. Approximately 100 mL of cool or room temperature purified bottled water is placed into a clean disposable cup. The contents of the buffer sachet are added to the water and stirred. Then the contents of the active (lyophilized vaccine) sachet are added to the water and stirred for approximately 30 seconds. The reconstituted mixture should be completely ingested within 15 minutes.
+Link: https://clinicaltrials.gov/study/NCT03705585
+
+SUMMARY:
+
+## NCT04370899
+Early Detection of Familial Hypercholesterolemia in Children in Tarragona Province
+
+Intervention: : lifestyle assessment — A semi-quantitative assessment of the consumption of different food groups will be carried out using a frequency questionnaire validated by the Spanish population27. This questionnaire consists of 137 food items and will be obtained by the dietitian of our Unit (see annex).
+
+The child population and/or their parents will be instructed on how to fill the data in the food diary for a period of 3 days, in order to be able to analyse the nutritional composition of the intake and the effect on the lipid profile. The first food register, will be obtained at the collection visit before starting any type of treatment. Another food diary will be included after one year.
+
+Physical activity will be collected from the Minnesota Test and we will ask about the consumption of tobacco.
+Link: https://clinicaltrials.gov/study/NCT04370899
+
+SUMMARY:
+
+## NCT04117997
+Validation of the Evaluation Scale Fugl-Meyer in Italian Language
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04117997
+
+SUMMARY:
+
+## NCT04260022
+A Phase Ib Study of the Pharmacokinetics, Safety and Efficacy of Orally Administered HQP1351 in Subjects With Refractory Chronic Myeloid Leukemia (CML) and Ph+ Acute Lymphoblastic Leukemia (Ph+ ALL)
+
+Intervention: : Ascentage Pharma HQP1351 bioavailable inhibitor — HQP1351 taken by mouth every other day
+: Blinatumomab — Administered in all patients as a continuous IV infusion at the dosage of 28μg daily (9μg daily for Cycle 1 Day 1 to Day 7).
+Link: https://clinicaltrials.gov/study/NCT04260022
+
+SUMMARY:
+
+## NCT04133077
+A Prospective Study of Xenografts Development From Samples Taken From Surgical Specimens of Patients With Triple Negative or Luminal B Breast Cancer
+
+Intervention: : blood samples collection — Serology and genetic analyses will be performed in patients blood samples
+Link: https://clinicaltrials.gov/study/NCT04133077
+
+SUMMARY:
+
+## NCT04441983
+7 TESLA MRI EVALUATION OF THE FOOT AND EXTREMITIES
+
+Intervention: : 7 Tesla MRI of the foot — 7 Tesla MRI
+Link: https://clinicaltrials.gov/study/NCT04441983
+
+SUMMARY:
+
+## NCT04160455
+Study of Autophagy and the Effects of GALIG Gene Products in HIV-1 Infected Patients Who Are Under Antiretroviral Therapy Since Primary-infection, Chronic Phase, or Never Treated.
+
+Intervention: : expression of a panel — Quantify, by droplet digital PCR, the expression of a panel of 7 genes (+ GALIG) involved in autophagy2 on sub-populations (CD4+ and CD8+ lymphocytes and monocytes) after their sorting using magnetic bead cell then RNA extraction Evaluate, on a functional test (as previously described1), whether the observed expression dysregulation is associated with a deregulation of the autophagic function, whether constitutive or induced.
+Link: https://clinicaltrials.gov/study/NCT04160455
+
+SUMMARY:
+
+## NCT03687814
+Low FODMAP Plus PEG 3350 for the Treatment of Patients with Irritable Bowel Syndrome-Constipation
+
+Intervention: : Low FODMAP diet/PEG 3350 — Subjects will follow a low FODMAP diet and will take PEG 3350 (Miralax) at 17.7 g (single dose) daily for 4 weeks.
+: sham diet/PEG 3350 — Subjects will follow a sham diet and will take PEG 3350 (Miralax) at 17.7 g (single dose) daily for 4 weeks.
+Link: https://clinicaltrials.gov/study/NCT03687814
+
+SUMMARY:
+
+## NCT03223090
+A Motor Tool for Language Learning
+
+Intervention: : Tool-use — Motor training with a tool during max 5 weeks (3 days per week, around 30 minutes per day)
+: Hand — Motor training with the right hand during max 5 weeks (3 days per week, around 30 minutes per day)
+Link: https://clinicaltrials.gov/study/NCT03223090
+
+SUMMARY:
+
+## NCT02771548
+Biomechanical Analysis of Dynamic Tasks and Muscular Strength Following Anterior Cruciate Ligament Reconstruction
+
+Intervention: : Anterior Cruciate Ligament Reconstruction
+Link: https://clinicaltrials.gov/study/NCT02771548
+
+SUMMARY:
+
+## NCT02630121
+Effect of Oxymetazoline Hydrochloride in Combination With Fluticasone Propionate on the Apnea Hypopnea Index (AHI) in Subject With Persistent Nasal Congestion and Mild Obstructive Sleep Apnea. A Double Blinded Placebo Controlled, Crossover Prospective Trial.
+
+Intervention: : Oxymetazoline Hydrochloride — Proportion of the subjects with 50% reduction in AHI.
+: Placebo — Proportion of the subjects with 50% reduction in AHI.
+Link: https://clinicaltrials.gov/study/NCT02630121
+
+SUMMARY:
+
+## NCT03192774
+A Prospective Follow-up Assessment of Transcatheter Aortic Valve Implantation in Bad Segeberg
+
+Intervention: : Transcatheter Aortic Valve Implantation — Interventional replacement of the aortic valve
+Link: https://clinicaltrials.gov/study/NCT03192774
+
+SUMMARY:
+
+## NCT04128072
+MOGAT: Open-Label, Phase II, Multi-Centre, Study of Anti-CCR4 Monoclonal Antibody (Mogamulizumab) and Total Skin Electron Beam Therapy (TSEB) in Patients With Stage IB-IIB Cutaneous T-Cell Lymphoma
+
+Intervention: : Mogamulizumab — • Patients will receive mogamulizumab 1.0 mg/kg IV over at least 1 hour on Days 1, 8, 15 and 22 of the first 28 day treatment cycle (C1) and on Days 1 and 15 of subsequent 28 day cycle (C2).
+: Total Skin Electron Beam Therapy (TSEB) — * After completion of C2, patients will be administered TSEB at a dose of 12 Gy in 8 fractions (4 fractions per week). TSEB will start 28 days (window of + 7 days) after mogamulizumab (C2 D1).
+* In case of toxicity from mogamulizumab, the maximum delay permitted for the start of TSEB is 2 weeks.
+* If recovery to at least grade 1 from toxicity exceeds the 2 weeks interval, please contact the medical monitor.
+* Mogamulizumab is stopped during TSEB administration.
+: Mogamulizumab (subsequent cycles post TSEB) — • Mogamulizumab will be restarted at a dose of 1.0 mg/kg IV on Days 1, 8, 15 and 22 for cycle 3. Subsequent cycles will be administered as for C2.
+
+Treatment with mogamulizumab will be continued until disease progression (PD) or the occurrence of another withdrawal criterion.
+Link: https://clinicaltrials.gov/study/NCT04128072
+
+SUMMARY:
+
+## NCT02469662
+Retrospective and Prospective Clinical Outcomes Study of the Zimmer® Nexel™ Total Elbow
+
+Intervention: : Nexel Total Elbow — Nexel Total Elbow used in primary or revision total elbow arthroplasty
+Link: https://clinicaltrials.gov/study/NCT02469662
+
+SUMMARY:
+
+## NCT03925701
+Clinical Study Evaluating the Effectiveness of Vildagliptin Versus Vildagliptin/Metformin on NAFLD With DM
+
+Intervention: : Vildagliptin — vildagliptin twice daily
+: vildagliptin\metformin — vildagliptin\\metformin twice daily
+Link: https://clinicaltrials.gov/study/NCT03925701
+
+SUMMARY:
+
+## NCT03193476
+An International, Multicentre, Prospective, Non-interventional Observational Registry for Patients With X-Linked Hypophosphatemia (XLH)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03193476
+
+SUMMARY:
+
+## NCT03521648
+Database for the Assessment of Efficacy and Safety of BPH Treatment
+
+Intervention: : PAE — Prostatic artery embolization
+: TURP — Transurethral resection of the prostate
+: Other — Other surgical procedures for BPH treatment including holmium laser enucleation of the prostate, open prostatectomy, thulium laser vaporization, resection or enucleation, transurethral incision of the prostate
+Link: https://clinicaltrials.gov/study/NCT03521648
+
+SUMMARY:
+
+## NCT03647852
+Clinical Study on Strategy for Refractory Henoch-Schönlein Purpura
+
+Intervention: : Methylprednisolone — 1.methylprednisolone pulse (15-30mg/kg/d) for 3 days with continued oral prednisolone(2mg/kg/d) 2.if the patients still complain abdominal pain and feel abdominal tenderness on the third day after intervention , patients would be given IVIG(2g/kg/d)as a change
+: IVIG — 1\. IVIG 2g/kg and oral prednisolone 2mg/kg/d 2.if the patients still complain abdominal pain and feel abdominal tenderness on the third day after intervention , patients would be given methylprednisolone pulse (15-30mg/kg/d) for 3 days
+: other basic supportive treatment — 1. Omeprazole 0.8mg/kg.d.The maximum dose is less than 40mg per day
+2. Low molecular weight heparin calcium 50IU/kg.d
+Link: https://clinicaltrials.gov/study/NCT03647852
+
+SUMMARY:
+
+## NCT03861299
+The SAFE-Trial: Safe Surgery for Glioblastoma Multiforme: Awake Craniotomy Versus Surgery Under General Anesthesia. A Multicenter Prospective Randomised Controlled Study
+
+Intervention: : Awake craniotomy — Awake craniotomy
+: Craniotomy under general anesthesia — Craniotomy under general anesthesia
+Link: https://clinicaltrials.gov/study/NCT03861299
+
+SUMMARY:
+
+## NCT02026843
+Analysis of Biomarkers From Patients With Chorioretinal Diseases
+
+Intervention: : Chorioretinal diseases — chorioretinal diseases including diabetic retinopathy, retinal vascular diseases, age-related macular degeneration (dry and wet), and retinal degeneration
+Link: https://clinicaltrials.gov/study/NCT02026843
+
+SUMMARY:
+
+## NCT03553186
+Topical Tranexamic Acid as a Adjunct to Intravenous Tranexamic Acid in Adult Spinal Deformity Surgery
+
+Intervention: : Tranexamic Acid 100 MG/ML — TXA lavage solution (200 cc sterile normal saline + 5 g tranexamic acid 100mg/ml (50cc)) will be poured into the surgical field and left in contact for five minutes. This will occur after instrumentation. Excess solution will be suctioned away using a non-cell saver suction.
+: Placebo — Placebo solution (200 cc sterile normal saline + placebo TXA ampule (50cc)) will be poured into the surgical field and left in contact for five minutes. This will occur after pedicle screw instrumentation. Excess solution will be suctioned away using a non-cell saver suction.
+Link: https://clinicaltrials.gov/study/NCT03553186
+
+SUMMARY:
+
+## NCT04237675
+Assessment of Risk of Postoperative Relapses in Patients With Multiple Sclerosis; an Observational Study
+
+Intervention: : surgery and anesthesia — patients with MS who received general or regional anesthesia for a surgery or labor
+Link: https://clinicaltrials.gov/study/NCT04237675
+
+SUMMARY:
+
+## NCT02065921
+Swiss Chronic Obstructive Pulmonary Disease (COPD) Management Cohort COPD-Management: Eine Klinisch-epidemiologische Verlaufsbeobachtung in Hausarztpraxen
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02065921
+
+SUMMARY:
+
+## NCT02200276
+Influenza Immunization in Adults Over Age 75
+
+Intervention: : Influenza
+Link: https://clinicaltrials.gov/study/NCT02200276
+
+SUMMARY:
+
+## NCT03460379
+Bariatric Surgery and Pharmacokinetics Escitalopram: BAR-MEDS Escitalopram
+
+Intervention: : Escitalopram — Patients are tested for their normal prescription escitalopram medication
+Link: https://clinicaltrials.gov/study/NCT03460379
+
+SUMMARY:
+
+## NCT03017118
+A Randomized Controlled Trial Using Turmeric for Patients With Basal Joint Arthritis
+
+Intervention: : Turmeric — Subjects will receive turmeric (100 mg pastille) 3 times per day for 6 weeks.
+: Placebo — Subjects in the control group will receive a placebo 3 times per day for 6 weeks.
+Link: https://clinicaltrials.gov/study/NCT03017118
+
+SUMMARY:
+
+## NCT04330846
+Prospective Multicenter Randomized Comparative Study of the Treatment of de Novo Stenosis in Crohn's Disease. Endoscopic Treatment (Self-expanding Metal Prosthesis/Ballon Dilation) vc Surgical Resection (ENDOCIR STUDY)
+
+Intervention: : Surgical resection — The type of endoscopic treatment will be initially with EBD and if a failure treatment occurred then a SEMS will be placed.
+Link: https://clinicaltrials.gov/study/NCT04330846
+
+SUMMARY:
+
+## NCT03990428
+A Study to Identify the Supportive Care Needs of Caregivers of Patients With Erdheim-Chester Disease and Other Histiocytic Diseases
+
+Intervention: : online surveys — Survey data about supportive care needs, mood, and the experience of IC's finding meaning and purpose in the caregiving experience.
+Link: https://clinicaltrials.gov/study/NCT03990428
+
+SUMMARY:
+
+## NCT02753335
+Clinical and Cerebral Changes Following Multifaceted Rehabilitation of Complex Regional Pain Syndrome: A Single-Case Experimental Design.
+
+Intervention: : Individualized CRPS Rehabilitation — The rehabilitation intervention combines Graded Motor Imagery (GMI) and tactile desensitization (TD) within a Psychologically Informed Care (PIC) framework. Treatment is individually tailored and adjusted according to the participant's needs, treatment response, and progression throughout the rehabilitation period.
+
+GMI includes left/right discrimination training, motor imagery, and mirror therapy. The components are introduced and progressed flexibly according to the participant's individual abilities and response to treatment.
+
+Tactile desensitization aims to reduce sensory hypersensitivity and improve tolerance of sensory input through repeated and gradually progressed tactile stimulation of the affected area using different materials and stimuli.
+
+The PIC framework integrates physical rehabilitation with psychological principles and strategies addressing cognitive, emotional, and behavioral factors relevant to pain, movement, and daily functioning. The specific treatment components
+Link: https://clinicaltrials.gov/study/NCT02753335
+
+SUMMARY:
+
+## NCT04084860
+The Role of Brief Potent Glutamatergic Modulation in Addressing Problem Drinking: a Randomized, Controlled Trial
+
+Intervention: : CI-581a — CI-581a during weeks 1 and 6 at 0.71 mg/kg
+: CI-581b — CI-581b during weeks 1 and 6 at 0.0125 mg/kg
+: MBRP — MBRP will help with maintaining use reduction/abstinence.In this trial, 3 sessions will occur in the first 2 weeks following the second infusion (weeks 6 and 7), while one session a week will be administered in the latter 5 weeks (weeks 8 through 12).
+: MET — MET may help with goal setting and enhancing engagement with MBRP. In this trial, a standard 5-week MET platform will be provided to individuals randomized to receive behavioral treatment, with an additional session after each infusion (7 sessions total).
+Link: https://clinicaltrials.gov/study/NCT04084860
+
+SUMMARY:
+
+## NCT03883711
+Acute Myocardial Infarction From Clinical Presentation to Strategy Treatment
+
+Intervention: : Database — Create a database containing clinical characteristic, clinical presentation, flow indexes and treatment of consecutive incident patients with ACS or myocardial injury.
+Link: https://clinicaltrials.gov/study/NCT03883711
+
+SUMMARY:
+
+## NCT03802773
+Cord Blood Transplantation With Myeloablative Conditioning and Post-transplant Cyclophosphamide in Patients With Hematological Malignancies (The COmPACt Study)
+
+Intervention: : CB transplantation — Myeloablative conditioning with post-transplant cyclophosphamide in patients receiving a matched CB transplant for hematological malignancies.
+Link: https://clinicaltrials.gov/study/NCT03802773
+
+SUMMARY:
+
+## NCT07984938
+Clinical Phenotype Identification in Extracorporeal Membrane Oxygenation-Supported Cardiogenic Shock
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT07984938
+
+SUMMARY:
+
+## NCT03752034
+Safety of Autologous Muscle Fiber Fragments for Improved Function of Rotator Cuff Musculature Following Rotator Cuff Repair
+
+Intervention: : Muscle Fiber Fragments (MFFs) — During the rotator cuff repair procedure, a biopsy of muscle will be taken from the pectoralis major and processed under sterile conditions in the operating room to obtain MFFs. The final product, composed of autologous MFFs in suspension, will be delivered via targeted injection into the muscle belly of the supraspinatus through the Naviaser Portal with visual guidance after rotator cuff repair is complete.
+Link: https://clinicaltrials.gov/study/NCT03752034
+
+SUMMARY:
+
+## NCT04448522
+A Multicenter Randomized Controlled Trial Comparing Reduced Dose With Regular Dose Intensity-modulated Radiotherapy for Chemotherapy Sensitive Stage II-III Nasopharyngeal Carcinoma
+
+Intervention: : reduced dosage IMRT — 1. Gemcitabine plus cisplatin induction chemotherapy: gemcitabine is injected intravenously at the dose of 1000 mg/m2 on the 1st and 8th day (within 30 minutes) for 3 cycles; cisplatin is injected intravenously at the dose of 80 mg/m2 on the 1st day, for 3 cycles. 1 cycles per 3 weeks.
+2. Concurrent cisplatin chemotherapy: cisplatin is given at a dose of 100 mg/m2 via a continuous intravenous infusion during radiotherapy and starts on the 1st day of radiotherapy for 2 cycles. 1 cycles per 3 weeks.
+3. IMRT: PTVnx：63.6Gy/30Fr/2.12Gy; PTVnd：63.6Gy/30Fr/2.12Gy; PTV1：54Gy/30Fr/1.8Gy; PTV2：49.2Gy/30Fr/1.64Gy
+: conventional dosage IMRT — 1. Gemcitabine plus cisplatin induction chemotherapy: gemcitabine is injected intravenously at the dose of 1000 mg/m2 on the 1st and 8th day (within 30 minutes) for 3 cycles; cisplatin is injected intravenously at the dose of 80 mg/m2 on the 1st day, for 3 cycles. 1 cycles per 3 weeks.
+2. Concurrent cisplatin chemotherapy: cisplatin is given at a dose of 100 mg/m2 via a continuous intravenous infusion during radiotherapy and starts on the 1st day of radiotherapy for 2 cycles. 1 cycles per 3 weeks.
+3. IMRT: PTVnx：69.96Gy/33Fr/2.12Gy; PTVnd：69.96Gy/33Fr/2.12Gy; PTV1：59.4Gy/33Fr/1.8Gy; PTV2：54Gy/33Fr/1.64Gy
+Link: https://clinicaltrials.gov/study/NCT04448522
+
+SUMMARY:
+
+## NCT04074863
+Norwegian Distal Ulna Resection vs. Replacement Study. A Prospective Randomized Multicenter Study
+
+Intervention: : Darrach — Surgical treatment of painful DRU osteoarthritis with resection of distal ulna
+: Prosthesis — Surgical treatment of painful DRU osteoarthritis with distal ulna replacement with Herbert implant
+Link: https://clinicaltrials.gov/study/NCT04074863
+
+SUMMARY:
+
+## NCT03936361
+STATINS USE IN INTRACEREBRAL HEMORRHAGE PATIENTS
+
+Intervention: : Statins — Statin drugs (already prescribed) at ICH onset will be either continued or discontinued by the participants following qualifying ICH
+Link: https://clinicaltrials.gov/study/NCT03936361
+
+SUMMARY:
+
+## NCT03587948
+Shanghai Children and Adolescent Diabetes Eye Study
+
+Intervention: : Diabetes mellitus — Children and adolescents who is diagnosed with diabetes will be involved in case-group, and others will be involved in control-group.
+Link: https://clinicaltrials.gov/study/NCT03587948
+
+SUMMARY:
+
+## NCT01515605
+Molecular Biological and Moleculargenetic Monitoring of Therapy After Kidney Transplantation
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01515605
+
+SUMMARY:
+
+## NCT04024293
+A Prospective Single Center Open Label Study Assessing Intraocular Pressure Measurements Using a Novel Sensing Contact Lens-based Device as Compared to Standard Tonometry, in Open Angle Glaucoma and Ocular Hypertensive Patients
+
+Intervention: : Goldfish (GF) — The GF lens (SCL) will be place on participant's eye for a 24h IOP recording session
+Link: https://clinicaltrials.gov/study/NCT04024293
+
+SUMMARY:
+
+## NCT03042962
+Brain Networks in Dystonia
+
+Intervention: : MRI — Functional and structural MRI of the brain will be conducted to identify disorder specific neural markers
+: Blood draw — Blood samples will be collected, the DNA will be extracted and banked for genetic studies
+Link: https://clinicaltrials.gov/study/NCT03042962
+
+SUMMARY:
+
+## NCT03280888
+Relevance of Peripheral Cells in the Pathophysiology of Chronic Myelomonocytic Leukemia (CMML)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03280888
+
+SUMMARY:
+
+## NCT02280733
+A Longitudinal, Real World, Observational Registry of Chronic Wounds and Ulcers and the Patients Who Have Them
+
+Intervention: : Usual care — advanced dressings, off-loading, venous ulcer compression, arterial screening
+Link: https://clinicaltrials.gov/study/NCT02280733
+
+SUMMARY:
+
+## NCT00912717
+The Pancreatic Adenocarcinoma Gene Environment Risk Study -A Prospective Cohort Study of Patients at Risk or Having Pancreatic Disease
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00912717
+
+SUMMARY:
+
+## NCT04184375
+Evaluation of Cognitive Stimulation on Dysexecutive Residual Symptoms in Bipolar Patients Over 65 Years of Age
+
+Intervention: : cognitive stimulation — Patients participate in one session per week according to the following schedule:
+
+* 2 sensory stimulation sessions: identify sensations, emotions, how to manage them.
+* 2 sessions on association, verbal fluency, and imagination: language as a tool for expression in the face of illness.
+* 2 voluntary attention sessions: improve daily attention.
+* 2 sessions of intellectual structuring: stimulating and maintaining memory, carrying out external activities.
+* 2 sessions of structuring through language: impact on social life.
+* 2 sessions stimulating the temporal and spatial landmarks: agenda, daily trips.
+Link: https://clinicaltrials.gov/study/NCT04184375
+
+SUMMARY:
+
+## NCT04389086
+Multicentre, Open-label, Randomised, Controlled, Parallel Arms Clinical Trial of Induction Chemotherapy Followed by Chemoradiotherapy Versus Chemoradiotherapy Alone as Neoadjuvant Treatment for Locally Recurrent Rectal Cancer - PelvEx II
+
+Intervention: : Combination drug — Induction chemotherapy consists of either three three-weekly cycles of CAPOX (oxaliplatin 130 mg/m2 BSA IV + capecitabine 1000 mg/m2 BSA, orally, twice daily) or four two-weekly cycles of FOLFOX (85 mg/m2 BSA of oxaliplatin IV + 400 mg/m2 BSA of leucovorin IV + 400 mg/m2 BSA of bolus 5-fluorouracil IV followed by 2400 mg/m2 BSA of continuous 5-fluorouracil IV). It is left to the discretion of the treating medical oncologist which of the two will be administered. In case of (previous) unacceptable toxicity (physician's discretion) to oxaliplatin, FOLFIRI may be prescribed. FOLFIRI (180 mg/m2 BSA of irinotecan IV + 400 mg/m2 BSA of leucovorin IV + 400 mg/m2 BSA of bolus 5-fluorouracil IV followed by 2400 mg/m2 BSA of continuous 5-fluorouracil IV) consists of four two-weekly cycles.
+
+If a patient has stable or responsive disease, induction chemotherapy will be continued with either one three-weekly cycle of CAPOX or two two-weekly cycles of FOLFOX/FOLFIRI.
+: Chemoradiotherapy — Concomitant chemotherapy agent: capecitabine
+
+Radiotherapy dose: full course radiotherapy consists of 25x2.0 or 28x1.8 Gy. In case of previous radiotherapy, the radiotherapy dose will consist of 15x2.0 Gy.
+: Surgery locally recurrent rectal cancer — Type of surgery depends on the location of the recurrence and involvement of adjacent structures and is left to the discretion of the operating surgeon.
+
+Intraoperative radiotherapy is optional.
+Link: https://clinicaltrials.gov/study/NCT04389086
+
+SUMMARY:
+
+## NCT04211753
+Effectiveness and Security Testing of a Mobile App (B·RIGHT) for Self-managing Emotional Crises in People With Borderline Personality Disorder: A Pragmatic Randomized Controlled Trial
+
+Intervention: : Treatment as usual (schema therapy) — weekly group psychotherapy and bimonthly individual psychotherapy
+: Mobile app — Medical device for crisis intervention
+Link: https://clinicaltrials.gov/study/NCT04211753
+
+SUMMARY:
+
+## NCT03907475
+DURVA+ : Evaluation of the Safety and Pharmacodynamics of Anti-PD-L1 Antibody Durvalumab in Combination With Chemotherapy in Patients With Advanced Solid Tumors
+
+Intervention: : Biopsy Procedure — Undergo tissue biopsy
+: Biospecimen Collection — Undergo blood sample collection
+: Capecitabine — Given PO
+: Carboplatin — Given IV
+: Computed Tomography — Undergo CT
+: Durvalumab — Given IV
+: Echocardiography Test — Undergo ECHO
+: Gemcitabine Hydrochloride — Given IV
+: Nab-paclitaxel — Given IV
+: Paclitaxel — Given IV
+: Pegylated Liposomal Doxorubicin Hydrochloride — Given IV
+Link: https://clinicaltrials.gov/study/NCT03907475
+
+SUMMARY:
+
+## NCT03858777
+Cardiomyocyte Specific Cell Free DNA as a Marker of Cardiac Sarcoidosis
+
+Intervention: : cell free DNA — All groups will have blood draws and cfDNA measured
+Link: https://clinicaltrials.gov/study/NCT03858777
+
+SUMMARY:
+
+## NCT03218345
+Multi-center Prospective Study on EUS-guided Radiofrequency Ablation for Solid Pancreatic Neoplasms
+
+Intervention: : EUS-guided RFA — EUS-guided RFA would be performed using a 19-gauge RFA electrode and a generator
+Link: https://clinicaltrials.gov/study/NCT03218345
+
+SUMMARY:
+
+## NCT04469764
+An Open Label Phase II Study of the Efficacy and Safety of Abemaciclib, a Cyclin Dependent Kinase (CDK4/6) Inhibitor in Selected Patients With Recurrent Ovarian or Endometrial Cancer
+
+Intervention: : Abemaciclib — Given PO
+: Anastrozole — Given PO
+: Letrozole — Given PO
+Link: https://clinicaltrials.gov/study/NCT04469764
+
+SUMMARY:
+
+## NCT04114994
+Longitudinal Cognitive Assessment by BoCA
+
+Intervention: : Boston Cognitive Assessment (BoCA) — The Boston Cognitive Assessment (BoCA) is a self-administered online test intended for longitudinal cognitive monitoring. BoCA uses random not-repeating tasks to minimize learning effects. BoCA was developed to evaluate the effects of treatment in longitudinal clinical trials and available gratis to individuals and professionals.
+
+BoCA includes eight subtests in the following domains: Memory/Immediate Recall, Memory/Delayed Recall, Executive function/ Visuospatial, Executive function/ Mental rotation, Attention, Mental math, Language/Prefrontal Synthesis, and Orientation. The maximum total score is 30. Higher score indicates better cognitive performance.
+
+After BoCA is completed, the domain scores and total score are provided immediately. Users will also receive an email with the link to the full report with progress charts.
+Link: https://clinicaltrials.gov/study/NCT04114994
+
+SUMMARY:
+
+## NCT03781531
+Identification of Novel Biomarkers to Aid in the Detection of Occult Cancer in Patients With Venous Thromboembolism
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03781531
+
+SUMMARY:
+
+## NCT03775837
+Effect of Panax Ginseng C.A. Mey Extract on Liver Function in Adults: a Randomized, Double-blinded, Placebo-controlled Trial
+
+Intervention: : Panax Ginseng C.A. Mey Extract group — This group takes Panax Ginseng C.A. Mey Extract for 8 weeks
+: Placebo group — This group takes placebo for 8 weeks
+Link: https://clinicaltrials.gov/study/NCT03775837
+
+SUMMARY:
+
+## NCT03403699
+Human iPSC for Repair of Vasodegenerative Vessels in Diabetic Retinopathy
+
+Intervention: : Generation of inducible pluripotent stem cells — Generation of inducible pluripotent stem cells from peripheral blood cells.
+Link: https://clinicaltrials.gov/study/NCT03403699
+
+SUMMARY:
+
+## NCT02523118
+A Prospective, Multicenter Study to Compare and Validate Endoscopic, Histologic, Molecular, and Patient-Reported Outcomes in Pediatric and Adult Patients With Eosinophilic Esophagitis (EoE), Gastritis (EoG), Enteritis (EoN) and Colitis (EoC)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02523118
+
+SUMMARY:
+
+## NCT03298243
+Augmenting Kinesthetic Feedback to Improve Hemiparetic Arm Control After Stroke
+
+Intervention: : Vibrotactile stimulation — Non-invasive, computer-controlled miniature tendon vibrators, similar to those used in off-the-shelf activity monitors.
+Link: https://clinicaltrials.gov/study/NCT03298243
+
+SUMMARY:
+
+## NCT04222062
+A Randomized Trial Evaluating GLIADEL Compared to Stereotactic Radiosurgery in Subjects With Metastatic Brain Disease
+
+Intervention: : Carmustine 7.7Mg Wafer — GLIADEL wafers will be placed to cover tumor bed immediately after tumor removal.
+Link: https://clinicaltrials.gov/study/NCT04222062
+
+SUMMARY:
+
+## NCT01515904
+Evaluation of the SickKids Team Obesity Management Program (STOMP)
+
+Intervention: : STOMP Clinic — A new interdisciplinary clinic (STOMP) was created to provide care for children and adolescents with severe 'complex' obesity. As part of the program, a subset of adolescents undergo bariatric surgery. The core elements include an interdisciplinary team, frequent visits, individualized care plans for medically-complex adolescents) and building on other aspects, such as increased psychosocial intervention; involvement of a "key worker" (nurse practitioner) to support families; provision of continuity of care with other health providers in all settings, community services and schools; a more diverse patient population; and group support sessions.
+Link: https://clinicaltrials.gov/study/NCT01515904
+
+SUMMARY:
+
+## NCT04520217
+Pilot Studies Testing Use of Topical Imipramine in Reducing Ultraviolet B Induced Microvesicle Particle Release in Photosensitive Subjects
+
+Intervention: : 4% Imipramine Cream — 4% Imipramine Cream
+: Base Cream — Base Cream
+Link: https://clinicaltrials.gov/study/NCT04520217
+
+SUMMARY:
+
+## NCT00091871
+A Longitudinal Study of Familial Hypereosinophilia (FE): Natural History and Markers of Disease Progression
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00091871
+
+SUMMARY:
+
+## NCT04117685
+A Prospective, Global Hip Dysplasia Registry with Follow-up to Skeletal Maturity: an Analysis of Risk Factors, Screening Practices and Treatment Outcomes
+
+Intervention: : Observational — All groups will undergo observational data collection. No interventions will be made to patient care.
+Link: https://clinicaltrials.gov/study/NCT04117685
+
+SUMMARY:
+
+## NCT02727803
+Personalized NK Cell Therapy in CBT
+
+Intervention: : Allogeneic Natural Killer Cell Line NK-92 — Given IV
+: Anti-Thymocyte Globulin — Given IV
+: Busulfan — Given IV
+: Clofarabine — Given IV
+: Cyclophosphamide — Given IV
+: Fludarabine Phosphate — Given IV
+: Laboratory Biomarker Analysis — Correlative studies
+: Melphalan — Given IV
+: Rituximab — Given IV
+: Total-Body Irradiation — Undergo total body irradiation
+: Umbilical Cord Blood Transplantation — Undergo umbilical cord blood transplantation
+Link: https://clinicaltrials.gov/study/NCT02727803
+
+SUMMARY:
+
+## NCT04460235
+Immunogénicité de la Vaccination Anti-pneumococcique (PCV13+PPV23 Versus PREVENAR20) Dans le Lymphome Chez l'Adulte
+
+Intervention: : Prevenar 13 + Pneumovax 23 — Cohort study A before modification of vaccination national guidelines
+: PREVENAR20 — Health authorities changed guidelines to recommend one injection of PREVENAR20 instead of the 2-vaccine scheme general practitioners are usually in charge of this vaccination.
+
+Cohort study B
+Link: https://clinicaltrials.gov/study/NCT04460235
+
+SUMMARY:
+
+## NCT04356664
+Benefit of Gonadotropin-releasing Hormone (GnRH) Agonist Before Frozen Embryo Transfer in Patients With Endometriosis and / or Adenomyosis: Randomized Prospective Study
+
+Intervention: : GnRH agonist — One or two intramuscular injections of Decapeptyl 3 mg
+Link: https://clinicaltrials.gov/study/NCT04356664
+
+SUMMARY:
+
+## NCT03851627
+52 Week RCT to Investigate the Effect of Testosterone Undecanoate vs Placebo on Intrahepatic Fat Content in Obese/Overweight Men With T2DM/Prediabetes and Hypogonadism and Subsequent 108 Week Open Label Phase to Investigate Effects on Cardiometabolic Parameters
+
+Intervention: : Testosterone Undecanoate — 1000mg/4ml i.m. initial, after 6 weeks, every 10 weeks thereafter
+: Placebo — Placebo Arm
+Link: https://clinicaltrials.gov/study/NCT03851627
+
+SUMMARY:
+
+## NCT03426579
+Correlation Between Sedation Depth Monitoring and Reflexes During Intravenous Anesthesia With Dexmedetomidine and Remifentanil in Children Undergoing Direct Laryngoscopy for Surgical Procedures
+
+Intervention: : NeuroSENSE ®in children — Before induction of anesthesia NeuroSENSE ® monitoring will be applied to all subjects.General anesthesia with dexmedetomidine and remifentanil is titrated based on the evaluation of respiratory clinical signs (cough, spasm, movement) and immobility of the vocal cords. The anesthesiologist performing anesthesia will be blinded for the Wavelet-based Anesthetic Value for Central Venous System (WAVCNS) index assessed by NeuroSENSE ® and will adjust dexmedetomidine according to clinical signs, which is standard of care. Retrospectively data obtained by NeuroSENSE ® will be compared to evaluate whether they are useful in predicting upcoming unwanted airway reflexes.
+Link: https://clinicaltrials.gov/study/NCT03426579
+
+SUMMARY:
+
+## NCT03681561
+Phase I/II Study of Nivolumab in Combination With Ruxolitinib in Relapsed or Refractory Classical Hodgkin Lymphoma
+
+Intervention: : Ruxolitinib — Phase I: Ruxolitinib at assigned dose\* twice daily by mouth begin Day 1 and continuing daily until study treatment stop.
+
+* Dose Levels:
+
+  1. (starting) : 10mg twice daily 2: 15mg twice daily 3: 20mg: twice daily
+
+Phase II: Ruxolitinib 20mg twice daily by mouth begin Day 1 and continuing daily until study treatment stop.
+: Nivolumab — Nivolumab 480 mg IV every 4 weeks (Day 1) Until disease progression, unacceptable toxicity, patient refusal or a maximum of 2 years
+Link: https://clinicaltrials.gov/study/NCT03681561
+
+SUMMARY:
+
+## NCT04105270
+A Randomized Double Blind Phase II Trial of Restorative Microbiota Therapy (RMT) in Combination With Durvalumab (MEDI4736) and Chemotherapy in Untreated Patients With Advanced or Metastatic Adenocarcinoma Non-Small Cell Lung Cancer
+
+Intervention: : Oral Restorative Microbiota Therapy (RMT) Capsules — Patients with PD-L1 TC expression will receive sixteen doses of oral RMT capsules weekly
+: Durvalumab 1500 mg IV — Patients with PD-L1 TC expression receive durvalumab 1500 mg IV every 4 weeks (Q4W) until disease progression or for a maximum of two years from the 1st dose of durvalumab
+: Cisplatin/pemetrexed or Carboplatin/pemetrexed — Patients with PD-L1 TC receive cisplatin/pemetrexed or carboplatin/pemetrexed given every 3 weeks (Q3W) for 4 cycles followed by pemetrexed maintenance given Q3W
+: Placebo — Sixteen doses of oral placebo capsules given weekly
+Link: https://clinicaltrials.gov/study/NCT04105270
+
+SUMMARY:
+
+## NCT03587480
+Total Mesorectal Excision(TME) With Lateral Lymph Node Dissection Versus TME After Neoadjuvant Chemo-radiotherapy of Lower Rectal Cancer With Suspected Local Lymph Node Metastasis
+
+Intervention: : TME+LLND — patients in TME+LLND group receive Lateral Lymph Node Dissection (LLND) after Total Mesorectal Excision(TME)
+: TME+nCRT — patients in TME+nCRT group receive Neoadjuvant Chemo-radiotherapy (nCRT) before Total Mesorectal Excision(TME)
+Link: https://clinicaltrials.gov/study/NCT03587480
+
+SUMMARY:
+
+## NCT02038166
+Chloride Secretagogues for Acquired CFTR Dysfunction in Chronic Rhinosinusitis (NPD Protocol)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02038166
+
+SUMMARY:
+
+## NCT04219254
+A Phase 1/2a Clinical Trial of BI-1206, a Monoclonal Antibody to CD32b (FcγRIIB), in Combination With Pembrolizumab in Subjects With Advanced Solid Tumors
+
+Intervention: : BI1206 — BI-1206 administrated either IV or SC every third week. Pembrolizumab 200mg administered IV every third week as a fixed dose will be used in Phase 1 and IIa.
+
+The mTPI2 Design will be used for both the IV and SC cohorts. ivRP2D and scRP2D to be used in Phase
+Link: https://clinicaltrials.gov/study/NCT04219254
+
+SUMMARY:
+
+## NCT00992901
+Hormonal and Neural Control of Insulin Secretion Following Gastric Bypass Surgery
+
+Intervention: : Exendin-(9-39) — A physiological study to evaluate the role of GLP-1 signaling in glucose tolerance and insulin secretion
+: Atropine — A physiological study to evaluate the effect of neural activation on insulin secretion and glucose metabolism
+: GLP-1 and GIP — A physiological study to evaluate the beta-cell sensitivity to different doses of exogenous gut hormones
+Link: https://clinicaltrials.gov/study/NCT00992901
+
+SUMMARY:
+
+## NCT00588562
+Rare Kidney Stone Consortium Registry for Hereditary Kidney Stone Diseases
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00588562
+
+SUMMARY:
+
+## NCT04104126
+Blood Flow Restriction Therapy in Achilles Injury
+
+Intervention: : Standard of Care Physical Therapy — Will receive standard of care physical therapy
+: Blood flow restriction — Blood flow restriction therapy is a blood pressure cuff placed around the desired limb with a handheld device that controls the pressure exerted by the cuff. The cuff is placed around the desired limb before a specific exercise, the physical therapist determines the appropriate pressure and time, and the patient completes the exercise as they normally would. The monitor determines the limb occlusion pressure and has an automatic timer that will deflate after the specified time has elapsed.
+Link: https://clinicaltrials.gov/study/NCT04104126
+
+SUMMARY:
+
+## NCT01869530
+TARGet Kids!: Measuring Nutrition in Young Preschool Children in the Primary Care Practice Setting
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01869530
+
+SUMMARY:
+
+## NCT04042844
+A Phase 2, Double-Blind, Controlled, Randomized Study to Evaluate the Safety and Preliminary Efficacy of a Single Dose Intradiscal Injection of BRTX-100 for Patients With Chronic Lumbar Disc Disease (cLDD)
+
+Intervention: : BRTX-100 — Hypoxic cultured mesenchymal stem cells (MSCs) from autologous bone marrow with autologous platelet lysate.
+: Saline — Sodium Chloride (0.9%) intravenous infusion preparation is a sterile and non-pyrogenic solution
+Link: https://clinicaltrials.gov/study/NCT04042844
+
+SUMMARY:
+
+## NCT03932903
+Using Real Time Mobile Health Approaches to Understand and Promote Oral Chemotherapy Adherence in Adolescents and Young Adults With Leukemia
+
+Intervention: : ADAPTS (ADherence Assessments and Personalized Timely Support). — ADAPTS is a mobile app intervention that integrates contextually-tailored mobile messages and decision rules about when to deliver the messages, with the ultimate goal of improving oral chemotherapy adherence in AYAs with acute lymphoblastic leukemia and lymphoma. AYA participants will be micro-randomized to receive messages on some days that are adapted to their current characteristics (e.g., mood, pain, location) and designed to promote adherence, and no messages (no intervention) on other days. Other features in the app include a medication calendar that syncs with the electronic medication monitor (eCAP) to track daily adherence. A caregiver version of ADAPTS is also available, providing daily surveys (but no randomized mobile messages) and the medication calendar so that dyads can mutually track adherence.
+Link: https://clinicaltrials.gov/study/NCT03932903
+
+SUMMARY:
+
+## NCT02994433
+NMDA Receptor Antagonist Nitrous Oxide Targets Affective Brain Circuits
+
+Intervention: : Nitrous Oxide — Nitrous oxide, an odorless, colorless gas typically used as an induction agent for general anesthesia or for dental sedation, is a known N-methyl-D-aspartate (NMDA) antagonist. It will be given at 50% nitrous oxide/50% oxygen in this study.
+: Placebo gas — Placebo gas given at 50% nitrogen \[inert\]/50% oxygen.
+: MRI — MRIs done on all participants, this is a tool we are using to measure outcomes. No treatment is from an MRI.
+Link: https://clinicaltrials.gov/study/NCT02994433
+
+SUMMARY:
+
+## NCT03829254
+A Phase I/II, Open-label, Dose-escalation and Expansion Study to Assess the Safety, Pharmacokinetics and Clinical Activity of NUC-7738, a Nucleotide Analogue, in Patients With Advanced Solid Tumours and Lymphoma
+
+Intervention: : NUC-7738 — NUC-7738
+: Pembrolizumab — Pembrolizumab
+Link: https://clinicaltrials.gov/study/NCT03829254
+
+SUMMARY:
+
+## NCT01577251
+Registry and Biosample Repository
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01577251
+
+SUMMARY:
+
+## NCT02127398
+Fecal Microbiota Transplantation in Refractory Clostridium Difficile Colitis
+
+Intervention: : fecal microbiota — fecal microbiota in capsule form
+Link: https://clinicaltrials.gov/study/NCT02127398
+
+SUMMARY:
+
+## NCT03152617
+BASUN - Risks for Malnutrition, Metabolic Bone Disease and Impaired Oral Health After Obesity Treatment - Interaction With Gastrointestinal Microbiota, Psychiatric Morbidity and Socioeconomics
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03152617
+
+SUMMARY:
+
+## NCT03921931
+Assessment of Retinal Photoreceptor Outer Segment Length With Optical Coherence Tomography Before and After Light Stimulation - a Pilot Study
+
+Intervention: : White light stimulation — Stimulation of the retina with white light
+Link: https://clinicaltrials.gov/study/NCT03921931
+
+SUMMARY:
+
+## NCT00411060
+Orthopaedic Data Bank; Collection and Storage of Data Relating to Orthopaedic Disorders
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00411060
+
+SUMMARY:
+
+## NCT04073966
+Magnetic Resonance Imaging Biomarkers for Radiation-Induced Neurocognitive Decline Following Stereotactic Radiosurgery of Newly Diagnosed Brain Metastases: An Observational Pilot Study
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04073966
+
+SUMMARY:
+
+## NCT03923101
+The Homburg Keratoconus Center (HKC) - a Keratoconus Observation Study
+
+Intervention: : Topographic, tomographic and biomechanical analysis. — The study is based upon data obtained during routine medical follow-ups using
+
+1. the Pentacam high resolution (Oculus, Wetzlar, Germany)
+2. the Corvis ST (Oculus, Wetzlar, Germany)
+3. the Anterior-Segment Optical Coherence Tomograph (AS-OCT) Casia 2 (Tomey, Nagoya, Japan)
+4. the Ocular Response Analyzer (Reichert Technologies, New York, USA).
+Link: https://clinicaltrials.gov/study/NCT03923101
+
+SUMMARY:
+
+## NCT00267501
+Eosinophils and Inflammation, an Expanded Study
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00267501
+
+SUMMARY:
+
+## NCT03807687
+Registry of Subjects Affected by Pancreatic Disease and Evaluated at the Pancreas Institute of Verona
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03807687
+
+SUMMARY:
+
+## NCT02797717
+An International, Multicentre, Randomised Controlled Trial. Treatment for Classical Hodgkin Lymphoma in Children and Adolescents Standard Treatment (Chemotherapy and RT) Compared With Experimental Treatment (Chemotherapy Without RT or Restricted to RT)
+
+Intervention: : Radiotherapy: — All patients will have 2 "OPEA"cycles(chemotherapy cycle:Vincristine,Etoposide,Prednisone,doxorubicin) ,After assignment ( by randomization) to one of the arms the patient will be treated accordingly . response assessment will be done after "OPEA" cycles (ERA) and after cycles of "copdac 28" or DECOPDAC 21(LRA).according to the assessments results patients will have radiotherapy or not.
+: Vincristine — ARM A and ARM B
+: Etoposide — ARM B , 100mg/m2/day
+: Prednisone — ARM A and ARM B , 40mg/m2/day p.o
+: Doxorubicin — ARM B , 25mg/m2
+: Dacarbazine — ARM A and ARM B , 250mg/m2 i.v
+: Cyclophosphamide — ARM A and ARM B , 625mg/m2 i.v
+Link: https://clinicaltrials.gov/study/NCT02797717
+
+SUMMARY:
+
+## NCT04440514
+Endoscopic Preperitoneal Parastomal Hernia Repair (ePauli Repair)
+
+Intervention: : endoscopic preperitoneal repair of parastomal hernia — repair of parastomal hernia after the Sugarbaker principle with TAR and preperitoneal mesh reinforcement
+Link: https://clinicaltrials.gov/study/NCT04440514
+
+SUMMARY:
+
+## NCT04416581
+A Multi-centre, Randomized, Double-Blind, Double-Dummy, Parallel-Group, Phase 4 Efficacy and Safety Study of P-CAB (Tegoprazan 50 mg Once Daily) Compared With PPI (Rabeprazole 20 mg Once Daily) to Reduce Upper Gastrointestinal Events Including Bleeding and Symptomatic Ulcer Disease
+
+Intervention: : PPI — rabeprazole 20mg + tegoprazan 50 mg placebo, once daily.
+: P-CAB 50 — tegoprazan 50 mg + rabeprazole 20mg placebo, once daily.
+Link: https://clinicaltrials.gov/study/NCT04416581
+
+SUMMARY:
+
+## NCT00753974
+Cardiovascular Biorepository
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00753974
+
+SUMMARY:
+
+## NCT02889003
+Combination Study of Pioglitazone and Tyrosine Kinase Inhibitors (TKIs) in Chronic Myeloid Leukemia Patients After Failure of a First TKIs Discontinuation Attempt in Order to Prepare a New Stop
+
+Intervention: : Pioglitazone + TKI
+Link: https://clinicaltrials.gov/study/NCT02889003
+
+SUMMARY:
+
+## NCT04187261
+Hip Fractures Surgical Management and Complications: Retrospective Study
+
+Intervention: : hip fracture surgeries — fixation or replacement
+Link: https://clinicaltrials.gov/study/NCT04187261
+
+SUMMARY:
+
+## NCT04454216
+GSD VI and GSD IX Natural History
+
+Intervention: : No intervention — This is an observational study that consists of data abstraction from patient medical records.
+Link: https://clinicaltrials.gov/study/NCT04454216
+
+SUMMARY:
+
+## NCT03663777
+Effects of 12 Weeks of Isometric Handgrip Training in Blood Pressure in Patients With Peripheral Artery Disease
+
+Intervention: : Isometric handgrip training — Intervention period will last 12 weeks. Experimental group will perform three sessions per week of home-based handgrip exercise. The exercise protocol will consist of eight sets of bilateral handgrip contraction of two minutes of isometric contraction, with 30% of maximum voluntary contraction, and two minutes of interval between sets. Patients will receive a diary to record the sessions and report difficulties during the training. The patients be recommended to increase daily physical activity levels, and weekly, there will be phone contacts with the patients to reinforce the exercise recommendations.
+: Control Group — Intervention period will last 12 weeks. Patients will be recommended to increase daily physical activity levels, and weekly, there will be phone contacts to reinforce the recommendations.
+Link: https://clinicaltrials.gov/study/NCT03663777
+
+SUMMARY:
+
+## NCT04258449
+DOvEEgene Fleur: New Uterine Sampling Tool
+
+Intervention: : DOvEEgene Fleur Sampling — Patients will undergo uterine sampling with DOvEEgene Fleur endometrial sampling device prior to surgical intervention, in addition to standard of care treatment.
+Link: https://clinicaltrials.gov/study/NCT04258449
+
+SUMMARY:
+
+## NCT03827941
+Auricular Transcutaneous Electrical Nerve Stimulation Treatment of Autism
+
+Intervention: : 1 Hz Auricular transcutaneous electrical nerve stimulation — High-functioning individuals with autism randomized to this group will receive 1 Hz tVNS stimulation for 30 minutes/day up to 5 times/week for 3 weeks.
+: 20 Hz Auricular transcutaneous electrical nerve stimulation — High-functioning individuals with autism randomized to this group will receive 1 Hz tVNS stimulation for 30 minutes/day up to 5 times/week for 3 weeks.
+Link: https://clinicaltrials.gov/study/NCT03827941
+
+SUMMARY:
+
+## NCT03659448
+Multicenter, Open-label, Randomized, Controlled, Parallel Arms Clinical Study on Performance of SGM-101, a Fluorochrome-labeled Anti-CEA Monoclonal Antibody, for Delineation of Primary/Recurrent Tumor and Metastases in Patients Undergoing Surgery for Colorectal Cancer
+
+Intervention: : SGM-101 — A fluorochrome-labeled anti-carcinoembryonic antigen (CEA) monoclonal antibody intraoperative imaging agent.
+Link: https://clinicaltrials.gov/study/NCT03659448
+
+SUMMARY:
+
+## NCT02988921
+MRI and CT Simulation in the Evaluation of Tumor Response and Target Volume Definition for Esophageal or Esophagogastric Cancer Patients Undergoing Chemoradiotherapy
+
+Intervention: : MRI and CT
+: Ratiotherapy
+: Paclitaxel, platinum-based drug
+Link: https://clinicaltrials.gov/study/NCT02988921
+
+SUMMARY:
+
+## NCT03916302
+Pulmonary Embolism WArsaw REgistry
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03916302
+
+SUMMARY:
+
+## NCT04055571
+Evaluation of Outcomes From Treatment of Benign or Malignant Pancreatic Diseases
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04055571
+
+SUMMARY:
+
+## NCT02912897
+An Open Single-center, Phase I Proof of Concept Trial to Assess the Safety and Feasibility of Adoptive Cell Therapy with Autologous EBV-specific Cytotoxic T Lymphocytes (CTL) in Patients with a First Clinical Episode Highly Suggestive of Multiple Sclerosis
+
+Intervention: : Cellular therapy with EBV specific autologous CTL infusion — CTL infusions at D0, M3 and M6
+Link: https://clinicaltrials.gov/study/NCT02912897
+
+SUMMARY:
+
+## NCT03854071
+Development of Novel Physiological CMR Methods in Health and Disease
+
+Intervention: : intravenous fluid challenge — Patients will undergo a receive a pre-load increasing stress test with intravenous fluids depending on tolerability
+Link: https://clinicaltrials.gov/study/NCT03854071
+
+SUMMARY:
+
+## NCT04197258
+Evaluation of the Impact of an Individual Peer Support Intervention for Stroke Patients When Returning Home: a Mixed Methods Pilot Study
+
+Intervention: : Peer support — The intervention studied is the psycho-social support by a peer-helper to the patients and their main informal caregiver during the return home following a stay in rehabilitation center for a stroke.
+
+Peer support intervention will be based on evidence, Bandura's social learning and social support theory, and the results of our ongoing study of the needs of patients and their caregivers as a result of returning home (Stroke69). It will include a meeting before the discharge and a regular follow-up for 6 months (face-to-face meetings, virtual or by phone), adapted to the needs of the patient and his caregiver, taking into account the social environment and in connection with the devices existing sanitary and social.
+Link: https://clinicaltrials.gov/study/NCT04197258
+
+SUMMARY:
+
+## NCT02688959
+A Feasibility/Pilot Trial of a Motor Attention Training Intervention for College Students With ADHD
+
+Intervention: : Tai Chi
+: Exercise
+Link: https://clinicaltrials.gov/study/NCT02688959
+
+SUMMARY:
+
+## NCT02859402
+Allogeneic Stem Cell Transplantation With 3-days Busulfan Plus Fludarabine as Conditioning in Patients With Relapsed or Refractory T-, NK/T-cell Lymphomas
+
+Intervention: : Busulfan — intravenous, 3.2 mg/kg + 5% DW (the diluent quantity should be 10 times the volume of Busulfan, so that the final concentration of busulfan becomes approximately 0.5 mg/mL), once daily for 3 hours for 3 days (days -7 to -5)
+: Fludarabine — intravenous, 30 mg/m2 + 5% DW 100㎖, over 1 hour once daily for 6 days (days -8 to -3)
+Link: https://clinicaltrials.gov/study/NCT02859402
+
+SUMMARY:
+
+## NCT01617382
+Register With Data From Patients With the Diagnosis of a Peritoneal Surface Malignancy, for Which Cytoreductive Surgery and Hyperthermic Intra-Peritoneal Chemotherapy (HIPEC) is Performed
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01617382
+
+SUMMARY:
+
+## NCT03978078
+Development of a Prospective Clinicobiological Database in Metastatic Digestive Cancers
+
+Intervention: : Biological collection — \- Blood samples collected at different times : Before treatment, during treatment (approximately every other month) through the end of treatment
+Link: https://clinicaltrials.gov/study/NCT03978078
+
+SUMMARY:
+
+## NCT04232085
+Regenerative Medicine to Restore Hematopoiesis and Immune Function in Immunodeficiencies and Inherited Bone Marrow Failures
+
+Intervention: : Alemtuzumab — Preparative regimen
+: Fludarabine — Preparative regimen
+: Melphalan — Preparative regimen
+: Low Dose Total Body Irradiation — Preparative regimen
+: Cyclophosphamide — GVHD prophylaxis
+: Tacrolimus — GVHD prophylaxis
+: Mycophenolate Mofetil — GVHD prophylaxis
+Link: https://clinicaltrials.gov/study/NCT04232085
+
+SUMMARY:
+
+## NCT02275286
+Phase I-II Prospective Trial, Multicenter, Open Label, Exploring the Combination of Trabectedin Plus Radiotherapy in Soft Tissue Sarcoma Patients
+
+Intervention: : Trabectedin — Escalating or deescalating dose of 1.3 or 1.5mg/m2, i.v 24h, once every 3 weeks.
+
+Cohort A: unlimited cycles. Cohort B: 3 cycles. Cohort C: 3 cycles. Cohort D: cycles of trabectedin will be provided and patients will subsequently be evaluated for surgery.
+: Radiotherapy — 3D conformal radiotherapy (3D-CRT) or intensity modulated radiotherapy (IMRT) providing: Cohort A: 30Gy in 10 fractions (3Gy/fraction). Cohort B: 45Gy in 25 fractions (1.8Gy/fraction). Cohort C: 45Gy in 25 fractions (1.8Gy/fraction). Cohort D: 45Gy in 25 fractions (1.8Gy/fraction).
+Link: https://clinicaltrials.gov/study/NCT02275286
+
+SUMMARY:
+
+## NCT04258449
+DOvEEgene Fleur: New Uterine Sampling Tool
+
+Intervention: : DOvEEgene Fleur Sampling — Patients will undergo uterine sampling with DOvEEgene Fleur endometrial sampling device prior to surgical intervention, in addition to standard of care treatment.
+Link: https://clinicaltrials.gov/study/NCT04258449
+
+SUMMARY:
+
+## NCT02275286
+Phase I-II Prospective Trial, Multicenter, Open Label, Exploring the Combination of Trabectedin Plus Radiotherapy in Soft Tissue Sarcoma Patients
+
+Intervention: : Trabectedin — Escalating or deescalating dose of 1.3 or 1.5mg/m2, i.v 24h, once every 3 weeks.
+
+Cohort A: unlimited cycles. Cohort B: 3 cycles. Cohort C: 3 cycles. Cohort D: cycles of trabectedin will be provided and patients will subsequently be evaluated for surgery.
+: Radiotherapy — 3D conformal radiotherapy (3D-CRT) or intensity modulated radiotherapy (IMRT) providing: Cohort A: 30Gy in 10 fractions (3Gy/fraction). Cohort B: 45Gy in 25 fractions (1.8Gy/fraction). Cohort C: 45Gy in 25 fractions (1.8Gy/fraction). Cohort D: 45Gy in 25 fractions (1.8Gy/fraction).
+Link: https://clinicaltrials.gov/study/NCT02275286
+
+SUMMARY:
+
+## NCT03827941
+Auricular Transcutaneous Electrical Nerve Stimulation Treatment of Autism
+
+Intervention: : 1 Hz Auricular transcutaneous electrical nerve stimulation — High-functioning individuals with autism randomized to this group will receive 1 Hz tVNS stimulation for 30 minutes/day up to 5 times/week for 3 weeks.
+: 20 Hz Auricular transcutaneous electrical nerve stimulation — High-functioning individuals with autism randomized to this group will receive 1 Hz tVNS stimulation for 30 minutes/day up to 5 times/week for 3 weeks.
+Link: https://clinicaltrials.gov/study/NCT03827941
+
+SUMMARY:
+
+## NCT03659448
+Multicenter, Open-label, Randomized, Controlled, Parallel Arms Clinical Study on Performance of SGM-101, a Fluorochrome-labeled Anti-CEA Monoclonal Antibody, for Delineation of Primary/Recurrent Tumor and Metastases in Patients Undergoing Surgery for Colorectal Cancer
+
+Intervention: : SGM-101 — A fluorochrome-labeled anti-carcinoembryonic antigen (CEA) monoclonal antibody intraoperative imaging agent.
+Link: https://clinicaltrials.gov/study/NCT03659448
+
+SUMMARY:
+
+## NCT02988921
+MRI and CT Simulation in the Evaluation of Tumor Response and Target Volume Definition for Esophageal or Esophagogastric Cancer Patients Undergoing Chemoradiotherapy
+
+Intervention: : MRI and CT
+: Ratiotherapy
+: Paclitaxel, platinum-based drug
+Link: https://clinicaltrials.gov/study/NCT02988921
+
+SUMMARY:
+
+## NCT03916302
+Pulmonary Embolism WArsaw REgistry
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03916302
+
+SUMMARY:
+
+## NCT04055571
+Evaluation of Outcomes From Treatment of Benign or Malignant Pancreatic Diseases
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04055571
+
+SUMMARY:
+
+## NCT02912897
+An Open Single-center, Phase I Proof of Concept Trial to Assess the Safety and Feasibility of Adoptive Cell Therapy with Autologous EBV-specific Cytotoxic T Lymphocytes (CTL) in Patients with a First Clinical Episode Highly Suggestive of Multiple Sclerosis
+
+Intervention: : Cellular therapy with EBV specific autologous CTL infusion — CTL infusions at D0, M3 and M6
+Link: https://clinicaltrials.gov/study/NCT02912897
+
+SUMMARY:
+
+## NCT04282356
+Intensive Intraperitoneal Therapy in Advanced Ovarian Cancer Combining Cytoreductive Surgery With Hyperthermic Intraperitoneal Chemotherapy (HIPEC) and Postoperative Intraperitoneal Chemotherapy (IPC)
+
+Intervention: : Intraperitoneal chemotherapy during surgery — During interval surgery the patient will undergo HIPEC (Cisplatin 100mg/m2, 1h 30 infusions with sodium thiosulfate renal protection). They will then receive postoperative IPC i.e intravenous and intraperitoneal administration (IV Paclitaxel, 135mg/m2 on D1, IP Carboplatin, AUC 6 on D1, and IP Paclitaxel, 60mg/m2 on D8) with at least 3 courses performed (up to 4-6 allowed).
+Link: https://clinicaltrials.gov/study/NCT04282356
+
+SUMMARY:
+
+## NCT03294889
+ONE-SHOT - Single Shot Radiotherapy for Localized Prostate Cancer. A Multicenter, Single Arm, Phase I/II Trial
+
+Intervention: : Stereotactic body radition (SBRT) — Ultra-hypofractionated single-fraction SBRT with urethra-sparing with image-guidance and intra-fractional control motion with the Calypso® system.
+
+* 19 Gy in a single fraction to the whole prostate gland ± proximal seminal vesicles
+* 17 Gy in a single fraction to the urethra planning-risk volume (PRV)
+Link: https://clinicaltrials.gov/study/NCT03294889
+
+SUMMARY:
+
+## NCT03589183
+Discovery of Gut Microbial Signatures in Inflammatory Bowel Disease
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03589183
+
+SUMMARY:
+
+## NCT04110730
+The Influence of 3D Printed Prostheses on Neural Activation Patterns of the Primary Motor Cortex in Children With Unilateral Congenital Upper-limb Reductions
+
+Intervention: : 3D Printed Upper-limb Prosthesis — The fingers and thumb were made of polylactic acid polymer manufactured using industrial 3D printers. The palm, socket, forearm brace, and leveraging structure were made of polylactic acid which has properties similar to thermoplastic that facilitate post manufacturing adjustments. Elastic cords placed inside the dorsal aspect of the fingers provided passive finger extension. Finger flexion was driven by non-elastic cords along the palmar surface of each finger and was activated through 20-30 degrees of wrist or elbow flexion.
+: Home Intervention — An occupational therapy student will perform 3 home visits a week and will direct a training protocol that consists of completing three trials of a series of 6 block building activities (i.e., block-stacking) for each hand separated by 30 seconds of rest (a total of 18 block building activities per hand). The block stacking activity consists in building a 4 block train, 3 cube bridge, 4 block wall, 3 block tower, 6 block steps, and 6 block pyramid. All subjects including the control group will perform the same home training protocol.
+Link: https://clinicaltrials.gov/study/NCT04110730
+
+SUMMARY:
+
+## NCT03230565
+A Prospective Comparison of Pain and Analgesia in Patients With Continuous Peripheral Nerve Block Catheters Using Continuous Infusion or Scheduled Bolus Infusion
+
+Intervention: : Ropivacaine — Patient will be given a continuous infusion of local anesthetic.
+: Ropivacaine — Patient will be given a scheduled intermittent bolus of local anesthetic.
+Link: https://clinicaltrials.gov/study/NCT03230565
+
+SUMMARY:
+
+## NCT03073278
+Phase I Feasibility Trial of Stereotactic Re-irradiation of Prostate Cancer Recurrence Within the Definitively Irradiated Prostate
+
+Intervention: : Stereotactic Body Radiotherapy — Each group will have different dose of stereotactic body radiotherapy (SBRT). Depending on which group patients are in.
+Link: https://clinicaltrials.gov/study/NCT03073278
+
+SUMMARY:
+
+## NCT03555903
+Quality of Life and Fertility of Patient With Deep Surgical Endometriosis: a Prospective Cohort
+
+Intervention: : Endometriosis cohort — The investigator record data on risks factors, symptoms (pain), quality of life (using standardized quality of life questionnaires), infertility history, and management of the disease with a 5-years follow up.
+
+Different surgical procedures exist to treat DIE and are they are described in the database, to allow comparison.
+Link: https://clinicaltrials.gov/study/NCT03555903
+
+SUMMARY:
+
+## NCT04442646
+Role of "Asthma School" in Disease Management
+
+Intervention: : multidisciplinary lessons — the multidisciplinary lessons will be conducted by study staff, formed by pneumologist, nurse, biologist and respiratory therapist once a week within 1 month after randomization. Study staff will deal with the following topics: asthma physiopathology, recognition of asthma symptoms and exacerbation, educational interventions on therapy and device, nutritional counselling if necessary. Patients will receive a paper diary for symptoms and an expiratory pick flow meter (PFM) to be done twice a day
+Link: https://clinicaltrials.gov/study/NCT04442646
+
+SUMMARY:
+
+## NCT04093466
+A Phase 1, Multicenter, Open-label, Dose Escalation/expansion Study Evaluating the Safety, Pharmacokinetics and Preliminary Efficacy of CX1003 (Kanitinib) in the Patients with Relapsed Advanced or Metastatic Solid Tumors
+
+Intervention: : CX1003 — Oral dose A 4-day single dose period, followed by a period of daily-dose in continuous 28-day treatment cycle (the 1st cycle) or 21-day treatment cycles (the 2nd cycle and beyond) Dosage range: 25 mg, 50mg, 75mg, 100mg,125mg,150mg,175mg
+Link: https://clinicaltrials.gov/study/NCT04093466
+
+SUMMARY:
+
+## NCT03853915
+FDG-PET and Circulating HPV in Patients With Cervical Cancer Treated With Definitive Chemoradiation (II)
+
+Intervention: : [18-F]- FDG - PET — \[F-18\]-FDG Injection is an intravenous diagnostic radiopharmaceutical used for Positron Emission Tomography. While this is not the subject of investigation in this study, \[F-18\]-FDG will be used in the PET imaging assessment of study participants during their 3 month follow-up post-treatment.
+Link: https://clinicaltrials.gov/study/NCT03853915
+
+SUMMARY:
+
+## NCT00001727
+Screening and Natural History of Patients With Polyostotic Fibrous Dysplasia and the McCune-Albright Syndrome
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00001727
+
+SUMMARY:
+
+## NCT00344188
+Host Response to Infection and Treatment in Leishmania Infection of Humans
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00344188
 
 SUMMARY:
 

@@ -2795,14 +2795,6 @@ Link: https://clinicaltrials.gov/study/NCT06520410
 
 SUMMARY: Children needing surgery inside the back of the eye have small eyes that can be hard to operate on with standard tools. This study tests a shorter 18 mm instrument designed for pediatric eye surgery to see whether it is safe and effective.
 
-## NCT06520566
-Holistic Care Partners: A Black Woman-led Nurse Navigation Program to Improve Care, Reduce Harm, and Enhance Perinatal Wellbeing for Black Birthing People
-
-Intervention: : Holistic care partner perinatal nurse navigation — The nurse navigators assess patient medical, social, and structural needs at enrollment, 20-, 28-, and 36-weeks gestation; and at 1-week, and 3, 6, and 9 months postpartum. They provide coordination, support, and referrals, and enhanced communication with or escalate concerns to the primary physician as indicated. The nurse navigator tailors additional visits to the individual needs of the patients (for example, managing comorbidities, social isolation, breastfeeding support). Participants also have access to a Black woman-led support group during pregnancy and the first postpartum year, and access to Black woman-led childbirth and lactation classes.
-Link: https://clinicaltrials.gov/study/NCT06520566
-
-SUMMARY: Black birthing people face higher rates of pregnancy complications and harm in care. This study tests a nurse navigation program led by Black women to see whether it improves care and wellbeing during and after pregnancy.
-
 ## NCT06520878
 Impact of NANO-PSO (omega 5) Supplementation on Cognitive Abilities of Older Adults with Mild to Moderate Non-vascular Cognitive Impairment
 
@@ -16041,15 +16033,6 @@ Intervention: : Sintlimab+Rituximab follwed by R-CHOP(Cyclophosphamide, doxorubi
 Link: https://clinicaltrials.gov/study/NCT06742502
 
 SUMMARY: Primary mediastinal large B cell lymphoma is an aggressive lymphoma in the chest. This study gives the immunotherapy sintilimab with rituximab before standard R-CHOP chemotherapy to see whether it improves results.
-
-## NCT06742567
-Apixaban Prophylaxis for Prevention of Left Ventricular Thrombus Following Anterior Myocardial Infarction: An Open Label, Randomized Clinical Trial (POTAMI)
-
-Intervention: : Apixaban 2.5 MG PO BID — Patients randomized to the treatment arm will be given Apixaban 2.5 mg twice daily and DAPT (aspirin (75 mg) + clopidogrel (75 mg)) for four weeks in addition to other guideline directed medical therapy (GDMT). After 4 weeks, treatment group will be switched to DAPT.
-: Control (Standard treatment) — DAPT plus guideline directed medical therapy
-Link: https://clinicaltrials.gov/study/NCT06742567
-
-SUMMARY: After a large heart attack at the front of the heart, a blood clot can form inside the heart. This study tests low dose apixaban, a blood thinner, to see whether it prevents these clots.
 
 ## NCT06742931
 Discontinuation of Antiplatelet Agent After Drug-Coated Balloon Angioplasty in Stabilized Patients With High Bleeding Risk and Coronary Artery Disease

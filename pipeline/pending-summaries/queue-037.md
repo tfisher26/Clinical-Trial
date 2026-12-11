@@ -486,18 +486,6 @@ Link: https://clinicaltrials.gov/study/NCT05298722
 SUMMARY:
 
 
-## NCT06748456
-Development and Evaluation of a Cluster Package Intervention to Promote an Evidence-based Use of PSA-tests in General Practice: A Cluster Randomized Trial
-
-Intervention: : Podcast — A pre-recorded podcast with a urologist and a GP discussing the theme to promote preparatory reflections among the GPs before the cluster meeting
-: Cluster meeting — A two-hour meeting facilitated by either the GPs cluster coordinator, another GP from the cluster or a facilitator outside the cluster chosen by the cluster itself with specific slides about PSA in general, guidelines, expert videos, data from the clinics, cases, and group discussions
-: Hand-out material 1 — Hand-outs of the main take-home messages to facilitate further discussion in their respective GP offices
-: Hand-out material 2 — Hand-outs to be used by GP and patients to facilitate communication about the relevance of taking a PSA-test
-Link: https://clinicaltrials.gov/study/NCT06748456
-
-SUMMARY:
-
-
 ## NCT06294652
 AGMT Austrian Lymphoma Registry
 

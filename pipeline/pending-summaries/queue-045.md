@@ -4656,14 +4656,6 @@ Link: https://clinicaltrials.gov/study/NCT06198868
 
 SUMMARY:
 
-## NCT06199154
-Induction of Labor in Morbidly Obese Patients: Comparison of 50 mcg and 25 mcg Misoprostol - A Randomized Control Trial
-
-Intervention: : Misoprostol — Participants will receive with 25 mcg or 50 mcg vaginal misoprostol every 4 hours.
-Link: https://clinicaltrials.gov/study/NCT06199154
-
-SUMMARY: Induction of labor in people with morbid obesity often takes longer. This study compares 50 mcg with 25 mcg doses of misoprostol for induction.
-
 ## NCT06199479
 Radiologic Pathologic Correlation of Imaging to Distinguish True Progression From Pseudoprogression in Brain Malignancies
 
@@ -10032,14 +10024,6 @@ Optimization of Routine Obstetric and Neonatal Care in the Management of Severe 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06322732
-
-SUMMARY:
-
-## NCT06322862
-Intraoperative Intestinal Perfusion Assessment by Fluorescence Angiography in Emergency Surgery
-
-Intervention: : Indocyanine green — Intraoperative perfusion assessment with ICG Fluorescence Angiography (ICG-FA) in standard approved doses
-Link: https://clinicaltrials.gov/study/NCT06322862
 
 SUMMARY:
 

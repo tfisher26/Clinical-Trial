@@ -1838,15 +1838,6 @@ Link: https://clinicaltrials.gov/study/NCT07025824
 
 SUMMARY:
 
-## NCT07026019
-Effects Of Tele-Based Multimodal Versus Bruegger's Relief Exercise Program In Electronic Gadget Users With Chronic Mechanical Neck Pain
-
-Intervention: : Bruegger's relief exercise — Participant will be in a high sitting position. An elastic resistance band will be wrapped on each hand of the participant leaving the palm open and will be told to abduct and extend of thumb along with fingers, followed by wrist extension and forearm supination, the participant will be instructed to perform scapular retraction with shoulder external rotation, elbow extension, shoulder abduction, and extension and chin tuck. The treatment protocol will be for 4 weeks, having 3 sessions in a week and 4 sets of 12 repetitions in each session. Intervention was started from 10 seconds hold to 30 seconds with 2 seconds increment in every session. Rest time was 30 seconds.
-: Multimodal exercise program — Multimodal exercise program including chin tucks, bilateral pectoral stretching, scapular region strengthening exercises and Wand exercises. The training program applied 3 times a week, 50 minutes each time, for 4 weeks
-Link: https://clinicaltrials.gov/study/NCT07026019
-
-SUMMARY:
-
 ## NCT07026058
 Effects Of Sound Sine Wave And Standard Physiotherapy On Pain, Mobility, Function And Pelvic Alignment In Mechanical Low Back Pain
 
@@ -3998,14 +3989,6 @@ Intervention: : Pain reprocessing therapy (PRT) — A promising new psychotherap
 : Cognitive Behavioral Therapy for Chronic Pain (CBT-CP) — A psychotherapy for chronic pain that has 30+ years of research support.
 : Usual Care — Participants will be asked to continue to do whatever they are currently doing to manage their pain.
 Link: https://clinicaltrials.gov/study/NCT07137715
-
-SUMMARY:
-
-## NCT07139626
-Screening and Validation of Serum Biomarkers (SLPI, Serpin E1, CXCL10, CXCL13, Properdin) for Predicting Cardiorenal Syndrome in Patients With Chronic Heart Failure: A Prospective Cohort Study
-
-Intervention: : This is an observational Study. — This is an observational study with no study-assigned interventions.Only observational measurements (blood collection for biomarker analysis) will be performed without modifying existing treatments.
-Link: https://clinicaltrials.gov/study/NCT07139626
 
 SUMMARY:
 

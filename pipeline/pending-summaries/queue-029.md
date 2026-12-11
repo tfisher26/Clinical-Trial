@@ -1005,15 +1005,6 @@ Link: https://clinicaltrials.gov/study/NCT06156046
 SUMMARY:
 
 
-## NCT07457580
-A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)
-
-Intervention: : Teplizumab — This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.
-Link: https://clinicaltrials.gov/study/NCT07457580
-
-SUMMARY:
-
-
 ## NCT06128330
 Point-of-care Measurement of the Antifibrinolytic Activity of Tranexamic Acid in Cardiac Surgery
 

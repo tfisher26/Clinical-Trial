@@ -104124,3 +104124,17 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT06201650
+Performance of Serum Neurofilament Light Chain in a Wide Spectrum of Clinical Courses of Amyotrophic Lateral Sclerosis - a Cross-sectional and Longitudinal Multicenter Study
+Conditions: neurological/amyotrophic_lateral_sclerosis, neurological/motor_neuron_disease
+
+Inclusion criteria:
+"""
+* Diagnosis of amyotrophic lateral sclerosis including specific forms
+* Patient's informed consent to participate in this study
+* Minimum age of 18 years
+* Willingness for blood collection
+"""
+
+RELATIONSHIP:
+

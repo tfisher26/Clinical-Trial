@@ -1502,15 +1502,6 @@ Link: https://clinicaltrials.gov/study/NCT07089186
 
 SUMMARY:
 
-## NCT07089238
-Exploring the Effects of Citicoline Supplementation on Validated Subjective and Objective Markers of Mood in Healthy Volunteers: A Randomized, Double-blind, Placebo-controlled, Parallel-group Trial
-
-Intervention: : Citicoline — Oral
-: Placebo — Oral
-Link: https://clinicaltrials.gov/study/NCT07089238
-
-SUMMARY:
-
 ## NCT07089251
 The Perioperative Outcome of Epinephrine Infusion and Tranexamic Acid in Knee Arthroplasty Surgery
 
@@ -3475,14 +3466,6 @@ Link: https://clinicaltrials.gov/study/NCT07113990
 
 SUMMARY:
 
-## NCT07114029
-Anatomic and Functional Comparison of Preoperative and Postoperative Outcomes of Mesh Free Sacrocolpopexy Performed Via Vaginal Natural Orifice Transluminal Endoscopic Surgery (VNOTES)
-
-Intervention: : Mesh-free Sacrocolpopexy via VNOTES — Mesh-free sacrocolpopexy is performed via the VNOTES technique to treat pelvic organ prolapse. Outcomes will be evaluated before and 6 months after surgery.
-Link: https://clinicaltrials.gov/study/NCT07114029
-
-SUMMARY:
-
 ## NCT07114458
 Delirium Incidence and Cognitive Trajectories in Isolated Older Patients in the Inpatient Setting
 
@@ -4048,14 +4031,6 @@ The Effects Of Dual-Task Exercises On Balance And Cognitive Function In Individu
 
 Intervention: : Exercise — A low-activity exercise group, and highly active dual-task exercise group determined based on physical performance level, was subjected to 6 weeks of dual-task exercises aimed at improving balance and cognitive function. Dual-task refers to performing two different tasks simultaneously. In the first week, tasks included generating 3- and 4-letter words while standing in a tandem position, reciting the months and seasons in order while shifting weight forward and backward on a balance board, and performing addition and subtraction tasks while walking. The difficulty level of the tasks was increased each week.
 Link: https://clinicaltrials.gov/study/NCT07120074
-
-SUMMARY:
-
-## NCT07120087
-Evaluation of a Virtual Risk-reduction Intervention Among Women at Higher Than Average Risk of Breast Cancer in the European MyPeBS Screening Trial
-
-Intervention: : Intervention — Virual Webinar and online personalised clinical visit
-Link: https://clinicaltrials.gov/study/NCT07120087
 
 SUMMARY:
 
@@ -6203,14 +6178,6 @@ Link: https://clinicaltrials.gov/study/NCT07138729
 
 SUMMARY:
 
-## NCT07138768
-The Role of MRI in the Early Diagnosis and Management of Acute Stroke and Its Impact on Turnaround Time (TAT) in Emergency Settings
-
-Intervention: : Magnetic Resonance Imaging — Magnetic Resonance Imaging will be performed to all patients
-Link: https://clinicaltrials.gov/study/NCT07138768
-
-SUMMARY:
-
 ## NCT07138807
 Comparative Effectiveness of Muscle Energy Technique and Neck Calliet Exercises on Mechanical Neck Pain and Disability Due to Trapezius Trigger Point Among Nurses
 
@@ -6746,17 +6713,6 @@ Evaluating Patient Reported Outcomes and Surgeon Satisfaction With Ziplyft™
 
 Intervention: : Ziplyft — Ziplyft™ is a Class 1, 510(k) Exempt device for removing excess unwanted eyelid skin using a novel surgical device called Ziplyft™.
 Link: https://clinicaltrials.gov/study/NCT07144761
-
-SUMMARY:
-
-## NCT07144826
-A Randomized, Double-Blind, Placebo Controlled, Study to Investigate Efficacy of a Probiotic Intervention on the Gut and Vaginal Microbiome of Ovarian Cancer Patients Undergoing Treatment With Platinum Chemotherapy
-
-Intervention: : Biospecimen Collection — Undergo blood and vaginal sample collection
-: Placebo Administration — Given PO
-: Probiotic — Given PO
-: Questionnaire Administration — Ancillary studies
-Link: https://clinicaltrials.gov/study/NCT07144826
 
 SUMMARY:
 
@@ -18471,26 +18427,6 @@ Link: https://clinicaltrials.gov/study/NCT07253948
 
 SUMMARY:
 
-## NCT03516708
-Phase I/II Study of Epacadostat (INCB024360) Added to Preoperative Chemoradiation in Patients With Locally Advanced Rectal Cancer
-
-Intervention: : Epacadostat — Drug provided.
-: Short-course radiation therapy — Short-course pelvic radiation therapy, 5 Gy x 5 fractions over 1 week
-: CAPOX chemotherapy — Standard of care
-: FOLFOX chemotherapy — Standard of care
-Link: https://clinicaltrials.gov/study/NCT03516708
-
-SUMMARY:
-
-## NCT07984249
-Modifying the Tumor Microbiome and Immune Microenvironment in Patients With Resectable Head and Neck Squamous Cell Carcinomas: A Window of Opportunity Study
-
-Intervention: : Chlorhexidine Gluconate 0.12% Oral Rinse — Chlorhexidine gluconate is a broad spectrum cationic bis-biguanide antiseptic oral antimicrobial rinse.
-: Metronidazole — Metronidazole 500mg Oral Tablets
-Link: https://clinicaltrials.gov/study/NCT07984249
-
-SUMMARY:
-
 ## NCT07984327
 Early Feasibility of the uLink Remote Hemodynamic Monitoring System
 
@@ -18498,21 +18434,3 @@ Intervention: : uLink Remote Hemodynamic Monitoring System — The uLink sensor 
 Link: https://clinicaltrials.gov/study/NCT07984327
 
 SUMMARY:
-
-## NCT03258567
-Phase 2 Trial of Nivolumab in Epstein-Barr Virus (EBV)-Positive Lymphoproliferative Disorders and EBV-Positive Non-Hodgkin Lymphomas
-
-Intervention: : Nivolumab — Nivolumab, 480 mg IV every 4 weeks for up to 2 years in subjects with responding disease with clinical benefit if they are tolerating treatment
-Link: https://clinicaltrials.gov/study/NCT03258567
-
-SUMMARY:
-
-## NCT04415853
-Lerotinib Versus Investigator's Choice Single-agent Chemotherapy in Patients With Locally Advanced/Metastatic Esophageal Squamous Cell Carcinoma and EGFR Overexpression That Progressed After Second-line Therapy:Phase 3 Study
-
-Intervention: : Lerotinib — Specification: 50 mg/capsule and 150 mg/capsule
-: Irinotecan/Tegafur — Irinotecan:Specification: 2mL: 40mg;5mL:0.1g Tegafur:20mg/capsule
-Link: https://clinicaltrials.gov/study/NCT04415853
-
-SUMMARY:
-

@@ -40,15 +40,6 @@ Link: https://clinicaltrials.gov/study/NCT05546307
 SUMMARY:
 
 
-## NCT04858217
-Diagnostic Accuracy and Cost-effectiveness Analysis of Serum and Synovial Fluid Markers for the Diagnosis of Periprosthetic Hip and Knee Joint Infections
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04858217
-
-SUMMARY:
-
-
 ## NCT07635316
 Treatment Patterns and Outcomes in GEP NET: A Retrospective Observational Cohort Study (PRIME Initiative)
 

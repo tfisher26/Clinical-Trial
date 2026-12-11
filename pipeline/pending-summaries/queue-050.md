@@ -3367,15 +3367,6 @@ Link: https://clinicaltrials.gov/study/NCT07520838
 
 SUMMARY:
 
-## NCT07521254
-Different Modalities of Combined Noninvasive Ventilation With High Flow Nasal Oxygen Versus Noninvasive Ventilation Alone in Acute Respiratory Failure
-
-Intervention: : HFNC — High-flow nasal cannula (HFNC) is a valuable alternative for delivering oxygen therapy in patients with acute respiratory failure. It delivers heated and humidified oxygen at high flow rates-up to 60 L/min-through nasal prongs, allowing for better matching of inspiratory flow, a degree of positive airway pressure, and washout of nasopharyngeal dead space. These features contribute to improved oxygenation and reduced respiratory rate. Additionally, HFNC offers superior comfort and ease of communication compared to traditional masks, which may enhance patient compliance. Importantly, recent evidence suggests that HFNC can also assist in mild hypercapnic conditions by reducing the work of breathing and improving CO₂ clearance in selected patients
-: NIV — Noninvasive ventilation (NIV) delivers positive airway pressure either continuously or in a bilevel mode to support ventilation and oxygenation. It has been widely used in managing conditions such as COPD exacerbations, cardiogenic pulmonary edema, and moderate forms of ARDS. NIV enhances alveolar ventilation, unloads respiratory muscles, and improves gas exchange while reducing the need for intubation in many cases. However, its effectiveness depends on proper patient selection and interface tolerance, and it may be less beneficial in patients with excessive secretions, altered mental status, or hemodynamic instability
-Link: https://clinicaltrials.gov/study/NCT07521254
-
-SUMMARY:
-
 ## NCT07521332
 Apixaban Plus Carvedilol to Prevent Portal Hypertension Complications in Cirrhosis: A Randomized Single-Blind Placebo-Controlled Trial at AIMS, Hyderabad, Pakistan
 
