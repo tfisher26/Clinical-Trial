@@ -112,15 +112,6 @@ Link: https://clinicaltrials.gov/study/NCT06691230
 SUMMARY:
 
 
-## NCT07775872
-Global Prospective Natural History Study of POLG Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07775872
-
-SUMMARY:
-
-
 ## NCT07694843
 A Phase I Clinical Trial to Evaluate the Pharmacokinetic and Safety of Ammoxetine Hydrochloride Enteric-Coated Tablets in Participants With Mild Hepatic Impairment (Child-Pugh Class A), Moderate Hepatic Impairment (Child-Pugh Class B), and Normal Liver Function
 
@@ -153,15 +144,6 @@ The Impact of Intradermal Methylene Blue Injection on the Quality of Recovery in
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06747195
-
-SUMMARY:
-
-
-## NCT07785635
-Evaluation of the Relation Between Patient Fasting Time and the Occurrence of PIH (Post Induction Hypotension) - Prospective Trial
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07785635
 
 SUMMARY:
 
@@ -366,15 +348,6 @@ Link: https://clinicaltrials.gov/study/NCT05539677
 SUMMARY:
 
 
-## NCT07817745
-Outcomes of Neurosurgical Tone Management
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07817745
-
-SUMMARY:
-
-
 ## NCT06921239
 HLA Antibodies in Systemic Lupus Erythematosus
 
@@ -513,15 +486,6 @@ Link: https://clinicaltrials.gov/study/NCT07454135
 SUMMARY:
 
 
-## NCT07789899
-A Phase 1, Open-Label, Randomized, Parallel-Group Study to Evaluate the Pharmacokinetics, Safety, and Tolerability of Two GSK3862995B Formulations After a Single Dose in Healthy Participants
-
-Intervention: : GSK3862995B — GSK3862995B will be administered.
-Link: https://clinicaltrials.gov/study/NCT07789899
-
-SUMMARY:
-
-
 ## NCT06293560
 Microphthalmia, Anophthalmia, and Coloboma Genetic Epidemiology in Children
 
@@ -536,15 +500,6 @@ Soluble Soluble Triggering Receptors Expressed on Myeloid Cells (sTREM) Predict 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06545591
-
-SUMMARY:
-
-
-## NCT07831590
-Evaluation of Intraoperative Awareness During Laparoscopic Abdominal Surgery and Its Correlation With Processed Electroencephalography Biomarkers
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07831590
 
 SUMMARY:
 

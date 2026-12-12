@@ -817,15 +817,6 @@ Link: https://clinicaltrials.gov/study/NCT06794307
 SUMMARY:
 
 
-## NCT07822841
-Effectiveness of an Online Emotion Regulation and Parenting Program for Parents of Children Aged 2-6 Years: A Randomized Controlled Trial
-
-Intervention: : Online Parent Emotion Regulation and Parenting Program — An online parent-focused program consisting of eight brief micro-learning sessions. The program provides strategies to help parents manage their emotional responses, understand and accept their negative emotions, and respond more adaptively to children's emotional and behavioral needs. Each session lasts approximately 5-8 minutes and is delivered online.
-Link: https://clinicaltrials.gov/study/NCT07822841
-
-SUMMARY:
-
-
 ## NCT05471232
 Understanding Mental Health Crises in Youth With Intellectual and Developmental Disabilities
 

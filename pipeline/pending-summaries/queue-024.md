@@ -215,15 +215,6 @@ Link: https://clinicaltrials.gov/study/NCT07246135
 SUMMARY:
 
 
-## NCT05804448
-Effect of Altitude on Postdural Puncture Headache After Caesarean Delivery: a Prospective, Multicentre Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05804448
-
-SUMMARY:
-
-
 ## NCT05036707
 Investigating the Human Immune Response to Ixodes Scapularis Tick Bites
 

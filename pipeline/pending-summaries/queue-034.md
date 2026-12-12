@@ -3241,15 +3241,6 @@ Link: https://clinicaltrials.gov/study/NCT06093204
 SUMMARY:
 
 
-## NCT04916652
-A First-ever Research Collaboration to Characterize MRI Measured Neural Flexibility Development in Chinese Toddlers
-
-Intervention: : MRI — MRI is a safe, non-invasive, cutting edge imaging technology widely used to study the human brain both internationally (NIH connectome project) and in China (China Brain Project). The Baby Connectome Project (BCP) led by NIH scientists has begun data collection on the structural and functional brain development among American infants (Howell, Styner et al. 2019).
-Link: https://clinicaltrials.gov/study/NCT04916652
-
-SUMMARY:
-
-
 ## NCT06781463
 Creation of a Prospective Data Collecting Registry for Genicular Artery Embolization for Arthritis (GAE)
 
@@ -4766,16 +4757,6 @@ Objective Assessment of Skin Damage Using ADHELASKIN in Patients With Systemic S
 
 Intervention: : ADHELASKIN (Tactinnov° - Ecole centrale de Lyon) — Evaluation of stiffness, elastic modulus and pile-up height for ScS patients and controls by ADHELASKIN device
 Link: https://clinicaltrials.gov/study/NCT07543679
-
-SUMMARY:
-
-
-## NCT07825818
-Imaging Mitochondrial Complex-I With [F-18]BCPP-EF Positron Emission Tomography (PET) in Alcohol Use Disorder (AUD)
-
-Intervention: : [F-18]BCPP-EF — Radiotracer to measure binding to mitochondria complex -I
-: [F-18]FDG — Radiotracer to measure cerebral glucose metabolism
-Link: https://clinicaltrials.gov/study/NCT07825818
 
 SUMMARY:
 

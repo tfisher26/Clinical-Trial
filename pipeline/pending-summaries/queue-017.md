@@ -957,15 +957,6 @@ Link: https://clinicaltrials.gov/study/NCT06320925
 SUMMARY:
 
 
-## NCT04569149
-Primordial Dwarfism Registry at Nemours Children's Hospital, Delaware
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04569149
-
-SUMMARY:
-
-
 ## NCT06932731
 The Effects of Mind-Body Intervention Versus Befriending Intervention on Loneliness for Older Adults in Long-term Care: A Randomised Controlled Trial
 

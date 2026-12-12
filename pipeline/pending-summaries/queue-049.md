@@ -3501,14 +3501,6 @@ Link: https://clinicaltrials.gov/study/NCT07402928
 
 SUMMARY:
 
-## NCT07403331
-Optimizing Treatment for Chronic Neuropathic Pain: A Replicated Single Case Experimental Design Evaluating a Treatment Bundle Consisting of Multidisciplinary Rehabilitation and Spinal Cord Stimulation (SCS-R)
-
-Intervention: : Treatment bundle — The intervention is a treatment bundle consisting of spinal cord stimulation plus multidisciplinary rehabilitation. The multidisciplinary rehabilitation consists of excercise therapy, cognitive therapy and individualized programming of the SCS device.
-Link: https://clinicaltrials.gov/study/NCT07403331
-
-SUMMARY:
-
 ## NCT07403552
 A Phase 1 Study to Evaluate the Pharmacokinetics, Safety, and Tolerability of NSHO-101 in Healthy Participants
 

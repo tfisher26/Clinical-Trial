@@ -3590,15 +3590,6 @@ Link: https://clinicaltrials.gov/study/NCT07524075
 
 SUMMARY:
 
-## NCT07524192
-Development and Preliminary Evaluation of a Self-Instructional Online Program for Early Childhood and Elementary Teachers Supporting Autistic Children and Children With Developmental Delays
-
-Intervention: : SEED Online Self-Instructional Program — The SEED Online Self-Instructional Program is a web-based teacher training intervention designed to support the development of autistic children and children with developmental delays. The program consists of self-paced online modules covering child development, classroom management, and instructional strategies for inclusive education. Content is delivered through short instructional videos and web-based learning materials, and participants complete the program independently over a two-week period.
-: Comparison Educational Materials (Kit for Kids) — The comparison educational materials (Kit for Kids) consists of alternative instructional resources related to supporting autistic children and children with developmental delays. Participants assigned to this intervention review the provided materials during the study period as a comparison condition. These materials do not include the structured self-instructional online modules provided in the experimental intervention.
-Link: https://clinicaltrials.gov/study/NCT07524192
-
-SUMMARY:
-
 ## NCT07524244
 Effectiveness and Efficacy of a Ketogenic or Carnivore (Lion) Diet for Quality Life and Symptom Burden in Individuals With Symptomatic Inflammatory Bowel Disease or Rheumatoid Arthritis: A Randomized Controlled Clinical Trial
 

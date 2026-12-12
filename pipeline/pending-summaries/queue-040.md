@@ -1328,16 +1328,6 @@ Link: https://clinicaltrials.gov/study/NCT07601464
 SUMMARY:
 
 
-## NCT07590973
-Online Evaluation of the Diagnostic Accuracy of BlinkLab's Digital Assessments for Autism
-
-Intervention: : BlinkLab Dx1 — BlinkLab Dx1 is a machine learning-based algorithm that generates a continuous score reflecting likelihood of autism from neurobehavioral responses (including measures such as pre-pulse inhibition and habituation, motor activity, and vocalizations) recorded during standardized video-watching sessions in a mobile application. Pre-specified thresholds, determined during model development and fixed prior to evaluation in the independent test dataset, are applied to categorize results as " Positive for autism", "Intermediate" or "Nagative for autism". Results in the intermediate category are considered indeterminate and are excluded from primary diagnostic performance analyses, which are based on participants with definitive positive or negative test results.
-: Retrospective Neurodevelopmental Diagnostic Assessment — The clinical reference standard is a retrospective neurodevelopmental diagnostic assessment conducted within 12 months prior to enrollment, based on DSM-5 criteria. Participants are classified as having or not having an autism diagnosis based on the documented diagnostic conclusions of these assessments.
-Link: https://clinicaltrials.gov/study/NCT07590973
-
-SUMMARY:
-
-
 ## NCT07632456
 Exploring the Efficacy of Transcutaneous Auricular Vagus Nerve Stimulation in Alleviating Nausea in Healthy Adults: a Double-blind Randomized Controlled Trial
 
@@ -3054,24 +3044,6 @@ Link: https://clinicaltrials.gov/study/NCT06819228
 SUMMARY:
 
 
-## NCT07803055
-Longitudinal Profiling of Plasma-Derived Glial Extracellular Vesicles in Alzheimer's Disease: A Focus on the Role of Neuroinflammation and Its Implication for Disease Progression
-
-Intervention: : blood sampling — blood sampling for plasma biomarkers analyses
-Link: https://clinicaltrials.gov/study/NCT07803055
-
-SUMMARY:
-
-
-## NCT07813884
-Exploratory Evaluation of the BiP Inhibitor BPR001-615 in Primary Cells and the Diagnostic Value of Circulating BiP in Colorectal Adenocarcinomas
-
-Intervention: : BPR001-615 — BPR001-615 is an experimental small-molecule inhibitor of the chaperone protein BiP/GRP78. It is not administered to study participants. Fresh tumor cells isolated from colorectal adenocarcinoma surgical specimens are cultured ex vivo and exposed to several concentrations of BPR001-615 to generate a dose-response curve. The concentration range will be centered around approximately 1 µM, based on previous colorectal cancer cell-line experiments. Cytotoxic activity is assessed by comparing treated cultures with untreated control cultures using the WST-1 viability assay and trypan blue exclusion cell counting. When data permit, an ex vivo IC50 will be estimated.
-Link: https://clinicaltrials.gov/study/NCT07813884
-
-SUMMARY:
-
-
 ## NCT06738498
 The Impact of Pre-Hospital and Hospital Delays on Myocardial Infarction Outcomes: A Prospective Study
 
@@ -3174,15 +3146,6 @@ Adjuvant Chemotherapy in Cell-free Human Papillomavirus Deoxyribonucleic Acid (c
 Intervention: : cisplatin, gemcitabine — Two additional cycles of cisplatin-based adjuvant chemotherapy 50mg/m2 D1 and gemcitabine 1000mg/m2 D1 and D8 at every 21 days.
 : Follow-up — Patients will be followed with plasma cfDNA-HPV, computed tomography (CT) scan of the thorax and magnetic resonance (MRI) of abdomen and pelvis and clinical and gynecological examination at every four months.
 Link: https://clinicaltrials.gov/study/NCT05764044
-
-SUMMARY:
-
-
-## NCT07826520
-Relationship Between Daily Symptom Fluctuations and Functional Impact in Fibromyalgia
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07826520
 
 SUMMARY:
 

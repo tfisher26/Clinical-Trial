@@ -173,15 +173,6 @@ Link: https://clinicaltrials.gov/study/NCT06859411
 SUMMARY:
 
 
-## NCT07810673
-ASSESSMENT OF PHYSICAL PERFORMANCE AND QUALITY OF LIFE IN CHILDREN WITH BRAIN TUMORS.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07810673
-
-SUMMARY:
-
-
 ## NCT06822894
 Clinical Implications of Three-vessel Ultrasonic Flow Ratio Measurement in Patients With Coronary Artery Disease
 
@@ -265,17 +256,6 @@ Effect of Low-volume Fluid Replacement Strategy During Acute Normovolemic Hemodi
 
 Intervention: : ANH — one group will be managed with ANH and the other without (control group)
 Link: https://clinicaltrials.gov/study/NCT05349292
-
-SUMMARY:
-
-
-## NCT07828015
-Observation on the Efficacy of Bevacizumab in the Treatment of Hereditary Haemorrhagic Telangiectasia
-
-Intervention: : Bevacizumab — Bevacizumab is administered intravenously at 5 mg/kg body weight, 1 to 2 times annually, starting one month after nasal electrocoagulation.
-: nasal electrocoagulation. — nasal electrocoagulation.
-: Thalidomide (50mg) — Oral thalidomide is initiated at 50 mg twice daily (100 mg per day) one month after nasal electrocoagulation.
-Link: https://clinicaltrials.gov/study/NCT07828015
 
 SUMMARY:
 
@@ -521,15 +501,6 @@ Pathological Type，Gene Mutation and Clinical Characteristics of Unilateral Pri
 
 Intervention: : Tissue specimens were stained by histopathology of hematoxylin-eosin — Whole slide images were created by scanning the complete histologic slide to produce high-resolution digital files of the histopathology of hematoxylin-eosin and CYP11B2 immunostained sections.Tissue sections of all blocks from each resected adrenal were evaluated by hematoxylin and eosin and CYP11B2 immunostaining and adrenal specimens were categorized as classical or nonclassical histopathologic findings of unilateral PA according to the HISTALDO consensus; Genotyping was performed using CYP11B2 (aldosterone synthase)-guided sequencing
 Link: https://clinicaltrials.gov/study/NCT06597630
-
-SUMMARY:
-
-
-## NCT07768865
-Arterial Stiffness in Children and Young People With Hypertension and Chronic Kidney Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07768865
 
 SUMMARY:
 
@@ -1465,15 +1436,6 @@ Link: https://clinicaltrials.gov/study/NCT07448935
 SUMMARY:
 
 
-## NCT07833592
-Targeting the Hepatic BMP-SMAD Pathway in Leptin Receptor Deficiency (LEPRD): A New Strategy for Treating Severe Genetic Obesity or Leptin Deficiency
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07833592
-
-SUMMARY:
-
-
 ## NCT06058819
 Validation of Biomarkers Performance to Reduce Antibiotics overUse in newBorns With Suspected Clinical Signs of InfectionS
 
@@ -1614,15 +1576,6 @@ Intervention: : Gadolinium — All patients will be subjected to :
 
 MRI examinations on a 1.5-T MRI system in the supine position by using a 16-channel pelvic phased-array coil. The MRI proto col includes the following sequences: unenhanced axial T1-WI, high-resolution three planes (axial, coronal, and sagittal) T2-WI, axial DWI with b values of 0, 800, and 1600 s/mm2, axial DCE T1-WI with three-dimensional (3D) high temporal resolution. In all sequences, the small field of view (FOV) was used with the scope of viewing the entire bladder, proximal urethra, distal ureteral orifices, and adjacent pelvic organs. Gadopentetate dimeglumine (Gadovist, 0.1 ml/kg body weight) is administered at a rate of 2 ml/s using a power injector.
 Link: https://clinicaltrials.gov/study/NCT05783271
-
-SUMMARY:
-
-
-## NCT07779460
-Comparative Effectiveness of Kesimpta® (Ofatumumab) Versus Ocrevus® (Ocrelizumab) in Real-world Practice: A Retrospective Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07779460
 
 SUMMARY:
 
@@ -1769,15 +1722,6 @@ The Cardiovascular Impact of Hot Flushes
 
 Intervention: : Hot Flush Induction — A temperature-controlled, water-circulating heating pad at a constant temperature of 107˚F will be placed on the participant's torso, a microwaved heating neck pad will be placed on the participant's neck, and two warm balloons will be placed in the participant's hands for 30 min. Subjective (verbal start and end point to be marked on LabChart software) and objective (skin conductance and skin temperature) measures of hot flushes will be recorded.
 Link: https://clinicaltrials.gov/study/NCT05251324
-
-SUMMARY:
-
-
-## NCT07776067
-Prospective Validation of a CT Radiomics-Based Model Combined With Clinical Features for Prognosis Prediction in Gastric Cancer Patients
-
-Intervention: : No intervention (observational study) — No intervention or treatment will be assigned by the study protocol. All diagnostic and treatment decisions, including surgery, chemotherapy, immunotherapy, or combined treatment, will be made by treating clinicians as part of routine clinical care. The predefined CT radiomics-based prognostic model will be applied to collected imaging and clinical data for research validation only. Model-generated predictions will not be used to guide or modify clinical treatment decisions.
-Link: https://clinicaltrials.gov/study/NCT07776067
 
 SUMMARY:
 
@@ -2140,15 +2084,6 @@ Link: https://clinicaltrials.gov/study/NCT06592820
 SUMMARY:
 
 
-## NCT07795008
-Evaluation of Sport Injuries of Knee by MRI
-
-Intervention: : Magnetic Resonance Imaging (MRI) of the Knee — Participants will undergo magnetic resonance imaging (MRI) of the knee using a 1.5-Tesla MRI scanner. The MRI examination will include sagittal T1-weighted, sagittal T2-weighted, sagittal proton-density (PD) fat-suppressed, coronal T1-weighted, coronal PD fat-suppressed, axial T2-weighted, and axial PD fat-suppressed sequences. STIR imaging will be performed when indicated. MRI findings will be assessed for ligamentous, meniscal, cartilage, tendon, muscle, and bone injuries, as well as associated abnormalities such as joint effusion and Baker cyst.
-Link: https://clinicaltrials.gov/study/NCT07795008
-
-SUMMARY:
-
-
 ## NCT06061874
 Ga68-labeled Fibroblast Activation Protein Inhibitor-46 (Ga68-FAPI-46) PET/CT for Preoperative Assessment of Peritoneal Carcinomatosis
 
@@ -2181,15 +2116,6 @@ COMPLEX Registry - a Prospective COhort Study to Describe the Management and Out
 
 Intervention: : Impact of current PCI techniques/ devices in complex coronary artery lesions — To evaluate the impact of current PCI techniques/devices, but also CABG strategies, in patients with complex coronary artery lesions
 Link: https://clinicaltrials.gov/study/NCT06075602
-
-SUMMARY:
-
-
-## NCT07786818
-Metatranscriptomic Markers As A Predictor of Colonic Neoplasia at the Time of Colonoscopy
-
-Intervention: : This is an observational study that has no interventions — This is an observational study that has no interventions
-Link: https://clinicaltrials.gov/study/NCT07786818
 
 SUMMARY:
 
@@ -2330,17 +2256,6 @@ Link: https://clinicaltrials.gov/study/NCT07655310
 SUMMARY:
 
 
-## NCT07814222
-A Prospective Diagnostic Trial of Al[¹⁸F]F-NOTA-folate PET in Patients With Suspected Cardiac Sarcoidosis and Infective Endocarditis (FOL-CARD)
-
-Intervention: : Al[¹⁸F]F-NOTA-folate PET imaging — Imaging is performed in all study groups to assess myocardial, valvular, and extracardiac tracer uptake using a total-body PET/CT system (Siemens Quadra, Siemens Healthcare, Erlangen, Germany). Imaging will cover the region from head to mid-thighs to enable assessment of both cardiac and extracardiac tracer uptake. Serum and plasma samples, ECG and vital signs are collected during the imaging study visit.
-: [15O]water PET imaging — Resting myocardial perfusion imaging using \[15O\]water PET is performed only in patients with suspected cardiac sarcoidosis to assess myocardial perfusion and support interpretation of Al\[18F\]F-NOTA-folate uptake.
-: Echocardiography — Transthoracic echocardiography (GE Vivid 95, GE Healthcare, Hjorten, Norway) will be performed in patients with suspected cardiac sarcoidosis to assess left ventricular structure and function. Acquisition and analysis will follow standard clinical protocols. Echocardiography will be performed during the same visits as PET imaging.
-Link: https://clinicaltrials.gov/study/NCT07814222
-
-SUMMARY:
-
-
 ## NCT05942313
 Predicting and Preventing Adverse Maternal and Child Outcomes of Opioid Use Disorder in Pregnancy
 
@@ -2451,16 +2366,6 @@ Intervention: : Biopsy — biopsy will be performed for multi-omicanalysis at in
 : Blood samples — Centralized blood samples will be performed at inclusion + evaluation visits
 : Questionnaires — Food inquiry + food-frequency questionnaire + physical activity questionnaire will be performed at inclusion
 Link: https://clinicaltrials.gov/study/NCT05981326
-
-SUMMARY:
-
-
-## NCT07812753
-Modulating Neural Mechanisms of Reward Processing in Tobacco Users
-
-Intervention: : PRIME TMS — Repetitive TMS (10 Hz, 3,000 pulses per session, 110% resting motor threshold) delivered via a figure-8 coil using robotic neuronavigation. The stimulation target is an individualized dorsolateral prefrontal cortex location identified from each participant's diffusion-weighted MRI as having maximal structural connectivity to the midcingulate cortex. Delivered over 15 sessions across 3 weeks, concurrently with a brief reward-based cognitive task performed during inter-train intervals.
-: Standard TMS — Repetitive transcranial magnetic stimulation (10 Hz, 3,000 pulses per session, 110% resting motor threshold) delivered via a figure-8 coil using robotic neuronavigation. The stimulation target is a dorsolateral prefrontal cortex location identified using standardized anatomical landmarks on structural MRI, without individualized connectivity mapping. Delivered over 15 sessions across 3 weeks, without a concurrent cognitive task.
-Link: https://clinicaltrials.gov/study/NCT07812753
 
 SUMMARY:
 

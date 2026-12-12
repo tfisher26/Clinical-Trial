@@ -1683,17 +1683,6 @@ Link: https://clinicaltrials.gov/study/NCT06877884
 SUMMARY:
 
 
-## NCT06248710
-Effects of Intranasal Oxytocin on Trust Towards Therapists and Dogs: A Randomized Controlled Trial in Healthy Adults
-
-Intervention: : Oxytocin nasal spray — Syntocinon nose spray is usually applied in the context of labour and breast feeding. In this study, however, it will be used to induce an oxytocin (OT) release. Participants will apply three sprays in each nostril which will result in a dose of 24 I.U of oxytocin per participant
-: Animal-Assisted Intervention — The dogs involved in the study are trained and used to work with different people in animal-assisted interventions. The dog will be familiarized with the room and the material as well as the staff of the study. The dog will be specifically trained for this study. The dog will be involved for a maximum of 3 sessions per day (approx. 20 minutes in total) and 2 days per week.
-: Placebo — The placebo nose spray contains a saltwater solution and will be applied like the Syntocinon nose spray containing oxytocin.
-Link: https://clinicaltrials.gov/study/NCT06248710
-
-SUMMARY:
-
-
 ## NCT06879080
 Maternal Iron Deficiency and Childhood Health- a Prospective Cohort Study
 

@@ -4095,20 +4095,6 @@ Link: https://clinicaltrials.gov/study/NCT06542029
 SUMMARY:
 
 
-## NCT06862375
-Weight Loss Through Mayo Clinic Diet; a Prospective Pilot Study
-
-Intervention: : Mayo Clinic Diet — Subjects will utilize their choice of the following resources for 12 weeks:
-
-* Mayo Clinic Diet book, 3rd Edition
-* Digital Wellness app subscription
-* Both the Mayo Clinic Diet book and Digital Wellness app
-: Usual Care — Subjects will be given the 'Eat Well Use the Plate' informational hand-out, as well as a list of food, physical activity and weight tracking apps to be utilized as resources for self-monitoring .
-Link: https://clinicaltrials.gov/study/NCT06862375
-
-SUMMARY:
-
-
 ## NCT06258681
 Examining the Clinical Efficiency of a Customizable Respiratory Exercise Device in Individuals Who Have Undergone Cardiac Surgery
 

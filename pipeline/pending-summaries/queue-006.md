@@ -1458,15 +1458,6 @@ Link: https://clinicaltrials.gov/study/NCT07088874
 
 SUMMARY:
 
-## NCT07088926
-A Phase IIb Randomized, Double-blind, Placebo-controlled, Parallel, Multidose Study to Evaluate the Efficacy, Safety, and PK of AZD0292 in Participants 12 Years of Age and Older With Bronchiectasis and Chronic Pseudomonas Aeruginosa Colonization
-
-Intervention: : AZD0292 — AZD0292 high-dose or low-dose administered starting on Day 1 via IV infusion, subsequent administrations per schedule of assessments.
-: Placebo — Placebo administered starting on Day 1 via IV infusion, subsequent administrations per schedule of assessments.
-Link: https://clinicaltrials.gov/study/NCT07088926
-
-SUMMARY:
-
 ## NCT07088991
 Clinical and Demographic Characteristics of Adult Patients With NEurofibromatosis in RUSsia
 
@@ -5656,15 +5647,6 @@ Link: https://clinicaltrials.gov/study/NCT07135336
 
 SUMMARY:
 
-## NCT07135362
-The Efficacy Evaluation of Bifidobacterium Animalis Subsp. Lactis TCI604 Probiotic on Intestinal Function Improvement
-
-Intervention: : TCI604 probiotics — TCI604 probiotics sachet
-: Placebo — Placebo sachet
-Link: https://clinicaltrials.gov/study/NCT07135362
-
-SUMMARY:
-
 ## NCT07135401
 Optimizing MRI Liver Imaging: Evaluating Breath-Holding Techniques and Oxygen Supplementation to Reduce Respiratory Motion Artifacts
 
@@ -9216,16 +9198,6 @@ Link: https://clinicaltrials.gov/study/NCT07172425
 
 SUMMARY:
 
-## NCT07172607
-The Effect of Avnace eZZe on Sleep Improvement
-
-Intervention: : Avance eZZe drink — 25 mL liquid sachet, 1 sachet/day, consume 1 sachet of the sample 1 hour before sleep daily
-: Avance eZZe drink (without liposomal) — 25 mL liquid sachet, 1 sachet/day, consume 1 sachet of the sample 1 hour before sleep daily
-: Placebo drink — 25 mL liquid sachet, 1 sachet/day, consume 1 sachet of the sample 1 hour before sleep daily
-Link: https://clinicaltrials.gov/study/NCT07172607
-
-SUMMARY:
-
 ## NCT07172620
 Safety and Effectiveness of No-touch Technique for Ascending Aorta in Minimally Invasive Cardiac Surgery Coronary Artery Bypass Grafting(MICS-CABG)
 
@@ -9990,14 +9962,6 @@ Evaluation of the Safety and Performance of the Neobone®: A Prospective Observa
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07179497
-
-SUMMARY:
-
-## NCT07179510
-Evaluation of the Safety and Performance of the Neocement® Inject P: A Prospective Observational Study in Dental Area
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07179510
 
 SUMMARY:
 
@@ -13173,14 +13137,6 @@ Gingival Phenotype and Dental Crowding in Pediatric Patients, a Pilot Study
 
 Intervention: : Orthodontic and periodontal analysis — Intraoral digital impression aimed at orthodontic analysis and periodontal evaluation using a dedicated periodontal probe, as part of the routine dental examination.
 Link: https://clinicaltrials.gov/study/NCT07205172
-
-SUMMARY:
-
-## NCT07205341
-A Pilot Clinical Study to Assess Correlation Between Arterial Blood Volume Status and Cardiac Efficiency, and HemoCept Device Data in Trans-Aortic Valve Replacement (TAVR} Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07205341
 
 SUMMARY:
 
@@ -18424,13 +18380,5 @@ Distribution Characteristics of Helicobacter Pylori in Different Gastritis and E
 
 Intervention: : immunohistochemical testing — Immunohistochemical results were reviewed independently by two experienced pathologists, with disagreements resolved by a third. Immunohistochemical staining was performed using an anti-H. pylori antibody (Beijing Zhongshan Golden Bridge Biotechnology Co., Ltd, Beijing, China). Positive results were graded as mild (1+): occasional bacteria or colonization in \<1/3 of the specimen length; moderate (2+): colonization exceeding 1/3 but \<2/3 of the specimen, or continuous but sparse distribution on the epithelial surface; and severe (3+): clusters of H. pylori distributed across the full length of the specimen. The gastric body and antrum were assessed separately, and distribution patterns were classified as gastric antrum \> gastric body, gastric antrum = gastric body, or gastric body \> gastric antrum. The distribution of H. pylori across subgroups was compared, and multivariate analyses were performed to identify risk factors associated with the development of early gastric cancer.
 Link: https://clinicaltrials.gov/study/NCT07253948
-
-SUMMARY:
-
-## NCT07984327
-Early Feasibility of the uLink Remote Hemodynamic Monitoring System
-
-Intervention: : uLink Remote Hemodynamic Monitoring System — The uLink sensor is implanted in the interatrial septum to autonomously measure and store left atrial pressure waveforms. The external handheld transducer, placed on the chest, uses ultrasound to download the stored data and recharge the sensor's battery.
-Link: https://clinicaltrials.gov/study/NCT07984327
 
 SUMMARY:

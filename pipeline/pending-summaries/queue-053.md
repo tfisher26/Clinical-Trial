@@ -1202,12 +1202,3 @@ Intervention: : In vivo BCMA/GPRC5D Tandem Dual CAR-T cell — Administration of
 Link: https://clinicaltrials.gov/study/NCT07586709
 
 SUMMARY:
-
-## NCT07855913
-Endoscopic Ultrasound-Guided Coil and Glue Injection Versus Endoscopic Glue Injection in Patients With Cirrhosis and Gastric Variceal Bleed: An Open Label Randomized Controlled Trial
-
-Intervention: : EUS-guided Coil and Cyanoacrylate Glue Injection — Endoscopic ultrasound (EUS)-guided treatment of gastric varices in which embolization coil(s) are deployed into the target varix through a 19-gauge EUS needle, followed by injection of cyanoacrylate glue and a 5% dextrose flush. The procedure is performed under Doppler guidance to achieve complete obliteration of blood flow within the treated varix. Additional EUS-guided treatment may be performed during follow-up until complete variceal obliteration is achieved.
-: Endoscopic Cyanoacrylate Glue Injection — Conventional endoscopic injection of cyanoacrylate glue into gastric varices using a standard sclerotherapy needle. Following endoscopic localization of the target varix, cyanoacrylate glue is injected to achieve variceal obliteration. Technical success is confirmed by hardening of the treated varix on gentle endoscopic probing. Additional endoscopic glue injection may be performed during follow-up until complete variceal obliteration is achieved.
-Link: https://clinicaltrials.gov/study/NCT07855913
-
-SUMMARY:

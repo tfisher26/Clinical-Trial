@@ -1511,15 +1511,6 @@ Link: https://clinicaltrials.gov/study/NCT06618612
 SUMMARY:
 
 
-## NCT07795021
-Stroke and TIA Care During the COVID-19 Pandemic: Regional Patterns and Epidemiological Determinants
-
-Intervention: : statistical analysis — we will colect hospital statistics. No other interventions will take place
-Link: https://clinicaltrials.gov/study/NCT07795021
-
-SUMMARY:
-
-
 ## NCT04834869
 COVID-19 Vaccines Safety Tracking: Global Consortium Study
 
@@ -1738,15 +1729,6 @@ Link: https://clinicaltrials.gov/study/NCT06685978
 SUMMARY:
 
 
-## NCT07834320
-Long Term Follow-up for Patients With Pompe Disease Undergoing Compassionate Use and Transitioning to Medication Listed Under the National Health Insurance.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07834320
-
-SUMMARY:
-
-
 ## NCT06960616
 Improving Clinical Efficiency by Reducing Scheduled Follow-ups Using Cochlear America's Population Mean Mapping Strategy
 
@@ -1942,15 +1924,6 @@ Only available clinical and biomarker data will be used (Routine cerebrospinal f
 
 The Functional Activities Questionnaire (FAQ) shall be filled out by an informant. FAQ is a reliable and valid measure of activities of daily living. The results of the routine neuropsychological tests (Consortium to Establish a Registry for AD, Mini-Mental-State Examination) will be used in the analysis.
 Link: https://clinicaltrials.gov/study/NCT06711952
-
-SUMMARY:
-
-
-## NCT07808229
-Comprehensive Assessment System for Fallopian Tube Function and Clinical Study on Individualized Treatment Strategies
-
-Intervention: : Optimize the techniques and plans for fallopian tube reconstruction surgery — Comprehensive application of interventional recanalization and of anti-adhesion materials
-Link: https://clinicaltrials.gov/study/NCT07808229
 
 SUMMARY:
 
@@ -2567,15 +2540,6 @@ Link: https://clinicaltrials.gov/study/NCT06976125
 SUMMARY:
 
 
-## NCT07776678
-Redefining Evaluation of Adiposity and Leanness: Broadening Objective Diagnostics for Obesity (REAL-BODY)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07776678
-
-SUMMARY:
-
-
 ## NCT07388797
 Impact of Serum Progesterone Levels on Embryo Transfer Day on Clinical Pregnancy in Frozen-thawed Embryo Transfer Cycles Using Hormone Replacement Therapy: a Prospective Observational Study
 
@@ -2658,15 +2622,6 @@ Registre HEAR, Healthcare European Amyloidosis Registry
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05101304
-
-SUMMARY:
-
-
-## NCT07799142
-Root-Level Diagnostic Sensitivity of the Femoral Stretch Test in Patients With L2, L3, or L4 Nerve Root Compression: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07799142
 
 SUMMARY:
 
@@ -3014,18 +2969,6 @@ Acute Effects of Physical Exercise in Patients with Borderline Personality Disor
 Intervention: : Physical Exercise — 30 min of cycling on an ergometer, moderate or high intensity
 : Control Intervention — 30 min of watching a movie
 Link: https://clinicaltrials.gov/study/NCT05246527
-
-SUMMARY:
-
-
-## NCT07815561
-A Phase 1, Randomized, Double Blind, Placebo-Controlled, Single Ascending Dose Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of SAB01 in Healthy Participants
-
-Intervention: : Subcutaneous (SC) single dose of SAB01 — Single-dose administration of SAB01 by SC administration.
-: Intravenous (IV) infusion of SAB01 — Intravenous doses of SAB01 via IV infusion.
-: Placebo SC — Single-dose of placebo by subcutaneous (SC) administration.
-: Placebo IV Infusion — Placebo administration via IV infusion.
-Link: https://clinicaltrials.gov/study/NCT07815561
 
 SUMMARY:
 

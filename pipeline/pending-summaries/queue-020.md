@@ -217,15 +217,6 @@ Link: https://clinicaltrials.gov/study/NCT06856408
 SUMMARY:
 
 
-## NCT07814690
-Evaluation of Foreign Body Airway Obstruction Interventions: A Prospective Cohort Study of Adults and Children
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07814690
-
-SUMMARY:
-
-
 ## NCT06831357
 Development and Multicenter Validation of a Deep Learning Model Based on Whole Slide Imaging and Magnetic Resonance Imaging of the Nasopharynx and Lymph Nodes to Predict Distant Metastases at Diagnosis in Nasopharyngeal Carcinoma
 
@@ -270,15 +261,6 @@ Epidemiology, Risk Factors, and Outcomes of Infections of Lower Limb MEGAprosthe
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07544212
-
-SUMMARY:
-
-
-## NCT07800247
-Hemoglobin Disorders in Egypt: Sickle Cell Disease Ain Shams University Institutional Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07800247
 
 SUMMARY:
 
@@ -583,15 +565,6 @@ Link: https://clinicaltrials.gov/study/NCT07506369
 SUMMARY:
 
 
-## NCT07777926
-3-Dimensional Volumetric Analysis of a Hyaluronic Filler Injection for Chin Profile Enhancement
-
-Intervention: : HA Filler — Patients will receive FDA approved dosages of filler to the lower face region to treat chin regression or contour the chin, as per FDA approved indications. Patients are limited to the maximum recommended injected dose per patient for the initial and re-treatment (touch-up) injections of 4 mL. The injected volume per injection site should not exceed 2mL, the maximum volume studied and established by the manufacturer. Prior to injections, patients will be imaged with 3-dimensional photogrammetry and take a validated survey questionnaire (FACE-Q). Subjects will return post-injection in 2 weeks, 1 month, and 3 months for re-imaging and FACE-Q survey completion.
-Link: https://clinicaltrials.gov/study/NCT07777926
-
-SUMMARY:
-
-
 ## NCT05937958
 MRLinac Boost for Gynecological Cancers if Brachytherapy is Not Feasible
 
@@ -606,15 +579,6 @@ A Longitudinal Open-Label Multi-center Single-Arm Phase I/IIa Study to Evaluate 
 
 Intervention: : Human Allogeneic Bone-Marrow-Derived Mesenchymal Stromal Cell Product (StromaForte) — 100 x 106 allogeneic bone marrow (BM)-derived Mesenchymal Stromal Cell (MSC) formulated in sodium chloride supplemented with human serum albumin to be given via slow intravenous infusion in approximately 30 min
 Link: https://clinicaltrials.gov/study/NCT06087848
-
-SUMMARY:
-
-
-## NCT07794150
-A Multiple-Center Study to Evaluate the Skin Irritation and Sensitization Potential of a Test Estradiol/Levonorgestrel Transdermal Delivery System (Corium TDS)
-
-Intervention: : Estradiol/Levonorgestrel Transdermal System — 1/2 Estradiol/Levonorgestrel Delivery System 0.045 mg per day/ 0.015 mg per day and 1/2 Climara Pro® patch 0.045 mg per day/ 0.015 mg per day will be administered simultaneously
-Link: https://clinicaltrials.gov/study/NCT07794150
 
 SUMMARY:
 

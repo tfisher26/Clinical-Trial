@@ -855,16 +855,6 @@ Link: https://clinicaltrials.gov/study/NCT06623071
 SUMMARY:
 
 
-## NCT07710768
-An Open-label, Single-sequence, Crossover Study Investigating the Influence of UBT251 on Pharmacokinetics of Index Substrates for Cytochrome P450 Enzymes in Participants With Overweight or Obesity
-
-Intervention: : UBT251 — Administered subcutaneously.
-: Cocktail (Warfarin/Caffeine/Midazolam) — Administered orally.
-Link: https://clinicaltrials.gov/study/NCT07710768
-
-SUMMARY:
-
-
 ## NCT06360406
 Real-World Treatment Study of Koselugo (Selumetinib)
 
@@ -1244,15 +1234,6 @@ Link: https://clinicaltrials.gov/study/NCT06737107
 SUMMARY:
 
 
-## NCT06222164
-The Use of Residual De-identified Specimens and/or Samples From Patients for Clinical Research
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06222164
-
-SUMMARY:
-
-
 ## NCT06692972
 Exploration of and Model Establishment of the Regression Pattern of Primary Lesions in Lung Cancer After Definitive Radiotherapy
 
@@ -1340,16 +1321,6 @@ Disentangling the Role of Culture, Life Stage, and Information Design to Facilit
 
 Intervention: : Data report back preference by life span — Data report back preference by life span.
 Link: https://clinicaltrials.gov/study/NCT06729775
-
-SUMMARY:
-
-
-## NCT07799207
-Randomized, Double-Blind, Controlled Study on the Effects of Continuous Yogurt Intake on Immunomodulatory Function and Subjective Health Status in Healthy U.S. Adults
-
-Intervention: : Yogurt drink — Participants receive 120 g of the yogurt drink once daily for 8 weeks.
-: Acidified lactic beverage — Participants receive 120 g of the acidified lactic beverage once daily for 8 weeks.
-Link: https://clinicaltrials.gov/study/NCT07799207
 
 SUMMARY:
 
@@ -1581,15 +1552,6 @@ A Phase 1, Randomized, Double-Blind, Placebo Controlled, First-in-Human Study to
 Intervention: : BG-A3004 — Administered subcutaneously
 : Placebo — Administered subcutaneously
 Link: https://clinicaltrials.gov/study/NCT07412691
-
-SUMMARY:
-
-
-## NCT07776574
-Deep Endometriosis Affecting the Urogenital Tract: Long-term Outcomes and Impact on Renal Function
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07776574
 
 SUMMARY:
 

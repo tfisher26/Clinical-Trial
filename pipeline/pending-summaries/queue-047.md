@@ -3742,17 +3742,6 @@ Link: https://clinicaltrials.gov/study/NCT06805214
 
 SUMMARY:
 
-## NCT06805305
-Randomized Study of DOC1021 Dendritic Cell Immunotherapy in Combination With Standard of Care for Newly Diagnosed Adult Glioblastoma
-
-Intervention: : DOC1021 — Double-loaded dendritic cell vaccine, loaded with tumor lysate and mRNA using proprietary method
-: Tumor resection — SOC brain tumor resection
-: Temodar (Temozolomide) — SOC concomitant temozolomide during radiation and adjuvant temozolomide after radiation
-: SOC cranial radiation — 60Gy radiation over 6 weeks in 2Gy fractions
-Link: https://clinicaltrials.gov/study/NCT06805305
-
-SUMMARY:
-
 ## NCT06805461
 A Multi-Center, Observational, Post-Marketing, Registry Study Following Patients With Solid Tumors Treated With Therapeutic Agents Via Localized Intra-Arterial Delivery Using the RenovoCath® Catheter
 
@@ -15489,17 +15478,6 @@ Intervention: : Trimethoprim Sulfamethoxazole — * For osteoarticular infection
 
 Duration will be at the discretion of the treating provider
 Link: https://clinicaltrials.gov/study/NCT06982105
-
-SUMMARY:
-
-## NCT06982183
-The Effects of Propranolol and Hydrocortisone on Military-Relevant Performance Outcomes: A Randomized, Blinded, Placebo Controlled Study
-
-Intervention: : Propranolol — An administration of a 40-mg propranolol capsule immediately after tarantula exposure
-: Hydrocortisone — An intramuscular administration of 62.5 mg/1 ml of hydrocortisone immediately after tarantula exposure
-: Placebo (oral) — An administration of a placebo capsule after tarantula exposure
-: Placebo (IM) — An intramuscular administration of 1 ml of saline immediately after tarantula exposure
-Link: https://clinicaltrials.gov/study/NCT06982183
 
 SUMMARY:
 

@@ -2182,15 +2182,6 @@ Link: https://clinicaltrials.gov/study/NCT06491056
 SUMMARY:
 
 
-## NCT06724848
-A Translational Study in Patients With COPD and Pre-COPD to Describe Patient Clinical Characteristics, Treatment Patterns, Biomarkers and to Identify Phenotypes and Endotypes Associated With Differential Outcomes That May Support Future Development of Personalized Treatment Strategies in Chinese Population
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06724848
-
-SUMMARY:
-
-
 ## NCT07345988
 Human Babesiosis in Metropolitan France: a Retrospective and Multicenter Descriptive Analysis.
 
@@ -4672,15 +4663,6 @@ Systemic Proteomic Analysis of Plasma Exosomes to Explore the Immunomodulation R
 Intervention: : acupuncture GB20 or GB20 plus BL2 — acupuncture at acupoint GB20 or GB20 plus BL2 twice a week 8 weeks for efficacy evaluation.
 : Chinese herbal tea TBDESJS — Chinese herbal tea TBDESJS 8 weeks on Nourishing Yin and Moistening Dryness the ocular dryness evaluation.
 Link: https://clinicaltrials.gov/study/NCT06771427
-
-SUMMARY:
-
-
-## NCT04569162
-Rhizomelic Chondrodysplasia Punctata Registry at Nemours Children&#39;s Health
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04569162
 
 SUMMARY:
 

@@ -9713,16 +9713,6 @@ Link: https://clinicaltrials.gov/study/NCT06645626
 
 SUMMARY:
 
-## NCT06645808
-The Safety, Tolerability and Biodistribution of a Single Intravenous Administration of Two Zirconium-89 Labelled Vartumabs (F8scFV or C9scFv) in Patients With Solid Tumors - a Phase 0, Open Label, PET/CT Molecular Imaging Basket Trial
-
-Intervention: : 89Zr-DFO-N-Suc-F8scFv — 89-Zirconium labeled short-chain variable fragment F8 targeting oncofetal CS.
-: 89Zr-DFO-N-Suc-C9scFv — 89-Zirconium labeled short-chain variable fragment C9 targeting oncofetal CS.
-: PET/CT scan — IMP administration will be followed by PET/CT scans on day 1, 2 and 4.
-Link: https://clinicaltrials.gov/study/NCT06645808
-
-SUMMARY:
-
 ## NCT06645847
 A Randomized, Double-blind, Placebo-controlled, Parallel Group, Pilot Study to Evaluate the Effect of a Ketone Ester on Muscle and Immune Function in Older Men and Women Who Are at Risk for Strength and Mobility Decline
 
@@ -13817,15 +13807,6 @@ Link: https://clinicaltrials.gov/study/NCT06708507
 
 SUMMARY:
 
-## NCT06708780
-Clinical Safety and Therapeutic Effects of Autologous Tregs in T1DM
-
-Intervention: : Ex vivo Expanded Human Autologous Regulatory T Cells — Peripheral blood component donation is used to collect Treg cells for ex vivo expansion, with technical guidance provided by the Center for Biotechnology Drug Development at the Shanghai Institute of Materia Medica, Chinese Academy of Sciences.
-: Routine Care — Routine care is provided to all participants according to clinical guidelines for T1DM.
-Link: https://clinicaltrials.gov/study/NCT06708780
-
-SUMMARY: Type 1 diabetes happens when the immune system destroys insulin producing cells. This study tests infusions of the patient's own regulatory T cells, grown in the lab, to see whether they safely calm this immune attack.
-
 ## NCT06709209
 A Novel Simplified Endoscopic Score aiMed at Evaluating Ulcerative cOlitis Activity Through TXI, RDI and NBI Vascular Assessment and at prEdicting Clinical Outcome and Its Applicability in an arTificial Intelligence System: the MONET Study
 
@@ -16184,14 +16165,6 @@ Intervention: : Cisplatin — Given on day 1 of every 21-day cycle.
 : Abraxane — Given on days 1, 8, and 15 of each 21-day cycle.
 : Paclitaxel — Given on day 1 of every 21-day cycle.
 Link: https://clinicaltrials.gov/study/NCT06745882
-
-SUMMARY:
-
-## NCT06745934
-Healthy Minds for Pre-Service Teachers
-
-Intervention: : Healthy Minds Program — Participants in this arm engage with the Healthy Minds Program app/
-Link: https://clinicaltrials.gov/study/NCT06745934
 
 SUMMARY:
 

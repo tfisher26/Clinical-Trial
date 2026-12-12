@@ -144,29 +144,11 @@ Link: https://clinicaltrials.gov/study/NCT07673016
 SUMMARY:
 
 
-## NCT07814235
-Human Sperm Cryopreservation as an Alternative to the Decline of Sperm Quality With Aging
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07814235
-
-SUMMARY:
-
-
 ## NCT06671184
 Nomogram for Predicting Difficult Transoral and Submental Thyroidectomy
 
 Intervention: : Observations on clinicopathological factors influencing the difficulty of surgery — Age, body mass index, gender, thyroid function parameters, lesion size, lesion location, ultrasound data
 Link: https://clinicaltrials.gov/study/NCT06671184
-
-SUMMARY:
-
-
-## NCT07774533
-Clinical Evaluation of a 68Ga-Labeled B7-H3 Nanobody for ImmunoPET Imaging in Patients With Osteosarcoma
-
-Intervention: : 68Ga-B7-H3 Nanobody PET/CT — Participants with osteosarcoma will receive a single intravenous administration of the investigational 68Ga-labeled B7-H3 nanobody followed by PET/CT imaging according to the study protocol. Imaging findings will be analyzed for tracer biodistribution, tumor uptake, lesion detection, and safety.
-Link: https://clinicaltrials.gov/study/NCT07774533
 
 SUMMARY:
 
@@ -188,24 +170,6 @@ Registry of Adult Consenting Patients Admitted to the Liver Unit With Liver Cirr
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04767945
-
-SUMMARY:
-
-
-## NCT07831824
-A Prospective Phase 2/3, Multicenter, Open Label Study of [68Ga]- LNTH2401 PET/CT Imaging in Participants With Prostate Cancer: Phase 2 Dose Optimization in Either Newly Diagnosed or Biochemically Recurrent Prostate Cancer and Phase 3 Diagnostic Performance in Participants Who Are Newly Diagnosed and Have at Least High Risk or Suspected Metastatic Disease and Planning to Undergo Radical Prostatectomy Plus Pelvic Lymph Node Dissection (SPARROW)
-
-Intervention: : [68Ga]-LNTH-2401 — \[68Ga\]-LNTH-2401 will be administered to identify newly diagnosed prostate cancer.
-Link: https://clinicaltrials.gov/study/NCT07831824
-
-SUMMARY:
-
-
-## NCT07795450
-Clinical Validation of a Pre-trained and Fine-tuned Model for Analyzing Time-Series Electronic Health Records in Critical Care
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07795450
 
 SUMMARY:
 
@@ -363,15 +327,6 @@ Link: https://clinicaltrials.gov/study/NCT05177393
 SUMMARY:
 
 
-## NCT07823283
-Continuous Monitoring of Microvascular Anastomoses: An Observational Trial
-
-Intervention: : Non-Interventional Study — Non-interventional study
-Link: https://clinicaltrials.gov/study/NCT07823283
-
-SUMMARY:
-
-
 ## NCT05504057
 Evaluation of Treatments With Antihistamines and Amantadine in the Evolution of the SARS-CoV-2 Infection
 
@@ -389,32 +344,6 @@ Intervention: : methylcellulose — 2.5 and 5 gm Methylcelllose heated to create
 : inulin — 2.5 and 5 gm inulin powder dissolved in water
 : maltodextrin — 2.5 and 5gm maltodextrin dissolved in water
 Link: https://clinicaltrials.gov/study/NCT06551961
-
-SUMMARY:
-
-
-## NCT07795996
-Early Life Thiamine Supplementation for Infant Neurocognitive Benefits: a Randomized Controlled Trial
-
-Intervention: : Multiple micronutrient supplementation — Standard of Care+ group
-
-From 12-16 weeks gestation through to 6 months postnatal, women will consume tablets orally. Starting at 6 months postnatal, supplements will then be administered directly to infants as daily liquid supplement drops.
-
-Details of supplement contents are found in the full protocol. Multiple micronutrient supplements will include the standard 15 micronutrients included in the United Nations International Multiple Micronutrient Antenatal Preparation Multiple Micronutrient Supplements (UNIMAPP MMS) formulation, which are the same found in standard micronutrient powders designed for children 6-24 months: thiamine, as well as vitamins A, D, E, K, C, B2, B3, B6, B12, folic acid, iodine, zinc, selenium, and copper.
-
-"Standard of Care +" and "High thiamine MMS" groups will take supplements that are identical except for thiamine content.
-
-Women: 1.4 mg thiamine Children: 0.5 mg thiamine
-: Multiple micronutrient supplementation — High thiamine MMS group
-
-From 12-16 weeks gestation through to 6 months postnatal, women will consume tablets orally. Starting at 6 months postnatal, supplements will then be administered directly to infants as daily liquid supplement drops.
-
-Details of supplement contents are found in the full protocol. Multiple micronutrient supplements will include the standard 15 micronutrients included in the United Nations International Multiple Micronutrient Antenatal Preparation Multiple Micronutrient Supplements (UNIMAPP MMS) formulation, which are the same found in standard micronutrient powders designed for children 6-24 months: thiamine, as well as vitamins A, D, E, K, C, B2, B3, B6, B12, folic acid, iodine, zinc, selenium, and copper.
-
-"Standard of Care +" and "High thiamine MMS" groups will take supplements that are identical except for thiamine content.
-
-Women: 10 mg thiamine Children: 5 mg thiamine
-Link: https://clinicaltrials.gov/study/NCT07795996
 
 SUMMARY:
 
@@ -2364,15 +2293,6 @@ Multimodality Imaging (Cardiovascular Magnetic Resonance Imaging, Echocardiograp
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04602338
-
-SUMMARY:
-
-
-## NCT04788524
-Neural Correlates of Stress and Perceived Control in Adolescent Depression
-
-Intervention: : Computer Task Manipulation — Participants will complete computer tasks.
-Link: https://clinicaltrials.gov/study/NCT04788524
 
 SUMMARY:
 
@@ -4380,16 +4300,6 @@ A Comparison of Respiratory Function, Exercise Capacity and Oxygenation Between 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07027956
-
-SUMMARY:
-
-
-## NCT07787026
-Assessing the Short-Term Effects of Multi-Fiber Supplementation on Gut Health
-
-Intervention: : Prebiotic — Formulated prebiotic supplement designed to be accessible to gut microbiota members and assist with bowel movement regularity
-: Placebo — Placebo supplementation intervention, with only flavoring agents and no prebiotic fiber
-Link: https://clinicaltrials.gov/study/NCT07787026
 
 SUMMARY:
 

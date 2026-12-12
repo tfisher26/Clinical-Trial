@@ -1788,18 +1788,6 @@ Link: https://clinicaltrials.gov/study/NCT06518135
 
 SUMMARY:
 
-## NCT07772570
-Multimodal Biomarkers in Coronary Artery Disease Pathogenesis: The Oxford Acute Myocardial Infarction Study (OXAMI Study)
-
-Intervention: : blood sampling — Blood sampling across different periprocedural and follow-up timepoints.
-: Intracoronary Imaging — Intracoronary Imaging with approved devices
-: Cardiovascular Magnetic Resonance Imaging — Cardiovascular Magnetic Resonance Imaging (Multiparametric Phenotyping)
-: Cardiac Computerised Tomography — Photon-counting CT
-: Invasive Coronary Physiology — Angiography derived, Bolus Thermodilution, Continuous Thermodilution, Doppler Flow
-Link: https://clinicaltrials.gov/study/NCT07772570
-
-SUMMARY:
-
 ## NCT04599621
 Immunological Features of Unstable Angina Pectoris in Comorbidity With Anxiety-depressive Syndrome
 
@@ -1827,14 +1815,6 @@ Intervention: : Wearable devices only — self-monitoring
 : Wearable devices with the 5th behavior change technique — health coach
 : Wearable devices with all behavior change techniques — Self-monitoring, health coach, goal-setting, competition, social support, and reminder
 Link: https://clinicaltrials.gov/study/NCT06423014
-
-SUMMARY:
-
-## NCT07792993
-Moderately Hypofractionated Micro-Boost Radiotherapy for Localized Prostate Cancer (62SPECIAL): an Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07792993
 
 SUMMARY:
 
@@ -2352,14 +2332,6 @@ Link: https://clinicaltrials.gov/study/NCT06268444
 
 SUMMARY:
 
-## NCT07821879
-Routine Shallow-coverage Whole Genome Sequencing Testing of Liquid-based Cervical Smears for the Early Diagnosis of Ovarian Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07821879
-
-SUMMARY:
-
 ## NCT06151119
 A Study to Evaluate 68Ga-FAPI PET/CT Imaging for Diagnosis, Grading, and Efficacy Evaluation of Myelofibrosis.
 
@@ -2478,14 +2450,6 @@ Hungarian National Systemic Amyloidosis Registry (AMYREG) - A Multi-Center, Long
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07689331
-
-SUMMARY:
-
-## NCT07788404
-Population Pharmacokinetic Model of Rifampicin in Staphylococcal Osteoarticular Infections
-
-Intervention: : This study focuses on the pharmacokinetics of rifampicin and levofloxacin or ciprofloxacin, which are used in the treatment of osteoarticular infections caused by susceptible staphylococci as part of — This study primarily aims to evaluate the pharmacokinetics of rifampicin, but also of one of the two partner antibiotics, levofloxacin or ciprofloxacin, used in the treatment of staphylococcal osteoarticular infections, whether or not they are present in the body. To this end, 12 blood samples, totaling 60 ml per patient, will be required. These samples will be collected specifically for this clinical research. The remainder of the study will be conducted as part of standard patient care.
-Link: https://clinicaltrials.gov/study/NCT07788404
 
 SUMMARY:
 
@@ -2792,15 +2756,6 @@ Network-based biOmarker Discovery of Neurodegenerative Diseases Using Multimodal
 Intervention: : fMRI — functional MRI
 : CONFMEM — The aim of this paradigm is to identify the impact of cognitive conflict situations on recognition memory (the ability to judge whether or not a stimulus has been previously presented).
 Link: https://clinicaltrials.gov/study/NCT06080659
-
-SUMMARY:
-
-## NCT07800455
-Causal Dynamics of Human Amygdala-Prefrontal Circuits During Fear Extinction Learning
-
-Intervention: : Direct intracranial electrical stimulation — During a resting state and extinction learning phase, participants will receive electrical stimulation (single-pulse and/or high-frequency stimulation) through the intracranial electrodes while recording local field potentials from the neural networks. Direct electrical stimulation will be accomplished using FDA-approved equipment and stimulation protocols that are consistent with those used routinely for clinical purposes.
-: Fear conditioning — Participants will be involved in a Pavlovian fear conditioning/extinction experiment while recording local field potential signals from the neural networks. During the experiment, neutral stimuli will be paired with an aversive but not painful electric shock (via the surface skin of the hand/foot) or screeching sound.
-Link: https://clinicaltrials.gov/study/NCT07800455
 
 SUMMARY:
 

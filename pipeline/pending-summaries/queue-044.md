@@ -8867,16 +8867,6 @@ Link: https://clinicaltrials.gov/study/NCT05832515
 
 SUMMARY: Multiple sclerosis that keeps progressing despite treatment may respond to a stem cell transplant. This study tests high dose immunosuppression with fludarabine and cyclophosphamide followed by an autologous transplant.
 
-## NCT05832567
-Mechanisms of Open and Hidden Placebo in Stroke Recovery
-
-Intervention: : Active rTMS — Subjects will undergo repetitive transcranial magnetic stimulation, each session lasting 20 minutes.
-: Sham rTMS — Subjects will undergo sham repetitive transcranial magnetic stimulation, each session lasting 20 minutes.
-: Open Placebo — The open placebo will consist of an inactive substance pill commonly used in clinical trials and given to the subject in a regular pill dispenser.
-Link: https://clinicaltrials.gov/study/NCT05832567
-
-SUMMARY:
-
 ## NCT05832827
 First-line Carboplatin/Paclitaxel/Lenvatinib/Pembrolizumab Combination for Previously Untreated Advanced or Recurrent Thymic Carcinomas
 
@@ -13718,26 +13708,6 @@ Link: https://clinicaltrials.gov/study/NCT05989776
 
 SUMMARY:
 
-## NCT05989828
-Phase Ib Clinical Trial of Autologous Anti-NY-ESO-1 TCR-Engineered T Cells in Patients With Relapsed/Refractory Locally Advanced or Metastatic NY-ESO-1-Expressing Triple Negative Breast Cancer
-
-Intervention: : Aldesleukin — Given IV
-: Anti-HLA-A2/NY-ESO-1 TCR-transduced Autologous T Lymphocytes — Given IV
-: Biopsy — Undergo biopsy of breast tumor
-: Biospecimen Collection — Undergo blood sample collection
-: Computed Tomography — Undergo CT scan
-: Cyclophosphamide — Given IV
-: Echocardiography — Undergo ECHO
-: Fludarabine — Given IV
-: Leukapheresis — Undergo leukapheresis
-: Magnetic Resonance Imaging — Undergo breast MRI
-: Mammogram — Undergo mammogram
-: Multigated Acquisition Scan — Undergo MUGA scan
-: Ultrasound Imaging — Undergo ultrasound of breast
-Link: https://clinicaltrials.gov/study/NCT05989828
-
-SUMMARY: Triple negative breast cancer that expresses NY-ESO-1 and has spread is hard to treat. This study tests the patient's own T cells engineered to target NY-ESO-1.
-
 ## NCT05990062
 The Advancement of a New Variable-Compliance Socket and Frame System for Transradial Amputees to Optimize Socket Fit and Upper Limb Function
 
@@ -13887,15 +13857,6 @@ Intervention: : Deep Bran Stimulation (DBS) — Deep brain stimulation (DBS) sur
 Link: https://clinicaltrials.gov/study/NCT05995951
 
 SUMMARY: Obsessive compulsive disorder that resists all other treatments can be disabling. This study tests deep brain stimulation surgery for refractory OCD.
-
-## NCT05996159
-Pulmonary Vein Isolation Strategy of Very High Power Short Duration in Patients With Paroxysmal Atrial Fibrillation: Q-INDEX Trial
-
-Intervention: : QDOT MicroTM catheter — Novel high power-short duration ablation catheter for atrial fibrillation
-: AI-guided ablation only for PVI — Ablation is the removal or destruction of something from an object by vaporization, chipping, erosive processes, or by other means.
-Link: https://clinicaltrials.gov/study/NCT05996159
-
-SUMMARY: Paroxysmal atrial fibrillation is often treated by isolating the pulmonary veins with catheter ablation. This study tests a very high power, short duration ablation strategy.
 
 ## NCT05996211
 The Swiss Neurodevelopmental Outcome Registry for Children With CHD
@@ -14986,14 +14947,6 @@ A Non-interventional, Prospective Cohort, Multicentre, Real-world Evidence Study
 
 Intervention: : Tildrakizumab — As provided in real-world clinical practice.
 Link: https://clinicaltrials.gov/study/NCT06030076
-
-SUMMARY:
-
-## NCT06030245
-Clostridioides Difficile Infection: Prospective Cohort Analyzing CLInic Evolution and Bacterial Clearance
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06030245
 
 SUMMARY:
 

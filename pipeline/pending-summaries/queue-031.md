@@ -230,16 +230,6 @@ Link: https://clinicaltrials.gov/study/NCT05346536
 SUMMARY:
 
 
-## NCT07786220
-Cognitive Load-Induced Inhaler Errors in COPD: Linking Dual-Task Mobility to Treatment Self-Management
-
-Intervention: : Working-Memory Cognitive Load During Inhaler Use — Participants are presented with a standardized five-digit sequence before inhaler use and are instructed to retain the sequence in working memory while completing their usual inhaler technique. The sequence is presented once at approximately one digit per second. Participants do not verbalize the digits during inhaler use. Immediately after completing the inhaler maneuver, they reproduce the sequence in reverse order. Inhaler technique is simultaneously assessed using a standardized five-item device-specific checklist, and inhaler-use time is recorded.
-: Single-Task Inhaler Use — Participants use their usual maintenance inhaler without a concurrent cognitive task. They are instructed to use the inhaler as they normally do at home. Inhaler technique is assessed using the same standardized five-item device-specific checklist, and inhaler-use time is recorded. No inhaler-technique training, correction, or feedback is provided before completion of both study conditions.
-Link: https://clinicaltrials.gov/study/NCT07786220
-
-SUMMARY:
-
-
 ## NCT04945330
 Special Drug Use Investigation for Larotrectinib
 
@@ -284,15 +274,6 @@ Implementation of a Consensus-Based Discharge Protocol for Preterm Infants With 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05285345
-
-SUMMARY:
-
-
-## NCT07807839
-Study of Correlation Between Serum BDNF Levels and Pfirmann Grading and IL- 1β
-
-Intervention: : blood sampling for ELISA — blood sampling to detect the level of BDNF
-Link: https://clinicaltrials.gov/study/NCT07807839
 
 SUMMARY:
 
@@ -881,15 +862,6 @@ Link: https://clinicaltrials.gov/study/NCT06424392
 SUMMARY:
 
 
-## NCT07778459
-HOPE in Action Liver Transplantation From Donors With HIV: Impact on Opportunistic Infections, Cancer, and Long-Term Outcomes (Expanding HOPE Liver) (RTB-024)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07778459
-
-SUMMARY:
-
-
 ## NCT04714892
 Mechanisms Underlying Individual Variations of Taste and Smell in Obesity
 
@@ -917,29 +889,11 @@ Link: https://clinicaltrials.gov/study/NCT06574282
 SUMMARY:
 
 
-## NCT07774507
-Physical Activity, Sleep and Sedentary Behavior on Atherosclerotic Risk Outcomes Among People With Rheumatoid Arthritis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07774507
-
-SUMMARY:
-
-
 ## NCT05579548
 A Global, Multicenter Study to Assess Maternal, Fetal and Infant Outcomes of Exposure to Palynziq® (Pegvaliase) During Pregnancy and Breastfeeding
 
 Intervention: : Pegvaliase — Pregnant women exposed to pegvaliase within 2 weeks prior to LMP.
 Link: https://clinicaltrials.gov/study/NCT05579548
-
-SUMMARY:
-
-
-## NCT07808164
-ENPP1/cGAS (EG) and FAP Expression Profiles in Solid Tumors: An Immunohistochemical Study in a Vietnamese Cohort
-
-Intervention: : IHC analysis for ENPP1, cGAS, and FAP expression — No experimental therapeutic intervention or drug treatment will be administered to the participants
-Link: https://clinicaltrials.gov/study/NCT07808164
 
 SUMMARY:
 
@@ -958,16 +912,6 @@ Detecting Mild Autonomous Cortisol Secretion in Patients With Adrenal Incidental
 
 Intervention: : Various labs and imaging tests — Dexamethasone Suppression Test, Adrenocorticotropic Hormone (ACTH), Salivary Cortisol Levels, Vasopressin Stimulation test, Fasting Glucose, Fasting Insulin, Complete Metabolic Panel (CMP), Gamma-glutamyl transferase (GGT), Sex Hormone Binding Globulin, Cat scan of abdomen/Pelvis, Whole body dual energy x-ray absorptiometry (DXA) scan, Ultrasound Fibroscan Transient Elastography
 Link: https://clinicaltrials.gov/study/NCT06344143
-
-SUMMARY:
-
-
-## NCT05651347
-A Triple-blinded, Randomized, Parallel-group Placebo-controlled Trial to Assess the Impact of Maternal Antenatal Melatonin Supplementation on Early Childhood Neurodevelopmental Outcomes in the Setting of Severe Preterm Fetal Growth Restriction
-
-Intervention: : Placebo — Tablets, visually identical to the melatonin tablets, but containing no active ingredient are administered three times a day.
-: Melatonin 10 MG — Melatonin 10 mg tablets will be administered three times a day, up to a maximum of 30 mg daily
-Link: https://clinicaltrials.gov/study/NCT05651347
 
 SUMMARY:
 

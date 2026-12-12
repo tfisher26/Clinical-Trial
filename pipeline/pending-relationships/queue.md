@@ -104138,3 +104138,30 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT02623192
+Respiratory Mechanics in Acute Hypoxemic Respiratory Failure: A Quality Improvement- Based Registry
+Conditions: respiratory/respiratory_distress_syndrome, respiratory/respiratory_insufficiency
+
+Inclusion criteria:
+"""
+* All patients admitted to the Medical-Surgical ICU, Trauma-Neuro ICU, and Cardiovascular ICU with acute hypoxemic respiratory failure (AHRF) which is defined by an acute drop in arterial oxygen (PaO₂ \< 60 mmHg) or low PaO₂/FiO₂ ratio, indicating failure of oxygenation despite adequate ventilation.
+"""
+
+RELATIONSHIP:
+
+## NCT04343079
+Intra-operative PET-CT: a Novel Approach to Determine Excision Margins in Lumpectomy Breast Cancer, Vulvar Cancer, and Cervix Cancer
+Conditions: cancer/breast_neoplasms, cancer/uterine_cervical_neoplasms
+
+Inclusion criteria:
+"""
+* female and 18 years of age or older
+* diagnosed with an early-stage (T1 or T2, and N0 or N1; according to the TNM-classification) invasive breast cancer
+* eligible for breast conserving surgery or mastectomy
+* diagnosed with the all histological subtypes of breast cancer. "Ductal Carcinoma" and "Lobular Carcinoma"
+* Premalignant lesions of the vulva (VIN lesions, Paget disease) or invasive disease of the vulva
+* Early stage cervical cancer patients (Figo stage 1A, 1B1, 1B2), or patients who are eligible for Wertheim meigs hysterectomy after neoadjuvant treatment with radiation and chemotherapy.
+"""
+
+RELATIONSHIP:
+

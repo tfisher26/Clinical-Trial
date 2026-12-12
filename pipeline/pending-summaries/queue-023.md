@@ -214,20 +214,6 @@ Link: https://clinicaltrials.gov/study/NCT07462247
 SUMMARY:
 
 
-## NCT07782099
-Ultrasonographic Characteristics of Accessory Inspiratory Muscles and Their Relationship With Respiratory Function in Individuals With Chronic Non-Specific Neck Pain: A Cross-Sectional Case-Control Study
-
-Intervention: : Diaphragm Ultrasonography — Diaphragm thickness was assessed by ultrasonography while the participant was in a standardized position. Measurements were obtained at the end of expiration and during maximal inspiration.
-: Anterior Scalene Muscle Ultrasonography — Anterior scalene muscle thickness was assessed by ultrasonography while the participant was in a standardized position. Measurements were obtained at rest and during maximal inspiratory effort.
-: Upper Trapezius Muscle Ultrasonography — Upper trapezius muscle thickness was assessed by ultrasonography while the participant was in a standardized position. Measurements were obtained at rest and during maximal inspiratory effort.
-: Maximal Inspiratory Pressure Measurement — Maximal inspiratory pressure was measured using a respiratory pressure measurement device. The participant performed a maximal inspiratory effort against an occluded airway after complete expiration. Repeated measurements were performed with appropriate rest intervals.
-: Maximal Expiratory Pressure Measurement — Maximal expiratory pressure was measured using a respiratory pressure measurement device. The participant performed a maximal expiratory effort against an occluded airway after maximal inspiration. Repeated measurements were performed with appropriate rest intervals.
-: Pulmonary Function Testing — Pulmonary function testing was performed using spirometry while the participant was in a standardized seated position. The participant completed maximal forced expiratory maneuvers following standardized instructions, and technically acceptable measurements were recorded.
-Link: https://clinicaltrials.gov/study/NCT07782099
-
-SUMMARY:
-
-
 ## NCT06871384
 Polyphenols From Nonalcoholic Red Wine and Healthy Aging: an Opportunity to Understand Diet Modulation of the Aging Process From a Multidimensional Perspective
 
@@ -282,16 +268,6 @@ A Novel Accessible and Widespread Healthcare Service Model Based on Technology I
 
 Intervention: : Motor Data Analysis — The SensMode System includes wearable devices for upper and lower limb motion analysis. The upper limb device, SensHand, consists of 3 sensorized elements: 2 sensorized rings to be placed at the level of the distal phalanx of the thumb and forefinger of the hand and 1 sensorized wristband to be placed at the level of the distal portion of the forearm near the wrist. Each element of SensHand allows the acquisition of inertial data with respect to the biomechanics of the arm-forearm-wrist and the first three fingers of the hand, measuring the 3 components in space of linear acceleration, angular velocity, and magnetic field. The lower limb device, SensFoot, is a device that integrates the same electronic components as the bracelet and is placed in a plastic housing shaped like a small rectangular parallelepiped that is placed over the shoe.
 Link: https://clinicaltrials.gov/study/NCT06907589
-
-SUMMARY:
-
-
-## NCT07790315
-Patient-Reported Outcomes for Different Orthodontic Thermoplastics for Clear Aligners: A Randomized Controlled Clinical Trial
-
-Intervention: : Device / orthodontic clear aligner material — Clear aligners fabricated from polyethylene terephthalate glycol (PETG) thermoplastic material. Aligners will be worn for 10 days before progression to the next aligner.
-: Device / orthodontic clear aligner material — Clear aligners fabricated from thermoplastic polyurethane (TPU) material. Aligners will be worn for 10 days before progression to the next aligner.
-Link: https://clinicaltrials.gov/study/NCT07790315
 
 SUMMARY:
 

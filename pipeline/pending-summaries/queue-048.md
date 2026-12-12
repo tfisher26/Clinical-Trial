@@ -4680,15 +4680,6 @@ Link: https://clinicaltrials.gov/study/NCT07202819
 
 SUMMARY:
 
-## NCT07202884
-A Master Protocol to Investigate the Efficacy and Safety of Orforglipron Tablet Once Daily Compared With Placebo in Female Participants With Stress Urinary Incontinence Who Have Obesity or Overweight
-
-Intervention: : Orforglipron — Administered orally
-: Placebo — Administered orally
-Link: https://clinicaltrials.gov/study/NCT07202884
-
-SUMMARY:
-
 ## NCT07203287
 Risk of Acute Complications With Rocuronium vs Cisatracurium in Patients With Chronic Kidney Disease
 
