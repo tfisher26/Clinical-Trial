@@ -1489,14 +1489,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04567511
-Prospective, Single-Arm, Open-Label Use of Hemlibra (Emicizumab) in the Treatment of Mild Hemophilia A
-
-Intervention: : Emicizumab — bispecific monoclonal antibody binding to activated Factor IX and Factor X
-Link: https://clinicaltrials.gov/study/NCT04567511
-
-SUMMARY: Hemophilia A is an inherited bleeding disorder caused by a lack of clotting factor VIII. This study tests Hemlibra, an antibody that bridges two other clotting factors to help blood clot, in people with mild hemophilia A.
-
 ## NCT04569591
 Desmopressin (DDAVP) Stimulation for 18F-FDG-PET Detection of Pituitary Adenoma in Cushing's Disease
 

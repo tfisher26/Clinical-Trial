@@ -18382,3 +18382,149 @@ Intervention: : immunohistochemical testing — Immunohistochemical results were
 Link: https://clinicaltrials.gov/study/NCT07253948
 
 SUMMARY:
+
+## NCT07976891
+Cannabis and Primary Hemostasis in Acute Coronary Syndrome
+
+Intervention: : citrate blood sample — three additional citrated blood tubes obtained from an existing venous line, early primary hemostasis assessment by PFA collagen/ADP, toxicological urine screening during hospitalization,
+: brief cannabis-use questionnaire — brief cannabis-use questionnaire in cannabis-positive patients
+: blood cannabinoid concentrations — In cannabis-positive patients, blood cannabinoid concentrations will be measured using residual material from the first EDTA tube collected as part of routine admission care,
+Link: https://clinicaltrials.gov/study/NCT07976891
+
+SUMMARY:
+
+## NCT07976904
+Left Bundle Branch Versus lEAdless Pacing in AV Node Ablation: the LEAP Study
+
+Intervention: : Leadless Pacemaker — Implantation of a leadless pacemaker in patients undergoing atrioventricular node ablation as part of routine clinical care.
+: Left Bundle Branch Area Pacing — Implantation of a transvenous pacemaker using left bundle branch area pacing in patients undergoing atrioventricular node ablation as part of routine clinical care.
+Link: https://clinicaltrials.gov/study/NCT07976904
+
+SUMMARY:
+
+## NCT07976917
+Targeting Metabolic Vulnerability in Relapsed and Refractory Acute Myeloid Leukemia and Evaluation of Mechanisms of Venetoclax Resistance
+
+Intervention: : Arsenic trioxide and Artesunate, along with low-dose chemotherapy and venetoclax. — Induction 1:
+
+Inj Cladribine 5mg/m2 IV daily on D1-5 days Inj Cytarabine 20mg SQ twice daily on D1 - 10days Tab Venetoclax 50 mg od x po x D1 - 14 days Injection ATO starting at 15 mg/day x 14days Injection ART at 4 mg/kg/day x 14 days
+
+Induction 2:
+
+Inj Cladribine 5mg/m2 IV daily on D1-3 days Inj Cytarabine 20mg SQ twice daily on D1 - 7 days Tab Venetoclax 50 mg od x po x D1 - 10 days Injection ATO starting at 15 mg/day x 10 days Injection ART at 4 mg/kg/day x 10days
+
+Salvage Induction 1: Same as Induction 1 as above Salvage Induction 2: Same as Induction 2 as above
+Link: https://clinicaltrials.gov/study/NCT07976917
+
+SUMMARY:
+
+## NCT07976943
+A Phase 1 First-in-human Study of BMS-986547 as Monotherapy in Advanced Solid Tumors and as Combination Therapy in CDK4/6 Inhibitor Pre-treated Advanced Breast Cancer
+
+Intervention: : BMS-986547 — Specified dose on specified days
+: Abemaciclib — Specified dose on specified days
+: Fulvestrant — Specified dose on specified days
+: Imlunestrant — Specified dose on specified days
+Link: https://clinicaltrials.gov/study/NCT07976943
+
+SUMMARY:
+
+## NCT07977073
+Prospective Evaluation of Clinical Outcomes Following Endoscopic Bariatric Therapy: A 2-Year Follow-up Study on Weight Loss, Nutritional Status, and Body Composition
+
+Intervention: : Endoscopic Sleeve Gastroplasty — Endoscopic full-thickness suturing of the gastric wall to reduce gastric volume, performed as routine clinical care (not assigned by the study)
+: Primary Obesity Surgery Endoluminal 2.0 Double Helix (POSE 2.0 DH) — Endoscopic placement of tissue anchors to create gastric plications that reduce gastric volume, performed as routine clinical care (not assigned by the study)
+: Transoral Outlet Reduction (TORe) — Endoscopic full-thickness suturing to reduce the diameter of a dilated gastrojejunal anastomosis after Roux-en-Y gastric bypass, performed as routine clinical care (not assigned by the study).
+Link: https://clinicaltrials.gov/study/NCT07977073
+
+SUMMARY:
+
+## NCT07977281
+Interim Result From HPV Clearance and Cervical Re-epithelization Observation of a Coriolus Versicolor-Loaded Vaginal Gel-Treated Indonesian Women With High-Grade Squamous Intraepithelial Lesions
+
+Intervention: : Coriolus Versicolor Extract — Papilocare gel was administered intravaginally following the treatment protocol described in the PALOMA-2 study, with modifications according to individual patient conditions. During the first three months, patients received one vaginal applicator (cannula) once daily at bedtime. For those undergoing treatment beyond the initial three-month period, the same daily administration schedule was maintained. Treatment was temporarily discontinued during menstruation and resumed once menstrual bleeding had completely stopped.
+Link: https://clinicaltrials.gov/study/NCT07977281
+
+SUMMARY:
+
+## NCT07977359
+Adalimumab Compared With Ustekinumab for Treatment of Psoriasis: A Nationwide Cluster Randomized Study
+
+Intervention: : Adalimumab — Adalimumab biosimilar given by subcutaneous injection as part of routine care, according to the approved product label. Initial dose 80 mg, then 40 mg every other week starting one week after the first dose. In patients with an inadequate response after 16 weeks or more, the interval may be shortened to 40 mg weekly, based on routine clinical judgement. Patients are trained in self-injection by clinical staff. Follow-up follows Danish Dermatological Society guidance: first review after 12-16 weeks, then typically every 6-12 months.
+: ustekinumab — Ustekinumab biosimilar given by subcutaneous injection as part of routine care, according to the approved product label. Patients weighing 100 kg or less receive 45 mg. Patients weighing more than 100 kg receive 90 mg (45 mg may also be used, but 90 mg is preferred because of greater efficacy). The same dose is given at week 4 and then every 12 weeks. Treatment is stopped if there is no clinical response after 28 weeks. Patients are trained in self-injection by clinical staff. Follow-up follows Danish Dermatological Society guidance: first review after 12-16 weeks, then typically every 6-12 months.
+Link: https://clinicaltrials.gov/study/NCT07977359
+
+SUMMARY:
+
+## NCT07977437
+A Phase II Study of the Application of Lattice Adaptive Radiotherapy Protocol (LARP) for Symptomatic, Bulky Tumors
+
+Intervention: : Lattice Adaptive Radiotherapy — Lattice Adaptive Radiotherapy Protocol (LARP) for Symptomatic, Bulky Tumors
+Link: https://clinicaltrials.gov/study/NCT07977437
+
+SUMMARY:
+
+## NCT07977463
+Time-Restricted Eating and Appetite Regulation in Females Following Recent Weight Loss: A 6-Month Randomized Pilot Study
+
+Intervention: : TRE — Participants randomized to the TRE arm will be instructed to consume all food and beverages in a self-selected 10-hr eating window.
+: Weight-Loss Maintenance Advice — The CON arm participants will receive written baseline advice following randomization assignment that includes determinants associated with long-term weight-loss maintenance success (e.g., physical activity, and strategies to limit calorie intake).
+Link: https://clinicaltrials.gov/study/NCT07977463
+
+SUMMARY:
+
+## NCT07977502
+A Compassion-Focused Online Single-Session Intervention to Reduce Academic Stress: A Randomized-controlled Trial
+
+Intervention: : Compassion-focused single-session intervention — Digital intervention comprising of three sequential modules consisting of a psychoeducational component, an experiential component, and a final reflection and action planning phase.
+Link: https://clinicaltrials.gov/study/NCT07977502
+
+SUMMARY:
+
+## NCT07977593
+Improved Diagnostic in Cervical Cancer Prevention Using AI Guided Colposcopy
+
+Intervention: : AI-guided colposcopy — AI-assisted analysis of colposcopic images. In this study, the AI assessment will be compared with histopathological findings from corresponding cervical biopsies. The AI assessment will not determine patient treatment or clinical management.
+Link: https://clinicaltrials.gov/study/NCT07977593
+
+SUMMARY:
+
+## NCT07977619
+From Catabolism to Anabolism: Metabolomics-Guided Precision Nutrition in Critical Care
+
+Intervention: : Blood analysis — Blood and urine samples will be taken and analysed for metabolomics
+Link: https://clinicaltrials.gov/study/NCT07977619
+
+SUMMARY:
+
+## NCT07977645
+A Multicenter Clinical Efficacy Study of the Novel Immunosuppressive Agent Afatumumab in Autoimmune Encephalitis With Newly Onset Refractory Status Epilepticus
+
+Intervention: : Corticosteroid shock+immunoglobulin treatment group — Patients in the glucocorticoid shock+immunoglobulin treatment group first received intravenous infusion of 1000mg of glucocorticoid shock for 3 days Day, reduce to 500mg intravenous infusion for 3 days, reduce to 250mg glucocorticoid intravenous infusion for 3 days for treatment, and then add immunoglobulin White 0.4g/kg/d, continuous use for 5 days
+: Corticosteroid shock+immunoglobulin+rituximab treatment — Patients in the glucocorticoid shock+immunoglobulin+rituximab treatment group first undergo glucocorticoid shock therapy+
+
+Gamma globulin therapy, if ineffective, add rituximab for one course of treatment (recommended medication regimen:
+
+Day 1: 100mg intravenous infusion; Day 2: 500mg intravenous infusion)
+: Corticosteroid shock+Gamma globulin+Novel immunotherapy drug (Ofatumumab) treatment — The first group of patients in the glucocorticoid shock+immunoglobulin+novel immunotherapy drug (ofatumumab) treatment group First, perform glucocorticoid shock and immunoglobulin therapy, and for those who are ineffective, add Ofacizumab treatment One course of treatment (recommended medication regimen: 20mg subcutaneous injection, once a week, for 3 consecutive weeks).
+Link: https://clinicaltrials.gov/study/NCT07977645
+
+SUMMARY:
+
+## NCT07977684
+A Prospective, Single-Center, Randomized Controlled Pilot Study Comparing Mechanical Aspiration Catheter (CAT RX) Versus Manual Aspiration Catheter in Patients With High Thrombus Burden ST-Segment Elevation Myocardial Infarction Undergoing Primary Percutaneous Coronary Intervention
+
+Intervention: : CAT RX Aspiration Catheter and Indigo Aspiration System — Mechanical thrombus aspiration using the CAT RX aspiration catheter in combination with the Indigo aspiration system.
+: Conventional Manual Thrombus Aspiration Device — Manual thrombus aspiration using commercially available manual thrombus aspiration devices.
+Link: https://clinicaltrials.gov/study/NCT07977684
+
+SUMMARY:
+
+## NCT07977723
+Preferences and Priorities of Patients With Migraine Regarding Preventive Treatment
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT07977723
+
+SUMMARY:
+
