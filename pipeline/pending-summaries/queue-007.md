@@ -17510,3 +17510,632 @@ Link: https://clinicaltrials.gov/study/NCT07990216
 
 SUMMARY:
 
+## NCT03114462
+A Phase I Trial of Stereotactic HYpofractionateD RadioAblative (HYDRA) Treatment of Laryngeal Cancer
+
+Intervention: : Stereotactic Hypofractionated Radioablation — Starting dose is 8.0 Gy per fraction for 5 fractions (total dose = 40.0 Gy). Subsequent cohorts of participants receive an additional 0.5 Gy per fraction.
+: Questionnaires — Quality of life and symptom questionnaires completed at: Baseline, on days receiving HYDRA, 6 weeks after last dose of HYDRA, 3 months after last dose of HYDRA, and 6 months after last dose of HYDRA. Also after the 6 month follow-up visit, every 3 months for the first 2 years, and then every 6 months after that for up to 5 years.
+Link: https://clinicaltrials.gov/study/NCT03114462
+
+SUMMARY:
+
+## NCT04352036
+Constitution of a Prospective Cohort of Patients With Acute Suppurative Hidrosadenitis Followed in the Great West: the COVER Cohort (Verneuil Cohort)
+
+Intervention: : no interventional study — no interventional study
+Link: https://clinicaltrials.gov/study/NCT04352036
+
+SUMMARY:
+
+## NCT02543905
+The PROFILE Study: Germline Genetic Profiling: Correlation With Targeted Prostate Cancer Screening and Treatment
+
+Intervention: : Prostate MRI and Biopsy — All men will be offered a MRI and prostate biopsy and they can either opt to undergo these procedures at baseline irrespective of PSA level at baseline or they can undergo PSA-only screening until clinically indicated based on an age-defined PSA threshold, at which point, they will undergo prostate MRI and biopsy once their PSA reaches the threshold.
+Link: https://clinicaltrials.gov/study/NCT02543905
+
+SUMMARY:
+
+## NCT04448145
+Characterizing SARS-CoV-2 Persistence in Host Reservoirs, Post-viral Sequelae, and Associations With Host and Viral Determinants in a Cohort of Convalescent COVID-19 Cases
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04448145
+
+SUMMARY:
+
+## NCT04256317
+A Multi-phase, Pharmacokinetics, Safety, and Efficacy Study of ASTX030 (Azacitidine and Cedazuridine) as Monotherapy in Subjects With Myeloid Neoplasm or in Combination With Venetoclax in Subjects With AML (AZTOUND Study)
+
+Intervention: : Azacitidine — Tablets/Capsules for oral administration and powder for reconstitution to aqueous suspension for SC administration.
+: ASTX030 (cedazuridine + azacitidine) — FDC Capsules for oral administration.
+: Azacitidine — Powder for reconstitution to aqueous suspension for SC administration.
+: ASTX030 (cedazuridine + azacitidine) — Tablets/Capsules for oral administration.
+: Cedazuridine — Tablets for oral administration.
+: Venetoclax — Oral tablets.
+Link: https://clinicaltrials.gov/study/NCT04256317
+
+SUMMARY:
+
+## NCT00104325
+Cytapheresis of Volunteer Donors
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00104325
+
+SUMMARY:
+
+## NCT04404088
+A Phase II Study of Acalabrutinib, Lenalidomide, and Rituximab (aR2) in Patients With Previously Untreated Follicular Lymphoma
+
+Intervention: : Acalabrutinib — Given PO
+: Lenalidomide — Given PO
+: Rituximab — Given IV
+Link: https://clinicaltrials.gov/study/NCT04404088
+
+SUMMARY:
+
+## NCT04548817
+Prospective Registry of Patients With Neurocutaneous Melanocytosis (NCM) Including Cutaneous and CNS Involvement
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04548817
+
+SUMMARY:
+
+## NCT01306019
+Lentiviral Gene Transfer for Treatment of Children Older Than 2 Years of Age With X-Linked Severe Combined Immunodeficiency
+
+Intervention: : Campath — May be administered subcutaneously Days -21 through Day -19 in patients who demonstrate evidence of donor T cell dysregulation
+: Palifermin — Mucositis prophylaxis commenced- Infusion of keratinocyte growth factor (palifermin) at 60 mcg/kg/day before (Days -6 to Day -4) administration of busulfan and (Days +1 to +3) post-busulfan administration
+: Busulfan — 3mg/kg per day with drug levels obtained on Day -3. Busulfan dose on day -2 will be adjusted (if busulfan AUC result is available) to achieve targeted busulfan AUC 4500 min\*umol/L/day. Dose reduction to a total dose of 4mg/kg (target AUC 6000 min\*umol/L/day) may be offered to patients with significant organ damage
+: Ex vivo culture and transduction of the patient's autologous CD34+ HSC with lentivirus vector VSV-G pseudotyped CL20- 4i-EF1alpha-hgammac-OPT vector — Transduced cell product administered intravenously over approximately 30 minutes by authorized licensed personnel consistent with NIH Clinical Center Department of Transfusion Medicine's standard operating procedures for cellular products.
+Link: https://clinicaltrials.gov/study/NCT01306019
+
+SUMMARY:
+
+## NCT02486562
+iConquerMS™ - A Patient-Powered Research Network for Multiple Sclerosis
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02486562
+
+SUMMARY:
+
+## NCT00869817
+Dominantly Inherited Alzheimer Network (DIAN)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00869817
+
+SUMMARY:
+
+## NCT03010150
+Modeling Adherence to Preventive Swallowing Exercises in Head and Neck Cancer
+
+Intervention: : Biospecimen Collection — Provide blood samples
+: Questionnaire Administration — Ancillary studies
+Link: https://clinicaltrials.gov/study/NCT03010150
+
+SUMMARY:
+
+## NCT03288220
+Influence of Brain Oscillation-Dependent TMS on Motor Function
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03288220
+
+SUMMARY:
+
+## NCT00477100
+Inflammatory Breast Cancer (IBC) Registry
+
+Intervention: : Biospecimen Collection — Undergo collection of blood, tissue, and stool
+: Interview — Participate in interview
+: Medical Chart Review — Undergo collection of medical data
+: Questionnaire Administration — Ancillary Studies
+Link: https://clinicaltrials.gov/study/NCT00477100
+
+SUMMARY:
+
+## NCT02784210
+The Effect of Corticosteroids on Inflammation at the Edge of Acute Multiple Sclerosis Plaques: An Investigator-Blinded Study
+
+Intervention: : Methylprednisolone — 3 days of corticosteroids (intravenous methylprednisolone at 1000 mg/day
+: Prednisone — 3 days of corticosteroids (oral prednisone at 1250 mg/day
+Link: https://clinicaltrials.gov/study/NCT02784210
+
+SUMMARY:
+
+## NCT02390752
+Phase I Trial of TURALIO(R) (Pexidartinib, PLX3397) in Children and Young Adults With Refractory Leukemias and Refractory Solid Tumors Including Neurofibromatosis Type 1 (NF1) Associated Plexiform Neurofibromas (PN) and Tenosynovial Giant Cell Tumor (TGCT)
+
+Intervention: : TURALIO(R) — take oral drug daily for a 28 day cycle
+Link: https://clinicaltrials.gov/study/NCT02390752
+
+SUMMARY:
+
+## NCT04280510
+Pathogenic Study of Adult Immune Enteropathies
+
+Intervention: : Blood sample collection; gastrointestinal biopsy — Targeted Next generation sequencing and whole exome sequencing Phenotyping of intestinal lymphocytes, single cell analyses, cytokines dosage...
+Link: https://clinicaltrials.gov/study/NCT04280510
+
+SUMMARY:
+
+## NCT03351634
+EVALUATION OF THE SAFETY AND EFFICACY OF ADJUSTABLE CONTINENT THERAPY FOR THE MANAGEMENT OF NEUROGENIC INCONTINENCE IN CHILDREN WITH SPINAL DYSRAPHISM.
+
+Intervention: : Implantation of ACT balloon, Uromedica (Irvine, CA, USA) periurethrally at the bladder neck — The ACT system is a permanent implant designed for the correction of incontinence in patients.
+Link: https://clinicaltrials.gov/study/NCT03351634
+
+SUMMARY:
+
+## NCT02147405
+PET Imaging and Lymph Node Assessment of IRIS in Persons With AIDS
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02147405
+
+SUMMARY:
+
+## NCT01629108
+Normative Values in Audiovestibular Testing
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01629108
+
+SUMMARY:
+
+## NCT03718923
+The Seaver Autism Center for Research and Treatment - Assessment Core
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03718923
+
+SUMMARY:
+
+## NCT04309461
+Implementing the Make Better Choices 2 mHealth Energy Balance Intervention for Rural Appalachians
+
+Intervention: : Stress Management Control — The Stress Management Program will utilize a smart phone app, accelerometers, telephone coaching, and behavioral incentives to target stress, relaxation, and sleep. Participants will wear accelerometers, log hours slept, enter real-time information about their relaxation exercises and stress, and monitor 3 goal thermometers (sleep, relaxation, stress) to meet behavioral targets. The Stress Management Program, including the use of the app and assessments, is identical to the Adapted MBC2 program, with the exception of the content.
+: Adapted MBC2 Program — The Adapted MBC2 Program will utilize a smart phone app, accelerometers, telephone coaching, and behavioral incentives to target fruit and vegetable intake, dietary fat intake, physical activity, and high sedentary leisure screen time. Participants will wear accelerometers, log hours slept, enter real-time information about their relaxation exercises and stress, and monitor goal thermometers to meet targets.
+Link: https://clinicaltrials.gov/study/NCT04309461
+
+SUMMARY:
+
+## NCT04003051
+Mobile Delivery of a Coping and Adherence Program for Head and Neck Cancer Patients Being Treated in Community Care Settings
+
+Intervention: : Internet-Based Intervention — Use Project Prepare website
+: Quality-of-Life Assessment — Ancillary studies
+: Questionnaire Administration — Ancillary studies
+Link: https://clinicaltrials.gov/study/NCT04003051
+
+SUMMARY:
+
+## NCT01521741
+Prospective Screening for Breast Cancer-related Lymphedema: Analysis of Objective Measurements, Symptoms, Functionality, and Quality of Life Questionnaires to Evaluate Lymphedema in Patients Following Treatment for Breast Cancer.
+
+Intervention: : Breast Cancer-Related Lymphedema Screening — All patients enrolled in the trial will receive prospective BCRL screening from their pre-operative baseline throughout their breast cancer treatment process. All participants will be measured with perometry, bioimpedance spectroscopy, and patient-reported outcome measures.
+Link: https://clinicaltrials.gov/study/NCT01521741
+
+SUMMARY:
+
+## NCT04532489
+Positron Emission Tomography (PET) Imaging of Cholesterol Trafficking: Clinical Evaluation of [18F]FNP-59 in Normal Human Subjects (Group 1)
+
+Intervention: : FNP-59 — FNP-59, a radiotracer, is administered for PET/CT scans.
+Link: https://clinicaltrials.gov/study/NCT04532489
+
+SUMMARY:
+
+## NCT01005654
+Prospective Comprehensive Molecular Analysis of Endocrine Neoplasms
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01005654
+
+SUMMARY:
+
+## NCT04151082
+Stop LCNP: High Dose Steroid Therapy for Late Radiation-Associated Lower Cranial Neuropathy: A Phase I/II Dose Finding Trial and Data Registry
+
+Intervention: : Methylprednisolone — Given IV
+: Prednisone — Given PO
+: Quality-of-Life Assessment — Ancillary studies
+: Questionnaire Administration — Ancillary studies
+Link: https://clinicaltrials.gov/study/NCT04151082
+
+SUMMARY:
+
+## NCT00026884
+Collection of Serum and Tissue Samples From Patients With Biopsy-Proved or Suspected Malignant Diseases
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00026884
+
+SUMMARY:
+
+## NCT04025541
+Analysis of Circulating Tumor Markers in Blood
+
+Intervention: : Blood sampling — blood sampling time : cycle 1 day 15 and cycle 2 day 15 : one sample (6ml) by time
+: Blood sampling C3 — Blood samples will be collected at four key time points:
+
+* baseline (T1),
+* first scan assessment (T2),
+* second scan assessment (T3),
+* and progression (T4).
+: Blood sampling C4/7/10/13 — Blood samples will be collected before any treatment
+: Blood sampling C5 — Blood samples will be collected at four key time points:
+
+* At the inclusion (T1)
+* Before the beginning of the treatment (cycle 1 day 1) (T2)
+* After the first cycle of T-DXd (cycle 2 day 1) (T3)
+* At progression or at the end of the follow-up (after 3 years) (T4)
+: Blood sampling C6 — Blood samples will be collected at three key time points:
+
+* At the inclusion (T1)
+* For patients starting treatment at the time of inclusion (T2):
+* Chemotherapy: 3 months after inclusion,
+* Concurrent chemoradiotherapy with Temozolomide: 4-6 weeks after completion of radiotherapy,
+* For patients starting treatment at the time of inclusion: at the time of tumor progression if occurring within one year of inclusion, or 12 months after inclusion in the absence of progression (T3).
+: Blood sampling C8 — Blood samples will be collected at five key time points:
+
+* At the inclusion
+* At follow-up visit 2 to 6, every 3 months
+: Blood sampling C9 — Blood samples will be collected at four key time points:
+
+* At the inclusion before the beginning of the treatment (Cycle 1 Day 1)
+* After the first cycle of the first chemo-immunotherapy sequence (Cycle 2 Day 1)
+* After the first cycle of the second chemotherapy sequence (Cycle 2b Day 1)
+* After the end of the whole neo-adjuvant chemo-immunotherapy protocol, before surgery
+: Blood sampling C11 + FFPE — Blood samples will be collected at five key time points:
+
+* At the inclusion (T1)
+* At first clinical evaluation (T2): 4th week after start of treatment
+* At first scan evaluation (T3a): 8th week after start of treatment
+* At the Nth scan evaluation (T3b, c, ...)
+* At progression (T4)
+
+Tumor sampling :
+
+* At the inclusion
+* At tumor progression
+: Blood sampling C12 — Blood samples will be collected at several points :
+
+* Inclusion: at the time of suspected leptomeningeal metastases, prior to any specific treatment,
+* Every 4 weeks until meningeal progression, or for a maximum of 4 months,
+* Then every 3 months beyond 4 months until meningeal progression.
+Link: https://clinicaltrials.gov/study/NCT04025541
+
+SUMMARY:
+
+## NCT04557449
+A PHASE 1/2A STUDY EVALUATING THE SAFETY, TOLERABILITY, PHARMACOKINETICS, PHARMACODYNAMICS, AND ANTI-TUMOR ACTIVITY OF PF-07220060 AS A SINGLE AGENT AND AS PART OF COMBINATION THERAPY IN PARTICIPANTS WITH ADVANCED SOLID TUMORS
+
+Intervention: : PF-07220060 — CDK4 inhibitor
+: Letrozole — Endocrine Therapy
+: Fulvestrant — Endocrine Therapy
+: Midazolam — Benzodiazepine
+: Enzalutamide — Androgen Receptor inhibitor
+: Giredestrant — Endocrine Therapy
+: Tamoxifen — Endocrine Therapy
+Link: https://clinicaltrials.gov/study/NCT04557449
+
+SUMMARY:
+
+## NCT04420702
+Diffusion Basis Spectrum Imaging of the Prostate: A Virtual Biopsy to Accurately Diagnose Prostate Cancer
+
+Intervention: : MRI with DBSI analysis — -The procedure will take approximately 1 hour of the participant's time
+Link: https://clinicaltrials.gov/study/NCT04420702
+
+SUMMARY:
+
+## NCT00246857
+Screening Protocol for Genetic Diseases of Lymphocyte Homeostasis and Programmed Cell Death
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00246857
+
+SUMMARY:
+
+## NCT04192344
+A Phase 1, Open-Label Study of ABSK021 to Assess Safety, Tolerability, and Pharmacokinetics in Patients With Advanced Solid Tumor
+
+Intervention: : ABSK021 — ABSK021 oral capsule
+Link: https://clinicaltrials.gov/study/NCT04192344
+
+SUMMARY:
+
+## NCT00001184
+A Natural History Study of the Immune Regulation of Idiopathic Inflammatory Bowel Diseases: Crohn's Disease, Ulcerative Colitis, and Other Inflammatory Conditions of the Gut
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00001184
+
+SUMMARY:
+
+## NCT03984955
+A Prospective, Double Blind, Single Centre, RCT, Comparing the Effectiveness of Physiotherapy in Addition to One of 3 Types of Image Guided Injection of the Common Extensor Tendon, on Pain and Function in Patients With Tennis Elbow.
+
+Intervention: : Sodium hyaluronate with mannitol (Ostenil Tendon) — 1ml isotonic solution contains 20.0mg sodium hyaluronate and sodium chloride, disodium phosphate, sodium dihydrogen phosphate, mannitol and water for injections.
+: Platelet-Rich Plasma Injection — Platelet-rich plasma (PRP) describes an autologous blood plasma fraction enriched with platelets which is then injected at the site of tendon injury.
+: Subcutaneous sham injection — Sham injection will penetrate the skin, but no therapeutic substance will be injected
+Link: https://clinicaltrials.gov/study/NCT03984955
+
+SUMMARY:
+
+## NCT03512132
+Study of High Density Lipoprotein Function in Type 1 Diabetic Patients With Nephropathy
+
+Intervention: : Blood samples — 5 EDTA tubes of 7ml and 1 dry tube of 7 ml taken on an empty stomach
+: Urine sample — Urine sample on an empty stomach
+Link: https://clinicaltrials.gov/study/NCT03512132
+
+SUMMARY:
+
+## NCT03932279
+Characterization of the Microbiome in Cutaneous T Cell Lymphoma
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03932279
+
+SUMMARY:
+
+## NCT01130545
+Imaging Techniques in MRI
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01130545
+
+SUMMARY:
+
+## NCT00182858
+Tissue Procurement for Biomedical Research
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00182858
+
+SUMMARY:
+
+## NCT04339764
+A Phase I/IIa Trial for Autologous Transplantation of Induced Pluripotent Stem Cell-Derived Retinal Pigment Epithelium for Geographic Atrophy Associated With Age-Related Macular Degeneration
+
+Intervention: : iPSC-derived RPE/PLGA transplantation — iPSC-derived RPE/PLGA transplantation
+Link: https://clinicaltrials.gov/study/NCT04339764
+
+SUMMARY:
+
+## NCT01915225
+Tumor, Normal Tissue and Specimens From Patients Undergoing Evaluation or Surgical Resection of Solid Tumors
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01915225
+
+SUMMARY:
+
+## NCT00018044
+Natural History, Genetics, Phenotype, and Treatment of Mycobacterial Infections
+
+Intervention: : Clofazimine
+Link: https://clinicaltrials.gov/study/NCT00018044
+
+SUMMARY:
+
+## NCT00004577
+Characterization of Brain Morphology and Activity Using Functional and Anatomical MRI Contrast
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00004577
+
+SUMMARY:
+
+## NCT02670408
+Diagnostic and Therapeutic Applications of Microarrays in Heart Transplantation, a Multicenter Study (INTERHEART)
+
+Intervention: : Endomyocardial biopsy — One of several endomyocardial biopsy bites taken as the standard of care. We are asking now for two endomyocardial biopsy bites, to determine tissue sampling variability.
+Link: https://clinicaltrials.gov/study/NCT02670408
+
+SUMMARY:
+
+## NCT03160131
+Rehabilitation of Visual Function After Brain Injury - Effect of Neuro Vision Technology (NVT)
+
+Intervention: : Neuro Vision Technology — Training using Neuro Vision Technology
+Link: https://clinicaltrials.gov/study/NCT03160131
+
+SUMMARY:
+
+## NCT02231840
+NIAAA Natural History Protocol
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02231840
+
+SUMMARY:
+
+## NCT03616483
+Collection of Specimens and Clinical Data to Create A Bio-repository for the Multiple Myeloma Program: The Indiana Myeloma Registry
+
+Intervention: : This is a non-interventional trial — This is a non-interventional trial
+Link: https://clinicaltrials.gov/study/NCT03616483
+
+SUMMARY:
+
+## NCT02594202
+Care of the Prostate Cancer Patient and Prospective Procurement of Prostate Cancer Tissue
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02594202
+
+SUMMARY:
+
+## NCT00060541
+Evaluation and Treatment of Neurosurgical Disorders
+
+Intervention: : Laboratory tests
+: Radiological exams
+Link: https://clinicaltrials.gov/study/NCT00060541
+
+SUMMARY:
+
+## NCT03729752
+PET Imaging of Radiolabeled Anti-HIV-1 Envelope Monoclonal Antibody (VRC01)
+
+Intervention: : [89]Zr-DFO-VRC-HIVMAB060-00-AB — Radiolabeled monoclonal antibody that targets the envelope protein of HIV-1.
+Link: https://clinicaltrials.gov/study/NCT03729752
+
+SUMMARY:
+
+## NCT03297606
+Canadian Profiling and Targeted Agent Utilization Trial (CAPTUR): A Phase II Basket Trial
+
+Intervention: : Olaparib — 300mg taken twice daily
+: Dasatinib — 100mg administered orally once daily
+: Nivolumab plus Ipilimumab — * Combination Phase - 3mg/kg nivolumab administered as an intravenous infusion over 30 minutes every 3 weeks for the first 4 doses in combination with ipilmumab 1mg/kg administered intravenously over 30 minutes, followed by the single-agent phase.
+* Single-Agent Phase - 480mg nivolumab administered as an intravenous infusion over 30 minutes every 4 weeks.
+: Axitinib — 5mg orally twice daily
+: Bosutinib — 500mg orally once daily
+: Crizotinib — 250mg orally twice daily
+: Palbociclib — 125mg orally once daily for 21 consecutive days followed by 7 days off treatment to comprise a complete cycle of 28 days
+: Sunitinib — 50mg orally once daily on a schedule of 4 weeks on treatment followed by 2 weeks off
+: Temsirolimus — 25mg infused over a 30-60 minute period once a week
+: Erlotinib — 150mg orally, once daily
+: Trastuzumab plus Pertuzumab — Trastuzumab = 3-weekly dose schedule. The recommended initial loading dose is 8mg/kg administered as a 90-minute infusion followed by 3-weekly maintenance dose of 6mg/kg administered as 90-minute infusion.
+
+Pertuzumab = 840mg administered as a 60-minute intravenous infusion, followed every 3 weeks thereafter by a dose of 420mg administered over a period of 30-60 minutes.
+: Vemurafenib plus Cobimetinib — Vemurafenib = 960 mg orally every 12 hours.
+
+Cobimetinib = 60 mg orally once daily for 21 days, followed by 7 days of rest
+: Vismodegib — 150mg taken orally, once daily
+: Tucatinib — 300mg taken orally, twice daily
+Link: https://clinicaltrials.gov/study/NCT03297606
+
+SUMMARY:
+
+## NCT01212055
+Apheresis and CD34+ Selection of Mobilized Peripheral Blood CD34+ Cells From Patients With DOCK8 Deficiency, LAD-1, and GATA2 Deficiency
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01212055
+
+SUMMARY:
+
+## NCT03321370
+Cortical Spreading Depolarization After Severe Traumatic Brain Injury
+
+Intervention: : Continuous electrocorticography post severe traumatic brain injury requiring neurosurgical intervention — Continuous electrocorticography via subdural electrode strips for 1 to 3 weeks in the neuro intensive care unit following traumatic brain injury
+Link: https://clinicaltrials.gov/study/NCT03321370
+
+SUMMARY:
+
+## NCT02089789
+Clinical and Basic Investigations Into Known and Suspected Congenital Disorders of Glycosylation and Deglycosylation
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02089789
+
+SUMMARY:
+
+## NCT02754544
+Pilot Investigation of Using Electrocorticogram (ECoG) in Predicting Eloquent Cortex and Post-Operative Functional Outcomes in Patients With Brain Tumors
+
+Intervention: : Direct Electrocortical Stimulation — Undergo direct electrocortical stimulation
+: Electrocorticography — Undergo electrocorticography
+Link: https://clinicaltrials.gov/study/NCT02754544
+
+SUMMARY:
+
+## NCT04097561
+A Phase 1 Evaluation of the Safety of Belimumab in People With Idiopathic CD4 Lymphopenia and Autoantibodies (Phoebe)
+
+Intervention: : Belimumab — Belimumab 10 mg/kg once every 2 weeks for 3 doses, and then once every 4 weeks for 5 doses, delivered via 1-hour intravenous (IV) infusion.
+Link: https://clinicaltrials.gov/study/NCT04097561
+
+SUMMARY:
+
+## NCT02435810
+Natural History Study of Inflammatory and Infectious Diseases of the Nervous System
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02435810
+
+SUMMARY:
+
+## NCT04557969
+Prospective Study of Surgery in Gastrointestinal Stromal Tumors (GISTs) for Treatment, Tumor Modeling, and Genomic Analysis
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04557969
+
+SUMMARY:
+
+## NCT04467671
+Prospective, Open-labeled, Single-arm Clinical Trial to Evaluate the Safety and Efficacy of the Second-generation Tissue Engineered Vascular Graft as Vascular Conduits for Extracardiac Total Cavopulmonary Connection.
+
+Intervention: : Tissue Engineered Vascular Grafts — Patients will undergo EC TCPC interposition grafting with a tissue engineered vascular graft and serial magnetic resonance imaging (MRI)
+Link: https://clinicaltrials.gov/study/NCT04467671
+
+SUMMARY:
+
+## NCT04551378
+Impacts of Coronavirus Disease 2019 (COVID-19) Pandemic on Adolescent and Young Adult (AYA) Cancer Patients and Survivors
+
+Intervention: : Quality-of-Life Assessment — Ancillary studies
+: Survey Administration — Complete survey
+Link: https://clinicaltrials.gov/study/NCT04551378
+
+SUMMARY:
+
+## NCT02719314
+Non-interventional Clinical Trial to Establish a Glucocorticoid-induced Osteoporosis Databank for Patients With Chronic Inflammatory Rheumatic Diseases or Psoriasis and Therapy With Glucocorticoids
+
+Intervention: : Glucocorticoid treatment — Glucocorticoid treatment
+Link: https://clinicaltrials.gov/study/NCT02719314
+
+SUMMARY:
+
+## NCT03769298
+Conversion From Immediate Release Tacrolimus to Envarsus XR® in Simultaneous Pancreas-Kidney Recipients: Assessment of Functional, Safety and Quality of Life Outcomes (CIRTEN SPK)
+
+Intervention: : Envarsus XR — The Envarsus XR® drug will be administered to study participants once daily, orally. The dosage can be 0.75 mg, 1 mg or 4 mg. The tacrolimus whole blood trough concentrations will be monitored and titrate Envarsus XR® dosage to achieve target whole blood trough concentration.
+Link: https://clinicaltrials.gov/study/NCT03769298
+
+SUMMARY:
+
+## NCT00001372
+Studies of the Pathogenesis and Natural History of Systemic Lupus Erythematosus (SLE)
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00001372
+
+SUMMARY:
+
+## NCT02471352
+Studies of Dermatologic Diseases-Biospecimen Acquisition Protocol
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02471352
+
+SUMMARY:
+
+## NCT03941756
+Prophylactic Lymphovenous Bypass Procedure Following Axillary Lymphadenectomy: A Prospective Observational Study
+
+Intervention: : Indocyanine Green — Given IV
+: Lymphangiography — Undergo lymphangiography
+: Lymphovenous Bypass — Undergo LVB
+Link: https://clinicaltrials.gov/study/NCT03941756
+
+SUMMARY:
+
+## NCT03121404
+Mechanisms of Malnutrition in Cirrhosis With Portosystemic Shunting
+
+Intervention: : Rectus abdominis muscle biopsy — Patients who will already be having either liver transplant surgery or abdominal surgery will have a biopsy of their rectus abdominis muscle during the time of surgery.
+Link: https://clinicaltrials.gov/study/NCT03121404
+
+SUMMARY:
+
