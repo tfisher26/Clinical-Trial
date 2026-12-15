@@ -1089,15 +1089,6 @@ Link: https://clinicaltrials.gov/study/NCT07423299
 
 SUMMARY:
 
-## NCT04937283
-Comparison of Segmentectomy Versus Lobectomy for Lung Adenocarcinoma ≤ 2cm With Micropapillary and Solid Subtype Negative by Intraoperative Frozen Sections: A Prospective and Multi-center Randomized Controlled Trial Study
-
-Intervention: : Segmentectomy — Segmentectomy with hilar and mediastinal lymph node dissection is performed. If the tumor located at inter-segment plane and without sufficient resection margin distance, a combined segmentectomy will be performed. Systemic or selective lymph node dissection is mandatory, and nodal sampling is not allowed. At least three stations of mediastinal lymph node from 2R, 4R, 7, 8, 9 for the right side and 5, 6, 7, 8, 9 for the left side, respectively. The distance from the dissection margin to the tumor edge must be evaluated intra-operatively. If the distance is either less than the maximum tumor diameter or 20 mm, the absence of cancer cells in the resection margin must be histologically or cytologically confirmed before finishing surgery.
-: Lobectomy — Lobectomy with hilar and mediastinal lymph node dissection is performed. Segmentectomy with hilar and mediastinal lymph node dissection is performed. Systemic or selective lymph node dissection is mandatory, and nodal sampling is not allowed. At least three stations of mediastinal lymph node from 2R, 4R, 7, 8, 9 for the right side and 5, 6, 7, 8, 9 for the left side, respectively. The distance from the dissection margin to the tumor edge must be evaluated intra-operatively. If the distance is either less than the maximum tumor diameter or 20 mm, the absence of cancer cells in the resection margin must be histologically or cytologically confirmed before finishing surgery.
-Link: https://clinicaltrials.gov/study/NCT04937283
-
-SUMMARY:
-
 ## NCT04735458
 Investigating Inhibitory Control Networks in Parkinson's Disease
 
@@ -4592,14 +4583,6 @@ Link: https://clinicaltrials.gov/study/NCT04905264
 
 SUMMARY:
 
-## NCT04570553
-Use of an Intrauterine Manipulator and Its Correlation with Positive Peritoneal Cytology in Early Stage Endometrial Cancers
-
-Intervention: : surgical staging — Patients will undergo standard surgical staging for endometrial cancer utilizing either a V-care uterine manipulator or sponge stick
-Link: https://clinicaltrials.gov/study/NCT04570553
-
-SUMMARY:
-
 ## NCT07566559
 Establishing a Strategy for Selecting Watchful Waiting and Determining the Optimal Timing for Surgery Following Neoadjuvant Therapy
 
@@ -5195,14 +5178,6 @@ Intervention: : Extension of Community Health (ECHO) Telementoring Clinic — Pa
 : Medical Chart Review — Medical charts are reviewed for data collection
 : Questionnaire Administration — Complete questionnaire(s)
 Link: https://clinicaltrials.gov/study/NCT04984551
-
-SUMMARY:
-
-## NCT06976606
-An Observational Study to Assess Real-world Patient Characteristics, Clinical Course, and Treatment Patterns for Symptomatic Patients With Arrhythmogenic Cardiomyopathy (ACM) Due To a PlaKoPhilin-2 Pathogenic Variant (PKP2)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06976606
 
 SUMMARY:
 

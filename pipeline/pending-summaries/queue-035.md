@@ -1150,15 +1150,6 @@ Link: https://clinicaltrials.gov/study/NCT05749419
 SUMMARY:
 
 
-## NCT06681233
-A Feasibility Study of a Novel Cone-Beam CT Approach for Image Guided Radiotherapy in Cancer Patients
-
-Intervention: : Comparison of HyperSight CBCT imaging to conventional CBCT imaging. — Participants will receive their daily radiation treatment on a radiation therapy system equipped with HyperSight CBCT imaging. For at least 1 and up to 3 treatment fractions, participants will receive their daily radiation treatment on a system equipped with conventional CBCT imaging.
-Link: https://clinicaltrials.gov/study/NCT06681233
-
-SUMMARY:
-
-
 ## NCT07623265
 Optimizing and Improving Immunotherapy for Hepatocellular Carcinoma: the IO-MARC Study
 

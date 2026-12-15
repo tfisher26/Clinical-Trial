@@ -5166,15 +5166,6 @@ Link: https://clinicaltrials.gov/study/NCT07488585
 SUMMARY:
 
 
-## NCT05133843
-Complete Functional Assessment of Intermediate Coronary Artery Stenosis Before and After Transcatheter Aortic Valve Implantation (TAVI) in Patients With Severe Symptomatic Aortic Valve Stenosis
-
-Intervention: : Assession of complete coronary physiology — Assession of complete coronary physiology in TAVI candidates with intermediate coronary artery stenosis before and 6 months after TAVI.
-Link: https://clinicaltrials.gov/study/NCT05133843
-
-SUMMARY:
-
-
 ## NCT07567560
 The Short Sleep Study: A Non-interventional Study of Fecal Microbiota in Natural Short Sleepers
 

@@ -48,21 +48,6 @@ Link: https://clinicaltrials.gov/study/NCT06003660
 SUMMARY:
 
 
-## NCT05258292
-Glycemic Variations During the Menstrual Cycle in Women With Type 1 Diabetes: the GLYMETY Study
-
-Intervention: : Continuous glucose monitoring — Glucose levels will be measured using continuous glucose monitoring
-: Insulin — Insulin doses will be retrieved from insulin pump reports (for insulin pump users) or journals for (for multiple daily injections users)
-: Premenstrual symptoms — Premenstrual symptoms will be assessed using the Premenstrual symptoms screening tool
-: Ovulation kits — Ovulation testing will be done using ovulation kits
-: Fitbit Inspire 2 — Physical activity will be assessed using the Fitbit Inspire 2
-: Keenoa — Food intake will be assessed using the Keenoa phone application
-: Menstrual cycle — The application My Calendar will be used to record information on the menstrual cycle
-Link: https://clinicaltrials.gov/study/NCT05258292
-
-SUMMARY:
-
-
 ## NCT06008704
 Pathophysiology of Pain in Parkinson's Disease: Exploration of the Serotonin System in Positron Emission Tomography (PET [18F]-MPPF)
 

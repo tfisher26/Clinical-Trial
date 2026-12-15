@@ -1200,19 +1200,6 @@ Link: https://clinicaltrials.gov/study/NCT05659589
 SUMMARY:
 
 
-## NCT06999850
-Implementazione e Validazione di un Test Per l'Analisi Del Movimento Della Salita e Discesa Delle Scale Con Sensori Indossabili
-
-Intervention: : Instrumented Stair Climb Test — Instrumented test of climbing and descending stairs for the evaluation of kinematic and electromyographic variables. The test consists of repeating the ascent and descent of a flight of 10-12 steps;
-: Walk Test — Assessment of climbing and walking skills through test series:
-
-Borg scale: An evaluation scale for measuring effort perception. The evaluation scale consists of answering some questions at the end of the exercise described above; 10-metre walk test (10MWT): Test to assess walking speed in metres per second over a short distance. Can be used to determine functional mobility, gait and vestibular function. The test consists of walking at a steady speed and safely for 10 metres; 30 second sit to stand test: test for the evaluation of strength and endurance of the legs in the elderly. The test consists in performing the movement of standing up and sitting down from a chair for 30 consecutive seconds; Timed Up \& Go test (TUG): test to assess the risk of falling and balance. During the test, patients wear normal footwear and may use a walking aid if necessary. The patient starts in a sitting position, gets up on the therapist's command, walks in a straight line for a distance of 3 m
-: Repaeted Instrumented Stair Climb Test — Instrumented test of climbing and descending stairs for the evaluation of kinematic and electromyographic variables. The test consists of repeating the ascent and descent of a flight of 10-12 steps. In this case, the ascent and descent of the stairs must be repeated two times. Between the two trial the IMU units must be repositioned.
-Link: https://clinicaltrials.gov/study/NCT06999850
-
-SUMMARY:
-
-
 ## NCT06821178
 Stress, Memory, and Rumination in Maltreated Adolescents
 

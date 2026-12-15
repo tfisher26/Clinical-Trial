@@ -7264,14 +7264,6 @@ Link: https://clinicaltrials.gov/study/NCT07049042
 
 SUMMARY:
 
-## NCT07049185
-A Single-Arm Clinical Trial of QL1706 Combined With Celecoxib in Patients With Advanced Esophageal Squamous Cell Carcinoma After Prior ICI Therapy
-
-Intervention: : QL1706 Plus Celecoxib Group — QL1706 (anti-PD-1/CTLA-4 bispecific antibody) will be administered at 5 mg/kg by intravenous infusion every 3 weeks. Celecoxib 200 mg will be taken orally twice daily starting on Day 1 of each 3-week treatment cycle. Treatment continues until disease progression, intolerable toxicity, or for a maximum of 2 years.
-Link: https://clinicaltrials.gov/study/NCT07049185
-
-SUMMARY:
-
 ## NCT07049198
 The Effect of a Real-time 2D Motion Capture and Visual Feedback Gait Training Systems on Walking Performance in People With Unilateral Transfemoral Amputation
 
@@ -18554,6 +18546,15 @@ Co-Developing the My Ultimate Stroke Toolkit (MUST): A User-Centered Post-Discha
 
 Intervention: : My Ultimate Stroke Toolkit — A personalized digital education and training program for stroke survivors and their informal caregivers, providing structured information on stroke management, rehabilitation, complication prevention, self-management, and caregiver support.
 Link: https://clinicaltrials.gov/study/NCT07976800
+
+SUMMARY:
+
+## NCT04121468
+A Phase I Double Blind Study of Metformin Acting on Endogenous Neural Progenitor Cells in Children and Young Adults With Multiple Sclerosis
+
+Intervention: : Metformin — Each tablet contains 500mg of metformin hydrochloride
+: Placebo — Each tablet contains no active drug ingredient
+Link: https://clinicaltrials.gov/study/NCT04121468
 
 SUMMARY:
 

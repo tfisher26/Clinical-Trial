@@ -5830,18 +5830,6 @@ Link: https://clinicaltrials.gov/study/NCT07136363
 
 SUMMARY:
 
-## NCT07136441
-Sciatic Nerve Stiffness Using Two-Sequences of Lower Limb Neurodynamic Testing: A Shear Wave Elastography Study
-
-Intervention: : Lower Limb Neurodynamic Test (LLNT) with Shear Wave Elastography — Participants underwent sciatic nerve stiffness assessment using shear wave elastography during two distinct sequences of the lower limb neurodynamic test. Each participant received:
-
-Proximal-to-distal sequence: Starting with hip flexion, followed by knee extension, then ankle dorsiflexion with toe extension.
-
-Distal-to-proximal sequence: Starting with ankle dorsiflexion and toe extension, followed by knee extension, then hip flexion.
-Link: https://clinicaltrials.gov/study/NCT07136441
-
-SUMMARY:
-
 ## NCT07136467
 Multi-Country, Cross-sectional Study to Characterize Real World Burden of Disease in Adolescent and Adult Patients With Alopecia Areata, Vitiligo or Hidradenitis Suppurativa (MEASURE AAVitHS)
 
@@ -13386,15 +13374,6 @@ Link: https://clinicaltrials.gov/study/NCT07207096
 
 SUMMARY:
 
-## NCT07207174
-Dual-Language Brief Mindfulness-Oriented Recovery Enhancement (B-MORE) vs Brief Cognitive-Behavioral Therapy (B-CBT) for Chronic Pain
-
-Intervention: : Brief Mindfulness Oriented Recovery Enhancement — B-MORE is a 2-hour adaptation of the traditional MORE program.
-: Brief Cognitive-Behavioral Therapy — B-CBT is a 2-hour adaptation of a traditional 8-week CBT for Chronic Pain manual.
-Link: https://clinicaltrials.gov/study/NCT07207174
-
-SUMMARY:
-
 ## NCT07207239
 Effect of Theta-burst rTMS Therapy on the Clinical and Cognitive Symptoms of Patients With Therapy Resistant Depression and Response Prediction With Neuroimaging Methods.
 
@@ -15226,14 +15205,6 @@ A Noninvasive and Screening miRNA Signature for Gastrointestinal Cancer
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07224750
-
-SUMMARY:
-
-## NCT07224906
-Observational Study of the HemoCept Device During Right Heart Catheterization at Boulder Heart
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07224906
 
 SUMMARY:
 
@@ -18525,6 +18496,30 @@ Preferences and Priorities of Patients With Migraine Regarding Preventive Treatm
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07977723
+
+SUMMARY:
+
+## NCT04471493
+Real Time Surveillance of Pediatric Infectious Diseases in French Ambulatory Care: PARI Study
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04471493
+
+SUMMARY:
+
+## NCT03868293
+Low Intensity Focused Ultrasound Treatment for Epilepsy: A Pilot Trial
+
+Intervention: : Focused ultrasound — Pulsed low intensity focused ultrasound
+Link: https://clinicaltrials.gov/study/NCT03868293
+
+SUMMARY:
+
+## NCT00077909
+Biomarkers and Protein Mass Expression Profiles in Bronchoalveolar Lavage From Patients With Lung Infiltrates
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT00077909
 
 SUMMARY:
 

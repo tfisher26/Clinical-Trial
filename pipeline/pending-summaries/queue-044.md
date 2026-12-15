@@ -1117,16 +1117,6 @@ Link: https://clinicaltrials.gov/study/NCT05547919
 
 SUMMARY:
 
-## NCT05548296
-A Phase 2 Study of ACR-368 Therapy in Subjects With Endometrial Cancer
-
-Intervention: : ACR-368 — ACR-368 is an experimental drug
-: Gemcitabine — Sensitization of tumor cells is provided through administration of ULDG
-: OncoSignature — Prospective prediction of drug sensitivity based on a pretreatment tumor biopsy
-Link: https://clinicaltrials.gov/study/NCT05548296
-
-SUMMARY: Endometrial cancer that comes back or spreads needs new treatment options. This study tests ACR-368, an experimental drug, alone or with a low dose of gemcitabine to make tumor cells more sensitive.
-
 ## NCT05548322
 Studies Into Touch in Healthy Humans to Provide Sensory Feedback in Prostheses
 
@@ -8339,16 +8329,6 @@ Longitudinal Collection of Observational Clinical and Lifestyle Data
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05817734
-
-SUMMARY:
-
-## NCT05818319
-Cystic Fibrosis in the Kidney: Monitoring the Effectiveness of Elexacaftor/tezacaftor/ivacaftor in Urine After a Short Pause of Therapy
-
-Intervention: : 12 hours ETI pause — Patients with CF are randomly allocated to ETI pause lasting 12 hours.
-: 36 hours ETI pause — Patients with CF are randomly allocated to ETI pause lasting either 36 hours.
-: 60 hours ETI pause — Patients with CF are randomly allocated to ETI pause lasting either 60 hours.
-Link: https://clinicaltrials.gov/study/NCT05818319
 
 SUMMARY:
 

@@ -336,16 +336,6 @@ Link: https://clinicaltrials.gov/study/NCT05305092
 SUMMARY:
 
 
-## NCT06519435
-Non-invasive Venous Air Plethysmography Assessment of Venous Hemodynamics in Patients Suspected Deep Venous Obstruction Used in Conjunction With Intermittent Pneumatic Compression.
-
-Intervention: : Mayo Dopplex ABIlity — Device used to measure lower extremity venous hemodynamic pressure
-: Intermittent Pneumatic Compression (IPC) — Device used to measure lower extremity venous hemodynamic pressure
-Link: https://clinicaltrials.gov/study/NCT06519435
-
-SUMMARY:
-
-
 ## NCT06269627
 Temporally-Resolved Electrophysiology of Acamprosate Treatment of Alcohol Use Disorder
 

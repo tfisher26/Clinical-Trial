@@ -1532,17 +1532,6 @@ Link: https://clinicaltrials.gov/study/NCT06643767
 SUMMARY:
 
 
-## NCT06562907
-A Phase 1 Study to Evaluate the Pharmacokinetics, Safety, and Tolerability of Single Ascending Oral Doses of GS-4571 in Healthy Participants, Multiple Ascending Oral Doses of GS-4571 in Nondiabetic Obese Participants and Nonobese Participants With Type 2 Diabetes Mellitus (T2DM), and to Evaluate the Effect of Food and an Acid-Reducing Agent on Pharmacokinetics of GS-4571
-
-Intervention: : GS-4571 — Administered orally
-: Placebo — Administered orally
-: Omeprazole — Administered orally
-Link: https://clinicaltrials.gov/study/NCT06562907
-
-SUMMARY:
-
-
 ## NCT06555120
 Screening for Familial Hypercholesterolemia in Children
 

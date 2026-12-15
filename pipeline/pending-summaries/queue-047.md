@@ -15059,14 +15059,6 @@ Link: https://clinicaltrials.gov/study/NCT06976463
 
 SUMMARY:
 
-## NCT06976606
-An Observational Study to Assess Real-world Patient Characteristics, Clinical Course, and Treatment Patterns for Symptomatic Patients With Arrhythmogenic Cardiomyopathy (ACM) Due To a PlaKoPhilin-2 Pathogenic Variant (PKP2)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06976606
-
-SUMMARY:
-
 ## NCT06976658
 Evaluating a Novel, Allosteric Glucokinase Activator in Monogenic Diabetes Secondary to Inactivating Glucokinase Mutations: a Randomised, Cross-over Trial
 
@@ -15965,14 +15957,6 @@ FearLess in Neuro-Oncology
 
 Intervention: : Fearless in Neuro-Oncology — FearLess is a newly developed, empirically-rooted, manualized psychological intervention consisting of an intake + 8 sessions delivered over a 12-week time period. It consists of weekly individual 60- to 90-minute virtual therapy sessions.
 Link: https://clinicaltrials.gov/study/NCT06989086
-
-SUMMARY:
-
-## NCT06989619
-Leveraging Social Networks to Improve Sleep and Mindfulness Among Older Adults in Residential Housing Facilities
-
-Intervention: : Sleep health and mindfulness intervention — This educational, healthy lifestyle intervention will include several modules detailing sleep health and mindfulness strategies. In addition, opinion leaders will be identified in the population to help diffuse messages through each housing facility.
-Link: https://clinicaltrials.gov/study/NCT06989619
 
 SUMMARY:
 

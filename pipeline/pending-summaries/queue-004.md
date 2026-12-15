@@ -6576,14 +6576,6 @@ Link: https://clinicaltrials.gov/study/NCT07013552
 
 SUMMARY:
 
-## NCT07081815
-A Single Center Clinical Trial Investigating the Safety and Efficacy of JOCOAT(TM) APN-3003 Liquid Adhesion Barrier Device for Knee Anterior Cruciate Ligament Reconstruction Surgery
-
-Intervention: : JOCOAT(TM) APN-3003 — 10 mL of JOCOAT(TM) APN-3003 is applied at the end of surgery
-Link: https://clinicaltrials.gov/study/NCT07081815
-
-SUMMARY:
-
 ## NCT07208604
 Quantitative Refractive Crosslinking in Adults and Presbyopia-Aged Patients: An Open Label, Phase I Study of the TECLens Corneal Crosslinking System for Correction of Refractive Error in Adult Patients Before and After the Onset of Presbyopia
 
@@ -6929,14 +6921,6 @@ In LRIE: First dose of 1,200 mg (3 vials) administered as a 3-hour intravenous i
 
 Repeated doses of 15-20 mg/kg body weight every 8-12 hours administered as an hourly intravenous infusion in 0.9% sodium chloride solution, under monitoring the drug concentration in serum, for 7-10 days in ABSSSI, for 10-14 days in PI, and for 2-6 weeks in LRIE (counted from the day of transvenous lead extraction).
 Link: https://clinicaltrials.gov/study/NCT07013552
-
-SUMMARY:
-
-## NCT07081815
-A Single Center Clinical Trial Investigating the Safety and Efficacy of JOCOAT(TM) APN-3003 Liquid Adhesion Barrier Device for Knee Anterior Cruciate Ligament Reconstruction Surgery
-
-Intervention: : JOCOAT(TM) APN-3003 — 10 mL of JOCOAT(TM) APN-3003 is applied at the end of surgery
-Link: https://clinicaltrials.gov/study/NCT07081815
 
 SUMMARY:
 
@@ -18901,6 +18885,22 @@ Investigating Interactions Between PM2.5 Exposure, Obesity, Cardiovascular Healt
 
 Intervention: : Air filtration systems without filters (sham) — Subjects were exposed to high-efficiency filtered air.
 Link: https://clinicaltrials.gov/study/NCT07924839
+
+SUMMARY:
+
+## NCT03001180
+Identification of Biomarkers for Patients with Vascular Anomalies
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03001180
+
+SUMMARY:
+
+## NCT01485575
+Mechanical Properties of the Internal Limiting Membrane and Intraoperative Utility of Brilliant Blue g (Bbg) and Indocyanine Green (Icg) Assisted Chromovitrectomy
+
+Intervention: : Use of intraoperative filters in vitrectomy — During vitrectomy with xenon endoillumination, an orange, green and a yellow filter are applied sequentially to determine which one produces the best contrast behavior of vital dyes
+Link: https://clinicaltrials.gov/study/NCT01485575
 
 SUMMARY:
 

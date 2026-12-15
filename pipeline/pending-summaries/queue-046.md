@@ -3825,17 +3825,6 @@ Link: https://clinicaltrials.gov/study/NCT06541210
 
 SUMMARY:
 
-## NCT06541262
-Phase I/II Study of Silmitasertib (CX-4945) in Combination With Chemotherapy in Children and Young Adults With Relapsed Refractory Solid Tumors
-
-Intervention: : Silmitasertib — Capsules
-: Irinotecan — IV
-: Temozolomide — Oral or IV
-: Vincristine — IV
-Link: https://clinicaltrials.gov/study/NCT06541262
-
-SUMMARY: Solid tumors in children and young adults that return or resist treatment need new options. This study adds silmitasertib, a pill that blocks a protein cancer cells use to survive, to chemotherapy to find a safe dose and see whether it works.
-
 ## NCT06541327
 Cellular Immunotherapy for Relapsed or Refractory Lymphoma Data Collection
 
@@ -5885,15 +5874,6 @@ Link: https://clinicaltrials.gov/study/NCT06580717
 
 SUMMARY: Hypertrophic cardiomyopathy thickens the heart muscle and makes it stiff, causing breathlessness. This study tests enavogliflozin, a diabetes pill that may help the heart relax, against a placebo.
 
-## NCT06580782
-Calcium Carbonate to Augment Labor Contractions
-
-Intervention: : Calcium Carbonate 500 MG — Calcium Carbonate 500mg, orally, every 4 hours.
-: Standard Dose Synthetic Pitocin — The participant will receive thestandard-dose synthetic oxytocin for labor induction or augmentation.
-Link: https://clinicaltrials.gov/study/NCT06580782
-
-SUMMARY: Labor can stall even with oxytocin to strengthen contractions. This study tests adding calcium carbonate tablets during labor induction to see whether they help contractions and speed delivery.
-
 ## NCT06580821
 Evaluation of the Efficacy of the Modified Free Gingival Graft Technique
 
@@ -6162,16 +6142,6 @@ Intervention: : NKT3964 — Oral CDK2 Degrader
 Link: https://clinicaltrials.gov/study/NCT06586957
 
 SUMMARY: Advanced solid tumors often stop responding to standard treatment. This study tests NKT3964, a new pill that breaks down CDK2, a protein cancer cells need to divide, to find a safe dose.
-
-## NCT06586970
-Tailored Occupational Therapy and Registered Dietitian Services for Home-Delivered Meal Clients: A Randomized Controlled Trial
-
-Intervention: : Meals + RD services — Registered dietitians (RD) will provide tailored dietitian counseling and nutrition education
-: Meals + OT services — Occupational therapists (OT) will provide tailored home safety recommendations and fall prevention education/strategies
-: Meals + RD + OT services — A combination of tailored registered dietitian and occupational therapy services will be provided
-Link: https://clinicaltrials.gov/study/NCT06586970
-
-SUMMARY: Older adults receiving home delivered meals often have health problems that affect independence and nutrition. This study adds tailored occupational therapy and dietitian services to meal delivery to see whether it improves health and wellbeing.
 
 ## NCT06587061
 An Exploratory Clinical Study of HRS-4642 in Combination With Gemcitabine and Albumin-bound Paclitaxel for Neoadjuvant and Adjuvant Treatment of Pancreatic Cancer
@@ -15663,15 +15633,6 @@ Comparison of Speech Understanding Between Tonotopy-based Fitting and Evolutiona
 
 Intervention: : EAFS4T: modification with evolutionary algorithm of tonotopic-based fitting — Comparison of FS4T and EAFS4T
 Link: https://clinicaltrials.gov/study/NCT06737185
-
-SUMMARY:
-
-## NCT06737224
-The Impact of a 48-hour Fast with or Without Exercise on Immune Cell Function, Bioenergetics, and Glycemic Control in Healthy Active Adults: a Randomized Crossover Trial
-
-Intervention: : Fasting + Exercise (FAST+EX): fasting + exercise condition — Participants will complete a 48-hour fast. One hour of exercise will be performed on each morning of the fast.
-: Fasting only (FAST): Non-exercise fasting condition — Participant will complete a 48-hour fast. No structured exercise will be performed during each of the fasting days.
-Link: https://clinicaltrials.gov/study/NCT06737224
 
 SUMMARY:
 

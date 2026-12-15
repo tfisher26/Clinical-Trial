@@ -3304,14 +3304,6 @@ Link: https://clinicaltrials.gov/study/NCT07082972
 
 SUMMARY:
 
-## NCT07084649
-The Efficacy of Dual-target iTBS in Youth With Attention-Deficit/Hyperactivity Disorder (ADHD)
-
-Intervention: : TMS — accelerated intermittent theta burst stimulation
-Link: https://clinicaltrials.gov/study/NCT07084649
-
-SUMMARY:
-
 ## NCT07086716
 The Role of Frailty in the Rehabilitation Pathway Following Hip or Knee Arthroplasty Surgery.
 

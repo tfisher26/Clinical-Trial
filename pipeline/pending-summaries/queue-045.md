@@ -555,17 +555,6 @@ Link: https://clinicaltrials.gov/study/NCT06082492
 
 SUMMARY:
 
-## NCT06083051
-Randomized Clinical Trial Evaluating Differences in Postoperative Symptoms With 6Fr Percuflex Ureteral Stents Versus 6Fr Tria Ureteral Stents Versus 4.8Fr Percuflex Ureteral Stents Versus 4.8Fr Tria Ureteral Stents After Laser Lithotripsy of Renal and Ureteral Stones
-
-Intervention: : 6Fr Percuflex ureteral stents — The Percuflex stent is a 6Fr polymeric, hydrophilic coated stent that is routinely used post ureteroscopy with laser lithotripsy.
-: 6Fr Tria ureteral stents — The Tria stent is a new stent that is designed to soften at body temperature after placement, with an additional coating that prevents calcium and magnesium build up. This is intended to increase patient tolerability of the stent. 6 Fr is the diameter.
-: 4.8Fr Tria ureteral stents — The Tria stent is a new stent that is designed to soften at body temperature after placement, with an additional coating that prevents calcium and magnesium build up. This is intended to increase patient tolerability of the stent. 4.8 Fr is the diameter.
-: 4.8Fr Percuflex ureteral stents — The Percuflex stent is a 4.8Fr polymeric, hydrophilic coated stent that is routinely used post ureteroscopy with laser lithotripsy.
-Link: https://clinicaltrials.gov/study/NCT06083051
-
-SUMMARY: Ureteral stents after kidney stone laser treatment can cause discomfort. This study compares different stent types and sizes for symptoms after surgery.
-
 ## NCT06083103
 Contribution of PET/MRI in Locally Advanced Cervical Cancer
 
@@ -2129,29 +2118,11 @@ Link: https://clinicaltrials.gov/study/NCT06132711
 
 SUMMARY: Multiple myeloma that comes back or stops responding is hard to treat. This study tests APRIL BAFF bicephali CAR-T cells, engineered immune cells, for safety and benefit.
 
-## NCT06133179
-Pilot Study of the Characterization of Subacute Ischemic Cerebrovascular Accidents in the Region of the Middle Cerebral Artery by 3D Ultrasound Localization Microscopy (ULM) with a Research Ultrasound System and Non-marketed 2D Matrix Probe.
-
-Intervention: : Transtemporal ultrasound with contrast product (Sonovue) — During their hospitalization and in the 7 days following their stroke, all patients will perform a transtemporal ultrasound including the use of Sonovue contrast product.
-
-The examination will last 1 hour and will be carried out on the opposite side of the stroke then on the side of the stroke
-Link: https://clinicaltrials.gov/study/NCT06133179
-
-SUMMARY:
-
 ## NCT06133374
 Concordance of Molecular Classification Based on Fine Needle Biopsy (FNB) and Surgical Samples
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06133374
-
-SUMMARY:
-
-## NCT06133426
-Evaluation of the Role of Connected Scales in the Therapeutic Care of Hematology Patients
-
-Intervention: : Connected scale "Body Comp Pro" from Withings — Use once a day from inclusion to week 7.
-Link: https://clinicaltrials.gov/study/NCT06133426
 
 SUMMARY:
 
@@ -4247,18 +4218,6 @@ Link: https://clinicaltrials.gov/study/NCT06186128
 
 SUMMARY:
 
-## NCT06186401
-Phase 1 Study of Autologous Anti-EGFRvIII synNotch Receptor Induced Anti-EphA2/IL-13R alpha2 CAR (E-SYNC) T Cells in Adult Participants With EGFRvIII+ Glioblastoma
-
-Intervention: : E-SYNC T Cells — Given IV
-: Cyclophosphamide (non-investigational) — Given IV
-: Fludarabine (non-investigational) — Given IV
-: Leukapheresis — Undergo leukapheresis
-: Surgical resection — Undergo surgical resection of tumor tissue
-Link: https://clinicaltrials.gov/study/NCT06186401
-
-SUMMARY: Glioblastoma with the EGFRvIII mutation is an aggressive brain cancer. This early study tests E-SYNC, the patient's own T cells engineered to recognize EGFRvIII and then attack EphA2 and IL-13R alpha2.
-
 ## NCT06186414
 An Open-Label, Multicenter Phase 1 Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of SIM0237 Alone or in Combination with BCG in Non-Muscle-Invasive Bladder Cancer
 
@@ -4442,14 +4401,6 @@ Intervention: : Lifestyle Medicine — Education and support for lifestyle modif
 Link: https://clinicaltrials.gov/study/NCT06192251
 
 SUMMARY: Lifestyle habits strongly affect chronic disease. This study tests the Complete Lifestyle Medicine Intervention Program, which provides education and support for lifestyle change.
-
-## NCT06192316
-Human Laboratory Study of the Effects of Nicotine Product Claims on Appeal, Perceptions, and Use Behavior
-
-Intervention: : 3x3 between-subjects experimental exposure — Participants will be randomly assigned to conditions in a 3 (Nicotine Concentration: None on label, Low, High) x 3 (Nicotine Source Claim: None, "Tobacco Free," "Synthetic Nicotine") between-subjects design. We will stratify randomization by young adult susceptible non-users and adult tobacco users for balance across the conditions. Participants will view 16 oral nicotine pouch pack images in random order that correspond to the nicotine concentration and source claim condition they are randomized to. Within each condition, pack images will vary by 4 brands and 4 flavors per brand. While viewing the images, we will collect psychophysiological data including heart rate, galvanic skin response, and eye tracking.
-Link: https://clinicaltrials.gov/study/NCT06192316
-
-SUMMARY:
 
 ## NCT06192342
 Baseline Ventilatory Parameters in Patients With Acute Neurological Injury
@@ -4910,14 +4861,6 @@ Intervention: : Regulation of Cues — ROC is based on the Behavioral Susceptibi
 Link: https://clinicaltrials.gov/study/NCT06207110
 
 SUMMARY: Some children overeat in response to food cues. This study tests Regulation of Cues, a behavioral program addressing appetite traits to promote weight management.
-
-## NCT06207188
-Identification and Differentiation of Thyroid Nodules by Acoustic Imaging and Viscoelastic Parameters
-
-Intervention: : Non-Interventional Study — Non-interventional study
-Link: https://clinicaltrials.gov/study/NCT06207188
-
-SUMMARY:
 
 ## NCT06207552
 A Single-arm, Open Label, Single-dose Clinical Study to Evaluate the Safety, Tolerability and Efficacy of BBM-F101 Injection in the Treatment of Pediatric Fabry Disease
@@ -9951,14 +9894,6 @@ Link: https://clinicaltrials.gov/study/NCT06321419
 
 SUMMARY:
 
-## NCT06321575
-The Golazo® Peripheral Atherectomy System for a Safe and Effective Atherectomy
-
-Intervention: : Golazo® Peripheral Atherectomy System (Golazo® Peripheral AS) — Golazo® Peripheral AS is a sterile, single-use percutaneous device that has two main components: 1) the Golazo® Accustrike atherectomy catheter, and 2) the Golazo® motorized drive unit (MDU) and is intended for use in atherectomy of the peripheral vasculature.
-Link: https://clinicaltrials.gov/study/NCT06321575
-
-SUMMARY: Hardened, narrowed arteries in the legs can cause pain when walking and poor blood flow. This study tests the Golazo device, a catheter that cuts away plaque from inside leg arteries, to see whether it opens blockages safely and effectively.
-
 ## NCT06322004
 Video-Interpreting in Prehospital Emergency Medicine - Feasibility Study
 
@@ -13844,14 +13779,6 @@ Plaque Characteristics From Vessel Wall Magnetic Resonance Imaging Predict Recur
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06404242
-
-SUMMARY:
-
-## NCT06404892
-ARISCAT, ASA and LAS VEGAS Risk Scores and the Incidence of Postoperative Pulmonary Complications in Patients Undergoing Thoracic Surgery With Single-lung Ventilation
-
-Intervention: : Single-lung ventilation — Patients undergoing thoracic surgery and intraoperative single-lung ventilation.
-Link: https://clinicaltrials.gov/study/NCT06404892
 
 SUMMARY:
 

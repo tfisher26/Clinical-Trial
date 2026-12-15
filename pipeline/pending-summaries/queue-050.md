@@ -10795,14 +10795,6 @@ Link: https://clinicaltrials.gov/study/NCT07641582
 
 SUMMARY:
 
-## NCT07641790
-Effects of Wearable Vibratory Devices for Upper Limb Function Among Subacute Hemiplegic Patients: A Randomized Controlled Trial
-
-Intervention: : Wearable Focal Muscle Vibrator — A portable, battery-operated device worn on the forearm. It delivers high-frequency focal vibration (100-120 Hz) to the muscle belly (biceps/forearm extensors) to reduce spasticity and facilitate motor recruitment.
-Link: https://clinicaltrials.gov/study/NCT07641790
-
-SUMMARY:
-
 ## NCT07642024
 A Phase II/III Randomized Controlled Clinical Study of BL-B01D1 in Combination With Osimertinib as Perioperative Therapy in Patients With EGFR-mutated Resectable Non-small Cell Lung Cancer(PANKU-Lung09)
 

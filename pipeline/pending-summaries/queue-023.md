@@ -1617,19 +1617,6 @@ Link: https://clinicaltrials.gov/study/NCT06816329
 SUMMARY:
 
 
-## NCT05386043
-Registering Genomics and Imaging of Tumors (ReGIT)
-
-Intervention: : FET F-18 — PET scan with FET prior to biopsy
-: O-15 Radioisotope — PET scan with O-15 Water prior to biopsy
-: CT scan — CT scan prior to biopsy
-: MRI with gadolinium-based contrast — MRI prior to biopsy
-: Biopsy Collection — Biopsy collection during standard of care neurosurgery for glioma diagnosis/excision
-Link: https://clinicaltrials.gov/study/NCT05386043
-
-SUMMARY:
-
-
 ## NCT06746194
 The Value of 68Ga-FAPI PET/CT in the Efficacy Evaluation of Advanced Unresectable Hepatocellular Carcinoma Patients Undergoing Systemic Antitumor Therapy
 

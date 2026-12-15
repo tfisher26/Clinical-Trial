@@ -1489,38 +1489,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04569591
-Desmopressin (DDAVP) Stimulation for 18F-FDG-PET Detection of Pituitary Adenoma in Cushing's Disease
-
-Intervention: : Desmopressin acetate — Intravenous administration of ovine DDAVP (Desmopressin acetate 10 mcg) results in selective increase in ACTH activity of pituitary adenomas within two minutes and peaks between 10-15 minutes
-Link: https://clinicaltrials.gov/study/NCT04569591
-
-SUMMARY:
-
-## NCT04570020
-Clinical Trial of OCT-based Scleral Lens Fitting With Wide-Field OCT
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04570020
-
-SUMMARY:
-
-## NCT04570163
-Berlin Registry of Right Heart Interventions
-
-Intervention: : Interventional therapy mainly of tricuspid regurgitation (TriClip, Cardioband) — Catheter-based therapy of valve diseases of the right heart with various devices (e. g. TriClip, Cardioband).
-Link: https://clinicaltrials.gov/study/NCT04570163
-
-SUMMARY:
-
-## NCT04570553
-Use of an Intrauterine Manipulator and Its Correlation with Positive Peritoneal Cytology in Early Stage Endometrial Cancers
-
-Intervention: : surgical staging — Patients will undergo standard surgical staging for endometrial cancer utilizing either a V-care uterine manipulator or sponge stick
-Link: https://clinicaltrials.gov/study/NCT04570553
-
-SUMMARY:
-
 ## NCT04571294
 Para-aortic Lymphnodes Removal During Upfront Pancreaticoduodenectomy for Pancreatic Ductal Adenocarcinoa: Should it be Performed? A Multicentre Randomized Controlled Trial.
 
@@ -2982,17 +2950,6 @@ Intervention: : Survey — Survey
 Link: https://clinicaltrials.gov/study/NCT04694339
 
 SUMMARY:
-
-## NCT04696575
-A Phase II Trial of Lamivudine in Combination With Chemoimmunotherapy in Patients With Extensive Stage SCLC
-
-Intervention: : Atezolizumab — Given IV
-: Carboplatin — Given IV
-: Etoposide — Given IV
-: Lamivudine — Given PO
-Link: https://clinicaltrials.gov/study/NCT04696575
-
-SUMMARY: Extensive stage small cell lung cancer grows quickly and has spread widely. This study tests adding an antiviral pill, lamivudine, to standard treatment with atezolizumab, carboplatin and etoposide.
 
 ## NCT04697576
 Intralesional Influenza Vaccine for Patients With Melanoma
@@ -5811,15 +5768,6 @@ Intervention: : Muscle preserving selective laminectomy — Muscle-preserving se
 Link: https://clinicaltrials.gov/study/NCT04936074
 
 SUMMARY: Degenerative cervical myelopathy is compression of the spinal cord in the neck from wear and tear. This study compares a muscle preserving selective laminectomy with laminectomy plus fusion.
-
-## NCT04937283
-Comparison of Segmentectomy Versus Lobectomy for Lung Adenocarcinoma ≤ 2cm With Micropapillary and Solid Subtype Negative by Intraoperative Frozen Sections: A Prospective and Multi-center Randomized Controlled Trial Study
-
-Intervention: : Segmentectomy — Segmentectomy with hilar and mediastinal lymph node dissection is performed. If the tumor located at inter-segment plane and without sufficient resection margin distance, a combined segmentectomy will be performed. Systemic or selective lymph node dissection is mandatory, and nodal sampling is not allowed. At least three stations of mediastinal lymph node from 2R, 4R, 7, 8, 9 for the right side and 5, 6, 7, 8, 9 for the left side, respectively. The distance from the dissection margin to the tumor edge must be evaluated intra-operatively. If the distance is either less than the maximum tumor diameter or 20 mm, the absence of cancer cells in the resection margin must be histologically or cytologically confirmed before finishing surgery.
-: Lobectomy — Lobectomy with hilar and mediastinal lymph node dissection is performed. Segmentectomy with hilar and mediastinal lymph node dissection is performed. Systemic or selective lymph node dissection is mandatory, and nodal sampling is not allowed. At least three stations of mediastinal lymph node from 2R, 4R, 7, 8, 9 for the right side and 5, 6, 7, 8, 9 for the left side, respectively. The distance from the dissection margin to the tumor edge must be evaluated intra-operatively. If the distance is either less than the maximum tumor diameter or 20 mm, the absence of cancer cells in the resection margin must be histologically or cytologically confirmed before finishing surgery.
-Link: https://clinicaltrials.gov/study/NCT04937283
-
-SUMMARY: Small lung adenocarcinomas of 2 cm or less are usually removed with surgery. This study compares removing a smaller segment of the lung with removing the whole lobe when testing during surgery shows no high risk subtypes.
 
 ## NCT04937309
 Efficacy and Safety of Non Invasive Vagal Stimulation to Prevent Chemotherapy-induced Nausea in Patients With Breast Cancer Receiving Anthracycline and Cyclophosphamide Chemotherapy
@@ -13128,14 +13076,6 @@ Link: https://clinicaltrials.gov/study/NCT05385237
 
 SUMMARY:
 
-## NCT05385315
-Evaluation De La Performance Clinique D'un Nouveau Biomarqueur Sanguin Des Phases Précoces De La Maladie De Parkinson
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05385315
-
-SUMMARY:
-
 ## NCT05386173
 Effect of Fetal Aortic Valvuloplasty on Outcomes. A Prospective Observational Cohort Study With a Comparison Cohort
 
@@ -13612,18 +13552,6 @@ A Guardian® System alert is a more accurate predictor of ACS events when compar
 Link: https://clinicaltrials.gov/study/NCT05412927
 
 SUMMARY:
-
-## NCT05413122
-Evaluating Smoking Cessation Interventions for PWH in South Africa: Efficacy, Implementation, and Cost-effectiveness
-
-Intervention: : Varenicline — At enrolment, a 12-week course of varenicline in the commercially available package will be dispensed by a study clinician.
-: Nicotine patch — A 12-week course of nicotine patches and nicotine gum will be dispensed to the participant by the counsellor according to randomization into the c-NRT condition. c-NRT will be provided per label instructions given number of cigarettes the participant smokes per day and will be provided in the commercially available package.
-: Nicotine gum — A 12-week course of nicotine patches and nicotine gum will be dispensed to the participant by the counsellor according to randomization into the c-NRT condition. c-NRT will be provided per label instructions given number of cigarettes the participant smokes per day and will be provided in the commercially available package.
-: Intensive Behavioral Counselling — Participants randomized to the Intensive Behavioural Counselling condition will receive in-person intensive (\~45 minutes) behavioural counselling in the clinic at screening and at weeks 2, 4, 8, and 12. Additionally, on non-clinic visit weeks participants will receive (1) one phone call each week from the clinic counsellor, and (2) two text messages each week providing encouragement and advice.
-: Peer Counselling — Participants randomized to the Peer Support condition will be engaged by a peer counsellor over weeks -2 to 12. Peer counselling will follow a flexible framework for contact with participants, which will include in-person and phone-based check-ins, depending upon individual participant preference. Peer counsellors will visit the counsellors' assigned participant in-person at participants' home, workplace, or other setting based on participant preference at least during weeks -2, 2, 4, 8 and 12; additional in-person contact will be provided upon participant request.
-Link: https://clinicaltrials.gov/study/NCT05413122
-
-SUMMARY: Smoking is common among people living with HIV in South Africa. This study tests quit smoking treatments, including a 12 week course of varenicline, for people with HIV.
 
 ## NCT05413421
 An Open-Label, Phase 1/1b Study of ORIC-944 as a Single Agent or in Combination With an Androgen Receptor Pathway Inhibitor in Patients With Metastatic Prostate Cancer

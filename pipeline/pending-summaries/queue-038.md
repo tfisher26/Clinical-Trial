@@ -5016,16 +5016,6 @@ Link: https://clinicaltrials.gov/study/NCT07447973
 SUMMARY:
 
 
-## NCT06552754
-Cybersickness Prevention and Mitigation in Virtual Reality for Healthy Volunteers
-
-Intervention: : Motion Reset — virtual reality-based experiential, sensory intervention
-: Placebo — virtual reality-based experiential, sensory experience without intervention
-Link: https://clinicaltrials.gov/study/NCT06552754
-
-SUMMARY:
-
-
 ## NCT05541744
 The Use of Molecular Radiogenomics in Non-small Cell Lung Cancer
 

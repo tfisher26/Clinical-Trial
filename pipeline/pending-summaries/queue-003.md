@@ -371,15 +371,6 @@ Link: https://clinicaltrials.gov/study/NCT07385027
 SUMMARY:
 
 
-## NCT06007404
-The Role of Circulating Meta-Inflammatory Monocytes in Adolescent Insulin Resistance
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06007404
-
-SUMMARY:
-
-
 ## NCT06894290
 International Cardiac Amyloidosis Registry
 
@@ -18541,6 +18532,14 @@ Session 4: Stress Management and Social Support Integration Introduces stress-re
 
 Session 5: Caregiver Support, Coping Skills, and Q\&A Dedicated to interactive Q\&A, practical coping strategies for care
 Link: https://clinicaltrials.gov/study/NCT07877571
+
+SUMMARY:
+
+## NCT01050296
+Molecular Analysis Of Solid Tumors
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01050296
 
 SUMMARY:
 

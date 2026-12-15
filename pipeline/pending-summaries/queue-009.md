@@ -539,15 +539,6 @@ Link: https://clinicaltrials.gov/study/NCT04604990
 SUMMARY:
 
 
-## NCT07338240
-Real-Time Validation and Feasibility of the SOFA-2 Score in Adult Intensive Care Units in Türkiye (TR-SOFA2): A Multicenter Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07338240
-
-SUMMARY:
-
-
 ## NCT06827652
 Observational Prospective Study of Individuals with Abdominal Aortic Aneurysm (AAA) to Monitor AAA Growth and Rupture Risk.
 
