@@ -12,15 +12,6 @@ Link: https://clinicaltrials.gov/study/NCT06808477
 SUMMARY:
 
 
-## NCT04968288
-Natural History Study of KSHV-Associated Multicentric Castleman's Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04968288
-
-SUMMARY:
-
-
 ## NCT06308328
 A Real-world Observational Study of a Mucosal Contouring Method Based on Swallowing-induced Breakthrough Pain for Predicting Radiation-induced Oropharyngeal Mucositis in Patients With Nasopharyngeal Carcinoma
 
@@ -716,15 +707,6 @@ The Society for Obstetric Anesthesia and Perinatology Research Network General A
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06030063
-
-SUMMARY:
-
-
-## NCT05681936
-Functional and Structural Changes in the Central Nervous System Following Spinal Cord Injury
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05681936
 
 SUMMARY:
 

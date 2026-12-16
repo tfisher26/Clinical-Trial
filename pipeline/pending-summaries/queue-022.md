@@ -101,15 +101,6 @@ Link: https://clinicaltrials.gov/study/NCT07556601
 SUMMARY:
 
 
-## NCT07559006
-Effects of Hemiplegic Shoulder Pain on Body Structure and Activity in Patients With Stroke
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07559006
-
-SUMMARY:
-
-
 ## NCT06423508
 PRObing The Efficacy of Commercial Stage Storage Buffers and Evaluating Gut Metaproteome Variability Between Individuals
 
@@ -275,15 +266,6 @@ Vitro 3D Drug Sensitivity Detection of Micro Tumor (PTC) Combined with Tumor Who
 
 Intervention: : 5-fluorouracil + formyltetrahydrofolate/Oxaliplatin + 5-fluorouracil + formyltetrahydrofolate/Irinotecan + 5-fluorouracil + formyltetrahydrofolate/Cetuximab + 5-fluorouracil + formyltetrahydrofolate — Choose chemotherapeutic drugs（5-fluorouracil + formyltetrahydrofolate/Oxaliplatin + 5-fluorouracil + formyltetrahydrofolate/Irinotecan + 5-fluorouracil + formyltetrahydrofolate/Cetuximab + 5-fluorouracil + formyltetrahydrofolate） based on PTC drug sensitivity results.
 Link: https://clinicaltrials.gov/study/NCT05424692
-
-SUMMARY:
-
-
-## NCT07575815
-Baseline Anxiety Trajectories in Pediatric Radiation Therapy Observational Cohort
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07575815
 
 SUMMARY:
 
@@ -630,15 +612,6 @@ Link: https://clinicaltrials.gov/study/NCT06925893
 SUMMARY:
 
 
-## NCT04784364
-Biologics And Clinical Immunology Cohort at Sinai
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04784364
-
-SUMMARY:
-
-
 ## NCT06807203
 Spontaneous Motor-voice Assessment in Infants Using Video and Audio Recordings.
 
@@ -959,15 +932,6 @@ Link: https://clinicaltrials.gov/study/NCT06106516
 SUMMARY:
 
 
-## NCT07412379
-Predictive Factors Associated With Functional Decline and Quality of Life Decline at 12 Months Follow-up and 5 Year Oncological Follow-up in Patients >65 Yares With a Gastrointestinal Tract Cancer Diagnosis Taken to Resectable Surgery With a Curative Intent in Hospital Universitario Mayor-Méderi, Bogotá, Colombia
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07412379
-
-SUMMARY:
-
-
 ## NCT06300788
 Inorganic Pyrophosphate Homeostasis (PPi) in Pediatric Chronic Kidney Disease - PPi-DIA
 
@@ -1152,19 +1116,6 @@ PANTHERA-Studie "Pelvic Floor Disorders in Patients Under ANtineoplastic THERApy
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04655066
-
-SUMMARY:
-
-
-## NCT06343831
-Quantitative Assessment of Autologous Fat Transfer
-
-Intervention: : 2-Dimensional (2-D) Photographs (Visit 1/ Follow up Visit 3-6) — The study participant will be requested to stand upright with hands comfortably behind their back and turn 45 degrees and 90 degrees in either direction for standard anteroposterior (AP), oblique and lateral photos. Standardized photographic poses will be utilized so that only the participant's neck and torso will be visible and all jewelry on the neck and arms will be removed to eliminate potential identifiers. The photographs will be acquired using a commercially available camera or study iPad device.
-: 3-Dimensional (3-D) Photographs (Visit 1- 6) — 3-Dimensional surface scans of the participant's torso will be acquired using a commercially available handheld camera scanning device that offers texture, geometry, and color acquisition from any complex surface using white light technology, which is safe for exposure to skin and eyes. Prior to imaging, a pattern of lines and dots will be marked on the patient's breasts using a washable marker. The study participant will be requested to sit upright on the exam room table with hands comfortably behind their back while the research staff member moves around their torso with the handheld scanner. The exam room table will then be reclined to a lay-flat position such that the patient is laying supine, and breast imaging will be repeated. Standardized photographic poses will be utilized so that only the participant's neck and torso will be visible and all jewelry on the neck and arms will be removed to eliminate potential identifiers.
-: Ultrasound Soft Tissue Assessment (Visit 1/ Follow up Visit 4-6) — The images will be acquired using a commercially available handheld ultrasound scanning device. The study participant will be requested to sit upright on the exam room table with hands comfortably behind their back while the research staff member obtains images of the specific area of the breast of chest wall to be grafted (V1) and that which was grafted (V4-6). Images usually take 5-10 minutes to acquire depending on the number of areas grafted.
-: Magnetic Resonance Imaging Volume Assessment (Visit 1/ Follow up Visit 4-6) — An MRI of the breast will be obtained around visit 1 and visits 4-6 timepoints. The images will be acquired in collaboration with the Breast Imaging Core and the Magnetic Resonance Research Imaging Center. Dr. Abe (co-investigator, radiology) will review the images to assess volume of the overall breast, the specific areas of the breasts that were grafted.
-: BREAST-QTM questionnaire (Visit 1/ Follow up Visit 4-6) — The BREAST-QTM measures three satisfaction domains and three quality of life (QoL) domains.6 For BREAST-QTM, each domain has a score range from 0 - 100. A difference in score, either positive or negative, of 10 points is considered clinically "important"; a difference of 20 points is considered clinically "very important." This survey will be administered to participants via iPad during visit 1 and visits 4-6 and takes approximately 10-20 minutes to complete.
-Link: https://clinicaltrials.gov/study/NCT06343831
 
 SUMMARY:
 
@@ -1621,21 +1572,6 @@ The Effect of Anti-IL17 on Airway Hyperresponsiveness and Resistance: a Longitud
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06224634
-
-SUMMARY:
-
-
-## NCT04616313
-Novel Pulmonary Imaging of Lung Structure and Function in Symptomatic and Asymptomatic E-cigarette Smokers
-
-Intervention: : Hyperpolarized Xenon-129 MRI of the lungs — Participants will be imaged using MRI using hyperpolarized xenon-129 gas as a contrast gas
-: Computed Tomography (CT) — Participants will undergo a CT scan of the thoracic cavity
-: Pulmonary Function Tests (PFT) — Participants will have their lung function evaluated using PFT
-: Cardiopulmonary exercise testing (CPET) — Participants will perform cardiopulmonary exercise testing as a measure of exercise capacity
-: Sputum analysis — Participants will provide a sputum sample that will be analysed for eosinophils
-: Blood analysis — Participants will have their blood drawn and analysed for eosinophil count.
-: Questionnaires — Participants will complete questionnaires to assess activity related dyspnea, respiratory symptoms and health status impairment and respiratory related quality of life.
-Link: https://clinicaltrials.gov/study/NCT04616313
 
 SUMMARY:
 

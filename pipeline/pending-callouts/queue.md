@@ -412699,3 +412699,451 @@ Exclusion criteria:
 CALLOUT_HEADING:
 CALLOUT_TEXT:
 
+## NCT06539377
+Living Donor Liver Transplantation for Neoadjuvant Treated, Unresectable Intrahepatic Cholangiocarcinoma
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* non-resectable intrahepatic cholangiocarcinoma (either for localization / distribution of the carcinoma or for estimated function of the liver in case of liver fibrosis / cirrhosis)
+* biopsy proven grading G1 / G2
+* in case of mixed hepatocellular carcinoma / cholangiocarcinoma, the cholangiocarcinoma also must have a grading of G1 / G2
+* response to chemotherapy in terms of stable or regressive disease (imaging studies, tumor marker CA19-9, any chemotherapy regime allowed, a local-ablative therapy in means of a SIRT is mandatory
+* peritoneal carcinosis / extrahepatic spread ruled out in PET-CT and/or MRT/CT and, at latest, during exploration
+* age ≥ 18
+* blood-group compatible living donor available
+* in female patients: negative pregnancy test
+* written informed consent before study enrolment of donor and recipient (all other procedures are clinical routine procedures in the management of these patients)
+"""
+Exclusion criteria:
+"""
+* extrahepatic tumor/metastases
+* G3 tumors
+* progress under neoadjuvant treatment according to the RECIST-criteria
+* pregnancy or breastfeeding
+* patients unwilling to consent to saving and propagation of pseudonymized medical data for study reasons
+* general contraindications for liver transplantation
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07335328
+Phase 1 Study of a Fully Human Bispecific Anti-CD20, Anti-CD19 CAR T Cells for Patients With Relapsed and/or Refractory B Cell Malignancies
+Keyword hit(s): washout, biopsy
+
+Inclusion criteria:
+"""
+for All Patients
+
+1. Patients must be aged ≥ 18 years and ≤80 years with relapsed or refractory B-cell malignancy.
+2. Absolute CD3 count ≥50 mm\^3.
+3. Magnetic resonance imaging (MRI) brain and lumbar puncture with cerebral spinal fluid (CSF) analysis by cytology and flow cytometry without evidence of central nervous system (CNS) involvement ONLY in patients with:
+
+   1. A history of CNS involvement OR
+   2. A clinical suspicion at the time of enrollment.
+4. Karnofsky performance score ≥70.
+5. Adequate hepatic function, defined as aspartate aminotransferase (AST), alanine aminotransferase (ALT), and alkaline phosphatase \<3 × upper limit of normal (ULN); serum bilirubin \<2.0 mg/dL, or considered not clinically significant as per the clinical principal investigator's discretion (e.g., Gilbert's or indirect hyperbilirubinemia).
+6. Absolute Neutrophil Count (ANC) ≥1000 with no Granulocyte Colony-Stimulating Factor (G-CSF) within 72 hours or pegylated G-CSF within 14 days.
+7. Platelets ≥50,000 with no transfusion within 72 hours.
+8. Adequate renal function, defined as creatinine clearance ≥50 mL/min measured by CKD-EPI 2021 calculator OR 24-hour urine collection.
+9. Left ventricular ejection fraction of ≥45% -- by cardiac echocardiogram (ECHO) or Multigated Acquisition scan (MUGA) -- and adequate pulmonary function as indicated by room air oxygen saturation of ≥92%.
+10. Expected survival \>12 weeks.
+11. No contraindication to central line access.
+12. Patient has demonstrated compliance with prior therapies.
+13. Meet criteria for regarding fertility and contraception detailed below.
+14. Negative urine or serum pregnancy test in females of childbearing potential at study entry.
+15. Agree to practice birth control during the study.
+16. Able to provide written informed consent.
+
+Disease-Specific Inclusion Criteria
+
+1. Patients must meet at least one of the following criteria within the categories below:
+
+   a. CAR/Bispecific antibody exposed:
+
+   i. Relapsed after prior murine CD19 autologous CAR-T cell therapy and be \>90 days post prior CAR-T cell therapy OR relapsed after bispecific T-cell engaging therapy as a second or later line treatment.
+
+   ii. \<5% presence of circulating CAR-T cells as measured by flow cytometry in patients with prior CD19 CAR T cell exposure.
+
+   b. CAR naïve patients
+
+   i. For Diffuse Large B-Cell Lymphoma (DLBCL): Progressed after two or more lines of therapy, including at a minimum CD20 antibody and combination cytotoxic chemotherapy regimen (e.g., CHOP, CHP, EPOCH, HyperCVAD) or relapse/progression after autologous stem cell transplant
+
+   ii. For Chronic Lymphocytic Leukemia (CLL): Progressed after two or more lines of therapy, including both a covalent Bruton tyrosine kinase (BTK) inhibitor and a BCL2 inhibitor
+
+   iii. For Mantle Cell Lymphoma (MCL): Progressed after two lines of therapy, including CD20 antibody, BTK inhibitor, and one cytotoxic chemotherapy regimen (e.g., bendamustine, cytarabine, CHOP)
+2. Patients must have measurable disease defined as:
+
+   1. For B-cell NHL (DLBCL and MCL): Measurable disease must be documented within 4 weeks of the time of consent, defined as nodal lesions greater than 15 mm in the long axis or extranodal lesions \>10 mm in long and short axis OR bone marrow involvement that is biopsy-proven for B-cell Non-Hodgkin Lymphoma (NHL)
+   2. For CLL/ Small Lymphocytic Lymphoma (SLL): Indication for treatment as defined as any of the following: measurable lymph nodes ≥ 1.5 cm in the greatest transverse diameter and/or hepatomegaly or splenomegaly OR bone marrow involvement with ≥10% CLL involvement
+
+Exclusion Criteria for All Patients
+
+1. Positive beta human chorionic gonadotropin (hCG) test in female of child-bearing potential.
+2. Confirmed active human immunodeficiency virus (HIV), Hepatitis B or C infection.
+3. History of significant autoimmune disease OR active, uncontrolled autoimmune phenomenon requiring steroid therapy defined as \>20 mg of prednisone or equivalent daily.
+4. Presence of Grade ≥3 non-hematologic toxicities per National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE)version 5.0 unless believed to be due to underlying disease.
+5. Concurrent use of investigational therapeutic agents or enrollment on another therapeutic clinical trial at any institution. A minimum of 14 days or 5 half-lives of the drug, whichever is shorter, of washout is required prior to apheresis.
+6. Patients with active CNS involvement by malignancy on MRI or by lumbar puncture:
+
+   a. Patients with prior CNS disease that have been effectively treated will be eligible, provided treatment was \>4 weeks before enrollment and a remission documented within 8 weeks of planned CAR-T cell infusion by MRI brain and CSF analysis.
+7. Previous recipients of allogeneic hematopoietic stem cell transplantation (AHCT) are excluded if they are \<100 days post-transplant, have evidence of active graft-versus-host-disease (GVHD) of any grade, or are currently on immunosuppression.
+8. Anti-CD20 antibody treatment within 4 weeks of cell infusion.
+9. Anti-CD19 antibody treatment within 4 weeks of cell infusion.
+10. Cytotoxic chemotherapy other than lymphodepletion within 14 days of the lymphodepletion start date.
+11. Cytotoxic chemotherapy treatment within 14 days or steroid treatment (other than replacement dose steroids) within 7 days prior to apheresis collection for CAR T cells.
+12. Oral chemotherapeutic agents or antibody-directed treatment within 7 days of apheresis:
+
+    a. BTK inhibitors are allowed until 1 day prior to apheresis and can be restarted until 1 day prior to lymphodepletion.
+13. Patients post solid organ transplant who develop high-grade lymphomas or leukemias.
+14. Concurrent active malignancy other than basal or squamous cell carcinomas of the skin (underlying low-grade lymphoma chronic lymphocytic leukemia/FL/MZL is allowable in patients with transformed large cell lymphoma).
+15. Refusal to participate in the long-term follow-up protocol.
+
+Special Criteria Regarding Fertility and Contraception Female subjects of reproductive potential (women who have reached menarche or women who have not been post-menopausal for at least 24 consecutive months, i.e., who have had menses within the preceding 24 months, or have not undergone a sterilization procedure \[hysterectomy or bilateral oophorectomy\]) must have a negative serum or urine pregnancy test performed as part of the eligibility criteria.
+
+Due to the high-risk level of this study, while enrolled, all subjects must agree not to participate in a conception process (e.g., active attempt to become pregnant or to impregnate, sperm donation, in vitro fertilization). Additionally, if participating in sexual activity that could lead to pregnancy, the study subject must agree to use a reliable and double-barrier methods of contraception during the follow-up period of the protocol.
+
+Acceptable birth control includes a combination of two of the following methods:
+
+* Condoms (male or female) with or without a spermicidal agent.
+* Diaphragm or cervical cap with spermicide.
+* Intrauterine device (IUD).
+* Hormonal-based contraception. Subjects who are not of reproductive potential (women who are premenarche or have been post-menopausal for at least 24 consecutive months or have undergone hysterectomy, tubal ligation, salpingectomy, and/or bilateral oophorectomy, or men who have documented azoospermia) are eligible without requiring the use of contraception.
+"""
+Exclusion criteria:
+"""
+for All Patients
+
+1. Positive beta human chorionic gonadotropin (hCG) test in female of child-bearing potential.
+2. Confirmed active human immunodeficiency virus (HIV), Hepatitis B or C infection.
+3. History of significant autoimmune disease OR active, uncontrolled autoimmune phenomenon requiring steroid therapy defined as \>20 mg of prednisone or equivalent daily.
+4. Presence of Grade ≥3 non-hematologic toxicities per National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE)version 5.0 unless believed to be due to underlying disease.
+5. Concurrent use of investigational therapeutic agents or enrollment on another therapeutic clinical trial at any institution. A minimum of 14 days or 5 half-lives of the drug, whichever is shorter, of washout is required prior to apheresis.
+6. Patients with active CNS involvement by malignancy on MRI or by lumbar puncture:
+
+   a. Patients with prior CNS disease that have been effectively treated will be eligible, provided treatment was \>4 weeks before enrollment and a remission documented within 8 weeks of planned CAR-T cell infusion by MRI brain and CSF analysis.
+7. Previous recipients of allogeneic hematopoietic stem cell transplantation (AHCT) are excluded if they are \<100 days post-transplant, have evidence of active graft-versus-host-disease (GVHD) of any grade, or are currently on immunosuppression.
+8. Anti-CD20 antibody treatment within 4 weeks of cell infusion.
+9. Anti-CD19 antibody treatment within 4 weeks of cell infusion.
+10. Cytotoxic chemotherapy other than lymphodepletion within 14 days of the lymphodepletion start date.
+11. Cytotoxic chemotherapy treatment within 14 days or steroid treatment (other than replacement dose steroids) within 7 days prior to apheresis collection for CAR T cells.
+12. Oral chemotherapeutic agents or antibody-directed treatment within 7 days of apheresis:
+
+    a. BTK inhibitors are allowed until 1 day prior to apheresis and can be restarted until 1 day prior to lymphodepletion.
+13. Patients post solid organ transplant who develop high-grade lymphomas or leukemias.
+14. Concurrent active malignancy other than basal or squamous cell carcinomas of the skin (underlying low-grade lymphoma chronic lymphocytic leukemia/FL/MZL is allowable in patients with transformed large cell lymphoma).
+15. Refusal to participate in the long-term follow-up protocol.
+
+Special Criteria Regarding Fertility and Contraception Female subjects of reproductive potential (women who have reached menarche or women who have not been post-menopausal for at least 24 consecutive months, i.e., who have had menses within the preceding 24 months, or have not undergone a sterilization procedure \[hysterectomy or bilateral oophorectomy\]) must have a negative serum or urine pregnancy test performed as part of the eligibility criteria.
+
+Due to the high-risk level of this study, while enrolled, all subjects must agree not to participate in a conception process (e.g., active attempt to become pregnant or to impregnate, sperm donation, in vitro fertilization). Additionally, if participating in sexual activity that could lead to pregnancy, the study subject must agree to use a reliable and double-barrier methods of contraception during the follow-up period of the protocol.
+
+Acceptable birth control includes a combination of two of the following methods:
+
+* Condoms (male or female) with or without a spermicidal agent.
+* Diaphragm or cervical cap with spermicide.
+* Intrauterine device (IUD).
+* Hormonal-based contraception. Subjects who are not of reproductive potential (women who are premenarche or have been post-menopausal for at least 24 consecutive months or have undergone hysterectomy, tubal ligation, salpingectomy, and/or bilateral oophorectomy, or men who have documented azoospermia) are eligible without requiring the use of contraception.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07342114
+A Phase Ia/Ib, Multicenter, Dose-Escalation and Expansion Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of RO7875913 in Healthy Volunteers and to Assess Its Preliminary Activity in Combination With Cevostamab In Patients With Relapsed Or Refractory Multiple Myeloma
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+General:
+
+* Agreement to adhere to the contraception requirements
+
+Part A:
+
+* Body weight \> 40 kilogram (kg) with a body mass index of 18-30 kg per meter square (kg/m\^2)
+
+Part B:
+
+* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1
+* Life expectancy of at least 12 weeks
+* Agreement to provide bone marrow biopsy and aspirate samples
+"""
+Exclusion criteria:
+"""
+General:
+
+* Treatment with any vaccine within 4 weeks prior to initiation of study drug, or vaccination scheduled to occur during the study
+* History or current cardiovascular or pulmonary disease that may limit the ability to respond to systemic infusion/injection reactions
+* Positive test result for hepatitis B surface antigen, hepatitis C virus (HCV), or human immunodeficiency virus (HIV) antibody screen
+* History of any malignancy
+* Major surgical procedure within 28 days prior to initiation of study treatment, or anticipation of need for a major surgical procedure during the study
+* History or clinical manifestations of significant metabolic, hepatic, renal, pulmonary, cardiovascular, hematologic, gastrointestinal, urologic, neurologic, or psychiatric disorders
+* Known allergy or hypersensitivity to any component of the RO7875913 formulation
+
+Part A:
+
+* Treatment with investigational biologic therapy (or blinded comparator) within 90 days or 5 drug elimination half-lives, whichever is longer, prior to initiation of study drug
+* Treatment with investigational non-biologic therapy (or blinded comparator) within 28 days or 5 drug elimination half-lives, whichever is longer, prior to initiation of study drug
+* Clinically apparent or familial history of autoimmune disease
+
+Part B:
+
+* Treatment with any systemic chemotherapeutic agent, or treatment with any other anti-cancer agent (investigational or otherwise) within 4 weeks or 5 half-lives of the drug, whichever is shorter, prior to first dose of study treatment
+* Treatment with any immunosuppressive medication within 2 weeks prior to first dose of study treatment
+* Absolute plasma cell count exceeding 500/mL or 5% of the peripheral blood white cells
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07352943
+Development of a Mindfulness-Based Smartphone Application for BMT Caregivers
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* Age ≥18
+* Identified caregiver of a patient scheduled for HCT at Moffitt Cancer Center
+* Able to provide informed consent
+* Able to read and write in English
+* Owns a smartphone and willing to download the study app
+"""
+Exclusion criteria:
+"""
+* None beyond failure to meet inclusion criteria
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07516314
+ACT to Reduce Morbidity and Mortality in Hematopoietic Stem Cell Transplant (HCT) Patients (ACTivate)
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* Ability of participant to understand this study, and participant willingness to sign a written informed consent. NOTE: Remote / electronic consent via REDCap consenting allowed per IRB policy and approval.
+* Stated willingness to comply with all study procedures and lifestyle considerations and availability for the duration of the study
+* Plan to undergo allogeneic HCT in approximately 30 days
+* Males and/or females age 18 - 80 years
+* Agreement to adhere to Lifestyle Considerations throughout study duration
+* Access to necessary resources for participating in a technology-based intervention (i.e., computer, smartphone, internet access). NOTE: A smartphone will be provided to participants if needed.
+* Able to read/write English or Spanish (as we lack trained ACT interventionists in other languages)
+
+Caregiver Inclusion Criteria:
+
+* Ability of participant to understand this study, and participant willingness to sign a written informed consent. NOTE: Remote / electronic consent via REDCap consenting allowed per IRB policy and approval.
+* Stated willingness to comply with all study procedures and lifestyle considerations and availability for the duration of the study
+* Males and/or females age 18-80 years
+* Agreement to adhere to Lifestyle Considerations throughout study duration
+* Access to necessary resources for participating in a technology-based intervention (i.e., computer, smartphone, internet access). NOTE: A smartphone will be provided to participants if needed.
+* Able to read/write English or Spanish (as we lack trained ACT interventionists in other languages)
+
+Patient
+"""
+Exclusion criteria:
+"""
+* Caregiver unwilling to enroll (as standard of care, all HCT patients are required to have a caregiver, but caregivers may decline to participate in this study which would make the patient ineligible for this study)
+* Diagnosed with a psychiatric illness or is in a social situation that would limit compliance with study requirements
+* Concurrent participation in another behavioral intervention research study.
+* Activity restrictions that limit one's ability to engage in intense physical activity
+
+Caregiver Exclusion Criteria:
+
+* Patient unwilling to enroll
+* Diagnosed with a psychiatric illness or is in a social situation that would limit compliance with study requirements
+
+  • Concurrent participation in another behavioral intervention research study.
+* Activity restrictions that limit one's ability to engage in intense physical activity
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07583329
+Comparison of Sentinel Lymph Node Applications in Endometrial Cancer Cases Performed With V-NOTES and Conventional Laparoscopy: A Multicenter Prospective Observational Study
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Age ≥18 years
+* Histologically confirmed endometrial cancer on preoperative endometrial biopsy
+* Disease confirmed to be confined to the uterus based on clinical evaluation and imaging
+* No evidence of lymphatic or distant metastasis on positron emission tomography/computed tomography(PET/CT) or magnetic resonance imaging (MRI)
+* Surgical staging with sentinel lymph node biopsy recommended by a multidisciplinary tumor board
+* Surgical treatment performed using either conventional laparoscopy or the vNOTES approach
+"""
+Exclusion criteria:
+"""
+* Presence of extrauterine disease
+* Detection of distant metastasis
+* Surgery performed via an open (laparotomy) approach
+* Incomplete medical records
+* History of prior pelvic radiotherapy
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07685028
+LEGACY: Lung Cancer Screening in Individuals With a Lung Cancer Family History-Protocol A
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Age: Must meet both the upper and lower age limit criteria.
+* Upper age limit: ≤80 years of age
+* Lower age limit:
+* ≥40 years of age OR
+* ≥18 years of age AND ≤10 years of youngest relative's age at time of lung cancer diagnosis (e.g., if a relative was diagnosed at 35 years of age, participant can enroll at ≥25 years of age)
+* Positive family history of lung cancer (defined as):
+* Has ≥1 first-degree relative, OR
+* Has ≥2 second-degree relatives with a diagnosis of non-small cell lung cancer or small cell lung cancer (NB: a first-degree relative = parent, sibling, or child, a second-degree relative = grandparent, blood-related aunt or uncle, grandchild, blood-related niece or nephew, half-sibling)
+"""
+Exclusion criteria:
+"""
+* Must not have a personal history of lung cancer at the time of enrollment.
+* Must not have a personal history of stage IV cancer of any type at the time of enrollment.
+* Must not have had surgical removal of any portion of the lung, excluding needle or core lung biopsy at the time of enrollment.
+* Must not have had a chest CT within 12 months prior to trial enrollment.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07756294
+REstoring Vascular and Insulin Function To Augment Anti-Amyloid Therapy in ALZheimer'ss Disease (REVITAA-ALZ): A Placebo-controlled Trial of Intranasal Insulin vs. Empagliflozin in Mild Cognitive Impairment (MCI) or Early Alzheimer's Disease (AD) Treated With Anti-Amyloid Targeting Therapy (Lecanemab or Donanemab)
+Keyword hit(s): study partner
+
+Inclusion criteria:
+"""
+* Fluent in English
+* Diagnosis of mild cognitive impairment due to Alzheimer's disease or mild Alzheimer's disease via previously documented clinical assessment
+* Amyloid positive by PET or cerebrospinal fluid criteria
+* Stable medical condition for 3 months prior to screening visit
+* Stable medications for general medical conditions for 4 weeks prior to the screening and study visits (exceptions may be made on a case-by-case basis by study clinician)
+* Stable on Anti-Amyloid Targeting Therapy (lecanemab or donanemab) for at least 8 weeks prior to Baseline Visit
+* If receiving an acetylcholinesterase inhibitor (donepezil, rivastigmine, galantamine) or memantine or both, must be stable on a dose for at least 30 days prior to Baseline Visit
+* Clinical laboratory values must be within normal limits or, if abnormal, must be judged to be clinically insignificant by the study clinician
+* Participants must have a study partner who agrees to participate throughout the duration of the study. The study partner must have frequent and sufficient contact (approximately 10 hours per week) with the participant and be able to provide accurate information regarding the participant's cognitive and functional abilities.
+"""
+Exclusion criteria:
+"""
+* A diagnosis of dementia other than Alzheimer's disease
+* History of a clinically significant stroke, history of transient ischemic attack within 12 months, or any history of seizures
+* Current evidence or history in past two years of head injury with loss of consciousness, any major psychiatric disorder including psychosis, unstable major depressive disorder, bipolar disorder
+* Diabetes (type I or type II) insulin dependent and non-insulin dependent diabetes mellitus
+* Current or past regular use of insulin or any other anti-diabetic medication within 2 months of screening visit
+* Cancer within the past 2 years with the exception of non-melanoma skin cancers and non-metastatic prostate cancer that has been stable for at least 6 months
+* Pregnancy or possible pregnancy
+* Use of anticoagulants
+* Residence in a skilled nursing facility at screening
+* Use of an investigational agent within two months of screening visit
+* Regular use of alcohol, narcotics, anticonvulsants, anti-Parkinsonian medications, or any other exclusionary medications (exceptions may be made on a case-by-case basis by study clinician)
+* Any history of immunologic disease (e.g. lupus, rheumatoid arthritis, Crohn's disease) or systemic treatment with immunosuppressants, immunoglobulins, or monoclonal antibodies or their derivatives
+* History of a bleeding disorder that is not under adequate control, including a platelet count less than 50,000 or INR greater than 1.5
+* Contraindications for MRI, including claustrophobia or the presence of contraindicated metal implants/cardiac pacemaker
+* Baseline MRI Findings: More than four microhemorrhages defined as 10mm or less at the greatest diameter; A single macro hemorrhage greater than 10mm at greatest diameter; An area of superficial siderosis; Evidence of vasogenic edema; More than two lacunar infarcts or stroke involving a major vascular territory; Severe subcortical hyperintensities consistent with Fazekas score of 3; Evidence of amyloid beta-related angiitis (ABRA); Cerebral amyloid angiopathy (CAA); Cerebral contusion, encephalomalacia, brain aneurysm or other vascular malformations, central nervous system infection, brain tumor, or other major intracranial pathology that may cause cognitive impairment
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07788768
+Feasibility, Acceptability and Efficacy of a Family-authored Digital ICU Diary Intervention for Bereaved Family Members in Hong Kong Intensive Care Units: A Pilot Randomised Controlled Trial With Qualitative Process Evaluation
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+* One family member (closest to patient: spouse, grown child, or parent) of adult ICU patients whose treatment is considered life-sustaining
+* Patient admitted to adult ICU for minimum 48 hours
+* Patient dies in adult ICU without transfer to other inpatient units
+* Able to read, write and communicate effectively in Chinese or English
+"""
+Exclusion criteria:
+"""
+* Currently diagnosed with psychiatric disease and taking psychotropic medication
+* Currently participating in any psychological intervention
+* Cognitive impairment
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07868328
+A Phase II, Randomized, Double Blind, Placebo-controlled, Basket Study to Evaluate the Safety, Tolerability and Pharmacodynamics of NIO752 in Participants With Primary Tauopathies
+Keyword hit(s): study partner, caregiver
+
+Inclusion criteria:
+"""
+Common across all cohorts:
+
+1. Signed informed consent must be obtained prior to participation in the study.
+2. Participants between the ages of ≥41 and ≤81 years.
+3. Able to walk at least 10 steps with minimal assistance (stabilization of one arm or use of cane/walker).
+4. Documented symptom (clinical manifestation) onset in the past ≤5 years prior to screening, defined as the first emergence of disease related motor, cognitive, or behavioral symptoms that led to measurable impairment in instrumental or basic activities of daily living (iADLs/ADLs), based on clinical history or reliable informant report.
+5. Reliable study partner(s) such as spouse, sibling, close friend or partner, family member or caregiver who are able and willing to provide accurate information (including clinical symptoms and medical history) about the participant and to participate in study visits and informant-based assessments for the duration of the study. A reliable study partner is expected to spend sufficient time (near-daily contact) with the study participant
+6. If participant is receiving symptomatic medication, the dose must have been stable for at least 8 weeks prior to randomization.
+
+Cohort specific criteria:
+
+Inclusion criteria (PSP non-RS): Diagnosis of mild-moderate, probable PSP non-RS as per MDS-PSP 2017 criteria with symptoms onset ≤5 years prior to Screening.
+
+Inclusion criteria (CBS non-AD): Diagnosis of possible or probable CBD as per the 2013 consensus criteria, with CBS phenotype and symptom onset ≤5 years prior to screening. Individuals meeting criteria for probable CBD with non-CBS phenotypes (e.g., behavioral variant) are excluded to maintain consistency with the CBS non-AD target population.
+
+Inclusion criteria (MAPT-FTLD): Carriers of a known pathogenic MAPT mutation based on existing evidence of prior genetic testing.
+"""
+Exclusion criteria:
+"""
+1. Diagnosis of other significant neurological or psychiatric disorders including (but not limited to) Parkinson's' Disease (which has not subsequently been revised to a diagnosis of PSP); Alzheimer's disease (AD), dementia with Lewy bodies; prion disease; any psychotic disorders; severe Major Depressive Disorder (MDD); history of epilepsy or seizure disorder (excluding febrile seizures in childhood); brain tumor or other space occupying lesion (e.g., brain tumor, subdural hematoma, abscess, or any intracranial mass causing compression or structural distortion) ; history of clinically significant stroke (e.g., stroke with neurological deficit); history of head injury with loss of consciousness for at least 15 minutes within the past 20 years.
+2. Diagnosis of amyotrophic lateral sclerosis and/or motor neuron disease.
+3. Diagnosis of cerebellar ataxia, choreoathetosis, and early symptomatic autonomic dysfunction.
+4. History of or screening brain Magnetic Resonance Imaging (MRI) scan indicative of significant abnormality, including, but not limited to, prior intracerebral hemorrhage or infarct \>1 cm diameter, \>3 lacunar infarcts, cerebral contusion, aneurysm, vascular malformation \>1 cm diameter, subdural hematoma, hydrocephalus, and space-occupying lesion (e.g., abscess or brain tumor).
+5. Contraindications to undergo MRI procedure, including metal (ferromagnetic) implants and/or a cardiac pacemaker that is not compatible with MRI.
+6. Medical conditions that would as per Investigator's judgement prevent the participant from undergoing lumbar puncture (LP), including but not limited to:
+
+   * History of/ known allergy to local anesthetic
+   * History of back surgery (except for microdiscectomy or laminectomy at level one)
+   * Spinal deformities that would interfere with i.t. administration or CSF flow
+   * Current dermatological infection at the LP site and/or significant skin alterations at the planned LP site:
+
+     * Presence of increased or uncontrolled bleeding and/or risk of bleeding that if not managed optimally could increase a participant's likelihood of procedural bleeding. These could include but are not limited to anatomical factors at or near the LP site (e.g., vascular abnormalities, neoplasms) and underlying disorders of coagulation, platelet function or platelet count (e.g., abnormal coagulation parameters, hemophilia, Von Willebrand's disease, liver disease).
+     * Participants on anticoagulants (e.g., warfarin) or antiplatelets therapies \[except for low dose aspirin (100 mg/day or lower) and low-dose ibuprofen (600 mg/day or lower) which are allowable\], are not eligible to participate, unless temporal suspension of the anticoagulant or antiplatelet therapies for the purpose of the LP is considered safe for the patient, feasible, and guided by a hematologist.
+7. History of deep brain stimulator surgery other than sham surgery for participation in a deep brain stimulation clinical trial.
+
+Other protocol defined inclusion/exclusion criteria may apply
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07990801
+LINK Pivotal Study: Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+Adults with a diagnosis of ALS, spinal cord injury or chronic ischemic stroke who have severe weakness in the arms and hands that limits independent use of a computer or phone.
+
+* Stable medical, physical and psychological condition
+* Ability to communicate verbally or with the use of a computer or a communication aid
+* A caregiver available when daily support is needed
+"""
+Exclusion criteria:
+"""
+* Morbid obesity (Body Mass Index \> 40)
+* History of poorly controlled seizures or epilepsy
+* Requires magnetic resonance imaging (MRI) for any ongoing medical conditions
+* Prior brain implant or active implanted medical device
+* Psychiatric disorder or cognitive impairment
+* Recent heart attack or cardiac arrest
+* Blood thinners that cannot be paused for surgery
+* Brain MRI or CT demonstrating hemorrhage, tumor, or distorted or adverse anatomy
+* Any condition which, in the opinion of the Investigator, would compromise your ability to safely participate in the study or undergo the implantation procedure
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+

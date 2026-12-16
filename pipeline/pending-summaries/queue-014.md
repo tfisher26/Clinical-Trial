@@ -68,16 +68,6 @@ Link: https://clinicaltrials.gov/study/NCT06929455
 SUMMARY:
 
 
-## NCT07393126
-Effects of the Consumption of Test Product on Urination in Healthy Japanese Adults: A Randomized, Placebo-Controlled, Double-Blind, Parallel-Group Comparison Trial
-
-Intervention: : Cranberry Phospholipids — Take two tablets will be taken once daily
-: Placebo — Take two tablets will be taken once daily
-Link: https://clinicaltrials.gov/study/NCT07393126
-
-SUMMARY:
-
-
 ## NCT07508319
 Laryngeal Dysplasia and Progression to Carcinoma: Investigating Genetic and Immune Alterations Predictive of Malignant Transformation
 

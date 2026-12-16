@@ -2,47 +2,11 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT07626177
-A Multicenter, Prospective, Observational Study on the Association Between Real-World Lung Cancer Screening Behaviors and Lung Cancer Disease Spectrum
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07626177
-
-SUMMARY:
-
-
 ## NCT06712862
 A Clinical Study of Evaluating Myocardial Viability in Ischemic Heart Disease with Integrated 18F-FDG PET/MR
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06712862
-
-SUMMARY:
-
-
-## NCT07628946
-Establishment of a Multimodal Standard Database for Inflammation-related Ophthalmopathy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07628946
-
-SUMMARY:
-
-
-## NCT07629375
-Standardization of a Platform of Preclinical Models Derived From NSCLC Patients to Investigate the Efficacy of New Nutraceutical Compounds Used as Monotherapy or in Combination With Immunotherapeutics or Chemo-immunotherapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07629375
-
-SUMMARY:
-
-
-## NCT05429983
-Assessing Stimulated Upper Airway Mechanics to Predict Outcomes in Hypoglossal Nerve
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05429983
 
 SUMMARY:
 
@@ -75,25 +39,6 @@ Link: https://clinicaltrials.gov/study/NCT06958016
 SUMMARY:
 
 
-## NCT07451119
-Understanding the Representation of Pulses and Pulse-based Food Products in the Diet of American Non-Vegetarian Consumers
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07451119
-
-SUMMARY:
-
-
-## NCT07522970
-A Randomized, Single and Multiple Ascending Doses, Food-effect Phase I Clinical Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of LG-0317 Tablets in Healthy Chinese Participants
-
-Intervention: : LG-0317 — Subjects are planned to be dosed in oral tablet, with single and multiple ascending doses
-: Placebo — Subjects are planned to be dosed in oral tablet, with single and multiple ascending doses
-Link: https://clinicaltrials.gov/study/NCT07522970
-
-SUMMARY:
-
-
 ## NCT07339930
 Phenotyping of Patients With Polycystic Ovary Syndrome (PCOS) in Alsace, France
 
@@ -112,54 +57,11 @@ Link: https://clinicaltrials.gov/study/NCT06595966
 SUMMARY:
 
 
-## NCT07527793
-Monitoring Changes in Blood Circulating Metabolites Using Minimally Invasive Techniques
-
-Intervention: : Burger — Each week, participants will eat one burger and collect finger blood before adn after consuming the burger 15 min, 30 min, 60 min, 120 min, 240 min
-: Daily blood microsampling — Finger-prick will be performed using a disposable pressure-activated lancet (Sterilance Press II, Vitrex; 21G, 2.8 mm incision) on which the lancet cannot be reactivated, and it returns to a safe plastic compartment after puncture. This mechanism reduces biohazard risks and risk of needlestick injuries. The finger-prick blood samples will be collected using a Capitainer quantitative dry blood spot (qDBS) micro sampling device (Capitainer). The total amount of blood obtained per time will be 20 - 100 µL. The micro sampling device has two inlet ports, and when a drop of blood encounters the inlet port of the device, blood flows by capillary forces in a microchannel and 10 -50 µL of blood is absorbed in a pre-perforated paper disk. This principle allows the collection of a fixed volume of blood and overcomes the hematocrit bias.
-
-Metabolite in microsamples will be extracted and analyzed using LC-MS platforms
-: Daily glucose monitoring — An automatic glucose readings will be attached to participant to monitor daily glucose levels. Data will be acquired by the sensor and shared with the researcher
-Link: https://clinicaltrials.gov/study/NCT07527793
-
-SUMMARY:
-
-
-## NCT06481644
-Asia Pediatric Intensive Care Epidemiology and Outcomes Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06481644
-
-SUMMARY:
-
-
-## NCT04654650
-Prospective Registry and Biobank for Long-term Observational Studies in Adult Patients with Pulmonary Hypertension
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04654650
-
-SUMMARY:
-
-
 ## NCT06987461
 Study of the Use of Non-invasive Ventilation in Bronchial Dilatation Disease (BRONCHINIV)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06987461
-
-SUMMARY:
-
-
-## NCT06455969
-Musculoskeletal Resiliency and Adaptation to Sex Steroid Suppression and Replacement During Multi-Stressor Training
-
-Intervention: : Goserelin 3.6 MG — Goserelin acetate (Zoladex) is a gonadotropin-releasing hormone agonist (GnRH). GnRH agonists induce a transient increase in sex hormone concentrations, but subsequently inhibit gonadotropin secretion and the production of testosterone in men and estrogen in women. An equilibration period will occur to allow steroid concentrations to reduce.
-: Multi-Stressor Training — A 4-week physical training program that mimics military training.
-: Testosterone gel (AndroGel 5g) — Male subjects will be randomly assigned to receive a topical testosterone gel (5g dose).
-: Testosterone gel (AndroGel 1.25g) — Male subjects will be randomly assigned to receive a topical testosterone gel (1.25g dose).
-Link: https://clinicaltrials.gov/study/NCT06455969
 
 SUMMARY:
 
@@ -192,15 +94,6 @@ Link: https://clinicaltrials.gov/study/NCT06967896
 SUMMARY:
 
 
-## NCT07637474
-Immune Metabolism Dysregulation and Efficacy to Anti-PD-1 PD-L1 Agents in Non Small Cell Lung Cancer Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07637474
-
-SUMMARY:
-
-
 ## NCT06962605
 Acute Effects of Intermittent vs. Continuous Running Exercise on Physiological and Metabolic Responses
 
@@ -208,15 +101,6 @@ Intervention: : Moderate-intensity continuous running (MICE: 60% V̇O2max) — P
 : 5-minute interval running (5MIN) — Participants run for 40 minutes at average moderate intensity with 5-minutes slow and fast cycles where speed is increased and decreased by 20%.
 : 2-minute interval running (2MIN) — Participants run for 40 minutes at average moderate intensity with 2-minutes slow and fast cycles where speed is increased and decreased by 20%.
 Link: https://clinicaltrials.gov/study/NCT06962605
-
-SUMMARY:
-
-
-## NCT05361694
-Two Biologically and Clinically Distinct Entities: Progressive Versus Stable Multiple Myeloma (MM) Precursor Conditions (TRANSFORMM)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05361694
 
 SUMMARY:
 
@@ -248,15 +132,6 @@ Link: https://clinicaltrials.gov/study/NCT06680284
 SUMMARY:
 
 
-## NCT05971719
-Validation of a System Using Aerosol Glycerine to Detect and Localize Intraoperatively Pulmonary Air Leaks
-
-Intervention: : Air Leaks: Aerosol glycerine System — A range of different leak will be done with different needle sizes on the lung. Perform localization on staple lines used surgically during pulmonary surgeries, as they are known to not consistently give an airtight closure. The lung will be put in the ex-vivo model and ask for a surgeon to localize the leaks with our system. The needle incisions will be repeat on another lung and ask the same surgeon to localize the leaks with the submersion test. To perform the submersion test the surgeon will have to submerge the lung in saline solution and to check the presence of air bubbles. The lung is inflated to pressures of 20 to 40 cm H209. The precision of both systems will be compared by the minimal incision the minimal incision the surgeon was able to localize.
-Link: https://clinicaltrials.gov/study/NCT05971719
-
-SUMMARY:
-
-
 ## NCT07499947
 The Value of Waist Circumference, Body Mass Index, and Modified Shock Index in Predicting Spinal Anesthesia-Induced Hypotension During Cesarean Section: A Prospective Observational Study
 
@@ -275,48 +150,11 @@ Link: https://clinicaltrials.gov/study/NCT06869252
 SUMMARY:
 
 
-## NCT07561190
-Multidimensional Omics and Functional Approaches to Improve Immunotherapy Efficacy in Malignant Pleural Mesothelioma
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07561190
-
-SUMMARY:
-
-
-## NCT05438537
-A Comprehensive Prospective Assessment of the Physical and Biological Effects of Upper Tract Urothelial Cancer (UTUC)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05438537
-
-SUMMARY:
-
-
-## NCT06546449
-A Phase 1, Randomized, Double-Blind, Placebo-Controlled Study Evaluating the Safety, Tolerability, and Pharmacokinetics of Single and Multiple Escalating Doses of LH-001 in Healthy Participants
-
-Intervention: : LH-001 — LH-001 will be administered oral
-: Placebo — Placebo will be administered oral
-Link: https://clinicaltrials.gov/study/NCT06546449
-
-SUMMARY:
-
-
 ## NCT06893458
 Feeding Difficulties and Quality of Life in Children With Tracheal Cannula
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06893458
-
-SUMMARY:
-
-
-## NCT07503704
-PRIMROSE - A Prospective Study of the Genomic Landscape of Central Nervous System Disease Secondary to Breast Cancer Utilising Cell-free DNA Derived From Cerebrospinal Fluid (CSF)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07503704
 
 SUMMARY:
 
@@ -340,15 +178,6 @@ Link: https://clinicaltrials.gov/study/NCT06804512
 SUMMARY:
 
 
-## NCT06401304
-Oncologic, Cosmetic and Patient Reported Outcomes in Value-Based Breast Surgery. A Multicentre, Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06401304
-
-SUMMARY:
-
-
 ## NCT06603064
 Neuromodulation of Brain and Emotional Responses to Psychological Stress
 
@@ -359,46 +188,11 @@ Link: https://clinicaltrials.gov/study/NCT06603064
 SUMMARY:
 
 
-## NCT04880226
-Evaluation of Non Significant Risk Operation Magnetic Resonance Imaging for MR Guided Ablation Using the Philips MRI
-
-Intervention: : Magnetic Resonance Imaging (MRI) — Ongoing evaluations of magnetic resonance imaging (MRI) using the Philips Ingenua 1.5T scanner associated with MRI-guided procedures (e.g. ablations or biopsies) are essential to continued procedure improvement within the newly-built hybrid procedure suite.
-Link: https://clinicaltrials.gov/study/NCT04880226
-
-SUMMARY:
-
-
 ## NCT06966336
 IEEM- Work:Rest Cycles in Burn Survivors- Humidity
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06966336
-
-SUMMARY:
-
-
-## NCT05196061
-Human Skin and Gut Mycobiome and Bacteriome Comprehensive Registry
-
-Intervention: : Questionnaire — Subjects will be asked to complete a questionnaire. The questionnaire will garner demographic data, medical history, medication and supplement history, gut-specific, skin-specific questions; etc. The complete questionnaire is provided with this submission for review. Demographic data includes:
-
-1. Age
-2. Sex
-3. Race
-4. Ethnicity
-: Stool sample — Stool samples will be collected using a specific kit consisting of a ready-to-use package, including a user guide. When stool samples are collected, they will be immediately placed in previously prepared Fast prep tubes (MP, Cat# 5076-200-34340) containing 500 μL glass beads (Sigma-Aldrich G8772-100g) and 1 mL ASL™ lysis buffer (Qiagen DNA Extraction Kit) and transported to the laboratory where assays will be conducted. Samples will be kept in a - 20 degree Celsius freezer until they are analyzed.
-: Skin swab — Skin swabbing is a safe, non-invasive method to sample microbiota on human skin. Areas to be swabbed: Right upper back, Non-dominant ventral forearm or Most representative lesion
-: Oral rinse — Briefly, 20-25 ml saline will be provided in separately labelled blue capped 50-mL Falcon™ centrifuge tubes (Fisher Scientifics Co.). Each subject will be asked to swish and gargled the saline from the tube into their mouth for 2 minutes and expectorate the rinse into the tube. The tubes will be closed tightly and stored in -80 C until sequencing can be completed. Prior to use, all the tubes with oral wash samples will be completely thawed on ice, then centrifuged at 4000 rpm for 15 minutes and 20-25 ml supernatant transferred into fresh 50-mL centrifuge tubes. The pellet left in each tube will be used to extract DNA for microbiome studies
-Link: https://clinicaltrials.gov/study/NCT05196061
-
-SUMMARY:
-
-
-## NCT06381232
-Collection and Analyses of Physiological, Physical, and Molecular Data From a Diverse Population
-
-Intervention: : No Intervention — This is an observational study, there are no interventions.
-Link: https://clinicaltrials.gov/study/NCT06381232
 
 SUMMARY:
 
@@ -421,60 +215,6 @@ Link: https://clinicaltrials.gov/study/NCT06073106
 SUMMARY:
 
 
-## NCT06100328
-Characteristics of Cardiac Tumor and the Risk Stratification of Subsequent Adverse Events (UNIQUE): an Investigator-initiated, National, Multicenter, Retrospective-prospective, Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06100328
-
-SUMMARY:
-
-
-## NCT05897333
-Turkish Isolated Coronary Ectasia Prospective Cohort Study: the T-ICE Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05897333
-
-SUMMARY:
-
-
-## NCT06546631
-Investigating Mechanistic Predictors of Interpatient Variability and Temozolomide (TMZ) Induced Haematological Toxicity for Glioma Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06546631
-
-SUMMARY:
-
-
-## NCT04748770
-Access to Kidney Transplant of Obese Patients Beginning Dialysis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04748770
-
-SUMMARY:
-
-
-## NCT07565727
-Cardiometabolic Disease, Substrate Metabolism, and Abnormal Placental Pathology: a Multimodal Maternal-Fetal Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07565727
-
-SUMMARY:
-
-
-## NCT07455344
-Mechanisms and Outcomes of Children and Adolescent Psychotherapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07455344
-
-SUMMARY:
-
-
 ## NCT06269653
 Measuring Protein Turnover in Humans Across the Lifespan by Metabolic Labeling With Deuterium Oxide
 
@@ -493,30 +233,11 @@ Link: https://clinicaltrials.gov/study/NCT06660901
 SUMMARY:
 
 
-## NCT04839003
-A Registry to Investigate Real-world Natural History, Impact of Therapies and Patterns of Progression of AL Amyloidosis (ReAL)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04839003
-
-SUMMARY:
-
-
 ## NCT06960642
 Early Rehabilitation of Intensive Care Unit Patients - a Multinational Prospective Observational Study on Dosage and Outcome
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06960642
-
-SUMMARY:
-
-
-## NCT07546760
-A Phase I, Multicentre, Single-Dose, Non-Randomised, Open-Label, Parallel-Group Study to Investigate the Effect of Hepatic Impairment on the Pharmacokinetics, Safety, and Tolerability of AZD9550 and AZD6234
-
-Intervention: : AZD6234 — Single subcutaneous dose of AZD6234 in participants from all groups
-: AZD9550 — Single subcutaneous dose of AZD9550 in participants from all groups
-Link: https://clinicaltrials.gov/study/NCT07546760
 
 SUMMARY:
 
@@ -530,65 +251,11 @@ Link: https://clinicaltrials.gov/study/NCT06951659
 SUMMARY:
 
 
-## NCT04851470
-Periodontal Assessment of a Bariatric Care Population, Clinical, Genetic and Microbiological Characteristics. A Cross-sectional Study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04851470
-
-SUMMARY:
-
-
-## NCT06418698
-The Prediction of Intracranial Artery Calcification on Adverse Outcomes of Large Vessel Occlusive, Acute Ischemic Stroke Patients After Mechanical Thrombectomy: A Prospective Cohort, Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06418698
-
-SUMMARY:
-
-
 ## NCT06801262
 TreaT-Assay: the New Frontier for the Diagnosis of Acute Rejection in Kidney Transplantation
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06801262
-
-SUMMARY:
-
-
-## NCT05697588
-Studies on Biomarkers for Mild Cognitive Impairment Conversion to Dementia
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05697588
-
-SUMMARY:
-
-
-## NCT06144996
-Development of a Canadian Bronchiectasis and NTM Database
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06144996
-
-SUMMARY:
-
-
-## NCT06119542
-Endothelial Glycocalyx Damage in Major Spine Surgery, as Measured by Circulating Syndecan-1 Levels: a Prospective Observational Pilot Study.(GlycOrtho)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06119542
-
-SUMMARY:
-
-
-## NCT07396623
-Validation of the French Versions of the PHQ-4 Anxiety and Depression Scale and the PC-PTSD-5 Post-Traumatic Stress Disorder Screening Scale
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07396623
 
 SUMMARY:
 
@@ -629,56 +296,11 @@ Link: https://clinicaltrials.gov/study/NCT06933888
 SUMMARY:
 
 
-## NCT04815525
-The Longterm Risk of Advanced Colorectal Neoplasia After Colonoscopy - A Population-based Cohort Study in Hong Kong
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04815525
-
-SUMMARY:
-
-
-## NCT05585593
-Registry and Biobank for Patients With Hypoparathyroidism Wuerzburg
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05585593
-
-SUMMARY:
-
-
-## NCT07561424
-Comparisons Of Biochemical And Clinical Outcomes Of Hemodialysis Patients Treated With Middle Cut-Off Dialyzers Versus High-Flux Hemodialysis Or Hemodiafiltration
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07561424
-
-SUMMARY:
-
-
-## NCT07635368
-Protein Biomarkers and Host RNA Expression Profiles in Congenital Cytomegalovirus Infection
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07635368
-
-SUMMARY:
-
-
 ## NCT06781424
 University of Central Florida Biobank for Extreme Environments, Aviation and Space Travel
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06781424
-
-SUMMARY:
-
-
-## NCT07595432
-Clinical Evaluation of Visual Outcomes in LEAP, HIGH, COMP and VISN Extension Cohort
-
-Intervention: : Non-Interventional Study — This clinical investigation is non-interventional and does not involve the use of any new medical device.
-Link: https://clinicaltrials.gov/study/NCT07595432
 
 SUMMARY:
 
@@ -701,111 +323,11 @@ Link: https://clinicaltrials.gov/study/NCT06994208
 SUMMARY:
 
 
-## NCT06468124
-Prospective Study to Correlate the Treatment Sensitivity of Patient-derived Organoids With Clinical Outcomes in Breast Cancer Patients With Brain and/or Extra-cranial Metastases
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06468124
-
-SUMMARY:
-
-
-## NCT05965024
-Exploration on the Value of Molecular Residual Disease Based on Circulating Tumor DNA Detection in Predicting Recurrence of Resected Non-small Cell Lung Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05965024
-
-SUMMARY:
-
-
-## NCT05213598
-Natural History of Fontan Associated Liver Disease and the Evaluation of Biomarkers for Disease Severity Assessment
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05213598
-
-SUMMARY:
-
-
-## NCT07452380
-A Multicenter Registry Study Examining the Efficacy of Specific Immunotherapy Guided by Component-Resolved Diagnosis for Dust Mite Allergens in Chinese Pediatric Patients With Rhinitis and/or Asthma（EXPLORER STUDY）
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07452380
-
-SUMMARY:
-
-
-## NCT06424964
-Use of Long-Acting Injectable Cabotegravir/Rilpivirine for the Treatment of HIV in Belgium
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06424964
-
-SUMMARY:
-
-
-## NCT05588154
-Collection of Blood, Bone Marrow, Skin, Saliva, and Stool Samples From Healthy Volunteers Used for Comparative Analysis of Myeloid Malignancies
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05588154
-
-SUMMARY:
-
-
-## NCT06566612
-Avoidance-driven Decision Making and Learning in Anorexia Nervosa and Bulimia Nervosa
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06566612
-
-SUMMARY:
-
-
-## NCT07417059
-The Influence of Female Sex Hormones on the Subjective and Cognitive Response to Cannabis
-
-Intervention: : Cannabis — Bedrobinol (13.5% THC) resulting in 300 μg/kg bodyweight THC, administered via a Storz and Bickel Mighty Medic vaporiser.
-: Knaster Hemp — Placebo will consist of knaster hemp, a freely sold aromatic herbal mixture for smoking. Participants will receive a dose of 50 mg of knaster hemp, administered via a Storz and Bickel Mighty Medic vaporiser.
-Link: https://clinicaltrials.gov/study/NCT07417059
-
-SUMMARY:
-
-
-## NCT04999215
-Choline-PET: Exploratory Study Assessing the Potential Role of F-choline PET Imaging in New and Emerging Indications
-
-Intervention: : F-choline intravenous injection — Participants will receive one injection of F-choline before undergoing hybrid PET/CT imaging per standard procedures. F-choline PET examinations may be repeated, if this judged to be in the patient's best interest by his referring physician and the study staff, up to a maximum 4 examinations per year.
-Link: https://clinicaltrials.gov/study/NCT04999215
-
-SUMMARY:
-
-
-## NCT06091397
-Validation of the Italian Version of the Forgotten Joint Score (FJS-12) as a Patient-reported Outcome Measure in Total Ankle Replacement: a Study on an Italian Population
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06091397
-
-SUMMARY:
-
-
 ## NCT06746766
 Registry Study on Rare Cancers in Korea
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06746766
-
-SUMMARY:
-
-
-## NCT04992871
-Swiss Cerebral Palsy Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04992871
 
 SUMMARY:
 
@@ -1003,15 +525,6 @@ Link: https://clinicaltrials.gov/study/NCT06536998
 SUMMARY:
 
 
-## NCT06552741
-Screening, Evaluation, and Assessment (SEA) Protocol at the NIDA IRP
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06552741
-
-SUMMARY:
-
-
 ## NCT06928519
 Efficacy and Safety of Entacapone Combined With Madopar in the Treatment of Early Parkinson's Disease: An Observational, Multicenter, Case-Control Study
 
@@ -1046,18 +559,6 @@ Intervention: : Placebo — Participants will receive three servings of carbohyd
 : NAC — Participants will receive three servings of N-acetylcysteine per day during the 4-day experimental period. In specific, they will be supplemented with 13.33 mg of N-acetylcysteine per kg of body weight per serving (40 mg NAC/kg BW/day).
 : NAC + Whey Protein — Participants will receive three servings of N-acetylcysteine + whey protein per day during the 4-day experimental period. In specific, they will be supplemented with 0.31 gr of whey protein and 13.33 mg of N-acetylcysteine per kg of body weight in the first two servings (at mid-morning and mid-afternoon supplements) and with 0.49 gr of whey protein and 13.33 mg of N-acetylcysteine per kg of body weight in the pre-sleep serving (1.1 gr Whey protein + 40 mg NAC /kg BW/day).
 Link: https://clinicaltrials.gov/study/NCT06367413
-
-SUMMARY:
-
-
-## NCT05924295
-Strategies to Augment Ketosis- Variations in Ketone Metabolism
-
-Intervention: : Ketone Supplement — Participants will be given 360mg/kg
-: Beverage Tolerability Questionnaire (BTQ) and satiety visual analogue scale — Beverage Tolerability Questionnaire (BTQ) and satiety visual analogue scale will be administered at beginning and end of testing day to tests palatability of supplement
-: Blood Draw — IV cannula will be inserted at the start of Test Day, and removed at the end of Test Day. Blood samples will be collected at 7 timepoints (possibly 1 more). Cannula will be flushed with a small volume of saline after each sample to maintain patency.
-: Urine Analysis — Prior to consumption of the Study Product, participants will be asked to completely void bladder. And hydration status will be determined via urine specific gravity (USG) reporting \<1.025. Urine passed after the ingestion of the study product will be collected in a plastic container; participants will be asked to void their bladder and collect urine at the end of the test day. The volume produced will be recorded at the end of the study and aliquots will be frozen and stored for future analysis
-Link: https://clinicaltrials.gov/study/NCT05924295
 
 SUMMARY:
 
@@ -1600,15 +1101,6 @@ Microplastics and Nanoplastics (MNPs) in Patients With ST-elevation Myocardial I
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06965023
-
-SUMMARY:
-
-
-## NCT05928767
-Evaluation of the Clinical Frailty Scale (CFS) as a Risk Factor of Mortality in Adult Patients ≤65 Years of Age Admitted to Intensive Care for Septic Shock.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05928767
 
 SUMMARY:
 

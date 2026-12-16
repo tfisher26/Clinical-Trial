@@ -2,15 +2,6 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT05991193
-A Non-interventional Study and Its Clinical Relevance With Central Nervous System Metastatic Epidermal Growth Factor Receptor Mutation Positive Non-small Cell Lung Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05991193
-
-SUMMARY:
-
-
 ## NCT07237516
 Zymfentra (Infliximab-dyyb) REal World Cohort STudy
 
@@ -47,30 +38,11 @@ Link: https://clinicaltrials.gov/study/NCT06793124
 SUMMARY:
 
 
-## NCT06319079
-Effect of Consumption of a Milk Product Designed for Lactating Women on Human Milk Composition and Nutritional Status of Iron and DHA in Infant Red Blood Cells.. Study in a Vulnerable Population.
-
-Intervention: : Fortified powder milk — Super 1.000 Mamá It's made up of milk with added vegetable oils, fish oil, carbohydrates from corn, prebiotic fiber (inulin), vitamins, and minerals, with specifically defined proportions. It has medium energy content, is balanced in protein, fats, and carbohydrates, and provides a significant content of both polyunsaturated fatty acids, such as omega-6, and omega-3, and the added docosahexaenoic acid, as recommended by international organizations. The reconstituted 200 ml serving delivers between 20 and 40% of the Daily Reference Intake in critical nutrients for this particular group of people, which include minerals such as calcium, iron, zinc, iodine, and vitamins such as A, D, C, B12 and folic acid. The rest of the vitamins, and minerals are also at the same level, allowing those who consume it to incorporate a large amount of nutrients regularly. Addvance SA, an SME dairy company from the Province of Santa Fe, will carry out the production of this milk.
-: Powder milk — Commercial powder milk constitutes dehydrated commercially available cow's milk, which is fortified with Vitamins A and D by law.
-Link: https://clinicaltrials.gov/study/NCT06319079
-
-SUMMARY:
-
-
 ## NCT06838598
 Structural and Microbiological Characterization of Arterial Catheter Biofilm in ICU's Patients Using Optical Coherence Tomography
 
 Intervention: : OCT-BIO-KTA cohort — Dynamic full-field optical coherence tomography (D-FF-OCT) analysis of arterial catheter sections before microbiological analysis of catheter biofilm
 Link: https://clinicaltrials.gov/study/NCT06838598
-
-SUMMARY:
-
-
-## NCT07433049
-Impact of Supplementation in Improving Metabolic Health Outcomes (ISMOS) Study
-
-Intervention: : Multivitamin/mineral study product — Participants will be randomised into one of the two study treatment arms
-Link: https://clinicaltrials.gov/study/NCT07433049
 
 SUMMARY:
 
@@ -89,33 +61,6 @@ A Global Multi-Center Prospective Observational Cohort to Support Drug Developme
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06297993
-
-SUMMARY:
-
-
-## NCT05616416
-Institute of Sciences in Emergency Medicine - International Big Data Centre in Emergency Medicine
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05616416
-
-SUMMARY:
-
-
-## NCT06082661
-Blood Collection for Use with Translational, Biomedical Research At UCF College of Medicine and Burnett School of Biomedical Sciences
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06082661
-
-SUMMARY:
-
-
-## NCT06311123
-High Dimensional Mass Cytometry as a Tool to Understand Ozanimod's Mechanism of Action (MOA)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06311123
 
 SUMMARY:
 
@@ -147,15 +92,6 @@ Link: https://clinicaltrials.gov/study/NCT06875583
 SUMMARY:
 
 
-## NCT06467383
-A Study to Describe the Diagnostic and Therapeutic Path of Patients with NSCLC in Early Stage and Locally Advanced
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06467383
-
-SUMMARY:
-
-
 ## NCT07107295
 Investigation of Thoracolumbar Fascia Thickness and Its Relationship With Balance, Trunk Control, Trunk Flexibility, and Functional Independence in Chronic Stroke Patients
 
@@ -170,43 +106,6 @@ DemonsTTRate: A Global, Observational, Multicenter, Long-term Study of Patients 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07358078
-
-SUMMARY:
-
-
-## NCT06115876
-Kuwait Adult Diabetes Epidemiological Multidisciplinary (KADEM) Program
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06115876
-
-SUMMARY:
-
-
-## NCT06528041
-Effect of Native Chicory Inulin Supplementation on Rates of Microbial Change Between Individuals
-
-Intervention: : Inulin — 12 g/day prebiotic supplement taken daily split into 2 dosages of 6 g dissolved in water
-: Maltodextrin — 6 g/day maltodextrin taken daily split into 2 dosages of 3 g dissolved in water
-Link: https://clinicaltrials.gov/study/NCT06528041
-
-SUMMARY:
-
-
-## NCT05489393
-CureDRPLA Global Patient Registry for Individuals With Dentatorubral-pallidoluysian Atrophy (DRPLA)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05489393
-
-SUMMARY:
-
-
-## NCT06515041
-Effects of Museum Visits on Neurocognitive Well-being
-
-Intervention: : brain well-being — Each volunteers will be subjected to an evaluation of his well-being using a previously well established well-being scale, through a list of questions, prior, during and after the visit to the museum. All volunteers will be also equipped with a non invasive NIRS system to measure their emotions (measure of tissus oxygenenation), with a non invasive system of eye tracking glasses to measure where their eyes are looking and with a non invasive system to measure their heart rate.
-Link: https://clinicaltrials.gov/study/NCT06515041
 
 SUMMARY:
 
@@ -238,15 +137,6 @@ Link: https://clinicaltrials.gov/study/NCT06747481
 SUMMARY:
 
 
-## NCT06154668
-Phenotypic, Functional, Metabolic and Transcriptomic Profiling of Circulating Immune Cells to Uncover Response Signatures to Anti-PD1 Immunotherapy in Melanoma Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06154668
-
-SUMMARY:
-
-
 ## NCT06712511
 The Effect of Coffee on Energy Expenditure and Caffeine Metabolism
 
@@ -265,57 +155,11 @@ Link: https://clinicaltrials.gov/study/NCT06742671
 SUMMARY:
 
 
-## NCT04699799
-Characterization of Human Olfactory Amygdala Subregions
-
-Intervention: : Present odors to participants while recording brain activity — Present odors to participants while recording brain activity
-Link: https://clinicaltrials.gov/study/NCT04699799
-
-SUMMARY:
-
-
-## NCT04661059
-Study of Late-foetal Human Organ Development
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04661059
-
-SUMMARY:
-
-
-## NCT06283316
-Systemic Treatments for Alopecia Areata Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06283316
-
-SUMMARY:
-
-
-## NCT07569848
-Outcomes of Surgical Treatment Using a Custom-made Device for Total Ankle and Talar Replacement in the Management of Severe Cases of Bone Loss or Bone Compromise: a Pilot Study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07569848
-
-SUMMARY:
-
-
 ## NCT06950853
 ESCAPE : Evaluation of Spinal Conservation by Endoscopic Procedures to Avoid Fusion
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06950853
-
-SUMMARY:
-
-
-## NCT07639203
-PotenziaMente: A Digital Executive Function Training Intervention for Healthy Aging in the Elderly Population
-
-Intervention: : Remote Cognitive Training — A 4-week tablet-based cognitive training intervention targeting executive functions in healthy older adults. Participants complete 2 individualized training sessions per week (1 hour each), delivered remotely via email and performed independently at home using a tablet. The intervention focuses on enhancing executive functioning, including planning, cognitive flexibility, and problem solving, with the aim of improving overall cognitive performance in daily life.
-: Supervised In-Person Cognitive Training — A 4-week tablet-based cognitive training intervention targeting executive functions in healthy older adults. Participants complete 2 individual training sessions per week (1 hour each), delivered in person under the supervision of a trained researcher in a controlled environment. The intervention focuses on enhancing executive functioning, including planning, cognitive flexibility, and problem solving, with the aim of improving overall cognitive performance in daily life.
-Link: https://clinicaltrials.gov/study/NCT07639203
 
 SUMMARY:
 
@@ -329,48 +173,11 @@ Link: https://clinicaltrials.gov/study/NCT06728527
 SUMMARY:
 
 
-## NCT07534657
-A Phase 1, Randomized, Double-blind, Placebo-controlled Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single-ascending Doses of JPH034 in Healthy Adult Male and Female Participants
-
-Intervention: : JPH034 — Oral JPH034
-: Placebo Control — Simple Syrup
-Link: https://clinicaltrials.gov/study/NCT07534657
-
-SUMMARY:
-
-
-## NCT06325150
-The Impact of Light Exposure on Cognitive Function in Classrooms
-
-Intervention: : Light emitting glasses — Assess the capacity of 20 min use of AYO light emitting glasses on different outcomes
-Link: https://clinicaltrials.gov/study/NCT06325150
-
-SUMMARY:
-
-
-## NCT05775627
-Uncovering Sleep and Circadian Mechanisms Contributing to Adverse Metabolic Health
-
-Intervention: : Sleep Restriction — Participants are randomized into either a group (n=10) that is sleep restricted first or control first (n=10) group; the groups will crossover halfway through the protocol. Both arms are fed 3 meals and have access to ad libitum food between meals. Both groups will also undergo up to 3 mixed-meal tolerance tests to measure glucose tolerance.
-Link: https://clinicaltrials.gov/study/NCT05775627
-
-SUMMARY:
-
-
 ## NCT07255430
 Interaction Between Microbiome, Virome and Host Immunity Response in the Context of Protracted Bacterial Bronchitis
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07255430
-
-SUMMARY:
-
-
-## NCT06439979
-Rural Adult and Youth Sun Protection Study - Rural Baseball R01
-
-Intervention: : RAYS Intervention — Developmental baseball leagues will be randomly assigned to RAYS vs. control. Outcomes include directly-observed child sun safety behaviors after controlling for environmental ultra-violet radiation (UVR), with parent-reported child sun protection and other related endpoints at 1 year.
-Link: https://clinicaltrials.gov/study/NCT06439979
 
 SUMMARY:
 
@@ -394,29 +201,11 @@ Link: https://clinicaltrials.gov/study/NCT05332301
 SUMMARY:
 
 
-## NCT06447077
-Impact of a Predetermined Day 5 Embryo Transfer Versus a Predetermined Day 6 Embryo Transfer on the Clinical Pregnancy Rate After Intracytoplasmic Sperm Injection (ICSI) Treatment
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06447077
-
-SUMMARY:
-
-
 ## NCT06856161
 A Novel Blood Test as a Differential Diagnosis and Drug Efficacy Biomarker in Mental Health
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06856161
-
-SUMMARY:
-
-
-## NCT05337319
-A Multi-center, Prospective, Registry Study to Estimate the Current Status of Care for Patients With Coronary Artery Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05337319
 
 SUMMARY:
 
@@ -430,44 +219,6 @@ Link: https://clinicaltrials.gov/study/NCT06868147
 SUMMARY:
 
 
-## NCT07511439
-Reversible Effects of Oral Contraceptive Removal on Serotonergic Neurotransmission
-
-Intervention: : Discontinuation of 2nd generation combined oral contraceptive use — Discontinuation of 2nd generation combined oral contraceptive use
-: Continuation of 2nd generation combined oral contraceptive use — Continuation of 2nd generation combined oral contraceptive use
-Link: https://clinicaltrials.gov/study/NCT07511439
-
-SUMMARY:
-
-
-## NCT05162677
-Prophylactic Mastectomy: Prospective Evaluation of the Correlation Between Skin Flap Thickness, Residual Glandular Tissue and Skin Necrosis by Imaging and Clinical Examination
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05162677
-
-SUMMARY:
-
-
-## NCT06419413
-A Transnational Study to Describe Asthma Patient Clinical Characteristics, Treatment Patterns, Biomarkers and to Identify Phenotypes and Endotypes Associated With Differential Outcomes That May Support Future Development of Personalized Treatment Strategies in Chinese Population
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06419413
-
-SUMMARY:
-
-
-## NCT06538415
-To Determine Whether Adding Polyphenol-rich Pulses to Daily Diet Improves Skin Health by Reshaping the Skin Microbiome and Lipids, and Reducing Oxidative Stress and Inflammation in Women
-
-Intervention: : Pulse Diet — Participants will consume cooked pulses on an alternating basis over the 10-week intervention period. The pulses consist of 455 grams of the tri-bean blend (kidney, pinto, black bean), equivalent to 350 calories, and 225 grams of black lentils (400 calories).
-: Control Rice Diet — Participants will consume cooked white rice (375 calories) over 10 weeks
-Link: https://clinicaltrials.gov/study/NCT06538415
-
-SUMMARY:
-
-
 ## NCT06753773
 The Short-term Impact of Different Types of Red Light Therapy on Choroid and Retina
 
@@ -477,77 +228,11 @@ Link: https://clinicaltrials.gov/study/NCT06753773
 SUMMARY:
 
 
-## NCT06208813
-Assigned Creatine Ingestion With Usual Diet or Usual Diet Alone.
-
-Intervention: : Creatine — Creatine supplementation
-Link: https://clinicaltrials.gov/study/NCT06208813
-
-SUMMARY:
-
-
-## NCT06471790
-Movement Observation and Tracking In Obstetrics - Epidural and Ambulation Feasibility Study Using Inertial Sensors
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06471790
-
-SUMMARY:
-
-
-## NCT06459310
-A Phase II Exploratory Clinical Study Investigating the Geroprotective Effect of Metformin in Middle-aged and Elderly People
-
-Intervention: : Metformin Hydrochloride tablet — Extended release oral tablets, 1000 mg/day, single dose
-: Placebo — Oral tablets, 1000 mg/day, single dose
-Link: https://clinicaltrials.gov/study/NCT06459310
-
-SUMMARY:
-
-
-## NCT07427160
-Prognostic Role of Macular Neovascular Membrane Subtype in Pneumatic Displacement of Macular Hemorrhages
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07427160
-
-SUMMARY:
-
-
 ## NCT06774534
 The ASSESSMENT of SERPINB3 EXPRESSION, PAR2 and SCCA-PD POLYMORPHISM in PATIENTS with ACUTE RESPIRATORY DISTRESS SYNDROME
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06774534
-
-SUMMARY:
-
-
-## NCT06093464
-Beneficial Exposome: Investigating Its Effect on Human Health
-
-Intervention: : Natural Compound A (Hinoki essential oil) — Participants will use "Natural Compound A" in a diffuser every night for 4 weeks. Diffuser will be placed near participant's bed and will be used during the entire time they are asleep (about 8 hours, every night).
-: Natural Compound B (Lemon essential oil) — Participants will use "Natural Compound B" in a diffuser every night for 4 weeks. Diffuser will be placed near participant's bed and will be used during the entire time they are asleep (about 8 hours, every night).
-: Natural Compound C (Control/Water) — Participants will use "Natural Compound C" in a diffuser every night for 4 weeks. Diffuser will be placed near participant's bed and will be used during the entire time they are asleep (about 8 hours, every night).
-Link: https://clinicaltrials.gov/study/NCT06093464
-
-SUMMARY:
-
-
-## NCT05697991
-Non-Alcoholic Fatty Liver Disease in a Saudi Cohort With Type 2 Diabetes Mellitus
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05697991
-
-SUMMARY:
-
-
-## NCT06244745
-Clinical and Endocrinological Effects of Letrozole During the Luteal Phase After Controlled Ovarian Stimulation in Oocyte Donors: a Low Interventional, Randomized, Controlled Trial
-
-Intervention: : Administration of letrozole — Oral administration of letrozole 5 mg (each capsule is 2.5 mg) once a day for 5 days starting on the night of the follicular puncture.
-Link: https://clinicaltrials.gov/study/NCT06244745
 
 SUMMARY:
 

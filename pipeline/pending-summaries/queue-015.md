@@ -29,34 +29,6 @@ Link: https://clinicaltrials.gov/study/NCT05707806
 SUMMARY:
 
 
-## NCT07652723
-Open-label Randomized, Three-fold Cross-over, Single-center Interaction Study to Investigate the Influence of Multiple Doses of Acetylsalicylic Acid (ASA) (Aspirin) on the Pharmacodynamics of BAY 3389934 in Healthy Participants.
-
-Intervention: : Aspirin — Single oral dose of 500 mg tablet or 100 mg tablet.
-: BAY3389934 — 4 hours infusion of BAY3389934 in Dose A.
-Link: https://clinicaltrials.gov/study/NCT07652723
-
-SUMMARY:
-
-
-## NCT05244408
-"SCRIBBLE" Spinal Cord Injury Blood Biomarker Longitudinal Evaluation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05244408
-
-SUMMARY:
-
-
-## NCT07647172
-Evaluation of the Effectiveness of Micronized Purified Flavonoid Fraction (MPFF) as Part of the Conservative Therapy and Impact on Quality of Life and Satisfaction With Treatment in the Real-life Clinical Practice in Patients With Haemorrhoids Undergoing Minimally Invasive Surgical Interventions
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07647172
-
-SUMMARY:
-
-
 ## NCT06888024
 Pelvic Vein Quantitative Flow Characterization Using 2D and 4D Flow MRI
 
@@ -77,78 +49,12 @@ Link: https://clinicaltrials.gov/study/NCT06561828
 SUMMARY:
 
 
-## NCT07579871
-Sleep and Stroke Rehabilitation Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07579871
-
-SUMMARY:
-
-
-## NCT06491862
-RACE-2L: Real-World Assessment of Clinical Practice and Outcomes in Non-squamous Non-Small Cell Lung Cancer After Failure of Platinum-based Chemotherapy in Brazil
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06491862
-
-SUMMARY:
-
-
 ## NCT05025865
 Mechanisms by Which HA35 Regulates Muscle Protein Homeostasis in Healthy Controls
 
 Intervention: : Sodium Hyaluronate — Sodium Hyaluronate of molecular weight 35 kDa will be given in capsule form to the study participants.
 : Placebo — A placebo will be given in capsule form to study participants.
 Link: https://clinicaltrials.gov/study/NCT05025865
-
-SUMMARY:
-
-
-## NCT07615985
-A Phase 1a, First-in-human, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Immunogenicity of PMG1016 in Healthy Volunteers
-
-Intervention: : PMG1016 Dose 1 — Participants will be administered PMG1016 Dose 1 or Placebo in a 100mL IV infusion Volume
-: PMG1016 Dose 2 — Participants will be administered PMG1016 Dose 2 or Placebo in a 100mL IV infusion Volume
-: PMG1016 Dose 3 — Participants will be administered PMG1016 Dose 3 or Placebo in a 100mL IV infusion Volume
-: PMG1016 Dose 4 — Participants will be administered PMG1016 Dose 4 or Placebo in a 100mL IV infusion Volume
-Link: https://clinicaltrials.gov/study/NCT07615985
-
-SUMMARY:
-
-
-## NCT06479837
-Modeling Host-Pathogen Interaction Using Lymphoid Organoids
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06479837
-
-SUMMARY:
-
-
-## NCT07388966
-Prospective Longitudinal Multicentric Study to Measure Limb Movement in Patients With FGFR3-related Skeletal Dysplasia Using Syde®
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07388966
-
-SUMMARY:
-
-
-## NCT06529575
-Evaluating the Relationship Between Skin Color and Pulse Oximeter Accuracy in Children
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06529575
-
-SUMMARY:
-
-
-## NCT07595718
-AI-Based Phenome Data Analysis for Predicting the Onset of Major Diseases
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07595718
 
 SUMMARY:
 
@@ -168,15 +74,6 @@ The Effects of Urolithin A Supplementation on Glucose Metabolism in Healthy Adul
 Intervention: : Urolithin A — Urolithin A (UA) is a widely available dietary supplement devoid of any known sided effects that is reported to improve mitochondrial function. The UA substance used in this investigation is regulated under Generally Recognized as Safe (GRAS) by the US FDA (GRN No. 000791) (https://www.fda.gov/media/120300/download) and is being advertised and sold as an oral supplement. The daily dose (1 gram) and duration (8 weeks) have already been tested in previous clinical trials.
 : Placebo — The placebo will consist of methylcellulose and will appear identical to the active supplement. The placebo will be provided by the manufacturer of Urolithin A.
 Link: https://clinicaltrials.gov/study/NCT06274749
-
-SUMMARY:
-
-
-## NCT06303180
-NIDCD Otolaryngology Clinical Protocol Biospecimen Bank
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06303180
 
 SUMMARY:
 
@@ -217,15 +114,6 @@ Link: https://clinicaltrials.gov/study/NCT06981455
 SUMMARY:
 
 
-## NCT07389512
-Development and Evaluation of Clinical Radiopharmacy in the Pharmaceutical Management of Patients Treated With Targeted Radionuclide Therapy (TRT) Within Nuclear Medicine Departments
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07389512
-
-SUMMARY:
-
-
 ## NCT06999720
 A Phase I, Randomized, Double-Blinded, Placebo-Controlled, Single Dose and Multiple Dose Escalation Study to Evaluate the Safety, Tolerability, Pharmacokinetic Characteristics and Pharmacodynamics of HX15001 in Adult Healthy Volunteers.
 
@@ -243,15 +131,6 @@ Accurate Assessment and Intervention Research on Newborn Whole Genome Sequencing
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07365254
-
-SUMMARY:
-
-
-## NCT06246760
-Prestación de Servicios científicos, evaluación y Control Del Rendimiento
-
-Intervention: : Exercise — Incremental exercise test until volitional exhaustion
-Link: https://clinicaltrials.gov/study/NCT06246760
 
 SUMMARY:
 
@@ -312,24 +191,6 @@ Link: https://clinicaltrials.gov/study/NCT06802016
 SUMMARY:
 
 
-## NCT06532474
-Pilot Study Exploring the Physiologic, Pharmacodynamic, and Clinical Responses of Skeletal Muscle in Patients With Spinal Muscular Atrophy Treated With SMN-Directed Therapies
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06532474
-
-SUMMARY:
-
-
-## NCT05871411
-Validation of Visual Analog Scales to Measure SatisfactiOn and WELL-being at Work (SoWell-VAS)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05871411
-
-SUMMARY:
-
-
 ## NCT06917482
 A Phase 1, Randomized, Double-Blind, Placebo-Controlled, Single Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Subcutaneously Administered BW-40202 in Healthy Subjects
 
@@ -378,41 +239,11 @@ Link: https://clinicaltrials.gov/study/NCT06655389
 SUMMARY:
 
 
-## NCT05649800
-Evaluating the Feasibility of Remote Haemodynamic Monitoring in a Cohort of Multi-ethnic Chronic Stroke Patients Using a Novel User Interface and Artificial Intelligence Algorithms
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05649800
-
-SUMMARY:
-
-
-## NCT05432349
-Rett Syndrome Real World Data Observational Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05432349
-
-SUMMARY:
-
-
 ## NCT06923202
 Study of Alloknesia in Atopic Dermatitis
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06923202
-
-SUMMARY:
-
-
-## NCT06044935
-Effect of Nicotinamide Riboside on Ketosis, Fat Oxidation &Amp;Amp;Amp;Amp; Metabolic Rate
-
-Intervention: : Standard Diet — Consisting of 15% protein, 35% fat, and 50% carbohydrate, matching the macronutrient composition of a typical American diet
-: Ketogenic Diet — Consisting of a macronutrient composition of 15% protein, 80% fat, and 5% carbohydrate
-: Placebo — Subjects without MODY2 will take either placebo or NR (1 g BID, 2 g per day total) supplements for 7 days during this Run-in phase
-: Nicotinamide Riboside — Subjects without MODY2 will take either placebo or NR (1 g BID, 2 g per day total) supplements for 7 days during this Run-in phase
-Link: https://clinicaltrials.gov/study/NCT06044935
 
 SUMMARY:
 
@@ -435,40 +266,11 @@ Link: https://clinicaltrials.gov/study/NCT05127720
 SUMMARY:
 
 
-## NCT05839678
-How to Differentiate and Treat Cystic Laesions in the Anterior Mediastinum (DETECTION)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05839678
-
-SUMMARY:
-
-
 ## NCT07236008
 Training and Testing Database for IMU Based Gait Analysis Methods
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07236008
-
-SUMMARY:
-
-
-## NCT05255978
-A Prospective/Retrospective, Observational Follow-up Study of Chronic Hepatitis B With Non-alcoholic Fatty Liver Disease.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05255978
-
-SUMMARY:
-
-
-## NCT05790668
-Motivational Refinements for Facilitating Reinforcement Schedule Thinning
-
-Intervention: : Traditional Schedule Thinning — During traditional schedule thinning during functional communication training with discriminative stimuli (e.g., multiple schedules, chained schedules), practitioners correlate a unique stimulus with reinforcement (e.g., a green card) and another for extinction (e.g., a red card). When the reinforcement and extinction stimuli are presented, the child's communication responses are honored or not honored, respectively. Behavior analysts begin with a brief period of extinction (e.g., 2 s) and gradually increase that duration as the child displays low levels of destructive behavior and high levels of discriminated communication responses (i.e., communication requests during reinforcement components only) until the child reaches a terminal schedule informed by caregiver/child preference (e.g., 2.5-min reinforcement, 10-min extinction). Typically, the starting extinction period is brief and arbitrarily selected and there are no competing stimuli programmed.
-: PIA-Informed Schedule Thinning — This intervention involves the same general components as Traditional Schedule Thinning. However, rather than starting with an arbitrary duration of the extinction component (e.g., 2 s), the behavior analyst empirically derives the starting point based on a progressive-interval assessment (PIA). The PIA involves rapidly increasing the duration of the extinction component within a single session to determine the leanest schedule of reinforcement that does not produce untoward effects. Behavior analysts will progress through the following extinction durations within a single session: 3 s, 11 s , 21 s, 34 s, 50 s, 70 s, 95 s, 126 s, 164 s, 213 s, and 270 s. For example, if the participant displays destructive behavior at 164 s consistently, but not at 126 s, the experimenters will start schedule thinning with a 126-s extinction component. There will be no competing stimuli programmed in this intervention.
-: PIA-Informed Schedule Thinning with Competing Stimuli — This intervention is identical to PIA-Informed Schedule Thinning except that behavior analysts will program competing activities (e.g., alternative activities like toys or therapist attention) during extinction components. The competing stimuli will be derived from a competing stimulus assessment in which destructive behavior is analyzed across various conditions in which only the activity is manipulated during the extinction period (e.g., a session with action figures during extinction, a session with tablet during extinction). The items that produce the highest levels of child engagement and lowest levels of destructive behavior are known as highly competing items.
-Link: https://clinicaltrials.gov/study/NCT05790668
 
 SUMMARY:
 
@@ -487,62 +289,6 @@ Tricuspid RegurgitAtion rIsk modeL Study (TRAIL Study)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06926959
-
-SUMMARY:
-
-
-## NCT06400550
-Identification of Metabolic Phenotypes Associated With Melanoma Metastasis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06400550
-
-SUMMARY:
-
-
-## NCT06265246
-The Effects of Milk and Yogurt Supplementation on Bone Health, Body Composition, and Gut Microbiota in Canadian Young Adults: A Randomized Controlled Trial
-
-Intervention: : Habitual Diet + Milk — 1.5 servings of milk \[providing approx. 500 mg Ca/day\] per day (either 1% fat milk, or 2% fat milk)
-: Habitual Diet + Yogurt — 2 servings of yogurt \[providing approx. 500 mg Ca/day\] per day (either 1% fat plain yogurt, 2% fat plain yogurt, 1% fat flavoured yogurt, 2% fat flavoured yogurt)
-Link: https://clinicaltrials.gov/study/NCT06265246
-
-SUMMARY:
-
-
-## NCT07529626
-A Prospective Cohort Study on the Association Between Chronic Psychological Stress and Disease Course Outcomes in Pancreatic Cancer: A Comprehensive Analysis Based on Multidimensional Dynamic Psychological Assessment (MIND-PANC)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07529626
-
-SUMMARY:
-
-
-## NCT06453980
-Multimodal Investigation of Neural Plasticity Induced by Non-invasive Brain Stimulation
-
-Intervention: : sham tDCS — Participants will receive sham (placebo) HD-tDCS for 20 minutes, for 1 session.
-: active tDCS — Participants will receive HD-tDCS at 3 milliAmp for 20 minutes, for 1 session.
-Link: https://clinicaltrials.gov/study/NCT06453980
-
-SUMMARY:
-
-
-## NCT05647876
-A Longitudinal Study to Identify Mechanisms of Menopause on Cardiovascular Disease Risk
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05647876
-
-SUMMARY:
-
-
-## NCT07550218
-A Prospective Observational Study of Surfactant AdministrationMethods for Preterm Infants With Respiratory Distress SyndromeWith Long-term Follow-up in the Swedish Neonatal Quality Register
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07550218
 
 SUMMARY:
 
@@ -581,15 +327,6 @@ Link: https://clinicaltrials.gov/study/NCT07302880
 SUMMARY:
 
 
-## NCT07559396
-A Phase 1, Open-Label Study to Assess the Safety and Pharmacokinetics of INCB123667 When Administered Orally to Adult Participants With Severe Renal Impairment or End Stage Renal Disease
-
-Intervention: : INCB123667 — Group 1: Single dose administered orally. Group 2: Two single doses administered orally.
-Link: https://clinicaltrials.gov/study/NCT07559396
-
-SUMMARY:
-
-
 ## NCT06931470
 A Pilot Feasibility and Acceptability Study of Remote ExerciSe Training mOdalities
 
@@ -605,15 +342,6 @@ Link: https://clinicaltrials.gov/study/NCT06931470
 SUMMARY:
 
 
-## NCT07535619
-The Voided Urinary, Perineal, and Faecal Microbiota Among Children and Adolescents With Overactive Bladder and Daytime Urinary Incontinence and Healthy Children and Adolescents - the PpUF-study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07535619
-
-SUMMARY:
-
-
 ## NCT07262320
 Epidemiology and Processes of Care for Renal Replacement Therapy in Acute Kidney Injury in Latin America
 
@@ -623,41 +351,11 @@ Link: https://clinicaltrials.gov/study/NCT07262320
 SUMMARY:
 
 
-## NCT05928247
-Manualized Assessment and Treatment Model of Challenging Behavior
-
-Intervention: : Functional Communication Training (FCT) — During FCT, reinforcement will be discontinued for challenging behavior and only the alternative communication response will be reinforced. For participants with challenging behavior determined to be maintained by social-positive reinforcement (attention and/or tangible), the investigators also will typically recommend using a multiple schedule FCT (mult-FCT) to signal when reinforcement is available and to thin the schedule of reinforcement to render the treatment more practical for caregivers to implement. For participants with challenging behavior determined to be maintained by social-negative reinforcement (escape), the investigators will recommend using a chained schedule FCT (chained-FCT).
-: Non-Contingent Reinforcement (NCR) — During NCR, the investigators will deliver the functional and competing reinforcers on time-based schedules and use multiple and chained schedules to signal when noncontingent reinforcement is available (similar to multiple- and chained-FCT).
-: Competing Items and Response Blocking — The investigators will conduct a competing stimulus assessment (CSA) to identify items that produce at least an 80% reduction in challenging behavior when the participant is engaged with them. The investigators will evaluate conditions in which participants have free access to the item(s), when engagement with the item(s) is prompted, and when challenging behavior is physically blocked. Treatment will include one or more of the following components: non-contingent reinforcement informed by the CSA, reinforcing adaptive behavior, and blocking challenging behavior. The investigators will also use multiple and chained schedules to thin the reinforcement schedules and increase the practicality of the this treatment. The ending duration of the S-delta component will be based on input from caregivers and the participant's school personnel.
-: Research Units in Behavioral Intervention (RUBI) protocol — Caregivers of participants with mild challenging behavior will receive training on a variety of topics, such as prevention strategies and functional communication training, throughout implementation of the RUBI protocol.
-Link: https://clinicaltrials.gov/study/NCT05928247
-
-SUMMARY:
-
-
 ## NCT06924099
 Tumor Treating Fields General Routine Clinical Care in Newly Diagnosed Glioblastoma Patients: a French Prospective Non-Interventional Study - TIGER France
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06924099
-
-SUMMARY:
-
-
-## NCT07517432
-The UGIRA International Registry for Robot-Assisted Minimally Invasive Gastrectomy (RAMIG) for Gastric Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07517432
-
-SUMMARY:
-
-
-## NCT07568626
-Factors Associated With Prolonged Hospital Stay in Elderly Patients Undergoing Endoscopic Retrograde Cholangiopancreatography: A Prospective, Multicenter Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07568626
 
 SUMMARY:
 
@@ -685,15 +383,6 @@ Retrospective Observational Study to Assess Clinical Characteristics and Outcome
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06806488
-
-SUMMARY:
-
-
-## NCT04993196
-Quantitative T1rho Magnetic Resonance Imaging in Healthy Subjects
-
-Intervention: : T1rho imaging — Magnetic Resonance Imaging using T1rho
-Link: https://clinicaltrials.gov/study/NCT04993196
 
 SUMMARY:
 

@@ -229,15 +229,6 @@ Link: https://clinicaltrials.gov/study/NCT06472349
 SUMMARY:
 
 
-## NCT05297331
-A Prospective Assessment of the Perioperative Parameter and Treatment Outcomes of Urinary Calculi - International Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05297331
-
-SUMMARY:
-
-
 ## NCT06299553
 INCB88888-040 Multicenter Prospective Real-world Observational Cohort Study to Evaluate the Effectiveness of Tafasitamab in Combination With Lenalidomide Followed by Tafasitamab Monotherapy in Relapsed or Refractory Diffuse Large B-cell Lymphoma Non-transplant Eligible Patients in Italy (PRO-MIND)
 
@@ -795,66 +786,11 @@ Link: https://clinicaltrials.gov/study/NCT06950892
 SUMMARY:
 
 
-## NCT06551090
-Developing the Context-Aware Multimodal Ecological Research and Assessment (CAMERA) Platform for Continuous Measurement and Prediction of Anxiety and Memory State
-
-Intervention: : CAMERA (Context-Aware Multimodal Ecological Research and Assessment) — The CAMERA platform is a multimodal, hardware-software framework for measuring brain-behavior interactions in an unstructured environment and predict ecological states. CAMERA will use multimodal, passive sensor data to predict anxiety-memory state in patients undergoing inpatient monitoring with intracranial electrodes for clinical epilepsy. CAMERA consists of: Wristband sensors of autonomic physiologic signals, emphasizing heart rate metrics and electrodermal activity; Smartphone usage, emphasizing natural language processing of text input for linguistic features; Subject-tracking audiovisual array, emphasizing subject vocal activity; Intracranial neural recordings, emphasizing hippocampal theta power and high-frequency activity (\~70-200 Hz).
-Link: https://clinicaltrials.gov/study/NCT06551090
-
-SUMMARY:
-
-
-## NCT06028659
-Investigation of in Vivo Endogenous and/or Exogenous Production of Phenolic Metabolites Using (un)Targeted Metabolomics
-
-Intervention: : Coffee — Decaffeinated coffee with 1 pack (5g) of sugar from commercially available brands prepared with commercially available domestic coffee machines.
-: Water — 150 mL of hot water with 1 pack (5g) of sugar from commercially available brands prepared with commercially available domestic coffee machines.
-Link: https://clinicaltrials.gov/study/NCT06028659
-
-SUMMARY:
-
-
-## NCT07476170
-Real-World Treatment Pattern and Clinical Outcome With Influential Factors of HR+/HER2-aBC 1L Patients in China: A Retrospective Analysis Based on a Database
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07476170
-
-SUMMARY:
-
-
-## NCT07767981
-Microbiome Determinants of Adverse Effects of Stereotactic Radiosurgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07767981
-
-SUMMARY:
-
-
 ## NCT06933134
 Prospective Validation of a Pharmacological Biomarker for Low-Dose Rituximab in Rheumatoid Arthritis
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06933134
-
-SUMMARY:
-
-
-## NCT05197738
-Research Framework Exploring Sleep Health
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05197738
-
-SUMMARY:
-
-
-## NCT05038358
-Tumor Immune Microenvironment Involvement in Colorectal Cancer Chemoresistance Mechanisms: a Patient-derived Tumoroids Prospective Collection From Systemic Treatment Naive Tumors
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05038358
 
 SUMMARY:
 
@@ -877,58 +813,11 @@ Link: https://clinicaltrials.gov/study/NCT06940934
 SUMMARY:
 
 
-## NCT07389486
-A Comparative Study of Continuous vs. Intermittent Real-time fMRI Neurofeedback in Regulating Anterior Insula Activity
-
-Intervention: : real-time fMRI neurofeedback training procedure — real-time fMRI neurofeedback training procedure running on the Turbo Brain voyager (TBV) 4.2 software (Brain Innovation, Maastricht, The Netherlands)
-: real-time fMRI sham-controlled neurofeedback training procedure — real-time fMRI sham neurofeedback training procedure running on the Turbo Brain voyager (TBV) 4.2 software (Brain Innovation, Maastricht, The Netherlands)
-: real-time fMRI neurofeedback training procedure — real-time fMRI neurofeedback training procedure running on the Turbo Brain voyager (TBV) 4.2 software (Brain Innovation, Maastricht, The Netherlands)
-Link: https://clinicaltrials.gov/study/NCT07389486
-
-SUMMARY:
-
-
-## NCT07401797
-Specimens for Lung Cancer Panel Design
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07401797
-
-SUMMARY:
-
-
 ## NCT06822569
 Teen Health Choices & Wellness
 
 Intervention: : Cue reactivity paradigm — Participants will be exposed to cues in a fixed sequence while they answer questions about their emotions and thoughts. The cues will include everyday items (e.g., an ink pen) and substance-related items (e.g., a vape pen).
 Link: https://clinicaltrials.gov/study/NCT06822569
-
-SUMMARY:
-
-
-## NCT06394089
-Effect of Degenerative Spondylolisthesis on the Clinical Outcome of Unilateral Biportal Endoscopy for Lumbar Spinal Stenosis: a Single-center, Prospective Cohort Trial Protocol
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06394089
-
-SUMMARY:
-
-
-## NCT05822427
-Long-term Follow-up of Study Participants Who Received an Allogeneic Chimeric Antigen Receptor T-Cell Product in an Imugene Ltd. Clinical Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05822427
-
-SUMMARY:
-
-
-## NCT07723261
-Hellenic Evaluation of the Long-Term Safety and Efficacy of NalIriFOx as a 1st-line Therapy in Metastatic Pancreatic Ductal Adenocarcinoma (mPDAC)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07723261
 
 SUMMARY:
 
@@ -942,38 +831,11 @@ Link: https://clinicaltrials.gov/study/NCT06941922
 SUMMARY:
 
 
-## NCT07539844
-A Concordance Study of Folate Receptor Alpha (FRa) Testing in InterCon Countries
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07539844
-
-SUMMARY:
-
-
-## NCT05122039
-ProspectIve Cohort psoriASiS fOllow-up (PICASSO)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05122039
-
-SUMMARY:
-
-
 ## NCT07017985
 Prevalence of Diabetes in Patients Who Are Candidates for Spine Surgery
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07017985
-
-SUMMARY:
-
-
-## NCT06362161
-Establishment of an Interdisciplinary Functional Neurological Disorder (FND) Treatment Program and Development of a Clinical Care Pathway for FND
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06362161
 
 SUMMARY:
 
@@ -987,29 +849,11 @@ Link: https://clinicaltrials.gov/study/NCT06987825
 SUMMARY:
 
 
-## NCT04794686
-ETMR One: An International Registry and Research Platform for Children With Embryonal Tumor With Multilayer Rosettes
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04794686
-
-SUMMARY:
-
-
 ## NCT06781437
 Studio Osservazionale Retrospettivo Di Coorte Italiana Di Pazienti Con Linfoma (RETRO-LYMPH)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06781437
-
-SUMMARY:
-
-
-## NCT05184660
-The Use of a Wearable Data Input Device (Google Glass, Microsoft HoloLens or GoPro Like Camera Mounted to Eyewear) to Collect Drug Delivery Event Data
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05184660
 
 SUMMARY:
 
@@ -1023,24 +867,6 @@ Link: https://clinicaltrials.gov/study/NCT06803979
 SUMMARY:
 
 
-## NCT07584291
-Multi-Omics Analysis of Liquid Biopsy and Development of Clinical Biomarkers in Melanoma: A Prospective Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07584291
-
-SUMMARY:
-
-
-## NCT05229432
-Pilot Assessment to Find Evidence of Gastric Motility Abnormalities in Eosinophilic Gastric Disorders
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05229432
-
-SUMMARY:
-
-
 ## NCT06913010
 The Service Regulation DV 100 as an Organizational Structure for Establishing the Hospital Incident Command System
 
@@ -1050,47 +876,11 @@ Link: https://clinicaltrials.gov/study/NCT06913010
 SUMMARY:
 
 
-## NCT07556913
-Elafibranor Pregnancy Surveillance Program: A Post Marketing, Long Term, Multi-Center, Noninterventional, and Descriptive Study to Characterize Pregnancy and Maternal Complications and to Describe Effects on the Developing Fetus, Neonate and Infant Among Individuals Exposed to Elafibranor During Pregnancy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07556913
-
-SUMMARY:
-
-
 ## NCT06816160
 Tru-cut Biopsy in Tumor Characterisation
 
 Intervention: : tru-cut biopsy — needle biopsy from the tumor
 Link: https://clinicaltrials.gov/study/NCT06816160
-
-SUMMARY:
-
-
-## NCT04959734
-Impact of Covid-19 on Respiratory Syncytial Virus Seasonality and Disease Severity in UK Children (BronchStart)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04959734
-
-SUMMARY:
-
-
-## NCT05326334
-THERApeutic Outcomes Related to Gut microBIOME in Glioblastoma (GBM) Patients Receiving Chemo-radiation: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05326334
-
-SUMMARY:
-
-
-## NCT07762573
-Dynamic Functional Imaging Phenotyping and Disease Progression Risk Assessment in COPD Using Dynamic Chest Radiography: A Multicenter Retrospective Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07762573
 
 SUMMARY:
 
@@ -1105,24 +895,6 @@ Link: https://clinicaltrials.gov/study/NCT07002411
 SUMMARY:
 
 
-## NCT06286163
-Neuroinflammatory Interactions of ATP and P2X3 Receptor in the Airways of Chronic Cough Patients: an Exploratory Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06286163
-
-SUMMARY:
-
-
-## NCT05759780
-A Study to Test the Potential of OCT Vibrography for Measuring Biomechanical Properties of Tissues
-
-Intervention: : Optical imaging of the tissues — OCT vibrography
-Link: https://clinicaltrials.gov/study/NCT05759780
-
-SUMMARY:
-
-
 ## NCT06929949
 A Single-center, Prospective, Observational Cohort Study on the Effect of Different Digestive Tract Reconstruction Methods on Postoperative Quality of Life After Proximal Gastrectomy
 
@@ -1132,47 +904,11 @@ Link: https://clinicaltrials.gov/study/NCT06929949
 SUMMARY:
 
 
-## NCT06573073
-Evaluation of Clinical Performance and IVD Test of LifeOS Digital PCR Liquid Biopsy Kits for EGFR T790M Mutation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06573073
-
-SUMMARY:
-
-
-## NCT05178277
-Czech Alpha-1 Antitrypsin Deficiency Registry, the National Observational Study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05178277
-
-SUMMARY:
-
-
-## NCT04723485
-Evaluation Study: Obsessive-compulsive Disorders in Childhood and Young Adulthood
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04723485
-
-SUMMARY:
-
-
 ## NCT06784921
 Real-World Patient Characteristics, Treatment Patterns, and Outcomes for Patients With HER2 Negative Metastatic Breast Cancer Treated With Sacituzumab Govitecan: A Retrospective Trial in China（SACIT-OUT）
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06784921
-
-SUMMARY:
-
-
-## NCT07631221
-Effect of Protein Dosage on Persistent Acute Renal Failure in Critically Ill Patients.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07631221
 
 SUMMARY:
 
@@ -1196,48 +932,12 @@ Link: https://clinicaltrials.gov/study/NCT07002996
 SUMMARY:
 
 
-## NCT07443917
-Prevalence of Treponema Parvum in Subgingival Microbiome of Patients With Periodontitis: A Case-Control Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07443917
-
-SUMMARY:
-
-
 ## NCT06859281
 An Open-label Study to Evaluate the Safety, Tolerability, and Pharmacokinetic Profile of the Drug Grammidin, a Metered Dose Topical Spray Following Single Administration in Healthy Volunteers
 
 Intervention: : Grammidin neo — Grammidin neo, lozenges, 1 lozenge to be taken once under fed conditions.
 : Grammidin, a metered dose topical spray — Grammidin, a metered dose topical spray, 4 sprays to be taken once under fed conditions.
 Link: https://clinicaltrials.gov/study/NCT06859281
-
-SUMMARY:
-
-
-## NCT05326620
-PROspective Renal Cancer Cohort (PRO-RCC)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05326620
-
-SUMMARY:
-
-
-## NCT06360627
-Ultra Low Dose CT and Use of Iomeron 400 in PCD-CT
-
-Intervention: : Computed Tomography — Computed Tomography CHEST
-Link: https://clinicaltrials.gov/study/NCT06360627
-
-SUMMARY:
-
-
-## NCT04769947
-Observational Study in Adult Patient With Chronic Myeloid Leukemia Who Discontinue Tyrosine Kinase Inhibitors in Italy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04769947
 
 SUMMARY:
 
@@ -1251,15 +951,6 @@ Link: https://clinicaltrials.gov/study/NCT06712459
 SUMMARY:
 
 
-## NCT06309979
-A Multicenter, Observational Study to Characterize Growth in Children With Idiopathic Short Stature
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06309979
-
-SUMMARY:
-
-
 ## NCT06806280
 Respiration Efter Hysterektomi Med Robotassisterad Laparoskopi- REHYR
 
@@ -1269,39 +960,11 @@ Link: https://clinicaltrials.gov/study/NCT06806280
 SUMMARY:
 
 
-## NCT06376474
-To Evaluate the Pharmacokinetics of Hemay005 Tablets in Subjects With Mild, Moderate Liver Impairment and Normal Liver Function After a Single Oral Administration
-
-Intervention: : Hemay005 — 15mg/tablet，Four tablets (60mg) each time. Participants will receive a single dose of Hemay005 tablet in Day1
-Link: https://clinicaltrials.gov/study/NCT06376474
-
-SUMMARY:
-
-
-## NCT07798505
-A First-in-Human Study to Assess the Safety, Pharmacokinetics, and Pharmacodynamics of HMB-003 in Healthy Volunteers
-
-Intervention: : HMB-003 — HMB-003 will be administered subcutaneously as a single dose
-: Placebo — Placebo will be administered subcutaneously as a single dose of placebo.
-Link: https://clinicaltrials.gov/study/NCT07798505
-
-SUMMARY:
-
-
 ## NCT06375122
 Natural History Study of Kaposi Sarcoma
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06375122
-
-SUMMARY:
-
-
-## NCT05769621
-A Retrospective Cohort Study to Characterize Propionic Acidemia Patients
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05769621
 
 SUMMARY:
 

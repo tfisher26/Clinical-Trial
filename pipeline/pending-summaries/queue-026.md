@@ -67,15 +67,6 @@ Link: https://clinicaltrials.gov/study/NCT06658886
 SUMMARY:
 
 
-## NCT07489417
-Impact of Sleep Restriction on Blood Pressure Reactivity
-
-Intervention: : Sleep Restriction — You will be asked to shorten your sleep to four hours.
-Link: https://clinicaltrials.gov/study/NCT07489417
-
-SUMMARY:
-
-
 ## NCT06910891
 Hemodynamic Evaluation Using Microcirculation for Early Treatment of Septic Patients
 
@@ -91,15 +82,6 @@ A Phase 1, Randomized, Placebo-Controlled, Double-Blind, Sponsor-Open Study Eval
 Intervention: : TAK-781 — TAK-781 injection.
 : Placebo — TAK-781 matching placebo injection.
 Link: https://clinicaltrials.gov/study/NCT07229911
-
-SUMMARY:
-
-
-## NCT07545915
-Health Web Te@m (1.0) an Interprofessional Web-based Group Intervention Supporting Healthy Ageing: a Study Protocol for a Feasibility Study
-
-Intervention: : Health Web Te@m — The Health Web Te@m intervention is delivered by an interprofessional team via a digital communication platform. The intervention starts with an introduction session followed by six theme sessions and ends with a closing session one month after the last theme session. Each theme session includes a short educational video followed by a reflection assignment, and a group meeting moderated by one of the professionals in the interprofessional team. The intervention aims to support older adults to become aware of, reflect on, use and develop strategies for healthy ageing.
-Link: https://clinicaltrials.gov/study/NCT07545915
 
 SUMMARY:
 
@@ -122,16 +104,6 @@ Link: https://clinicaltrials.gov/study/NCT07115225
 SUMMARY:
 
 
-## NCT05816850
-Multilayer Biological Characterization of Advanced Follicular Lymphoma: a Translational Study From FIL_FOLL12 Trial
-
-Intervention: : EZH2 mutations/CNAs by droplet digital PCR (ddPCR) — Test of EZH2 mutations/CNAs by droplet digital PCR (ddPCR) in peripheral blood and in unsorted bone marrow aspirate samples at enrolment
-: EZH2-derived gene expression signature by RNA-Seq — Test of EZH2-derived gene expression signature by RNA-Seq in a subset of diagnostic FFPE samples
-Link: https://clinicaltrials.gov/study/NCT05816850
-
-SUMMARY:
-
-
 ## NCT06876246
 A Digital Health Technology to Prevent Family Violence and Improve Child Mental Health
 
@@ -147,50 +119,6 @@ Perspectives on the Multidisciplinary Approach to Metabolic Dysfunction-associat
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07188220
-
-SUMMARY:
-
-
-## NCT05894070
-The Voice as a Tool to Detect Recurrence of Laryngeal and Hypopharyngeal Cancer (VoiceDetect) - a Feasibility Study
-
-Intervention: : Voice recording, ENT (Ear, Nose and Throat) examination including transnasal fiberendoscopy, and VHI-30-questionnaire — The following speech samples will be recorded from the study participants:
-
-* Standardized, phonetically balanced text
-* Sustained, modulated production of five vowels
-* Picture description
-* Diadochokinetic exercise.
-
-Before starting speech recording, the participant fills in a questionnaire consisting of:
-
-* Health barometer
-* Self-rating in terms of stress/fatigue/emotional status.
-
-An Ear, Nose and Throat examination incl. transnasal fiberendoscopy is performed at each visit. The investigators will assess the vocal folds/aryepiglottic folds for the presence of paralysis or reduced mobility, as well as the presence of scar/synechia, edema, erythro-/leukoplakia, or a cancer-suspicious lesion/mass in the larynx/hypopharynx or a chondroradionecrosis in the larynx.
-
-Additionally, it will be assessed, if a tracheotomy canula or a nasogastric tube is in place or was used since the last visit.
-
-Furthermore, the investigators will ask the patients to fill out the VHI-30.
-Link: https://clinicaltrials.gov/study/NCT05894070
-
-SUMMARY:
-
-
-## NCT07537491
-Staged Unimodal-to-Multimodal AI Analysis of Histopathology, CT/MRI, and Multiplex Tissue Imaging for Perioperative Risk Prediction in Colorectal Cancer (KIA-Korekt)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07537491
-
-SUMMARY:
-
-
-## NCT05029791
-Study of Variations of Immune Infiltrate and Cell Plasticity Markers in Patients With Metastatic Melanoma Under Treatment
-
-Intervention: : Tumor biopsy — 2 cutaneous tumor biopsies before treatment initiation (D-28 to D-1) and under treatment (Month 1)
-: Blood sample — 1 EDTA blood sample (8mL) before treatment initiation (D-28 to D-1)
-Link: https://clinicaltrials.gov/study/NCT05029791
 
 SUMMARY:
 
@@ -218,29 +146,11 @@ Link: https://clinicaltrials.gov/study/NCT06958978
 SUMMARY:
 
 
-## NCT06173076
-A Prospective Study to Evaluate Clinical Outcomes in Patients With Anti-leucine-rich Glioma-inactivated 1 Encephalitis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06173076
-
-SUMMARY:
-
-
 ## NCT07016243
 Correlation Between Deficits in ROM Recovery of the Knee Operated With PTG and Difficulty in Dorsiflexing the Tibio-tarsal Joint.NODORSIFLEX-IN-PTG
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07016243
-
-SUMMARY:
-
-
-## NCT06035289
-Klinisches Register Schweres Asthma
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06035289
 
 SUMMARY:
 
@@ -282,86 +192,11 @@ Link: https://clinicaltrials.gov/study/NCT05419713
 SUMMARY:
 
 
-## NCT07473518
-Thyroid Carcinoma in Cancer Patients Undergoing Radiotherapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07473518
-
-SUMMARY:
-
-
 ## NCT07315997
 The Coronary Artery Calcium and Troponins in Rheumatoid Arthritis (CAT-RA) Study
 
 Intervention: : high sensitivity cardiac troponin — Blood measurement of high sensitivity cardiac troponin
 Link: https://clinicaltrials.gov/study/NCT07315997
-
-SUMMARY:
-
-
-## NCT07580989
-Effects of Left Primary Motor Cortex rTMS on Cortical Connectivity Assessed With TMS-EEG Across Left M1, Right M1, Premotor, and Occipital Cortices
-
-Intervention: : rTMS — Repetitive transcranial magnetic stimulation (rTMS) is applied to the primary motor cortex. The protocol consists of 15 minutes of 10Hz stimulation, 10 seconds on, 20 seconds off, at 90% RMT, for a total of 3000 pulses.
-Link: https://clinicaltrials.gov/study/NCT07580989
-
-SUMMARY:
-
-
-## NCT05681689
-PyloPlus Urea Breath Test System Post Therapy Efficacy Confirmation Study
-
-Intervention: : PyloPlus UBT System — Breath will be analyzers for change in carbon 13 content in breath after ingestion of enriched carbon 13 urea.
-: Histology — Biopsy specimen fixed with 10% buffered formalin cut into 4mm sections, stained with Giemsa stain, and examined by experienced pathologist.
-: Rapid Urease Test — Biopsy specimen obtained and placed onto Rapid Urease Test
-: Comparator Breath Test — Breath will be analyzers for change in carbon 13 content in breath after ingestion of enriched carbon 13 urea.
-: Stool Antigen Test — An antigen test performed via a laboratory to test patient's stool for H. pylori
-Link: https://clinicaltrials.gov/study/NCT05681689
-
-SUMMARY:
-
-
-## NCT06107582
-Clinical Characteristics, Prognosis and Prognostic Model of Pediatric Immune Thrombocytopenia: a Prospective, Multicenter, Observational Cohort Study
-
-Intervention: : data collection — The study will collect basic information, diagnostic and treatment information from medical records and use questionnaire to measure the exposure of patients, and prospectively follow-up to collect the prognosis information.
-Link: https://clinicaltrials.gov/study/NCT06107582
-
-SUMMARY:
-
-
-## NCT05831397
-Extracellular Vesicles as a Diagnostic and Prognostic Biomarker of Neoadjuvant Chemotherapy (NAC) in Breast Cancer Patients.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05831397
-
-SUMMARY:
-
-
-## NCT06379945
-Unified platforM for a Better integRal Evaluation of MyeLodyspLastic Syndromes in SpAin-Strategy for Unraveling Personalized genoMic Medicine in Public heAlth System (UMBRELLA-SUMMA)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06379945
-
-SUMMARY:
-
-
-## NCT05875103
-The Links Between Executive and Linguistic Processes and Their Lesional Determinants From a Verbal Fluency Task
-
-Intervention: : linguistic processes — Linguistic processes are assessed by performance score on the following tests:
-
-* naming tests : BNT 34 (Colombo \& Assal, 1992) and semantic naming adapted from the BECS-GRECO (Merck et al., 2011)
-* vocabulary test (Mill Hill - Deltour, 1993),
-* repetition tests (Gremots - Bézy et al., 2016),
-* articulatory speed (Majerus, 2014 ; Roussel et al., 2012)
-* semantic matching task adapted from the PPT (Howard \& Patterson, 1992) and from the BECS-GRECO (Merck et al., 2011),
-* semantic categorization and attributes adapted from the BECS-GRECO (Merck et al., 2011),
-* phonologic and semantic research tasks adapted from the color TMT (D'helia et al., 1996)
-Link: https://clinicaltrials.gov/study/NCT05875103
 
 SUMMARY:
 
@@ -384,26 +219,6 @@ Link: https://clinicaltrials.gov/study/NCT06866769
 SUMMARY:
 
 
-## NCT05401227
-Glutamatergic Mechanisms of Psychosis and Target Engagement: Aim2
-
-Intervention: : Ketamine — Ketamine during an MRI
-: Ts-134 or XT — 4 days of TS-134 20 mg (1st 20 subjects )or XT (last 100 subjects)
-: Placebo — 4 days of placebo
-Link: https://clinicaltrials.gov/study/NCT05401227
-
-SUMMARY:
-
-
-## NCT05915377
-READI-SET-GO:Researching Efficient Approaches to Delirium Identification-Sustaining Effective Translation to Create Gero Friendly Organizations
-
-Intervention: : READI-SET GO UB-CAM delirium screening into EHR — UB-CAM Delirium screening tool integrated into EHR with education on best practices for delirium management
-Link: https://clinicaltrials.gov/study/NCT05915377
-
-SUMMARY:
-
-
 ## NCT06671977
 Phase 1 Study of the Safety, Tolerability, Electrophysiological Effects and Efficacy of DMT in Humans
 
@@ -416,68 +231,11 @@ Link: https://clinicaltrials.gov/study/NCT06671977
 SUMMARY:
 
 
-## NCT04629586
-The T1D Exchange Registry
-
-Intervention: : No intervention — Observational research study
-Link: https://clinicaltrials.gov/study/NCT04629586
-
-SUMMARY:
-
-
-## NCT07653776
-Radicle GI Health RAATM: A Randomized, Double-Blind, Placebo-Controlled Study Assessing the Impact of Health and Wellness Products on Gastrointestinal-Related Quality of Life and Related Health Outcomes
-
-Intervention: : Placebo GI Health Control — Participants will use their Placebo GI Health Control as directed for a period of 8 weeks
-: Active GI Health Product 1 — Participants will use their Active GI Health Product 1 as directed for a period of 8 weeks"
-Link: https://clinicaltrials.gov/study/NCT07653776
-
-SUMMARY:
-
-
 ## NCT07232628
 Energy Availability in Elite Triathletes: Impact on Performance and Injury Risk
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07232628
-
-SUMMARY:
-
-
-## NCT07615582
-Clinical Performance and Multitasking in Anesthesia : a Simulation-based Study
-
-Intervention: : Multitasking — Simulation training session during which participants will be required to multitask by performing manual mask ventilation on a manikin while answering oral clinical questions administered in the form of Script Concordance Tests (SCTs).
-Link: https://clinicaltrials.gov/study/NCT07615582
-
-SUMMARY:
-
-
-## NCT06353854
-National French Cohort Evaluating Predictive Factors of Resistance to Immunotherapy in Patients With MSI Metastatic Colorectal Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06353854
-
-SUMMARY:
-
-
-## NCT07509047
-A Phase II, Randomized, Controlled, Age-descending Study in Adults and Children to Evaluate the Safety and Immunogenicity of the OSP:rTTHc Cholera Conjugate Vaccine in Cholera-endemic Region
-
-Intervention: : OSP:rTTHc CCV 25 ㎍ with Aluminum phosphate — OSP:rTTHc Cholera Conjugate with Aluminum phosphate Cohort Arms A1, A3, B1, B3, C1, C3, C10
-: OSP:rTTHc CCV 25 ㎍ without Aluminum phosphate — OSP:rTTHc Cholera Conjugate without Aluminum phosphate Cohort Arms A2, A4, B2, B4, C2, C4
-: Euvichol®-Plus — V. cholerae O1 and O139 bivalent inactivated oral cholera vaccine cohort Arm C6
-: Placebo — Sterile 0.9% sodium chloride cohort Arms A5, B5, C5
-: CCV with Aluminum, Euvichol®-Plus — 1. OSP:rTTHc CCV 25 # with Aluminum phosphate OSP:rTTHc Cholera Conjugate with Aluminum phosphate
-2. Euvichol®-Plus V. cholerae O1 and O139 bivalent inactivated oral cholera vaccine
-
-Cohort Arms C7, C9
-: CCV without Aluminum, Euvichol®-Plus — 1. OSP:rTTHc CCV 25 # without Aluminum phosphate OSP:rTTHc Cholera Conjugate without Aluminum phosphate
-2. Euvichol®-Plus V. cholerae O1 and O139 bivalent inactivated oral cholera vaccine
-
-Cohort Arms C8, C10
-Link: https://clinicaltrials.gov/study/NCT07509047
 
 SUMMARY:
 
@@ -492,18 +250,6 @@ Intervention: : Diaphragmatic breathing exercise training — At the end of the 
 In order to follow the exercise, participants will be given diaphragmatic breathing exercise tracking cards with date and session information. In addition, participants will be followed up weekly on one of the rehearsal days to ensure their adaptation to the exercise.
 : Aerobic exercise training — The intensity of the aerobic exercise program will be calculated for each participant using the Karvonen formula. Accordingly, each participant will be given a brisk walking program on a suitable surface, which will be created specifically for the individual to reach the target heart rate range within the scope of the aerobic exercise program; they will apply a 45-minute session, 3 days a week, for 8 weeks.
 Link: https://clinicaltrials.gov/study/NCT06745869
-
-SUMMARY:
-
-
-## NCT07508553
-Pregnancy-associated Reduction in Bone Mineral Density: a Comparative Study Using REMS Technology Between Singleton and Twin Pregnancies in the Third Trimester
-
-Intervention: : bone densitometric examination using REMS technology — An assessment of bone health using ultrasound densitometry using REMS technology, integrated into the EchoStation device (Echolight Spa, Lecce, Italy), is performed during the third trimester check-up.
-
-Thanks to an innovative parameter called Fragility Score (FS), intrinsically correlated with bone quality and independent of BMD, REMS allows assessment of bone fragility and its resulting fracture risk, representing a useful diagnostic tool also in predicting the risk of fragility fractures.
-: questionnaires — Specific questionnaires developed by the Fragility Fracture Observatory (OFF) will be administered. Their purpose is to assess all risk factors that could lead to fractures during pregnancy, as well as to evaluate both dietary habits and adherence to the Mediterranean diet
-Link: https://clinicaltrials.gov/study/NCT07508553
 
 SUMMARY:
 
@@ -549,15 +295,6 @@ Link: https://clinicaltrials.gov/study/NCT07028112
 SUMMARY:
 
 
-## NCT05787197
-Circulating Tumor DNA in Patients With Colorectal Cancer Undergoing Curative-intent Surgery for Liver Metastases: Prospective, Multicenter, GERCOR Cohort
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05787197
-
-SUMMARY:
-
-
 ## NCT05401630
 Mental Stress Reactivity in Women With Coronary Microvascular Dysfunction
 
@@ -571,85 +308,12 @@ Link: https://clinicaltrials.gov/study/NCT05401630
 SUMMARY:
 
 
-## NCT07472244
-Does the Development of the Repeated Bout Effect Depend on Oxidative Stress and Inflammation?
-
-Intervention: : Control — Identical maltodextrin tablet. Appearance and weight matched
-: Intervention — 1,000 mg Vitamin C and 400 mg non-steroidal anti-inflammatory drug every 8-h for 48-h
-Link: https://clinicaltrials.gov/study/NCT07472244
-
-SUMMARY:
-
-
-## NCT06507241
-Clinical and Instrumental Assessment of Meniscal ROOT Tears Treated Through Suture to the Posterior Cruciate Ligament
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06507241
-
-SUMMARY:
-
-
-## NCT05805605
-Allogeneic Hematopoietic Stem Cell Transplantation Using Reduced Intensity Conditioning (RIC) With Post-Transplant Cytoxan (PTCy) for the Treatment of Hematological Diseases
-
-Intervention: : Peripheral Blood Stem Cell Transplant — On day 0, a target dose of 5 x 106 CD34 cells/kg will be infused.
-: Allopurinol 300 MG — 300 mg/day from day -7 to day 0. Allopurinol 150mg/m2/day for pediatric participants.
-: Fludarabine — 30 mg/m2 IV over 1 hour. Administered on day -6 to day -2.
-: Cyclophosphamide — Administered as a 2 hour IV infusion on day -6, +3, and +4.
-: Bone Marrow Cell Transplant — On day 0, a target dose of 3 x 108 nucleated cells/kg recipient weight will be infused.
-: Total Body Irradiation — The dose of TBI will be 200 cGy given in a single fraction on day -1.
-: Sirolimus Pill — All participants begin +5 to day +60.
-
-Loading dose on day +5 of 5 mg/m2/day orally once (max dose of 8 mg).
-
-Maintenance dose 2.5 mg/m2 orally daily to maintain a level of 8-12 ng/ml (max dose of 4 mg).
-: Mycophenolate Mofetil — All patients begin day +5 through day +35.
-
-3 gram/day IV/PO for patients who are ≥ 40 kg divided in 2 doses. In obese patients (\>125% IBW) 15 mg/kg every 12 hours may be considered. Pediatric patients will receive MMF at the dose of 15 mg/kg/dose (maximum of 1 gram per dose) every 8 hours.
-Link: https://clinicaltrials.gov/study/NCT05805605
-
-SUMMARY:
-
-
-## NCT06277037
-A Long-Term Follow-up Study for Subjects With Chronic Hepatitis B Previously Treated With Imdusiran (AB-729)
-
-Intervention: : Non-interventional — This is a rollover study
-Link: https://clinicaltrials.gov/study/NCT06277037
-
-SUMMARY:
-
-
 ## NCT07234357
 Sensory Enrichment Using Aromatherapy for Neurobehavioral and Psychological Symptoms in Early Dementia (SENSE)
 
 Intervention: : No Intervention — Participants randomised to the control group will only complete the behavioural and caregiver assessments.
 : Aromatherapy — Besides being given assessments mentioned in the control group, participants randomised to the intervention group will be provided with a diffuser, the first batch of the AAPE oil blend (patient to choose 1 out of the 2 blends), and detailed instructions on aromatherapy use. They will be instructed to diffuse 1-2 drops of the oil for 30 minutes in the morning and before bedtime (minimally 5 minutes), inhaling and relaxing during these sessions. An Aromatherapy Diary will be provided to track daily compliance, record adverse events, and document the number of minutes used each night.
 Link: https://clinicaltrials.gov/study/NCT07234357
-
-SUMMARY:
-
-
-## NCT06410248
-A Phase 1 Adaptive Dose Escalation With Dose Expansion Study of Triapine in Combination With Temozolomide (TMZ) for Patients With Recurrent Glioblastoma
-
-Intervention: : Biospecimen Collection — Undergo collection of blood samples
-: Magnetic Resonance Imaging — Undergo MRI
-: Questionnaire Administration — Ancillary studies
-: Resection — Undergo surgical resection
-: Temozolomide — Given PO
-: Triapine — Given PO
-Link: https://clinicaltrials.gov/study/NCT06410248
-
-SUMMARY:
-
-
-## NCT05812287
-Exploring the Difference Between Gastric Cardia Cancer and Non-cardia Gastric Cancer Based on Multiomics
-
-Intervention: : Detection of biological samples based on multi-omics analysis — In this study, we combined multi-omics analysis to study the changes of various samples such as feces, serum, and saliva, and screen key differential markers.
-Link: https://clinicaltrials.gov/study/NCT05812287
 
 SUMMARY:
 
@@ -672,29 +336,11 @@ Link: https://clinicaltrials.gov/study/NCT07037017
 SUMMARY:
 
 
-## NCT05769140
-Measurement of Cardiopulmonary Variables in a Large Group of Healthy Subjects with Acute Exposure to High Altitude
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05769140
-
-SUMMARY:
-
-
 ## NCT06897943
 Epidemiology of Gonococcal Arthritis
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06897943
-
-SUMMARY:
-
-
-## NCT06074770
-Study on Dietary Intake Levels of Iodine for 3-6 Years Old Pre-school Children
-
-Intervention: : no intervention — Natural exposure of iodine
-Link: https://clinicaltrials.gov/study/NCT06074770
 
 SUMMARY:
 
@@ -718,85 +364,11 @@ Link: https://clinicaltrials.gov/study/NCT07280676
 SUMMARY:
 
 
-## NCT06204406
-A Multicenter, Prospective, Observational Clinical Study to Evaluate the Prognosis of Patients With Upper Tract Urothelial Carcinoma Receiving Kidney-sparing Therapy
-
-Intervention: : Observational — This is a prospective observational study with observation only and no intervention
-Link: https://clinicaltrials.gov/study/NCT06204406
-
-SUMMARY:
-
-
-## NCT07469059
-Characterization of Renal Microvascular Alterations in Patients With Active Urinary Sediment and/or Proteinuria Using Ultrasound Localization Microscopy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07469059
-
-SUMMARY:
-
-
 ## NCT06618989
 Diagnostic Performance of a Combination of Leukocyte Cell Surface Markers in Predicting the Risk of Severe Bacterial Infection in Febrile Children Under Three Months of Age in the Emergency Department: a Pilot Study. ( CYTOFEB )
 
 Intervention: : Blood sampling and follow-up call — An additional 1.5 mL of blood will be collected at the time of the child care in the pediatric emergency department. In addition, a telephone call for patient follow-up (unless still hospitalized) will be done.
 Link: https://clinicaltrials.gov/study/NCT06618989
-
-SUMMARY:
-
-
-## NCT05139589
-The ENDOCARDITIS AUMC Data Collection : a Matched Cohort Study on Perioperative Coagulation in Conservatively and Surgically Treated Patients With Valvular Dysfunction, With and Without Infective Endocarditis
-
-Intervention: : None, observational — Patients with infective endocarditis who do and do not undergo valve surgery compared with patientswithout endocarditis, who are operated on with similar valve surgery
-Link: https://clinicaltrials.gov/study/NCT05139589
-
-SUMMARY:
-
-
-## NCT05616325
-Long-term Follow-up of Ovarian Function and Fertility in Young Lymphoma Patients Treated by Chemotherapy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05616325
-
-SUMMARY:
-
-
-## NCT06072976
-The Influence of Feeding Source on the Gut Microbiome and Time to Full Feeds in Neonates With Congenital Gastrointestinal Pathologies
-
-Intervention: : Standard of Care — Standard of care arm: Mothers will consent to providing DHM (if qualifies per hospital policy) or formula if MOM is not available. Infants are only eligible to receive donor milk only if 1) MOM is not available 2) if infant initiates feeds before day 3 of age. The donor milk feed would be stopped on day 5 of age.
-: Exclusive Human Milk — Mothers will consent to providing DHM if MOM is not available. If the infant reaches 100 ml/kg/day of feeds (one feed advancement prior to full feeds) and MOM remains unavailable, they will transition to formula in preparation for discharge. Infants cannot be discharged on donor milk.
-Link: https://clinicaltrials.gov/study/NCT06072976
-
-SUMMARY:
-
-
-## NCT04617184
-Registry and Biorepository for the Study of Inflammatory Bowel Diseases in Central Texas
-
-Intervention: : NO INTERVENTION — THERE IS NO INTERVENTION TO THIS TRIAL. THIS IS A REGISTRY
-Link: https://clinicaltrials.gov/study/NCT04617184
-
-SUMMARY:
-
-
-## NCT07466394
-German: COGSCREEN II: Früherkennung Kognitiver Störungen Durch Screeningverfahren Von Haus- Und Fachärzten Bei Senioren in Deutschland English: COGSCREEN II: Early Detection of Cognitive Impairment Through Screening Procedures by General Practitioners and Specialists in Older Adults in Germany (DAC AccDx Munich Site)
-
-Intervention: : Early Detection — Blood-based Biomarker Testing
-Link: https://clinicaltrials.gov/study/NCT07466394
-
-SUMMARY:
-
-
-## NCT05010265
-An Ethical Approach to Detecting Covert Consciousness: Data-Driven Neuroethics for Consciousness Detection (DECODE)
-
-Intervention: : Clinician Questionnaire — Surveys will serve to identify preferences, expectations and concerns among clinicians and researchers surrounding data-sharing of uncertain diagnostic data generated through investigative neurotechnologies which will then be systematically evaluated.
-: Semi Structured Interviews — Semi-structured interviews will further serve to identify preferences, expectations and concerns among patients, surrogates, clinicians and researchers surrounding data-sharing of uncertain diagnostic data generated through these investigative neurotechnologies which will then be systematically evaluated.
-Link: https://clinicaltrials.gov/study/NCT05010265
 
 SUMMARY:
 
@@ -836,39 +408,11 @@ Link: https://clinicaltrials.gov/study/NCT07236177
 SUMMARY:
 
 
-## NCT06526520
-Relaxin Measurement in Different Endometrial Preparation Approaches for Frozen Embryo Transfer
-
-Intervention: : Exposure to progesterone or HRT medication — to add either progesterone only in the NPP protocol or E2 and progesterone in a HRT protocol
-Link: https://clinicaltrials.gov/study/NCT06526520
-
-SUMMARY:
-
-
 ## NCT06668831
 Fibroblast Growth Factor 23 and Risk of Cardiac Arrhythmias in Hemodialysis Patients: a Proof-of-concept Study (FibCa-HD)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06668831
-
-SUMMARY:
-
-
-## NCT05252208
-Is Stretching Superior to Aerobic Training for Reducing Blood Pressure?
-
-Intervention: : Stretching exercise — Stretching (30-45 minutes, 5 days per week, 6 months)
-: Walking exercise — Walking (30-45 minutes, 5 days per week, 6 months)
-Link: https://clinicaltrials.gov/study/NCT05252208
-
-SUMMARY:
-
-
-## NCT06029400
-CT-based Myocardial Characterization
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06029400
 
 SUMMARY:
 

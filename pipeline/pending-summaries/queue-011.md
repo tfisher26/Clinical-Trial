@@ -2,15 +2,6 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT05646901
-Involvement of the Gut Microbiota-brain Cross-talk in the Loss of Eating Control (GMBCrossTalkFood)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05646901
-
-SUMMARY:
-
-
 ## NCT06625112
 A Multicentric European Study to Promote Clinical Trial Readiness for STXBP1-related Disorders
 
@@ -29,38 +20,11 @@ Link: https://clinicaltrials.gov/study/NCT06916481
 SUMMARY:
 
 
-## NCT07553754
-Plasma Exosomal RNA Signature for Predicting PSMA PET-Defined Bone Metastasis in Prostate Cancer: A Prospective, Multicenter Discovery, Development, and Validation Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07553754
-
-SUMMARY:
-
-
 ## NCT06727006
 Stroke, Thrombolysis and Rescue Stenting
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06727006
-
-SUMMARY:
-
-
-## NCT05472207
-"Multifactorial Risk Stratification in Acute and Chronic Cardiovascular Disease" ("riskINN ")
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05472207
-
-SUMMARY:
-
-
-## NCT05964764
-A Pragmatic, Prospective, Multicentre Study for the Validation of the Scandinavian Guidelines for Minor and Moderate Head Trauma in Children
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05964764
 
 SUMMARY:
 
@@ -128,33 +92,6 @@ Link: https://clinicaltrials.gov/study/NCT06310551
 SUMMARY:
 
 
-## NCT06473610
-Residual Embolism Evaluated With Single Photon Emission Computed Tomography - The RESPECT Cohort
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06473610
-
-SUMMARY:
-
-
-## NCT05257954
-Frailty in Patient Undergoing Percutaneous Left Atrial Appendage Closure The Frail-LAAC Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05257954
-
-SUMMARY:
-
-
-## NCT05573893
-Prospective Non-interventional Study (NIS) to Examine Patient-reported Outcomes and Real-world Clinical Data in Patients With HER2-positive, HER2-low or HER2-ultralow Unresectable or Metastatic Breast Cancer Treated With Trastuzumab Deruxtecan
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05573893
-
-SUMMARY:
-
-
 ## NCT06879730
 Retrospective Evaluation of Minimally-Invasive Surgical Strategies in Ovarian Neoplasms (REMISSION Study)
 
@@ -169,15 +106,6 @@ Cohorte COSCINUS - Biocollection COhort in Spinal Cord Injury - Nantes Follow-Up
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06734000
-
-SUMMARY:
-
-
-## NCT07614074
-Recovery Trajectory for Coma and Disorders of Consciousness
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07614074
 
 SUMMARY:
 
@@ -200,15 +128,6 @@ Link: https://clinicaltrials.gov/study/NCT06973226
 SUMMARY:
 
 
-## NCT06428617
-A Multi-site, Prospective Registry of Patients Undergoing Gastric Fundal Mucosal Ablation at True You Weight Loss
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06428617
-
-SUMMARY:
-
-
 ## NCT07001696
 Combining Chest X-Ray Findings With Arterial Blood Gas Analysis for Generation of Machine Learning Model Assessing the Need for Mechanical Ventilation in Critically Ill Patients
 
@@ -218,47 +137,11 @@ Link: https://clinicaltrials.gov/study/NCT07001696
 SUMMARY:
 
 
-## NCT07539831
-The Effect of Menstrual Cycle Phase on Optic Nerve Sheath Diameter in Patients Undergoing Laparoscopic Gynecologic Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07539831
-
-SUMMARY:
-
-
 ## NCT06736470
 Surgical Suction Aspirates Fluorescence Measurement
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06736470
-
-SUMMARY:
-
-
-## NCT04665687
-Clinical Sequencing Project for Early Gastric Cancer and Precancerous Gastric Adenoma Patients for Personalized Cancer Clinic
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04665687
-
-SUMMARY:
-
-
-## NCT07446842
-Construction of AI Model for Precision Imaging Diagnosis of Cranial Diseases
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07446842
-
-SUMMARY:
-
-
-## NCT07486388
-Task-specific Maximal Strength and Motor Fatigability During Daily Activities of the Arms and Hands in Typically Developing Children
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07486388
 
 SUMMARY:
 
@@ -315,15 +198,6 @@ Link: https://clinicaltrials.gov/study/NCT06740929
 SUMMARY:
 
 
-## NCT05107232
-OSV-IRM - Volunteer MRI Sequence Optimization
-
-Intervention: : MRI — MRI
-Link: https://clinicaltrials.gov/study/NCT05107232
-
-SUMMARY:
-
-
 ## NCT07636551
 Baseline Assessment of Skin Resident Memory T Cells in Healthy Unvaccinated Participants (GeKoSkimm-Unvaccinated): add-on Study to the GeKoSkimm Trial (= A Randomized Controlled Trial to Compare the Immunogenicity and Skin Imprinting of Intradermal, Subcutaneous and Intramuscular Yellow Fever Vaccination)
 
@@ -334,38 +208,11 @@ Link: https://clinicaltrials.gov/study/NCT07636551
 SUMMARY:
 
 
-## NCT07465523
-A Novel Approach to the Evaluation of Breast Masses Using Doppler Ultrasonography: Percentage Changes in Resistive Index Between the Mass and Surrounding Normal Parenchyma in Benign-Malignant Differentiation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07465523
-
-SUMMARY:
-
-
-## NCT07596823
-Hematological Inflammatory Indices as Predictors of Treatment Response to Sympathetic Nerve Blocks in Neuropathic Pain: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07596823
-
-SUMMARY:
-
-
 ## NCT06792773
 2024 NewAnescat Register
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06792773
-
-SUMMARY:
-
-
-## NCT07644611
-Sleep, Mental Fatigue, and Performance: Psychobiological Insights for Optimizing Learning in Physiotherapy and Psychology Students
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07644611
 
 SUMMARY:
 
@@ -415,15 +262,6 @@ Link: https://clinicaltrials.gov/study/NCT06068049
 SUMMARY:
 
 
-## NCT06377527
-Establishing a Tumor Registry of Patients With Mesonephric-like Adenocarcinoma (MLA)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06377527
-
-SUMMARY:
-
-
 ## NCT06504589
 A Research Study to Advance the CF Therapeutics Pipeline for People Without Modulators
 
@@ -452,56 +290,11 @@ Link: https://clinicaltrials.gov/study/NCT06755775
 SUMMARY:
 
 
-## NCT07397585
-stereOtactic Body RadIothErapy for exTracranial oligomeTastAtic Breast Cancer: Multi Institutional Retrospective Database
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07397585
-
-SUMMARY:
-
-
-## NCT06231810
-Tracking a Tactile Signal Along the Nervous System
-
-Intervention: : Tactile stimulation — Tactile stimuli of differing magnitudes will be applied
-Link: https://clinicaltrials.gov/study/NCT06231810
-
-SUMMARY:
-
-
-## NCT06151002
-PD Frontline, Part of RAPSODI GD (Remote Assessment of Parkinsonism Supporting Ongoing Development of Interventions in Gaucher's Disease) to Build an Online Trial-ready Cohort of GBA Genotyped People With Parkinson's
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06151002
-
-SUMMARY:
-
-
-## NCT07444697
-Erectile Function After Percutaneous Coronary Intervention in Myocardial Infarction and Non-Infarction Patients: A Prospective Comparative Study.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07444697
-
-SUMMARY:
-
-
 ## NCT06821880
 Developing a Patient-Reported Outcome (PRO) Screening Measure for Infections and Measuring Quality of Life in Hematological Patients With Secondary Immunodeficiency (SID) Across the Treatment Trajectory - The PRO SID Project
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06821880
-
-SUMMARY:
-
-
-## NCT06471621
-PrEcision Medicine in the Management of Cardiovascular Surgery Associated AKI - PEAK: a Prospective Observational Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06471621
 
 SUMMARY:
 
@@ -524,38 +317,11 @@ Link: https://clinicaltrials.gov/study/NCT06749106
 SUMMARY:
 
 
-## NCT06046079
-A Mixed Methods Study of the Association Between LAI PrEP Initiation and Adherence, and Utilization of Health and Social Support Services Among Key Populations in Washington DC
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06046079
-
-SUMMARY:
-
-
 ## NCT06749483
 The Gut Microbiome - Source of Sepsis and Novel Target in Intensive Care Units? Research on Human Tissue, Body Fluids, Neuropsychological Assessment and Brain Imaging
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06749483
-
-SUMMARY:
-
-
-## NCT07416786
-Validation of NAD+ Measurements for Human Clinical Studies: Multi-method Inter-laboratory Standardization
-
-Intervention: : Oral NR Supplementation — Oral Nicotinamide Riboside (NR)
-Link: https://clinicaltrials.gov/study/NCT07416786
-
-SUMMARY:
-
-
-## NCT07638670
-Effect of Mycobacterial Infection on Immune Status
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07638670
 
 SUMMARY:
 
@@ -569,15 +335,6 @@ Link: https://clinicaltrials.gov/study/NCT06727370
 SUMMARY:
 
 
-## NCT06082687
-De-identified Human Tissue Project for Use with Translational, Biomedical Research At UCF College of Medicine and Burnett School of Biomedical Sciences
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06082687
-
-SUMMARY:
-
-
 ## NCT06751082
 Sotatercept Pulmonary Hypertension Observational Registry
 
@@ -587,29 +344,11 @@ Link: https://clinicaltrials.gov/study/NCT06751082
 SUMMARY:
 
 
-## NCT05540561
-Biological Alterations of Laughing Gas Outcomes in Neurology
-
-Intervention: : blood collection — Biological analyses in the framework of care with conservation of blood samples
-Link: https://clinicaltrials.gov/study/NCT05540561
-
-SUMMARY:
-
-
 ## NCT06889974
 Timing of Renal Replacement Therapy Initiation in Tumor Lysis Syndrome
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06889974
-
-SUMMARY:
-
-
-## NCT05400499
-Deep Brain Stimulation for Visuomotor Function in Parkinsons Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05400499
 
 SUMMARY:
 
@@ -628,15 +367,6 @@ Clinical Study on Using T Cell Repertoire Technology to Predict the Therapeutic 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07244016
-
-SUMMARY:
-
-
-## NCT06236945
-Composite Autonomic Scoring Scale and HUTT to Assess Cardiac Autonomic Nervous Function: A Preliminary Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06236945
 
 SUMMARY:
 
@@ -664,15 +394,6 @@ Tumor Antigen Discovery for Innovative Cancer Immunotherapies in HCC: from Bench
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06905262
-
-SUMMARY:
-
-
-## NCT05413291
-Natural History Protocol for Movement Disorders
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05413291
 
 SUMMARY:
 
@@ -705,15 +426,6 @@ Link: https://clinicaltrials.gov/study/NCT07171034
 SUMMARY:
 
 
-## NCT06468332
-Development of Artificial Intelligence-based Multiplex Network for Individualized Risk Stratification of Prostate Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06468332
-
-SUMMARY:
-
-
 ## NCT06902194
 Mucosal Surveillance and Immunology of Respiratory Pathogens in South African Children Post the COVID-19 Pandemic
 
@@ -733,59 +445,11 @@ Link: https://clinicaltrials.gov/study/NCT07156916
 SUMMARY:
 
 
-## NCT05851287
-The Proactive Ophthalmic Examination Cohort of Older Adults
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05851287
-
-SUMMARY:
-
-
-## NCT05476263
-Non-interventional, Observational, Prospective, Multicentre Study in a Routine Clinical Care Setting Using a Marketed Medical Device in Line With the Corresponding IFU in the Intended Patient Population
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05476263
-
-SUMMARY:
-
-
-## NCT07520084
-Predictors of Climate Change Health Literacy in Older Individuals
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07520084
-
-SUMMARY:
-
-
 ## NCT06772038
 Dynamic Assessment of Fluid Responsiveness and Venous Congestion: Evolution of the VExUS Score During Volume Expansion
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06772038
-
-SUMMARY:
-
-
-## NCT05802264
-A 3-part Study of ABCI: a Randomized, Double-blind, Placebo-controlled, Single-ascending Dose Phase 1a Study in Healthy Volunteers (Part A), a Randomized, Double-blind, Placebo-controlled, 14- and 28-day Multiple-ascending Dose Phase 1a Study in Healthy Volunteers (Part B), and a 28-day Open-Label Phase 1b Study in Subjects with Cystic Fibrosis (Part C)
-
-Intervention: : ABCI — Subjects will receive ABCI via oral inhalation
-: Placebo — Subjects will receive ABCI via oral inhalation
-Link: https://clinicaltrials.gov/study/NCT05802264
-
-SUMMARY:
-
-
-## NCT06050603
-Spatiotemporally Precise Neuromodulation by Transcranial Magnetic Stimulation Guided by Multimodal Neuroimaging
-
-Intervention: : TMS — The target locations of TMS will be cortical regions defined by either anatomical landmarks or functional regions derived from the individual's functional and structural MRI for Aim 1. TMS target locations for Aim 2 and 3 are determined by Aim 1's results. These TMS target regions will be guided by a navigation system.
-
-TMS will be parametrically varied with combinations of pulse strength and frequencies based on experimental conditions. TMS strength will be referred to the resting motor threshold (rMT), which will be determined independently for each participant. TMS pulses will be delivered at fixed time instants for Aim 2 and at time instants based on the phase of oscillatory neural activity for Aim 3.
-Link: https://clinicaltrials.gov/study/NCT06050603
 
 SUMMARY:
 

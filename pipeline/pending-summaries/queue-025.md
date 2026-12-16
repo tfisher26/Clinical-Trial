@@ -542,15 +542,6 @@ Link: https://clinicaltrials.gov/study/NCT07440485
 SUMMARY:
 
 
-## NCT07394816
-The Effect of Ultrasound-Guided Fascial Plane Blocks on Postoperative Pulmonary Complications in Patients Undergoing Major Abdominal Surgery: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07394816
-
-SUMMARY:
-
-
 ## NCT06975111
 Focusing on the Menopausal Transition to Improve Mid-Life Women's Health
 
@@ -667,15 +658,6 @@ Validation of the French Version of the Informal Caregiver Burden Assessment Que
 
 Intervention: : questionnaire — Caregivers must reply to the French version of the QASCI questionnaire, the ZBI (Zarit Burden Interview) questionnaire, HADS (Hospital Anxiety and Depression Scale), and WHOQOL-Bref (World Health Organization Quality of Life Instrument - Short Form). After 15 days, they wil reply to the French version of the QASCI questionnaire (to asse the reliability).
 Link: https://clinicaltrials.gov/study/NCT06652204
-
-SUMMARY:
-
-
-## NCT06389019
-Whole-slide Image and CT Radiomics Based Deep Learning System for Prognostication Prediction in Bladder Cancer
-
-Intervention: : Deep learning system for prognostication prediction in bladder cancer — develop and validate a deep learning system for prognostication prediction in bladder cancer based on CT radiomics and whole slide images.
-Link: https://clinicaltrials.gov/study/NCT06389019
 
 SUMMARY:
 

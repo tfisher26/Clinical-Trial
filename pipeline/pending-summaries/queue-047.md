@@ -9449,14 +9449,6 @@ Link: https://clinicaltrials.gov/study/NCT06894043
 
 SUMMARY:
 
-## NCT06894082
-COOPERATION BETWEEN THE MEDICAL ELECTRORADIOLOGY MANIPULATOR (MEM) AND THE RADIOLOGIST IN TUMOR IMAGING ASSESSMENTS: CIMER-IPC 2023-030
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06894082
-
-SUMMARY:
-
 ## NCT06894199
 Work2Prevent Plus: Structural Intervention to Promote HIV Care in Black Sexual Minority Men
 
@@ -9534,14 +9526,6 @@ An Exploratory, Non-Randomized, Controlled Study of the Effect of Rabbit Anti-Hu
 
 Intervention: : Rabbit Anti-Human T-Lymphocyte Immunoglobulin (ATLG) — Patients in the ATLG arm receive ATLG instead of ATG as part of the routine conditioning regimen before allo-HSCT; ATLG is given intravenously by infusion for 4 consecutive days, after which they undergo routine transplantation.
 Link: https://clinicaltrials.gov/study/NCT06895538
-
-SUMMARY:
-
-## NCT06895590
-The HIgh-fidelity Hydraulic couPling Upper-arm Cuff Assessment of Limits, Safety, and Effectiveness (HIPULSE) Trial
-
-Intervention: : Philips Advanced Monitoring Cuff (i.e. AMC) — Investigational, non-invasive upper arm cuff
-Link: https://clinicaltrials.gov/study/NCT06895590
 
 SUMMARY:
 
@@ -12264,15 +12248,6 @@ Electronic Symptom Monitoring of Patient-Reported Outcomes Among Patients With H
 
 Intervention: : Digitized patient-reported outcomes — Patients fill out the PRO scale regularly online through a specific cell phone program or website, which intelligently analyzes the patient's physical condition, gives symptom management recommendations (which are based on clinical guidelines and expert consensus, and are updated monthly by oncology clinical experts during the study period), and sends alerts to clinical caregivers when the scale scores are abnormal.
 Link: https://clinicaltrials.gov/study/NCT06938945
-
-SUMMARY:
-
-## NCT06939153
-Effects of Age, Sex and Isometric Exercise on Ventricular-Vascular Interactions During Cardiac Unloading
-
-Intervention: : LBNP — Participants will be exposed to a lower body negative pressure chamber protocol consisting of 5-min stages in the order of 20, -30, -40 and -50 mmHg.
-: LBNP + Isometric handgrip exercise — Participants will undergo 5-minute stages of LBNP at -20, -30, -40, and -50 mmHg in sequence. During the -30, -40, and -50 mmHg stages, they will perform a 2-minute isometric handgrip exercise, starting at the third minute and sustaining it for the remaining duration.
-Link: https://clinicaltrials.gov/study/NCT06939153
 
 SUMMARY:
 

@@ -130,16 +130,6 @@ Link: https://clinicaltrials.gov/study/NCT06531863
 SUMMARY:
 
 
-## NCT04604522
-Evaluating Clonogenic Epithelial Cell Populations in Patients With Bronchiolitis Obliterans Syndrome
-
-Intervention: : Biospecimen Collection — Undergo collection of blood, airway brushings.
-: Medical Chart Review — Patients' medical records are reviewed
-Link: https://clinicaltrials.gov/study/NCT04604522
-
-SUMMARY:
-
-
 ## NCT07754500
 Measurement and Imaging Capability of a Novel Medical Imaging Method, Ultrasound Optical Tomography, Based on Ultrasound and Laser Light in Human Tissue
 
@@ -1153,16 +1143,6 @@ Link: https://clinicaltrials.gov/study/NCT06840977
 SUMMARY:
 
 
-## NCT05655494
-Precision Clinical Trial Recruitment to Promote Cancer Health Equity Across Florida
-
-Intervention: : Stand-alone Research Portal — The standard of care condition will include a portal that provides patients with access to existing online cancer clinical trial resources in one location. This includes links to pages with basic information about cancer clinical trials, ongoing studies, enrollment opportunities for existing institutional research registries, and contact information for study coordinators.
-: Portal with Virtual Community Health Educator (vCHE) — The virtual community health educator condition will provide all information in standard of care with the addition of a virtual community health educator. Patients will have the opportunity to choose which virtual community health educator will provide digital navigation. The choices will include at least four English-speaking and four Spanish-speaking virtual community health educators representing different genders and racial/ethnic backgrounds.
-Link: https://clinicaltrials.gov/study/NCT05655494
-
-SUMMARY:
-
-
 ## NCT05167487
 Retrospective Observational Study of Resectable Stage IIIA Non-small Cell Lung Cancer Patients: Pathological Response After Neoadjuvant Treatment and Patient Outcomes
 
@@ -1213,17 +1193,6 @@ Gender Related Differences in the Acute Effects of Delta-9-Tetrahydrocannabinol 
 Intervention: : Inhaled THC — 4 mg inhaled THC
 : Placebo — Inhaled placebo (no active cannabinoids)
 Link: https://clinicaltrials.gov/study/NCT04704271
-
-SUMMARY:
-
-
-## NCT06450301
-Is Thin Endometrial Lining Associated with Senescent Endometrial Cells
-
-Intervention: : Endometrial Biopsy — An endometrial biopsy is the removal of a small piece of tissue from the endometrium, which is the lining of the uterus. Endometrial biopsies are commonly done to check for the window of implantation, to determine ovulation or for enhancing implantation (procedure called endometrial scratching). For this purpose, we will use a "Pipelle" catheter. This procedure is very common in gynecologic practice and
-
-generally considered safe. In most of the cases this procedure is indicated for evaluation of irregular vaginal bleeding, vaginal bleeding in post-menopausal women and for infertility related problems (recurrent implantation failures for example).
-Link: https://clinicaltrials.gov/study/NCT06450301
 
 SUMMARY:
 
@@ -1388,15 +1357,6 @@ Link: https://clinicaltrials.gov/study/NCT06776094
 SUMMARY:
 
 
-## NCT04792463
-Frequency and Clinical Phenotype of BAP1 Hereditary Predisposition Syndrome
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04792463
-
-SUMMARY:
-
-
 ## NCT06774365
 CARdiac Imaging and BIomarkers in the Diagnosis of Antibody Mediated Rejection in Heart Transplantation
 
@@ -1430,16 +1390,6 @@ Virtual Intervention Targeting Distress in College Students: A Pilot Study
 Intervention: : Virtual Sequential Emotional Processing Task — A 20-minute interactive session delivered 3 times over a one week period.
 : Virtual Control Task — A time-matched (ie., 20 minute) interactive session delivered 3 times over a one week period.
 Link: https://clinicaltrials.gov/study/NCT06888141
-
-SUMMARY:
-
-
-## NCT05550194
-VZV in the Enteric Nervous System: Pathogenesis and Consequences
-
-Intervention: : ValACYclovir 1000 MG — Valacyclcovir is a targeted anti-viral for varicella zoster virus (VZV).
-: Shingrix — Vaccine indicated for prevention of herpes zoster
-Link: https://clinicaltrials.gov/study/NCT05550194
 
 SUMMARY:
 
@@ -1675,15 +1625,6 @@ Intervention: : Kidney biopsy — Patient refered to kidney biopsy independent o
 : Urinary extracellular vesicle testing — Urinary extracellular vesicles will be isolated and tested for complement activation and other markers of kidney disease
 : Autoimmunity in plasma — Expected autoimmunity in plasma isolated from blood samples
 Link: https://clinicaltrials.gov/study/NCT06642402
-
-SUMMARY:
-
-
-## NCT07416201
-Natural History of Dysregulation and Aging of the Immune System in People With Trisomy 21 With and Without Thymectomy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07416201
 
 SUMMARY:
 

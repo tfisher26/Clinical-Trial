@@ -2,48 +2,11 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT05239858
-International Wilson's Disease Patient Registry (iWilson Registry)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05239858
-
-SUMMARY:
-
-
 ## NCT07141043
 New Directions and Perspectives in the Assessment of Mineral and Bone Disorders in Kidney Transplant Recipients
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07141043
-
-SUMMARY:
-
-
-## NCT05152238
-Multicenter National ITP Registry and Accompanying Biospecimen Collection
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05152238
-
-SUMMARY:
-
-
-## NCT07570472
-The Effect of CBD on Sleep Quality Following Late Evening Exercise
-
-Intervention: : Cannabidiol or placebo — participants receive 2 x 200mg CBD or placebo
-: late evening exercise — Participants perform a late evening high-intensity interval training (HIIT) ending 1 hour prior to sleep
-Link: https://clinicaltrials.gov/study/NCT07570472
-
-SUMMARY:
-
-
-## NCT06476795
-The Influence of Chardonnay Marc Intake on Gut and Cardiometabolic Health
-
-Intervention: : Chardonnay Marc — Food product made from Chardonnay wine grapes
-Link: https://clinicaltrials.gov/study/NCT06476795
 
 SUMMARY:
 
@@ -66,83 +29,11 @@ Link: https://clinicaltrials.gov/study/NCT06815081
 SUMMARY:
 
 
-## NCT06291597
-VapALERT: A Prospective, Exploratory and Adaptive Cohort Study to Identify Symptomatic and Asymptomatic Pulmonary and Cardiovascular Effects of Vaping
-
-Intervention: : Vaping — Participants use their vaping products at their own discretion and their intake is monitored via questionnaires.
-Link: https://clinicaltrials.gov/study/NCT06291597
-
-SUMMARY:
-
-
 ## NCT07009392
 Microbiological Molecular Profile of the Knee Joint During Primary Reconstruction or Revision Surgery of the ACL
 
 Intervention: : NGS Analysis — NGS (Next Generation Sequencing) analysis is performed on tissue from ACL
 Link: https://clinicaltrials.gov/study/NCT07009392
-
-SUMMARY:
-
-
-## NCT07439159
-Early Transthoracic Echocardiographic Predictors of Recurrent Hospitalization and Survival in Patients Hospitalized Due to Decompensated Heart Failure
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07439159
-
-SUMMARY:
-
-
-## NCT06352671
-Prospective Long-Term Outcomes of a Standardized Ross Procedure
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06352671
-
-SUMMARY:
-
-
-## NCT06202404
-Predicting Tumor Metastasis by Employing a Target Organ/Primary Lesion Fusion Radiomics Model: a Prospective Observational Trial
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06202404
-
-SUMMARY:
-
-
-## NCT05794789
-"We Are an Active Family": Promoting Child Physical Activity Through Social Identity Formation in the Family System
-
-Intervention: : Social Identity — This group will receive the same content as the education+planning as well as two additional sessions. This includes short overviews of the benefits of PA as a family, brainstorming how a family can each assist each other in PA, and an activity for developing a family PA action plan. Behavior change techniques such as identity salience, identity similarity, and identity fit and contrast are included in the coaching session include. This will be supplemented by an organization of fun family PA roles for all members (e.g., activity planner, goal setter, supporter, etc.) to instill involvement as well as items (creation of a family PA t-shirt, family PA photos and display, etc.) to instill distinctiveness, which is a central feature of a social identity. Worksheets and discussion will be included. The second session will involve only the parent(s) to focus on parental support identity and the content is based on the behavior change principles of self-identity theory.
-Link: https://clinicaltrials.gov/study/NCT05794789
-
-SUMMARY:
-
-
-## NCT06124261
-Androgens and Nonalcoholic Fatty Liver Disease (NAFLD) In Reproductive-Aged Women With and Without Polycystic Ovary Syndrome (PCOS)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06124261
-
-SUMMARY:
-
-
-## NCT06418165
-Vienna Hypothermic Oxygenated Machine Perfusion for Liver Transplantation Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06418165
-
-SUMMARY:
-
-
-## NCT06410157
-Cardiac-Control Affecting Learning Through Mindfulness (CALM)
-
-Intervention: : Daily practice — Participants will be asked to undergo daily mindfulness practice while regulating (either increase or decrease) heart rate oscillation.
-Link: https://clinicaltrials.gov/study/NCT06410157
 
 SUMMARY:
 
@@ -156,40 +47,11 @@ Link: https://clinicaltrials.gov/study/NCT06958029
 SUMMARY:
 
 
-## NCT07493837
-Effects of Inspiratory Muscle Training on Performance in Young Swimmers: a Comparison of Land- and Water-based Applications
-
-Intervention: : Land-Based Inspiratory Muscle Training — Participants allocated to this group will perform inspiratory muscle training on land using a PowerBreathe device in addition to their regular swimming and land-based training routines. The intervention will be performed 5 days per week for 4 weeks, with 2 sets of 30 breaths at an intensity of 40% of maximal inspiratory pressure. The training load will be progressively increased weekly.
-: Swimming-Based Inspiratory Muscle Training — Participants allocated to this group will perform inspiratory muscle training during the warm-up period of pool training while swimming on their back using a PowerBreathe device, in addition to their regular swimming and land-based training routines. The intervention will be performed 5 days per week for 4 weeks, with a total of 60 controlled breaths. The training load will be progressively increased weekly.
-: Water-Based Static Inspiratory Muscle Training — Participants allocated to this group will perform inspiratory muscle training in water in a static position, with the body immersed up to the neck and the head above water, while the feet are supported against the pool wall. The intervention will be performed using a PowerBreathe device in addition to regular swimming and land-based training routines, 5 days per week for 4 weeks, with 2 sets of 30 breaths at an intensity of 40% of maximal inspiratory pressure. The training load will be progressively increased weekly.
-Link: https://clinicaltrials.gov/study/NCT07493837
-
-SUMMARY:
-
-
-## NCT04746066
-Observational Study Multicentric Phamacological no Profit for the Treatment of Patients With Hemoglobinopathies and Rare Inherited Anemia Affected by Covid 19
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04746066
-
-SUMMARY:
-
-
 ## NCT06925178
 Multi-Modality Imaging Standard Cohort Of Cerebrovascular Disease
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06925178
-
-SUMMARY:
-
-
-## NCT05616312
-Validating a "Teach-back" Protocol to Improve Recall in Orthopedic Trauma Patients
-
-Intervention: : Educational Teach Back — Patients will receive teach-back education while they fill out questionnaires.
-Link: https://clinicaltrials.gov/study/NCT05616312
 
 SUMMARY:
 
@@ -200,16 +62,6 @@ Perfectionism and Daily Stress, Coping, and Well-Being: Testing an Explanatory F
 Intervention: : Perfectionism and Coping Processes Model - Explanatory Feedback Intervention (PCPM-EFI) — The PCPM-EFI provides individualized explanatory feedback of daily diary data demonstrating how stress and coping processes for each participant trigger and maintain their negative and positive mood. The feedback consists of five separate modules: (a) how changes in perceived criticism, self-blame, perceived control, avoidant coping, and event stress are connected to increases negative affect; (b) how changes in perceived social support, positive reinterpretation, perceived control, avoidant coping, and problem-focused coping are linked to increases in positive affect; (c) how self-critical perfectionism and maladaptive stress and coping tendencies explain enduring mood problems; (d) how healthy striving, adaptive appraisal, and coping tendencies can identify personal strengths; and, most important, (e) what the person needs to do to manage and improve his or her mood.
 : Perfectionism and Emotion Regulation Processes Model - Explanatory Feedback Intervention (PERPM-EFI) — The PERPM-EFI provides individualized explanatory feedback of daily diary data demonstrating how stress and emotion regulation processes for each participant trigger and maintain their negative and positive mood. The feedback consists of five separate modules: (a) how changes in event stress, mindfulness, self-compassion, experiential avoidance, and rumination are connected to increases in negative affect, (b) how changes in event stress, mindfulness, reappraisal, self-compassion, and experiential avoidance are linked to increases in positive affect, (c) how self-critical perfectionism and maladaptive stress and emotion regulation tendencies explain enduring mood problems, (d) how healthy striving, adaptive appraisal, and emotion regulation tendencies can identify personal strengths, and, most important, (e) what the person needs to do to manage and improve his or her mood.
 Link: https://clinicaltrials.gov/study/NCT06625151
-
-SUMMARY:
-
-
-## NCT07462247
-Establishment of Image Database for Early Upper Gastrointestinal Cancer, Precancerous Lesions, and Precancerous Conditions
-
-Intervention: : magnetically-controlled capsule endoscopy, esophagogastroduodenoscopy, CT scan — Magnetically-controlled capsule endoscopy (MCE) images, esophagogastroduodenoscopy (EGD) images, and CT images for early upper gastrointestinal cancer, precancerous lesions, and precancerous conditions
-: ESD, biopsy — ESD or biopsy for histopathology results
-Link: https://clinicaltrials.gov/study/NCT07462247
 
 SUMMARY:
 
@@ -599,15 +451,6 @@ Link: https://clinicaltrials.gov/study/NCT05488457
 SUMMARY:
 
 
-## NCT05977621
-Acquisition of Trans-Rectal Ultrasound [TRUS] Images of the Female Pelvis for Real-Time MRI-US Fusion Based Needle Tracking for Image-Guided Brachytherapy: A Pre-feasibility Study
-
-Intervention: : Transrectal ultrasound (TRUS) — Transrectal ultrasound (TRUS) images of the female pelvis
-Link: https://clinicaltrials.gov/study/NCT05977621
-
-SUMMARY:
-
-
 ## NCT06732843
 Does Recombinant FSH (rFSH, i.g. Gonal F®) as Compared to Human Menopausal Gonadotrophin (hMG) Affect Telomere Length of Cumulus Cells During Antral Follicle Growth and Impact Blastocyst Status?
 
@@ -705,15 +548,6 @@ Fractional exhaled nitric oxide (FeNO) measurement. High-resolution computed tom
 
 Data on exacerbation history, comorbidities, and current medications will also be collected.
 Link: https://clinicaltrials.gov/study/NCT07472738
-
-SUMMARY:
-
-
-## NCT06367725
-Pharmacokinetics of Dexamethasone in Childhood ALL and Reduction in Bone Mineral Density
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06367725
 
 SUMMARY:
 
@@ -1145,15 +979,6 @@ Link: https://clinicaltrials.gov/study/NCT06635954
 SUMMARY:
 
 
-## NCT07491198
-Effect of Steep Trendelenburg Position and Pneumoperitoneum on Optic Nerve Sheath Diameter in Robot-Assisted Laparoscopic Radical Prostatectomy: A Prospective Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07491198
-
-SUMMARY:
-
-
 ## NCT05933954
 Double-blind Randomized Controlled Study of the Effects of 5G Radiation on Skin
 
@@ -1349,34 +1174,11 @@ Link: https://clinicaltrials.gov/study/NCT06324604
 SUMMARY:
 
 
-## NCT07525544
-A Multi-part, Phase 1, First-Time-in-Human Study to Investigate Safety, Tolerability, and PK of VH4770359 in Healthy Participants
-
-Intervention: : VH4770359 — Participants will receive the assigned dose formulation of VH4770359 orally.
-: Placebo — Participants will receive placebo to match the VH4770359 dose formulation.
-: Midazolam — Participants receive 2 mg Midazolam on Days -1, Day 1 and Day 14.
-Link: https://clinicaltrials.gov/study/NCT07525544
-
-SUMMARY:
-
-
 ## NCT06720844
 Idiopathic Central Precocious Puberty and Associated Neurodevelopmental Syndromes and Pathologies: Evaluation of Frequency and Comparison of Diagnostic and Developmental Characteristics
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06720844
-
-SUMMARY:
-
-
-## NCT04832009
-Reversing Glucose and Lipid-mediated Vascular Dysfunction (REGAL)
-
-Intervention: : Dextrose 20 % in 500 ML Injection — Dextrose (20% intravenous solution) will be obtained from the Investigational Pharmacy located in the KU Clinical Research Center where studies take place. After fasting for at least 8 hours, dextrose will be administered via antecubital vein at a standard rate of 4 mg/kg/min for 2 hours.
-: Intralipid — Intralipid ® 20% will be obtained from the Investigational Pharmacy located in the KU Clinical Research Center where studies take place. After fasting for at least 8 hours, Intralipid ® 20% will be administered via antecubital vein at 0.75 mL/min for 2 hours Increases in circulating markers of oxidative stress peak within 2 hours of Intralipid ® 20% infusion in healthy adults (42). An initial heparin bolus of 1000 UL followed by 200 U/hr infusion will be included to activate endothelial lipoprotein lipase and accelerate hydrolysis of fatty acids.
-: Saline — Saline will be obtained from the Investigational Pharmacy located in the KU Clinical Research Center where studies take place. Will be administered via antecubital vein at 75 to 150 mL/hour for 2 hours.
-: Ascorbic acid — (ASCOR) will be obtained from the KU Investigational Pharmacy located in the KU Clinical Research Center where studies will take place. A priming bolus of 0.06 g ascorbic acid/kg fat free mass (FFM) dissolved in 100 mL of saline will be infused intravenously at 5 mL/min for 20 minutes, followed immediately by a "drip-infusion" of 0.02 g/kg FFM dissolved in 30 mL of saline administered over 2 hours at 0.5 mL/min. The KU Investigational Pharmacy will randomize ascorbic acid or placebo (saline) for each participant.
-Link: https://clinicaltrials.gov/study/NCT04832009
 
 SUMMARY:
 
@@ -1557,15 +1359,6 @@ Follow-up of MACE in Patients Treated With Drug-eluting Balloons Between 2010 an
 
 Intervention: : DEB — Use of DEB to treat coronary lesions
 Link: https://clinicaltrials.gov/study/NCT06972225
-
-SUMMARY:
-
-
-## NCT05687149
-Defining the Natural History of Squamous Cell Carcinoma in Fanconi Anemia
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05687149
 
 SUMMARY:
 

@@ -449,16 +449,6 @@ Link: https://clinicaltrials.gov/study/NCT05271214
 SUMMARY:
 
 
-## NCT07547566
-Immediate and Short-term Effects of TECAR Therapy and Cycle Ergometer on Recovery After Fatigue in Young Athletes: a Randomized Controlled Trial
-
-Intervention: : Tecar therapy (capacitive mode) — TECAR is applied using capacitive radiofrequency energy for 20 minutes following a standardized fatigue protocol. The intervention is delivered using capacitive mode only, combining manual mobile application and fixed automatic application over the quadriceps region to promote recovery after exercise-induced fatigue.
-: Active recovery using cycle ergometer — Active recovery consists of continuous cycling on a cycle ergometer for 20 minutes at low intensity, not exceeding 2-3 on a 0-10 rating of perceived exertion scale. This intervention is performed after a standardized fatigue protocol and reflects common recovery practices in athletic settings.
-Link: https://clinicaltrials.gov/study/NCT07547566
-
-SUMMARY:
-
-
 ## NCT06341231
 Personalized Anticoagulant Therapy for Pulmonary Thromboembolism in Specific Populations With Older Age, Renal Insufficiency or Co-existing Malignancy
 
@@ -690,15 +680,6 @@ Link: https://clinicaltrials.gov/study/NCT06598982
 SUMMARY:
 
 
-## NCT07508007
-Lp(a)CCELERATE: Impact of Implementation Strategies on Lp(a) Testing in Secondary Care Settings
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07508007
-
-SUMMARY:
-
-
 ## NCT07276061
 Outpatient Total Knee Prosthesis, Comparison of Postoperative Recovery Versus Conventional Hospitalization: a Retrospective, Single-center, Observational, Comparative Study of Superiority
 
@@ -857,15 +838,6 @@ Link: https://clinicaltrials.gov/study/NCT07439640
 SUMMARY:
 
 
-## NCT06340152
-Multi-Omics for Maternal Health After Preeclampsia
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06340152
-
-SUMMARY:
-
-
 ## NCT06822062
 The Effect of Chitin and Ascorbic Acid on Dietary Iron Absorption From Tenebrio Molitor Larvae in Young Women.
 
@@ -926,18 +898,6 @@ Link: https://clinicaltrials.gov/study/NCT05046002
 SUMMARY:
 
 
-## NCT07616934
-A Phase 1, First-in-Human, Randomized, Double-Blind, Placebo-Controlled, Dose-Escalation Study to Evaluate the Safety, Tolerability, and Immunogenicity of VAX-A1 in Healthy Young Adults
-
-Intervention: : Placebo — 0.5mL of placebo (normal saline) will be administered into the deltoid muscle
-: VAX-A1 Low — 0.5mL of the low dose VAX-A1 will be administered into the deltoid muscle
-: VAX-A1 Mid — 0.5mL of the mid dose VAX-A1 will be administered into the deltoid muscle
-: VAX-A1 High — 0.5mL of the high dose VAX-A1 will be administered into the deltoid muscle
-Link: https://clinicaltrials.gov/study/NCT07616934
-
-SUMMARY:
-
-
 ## NCT07592975
 'GutFood' - Effect of a Food Intervention With a Prebiotic Alone or Combined With B-vitamins on Gut Microbiota Diversity, Inflammation and Mental Health Outcomes in Older Adults
 
@@ -979,16 +939,6 @@ Link: https://clinicaltrials.gov/study/NCT06829563
 SUMMARY:
 
 
-## NCT05283265
-Neurophysiological Mechanisms of Language Comprehension
-
-Intervention: : Sentence Type — Subjects read different types of sentences (object-relative, subject -relative and control sentences) to observe how that sentence affects their intracranially recorded neural activity.
-: Direct brain stimulation — On some trials the investigators will apply intracranial electrical current through the electrodes implanted in the participants and observe the effect this has on their behavior (which picture they choose at the end of the trial) and the effect this has on their neural activity that the investigators record simultaneously through-out the experiment.
-Link: https://clinicaltrials.gov/study/NCT05283265
-
-SUMMARY:
-
-
 ## NCT06771960
 Association Between Residual Viable Tumor and Prognosis After Neoadjuvant Targeted Therapy in EGFR-Mutated Non-small Cell Lung Cancer
 
@@ -1013,16 +963,6 @@ What Works to Prevent Violence Against Women and Girls: Impact at Scale: A Clust
 Intervention: : SASA! Together — SASA! Together is an evidence-based community mobilisation approach
 : MO — MO is a family-based, women's economic and social empowerment approach.
 Link: https://clinicaltrials.gov/study/NCT07502183
-
-SUMMARY:
-
-
-## NCT06085183
-An Open-Label, Randomized, Parallel Group Study to Investigate the Influence of Renal Impairment on the Efficacy and Safety of Two Doses of Bludigo™ When Used as an Aid in the Determination of Ureteral Patency
-
-Intervention: : Saline Injection 0.9% — Placebo
-: Indigotindisulfonate sodium 0.8% — Experimental contrast dye that is commonly used as a visualization aid in pelvic and abdominal surgeries and for various diagnostic procedures in medical practice.
-Link: https://clinicaltrials.gov/study/NCT06085183
 
 SUMMARY:
 
@@ -1501,16 +1441,6 @@ Efficacy and Safety of Obinutuzumab in Combination With Lenalidomide in Patients
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05846763
-
-SUMMARY:
-
-
-## NCT07615777
-A Pilot Study Investigating the Effects of a Nutritional Supplement on Physiological and Metabolic Markers in 38-55-year-old Females
-
-Intervention: : Nutritional Supplement — Nutritional Supplement (myo-inositol, berberine, cinnamon, chromium) composed of 4 natural bioactives extracted from plants, including fruits, roots, barks, and grains.
-: Placebo — Placebo: Maltodextrin
-Link: https://clinicaltrials.gov/study/NCT07615777
 
 SUMMARY:
 

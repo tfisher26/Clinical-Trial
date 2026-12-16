@@ -2,67 +2,11 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT06376097
-Implementation of a Lung Cancer Screening Program in a Public Service, Using Low-dose Tomography and Metabolomics Evaluation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06376097
-
-SUMMARY:
-
-
-## NCT05266976
-Anabolic Versus Catabolic Skeletal Effects of Endurance or Resistance Exercise in Older Veterans
-
-Intervention: : 10 Weeks of Supervised Resistance Exercise Training — Participants will be randomized to complete 10 weeks of either resistance (weight lifting, hopping) supervised exercise. Exercise will be 3x per week for 1 hour each session. There are a total of 30 exercise sessions.
-: 10 Weeks of Supervised Endurance Exercise Training — Participants will be randomized to complete 10 weeks of endurance (stationary cycling) supervised exercise. Exercise will be 3x per week for 1 hour each session. There are a total of 30 exercise sessions.
-Link: https://clinicaltrials.gov/study/NCT05266976
-
-SUMMARY:
-
-
 ## NCT07102030
 Subgrouping SLE - a New Approach to Understand the Pathogenesis and Improve Treatment
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07102030
-
-SUMMARY:
-
-
-## NCT05546307
-Randomized, Single-blind Study Evaluating the Interest of Prior Relaxation on the Quality of the Recordings of the SomatoSensory Evoked Potentials
-
-Intervention: : SSEP — Every patient presenting for a SSEP will be offered to participate to the study. If accepted, a randomization will determine whether the examination will be preceded by a relaxation session (Relax Group) or not (control group)
-: relaxation session — The relaxation session will be performed by one of the 5 nurses trained in relaxation
-Link: https://clinicaltrials.gov/study/NCT05546307
-
-SUMMARY:
-
-
-## NCT07635316
-Treatment Patterns and Outcomes in GEP NET: A Retrospective Observational Cohort Study (PRIME Initiative)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07635316
-
-SUMMARY:
-
-
-## NCT06435819
-Advancing Medical Illustration in Patient Education Materials: From Art to Science. Study 2: ECA-enhanced Document Explanation RCT
-
-Intervention: : Embodied Conversational Agent (ECA) — A computer-animated character that can explain a medical illustration to laypersons.
-Link: https://clinicaltrials.gov/study/NCT06435819
-
-SUMMARY:
-
-
-## NCT05231135
-Characteristics, Treatment and Outcomes of HIV-infected Patients With Malignant Lymphoma: A Registry Study of the European Hematology Association (EHA) Lymphoma Group
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05231135
 
 SUMMARY:
 
@@ -77,33 +21,6 @@ Link: https://clinicaltrials.gov/study/NCT06849817
 SUMMARY:
 
 
-## NCT05736627
-Learning Effect of Onsite vs. Online Education in a Medical Context
-
-Intervention: : Online — Online research course delivered live digitally at a distance.
-Link: https://clinicaltrials.gov/study/NCT05736627
-
-SUMMARY:
-
-
-## NCT05544266
-Rare and Atypical Diabetes Network
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05544266
-
-SUMMARY:
-
-
-## NCT05512169
-Molecular and Pharmacogenetic Marker Evaluation in Relation to the Toxicity and Clinical Response of Acute Lymphoblastic Leukemia Treatment in Indian Children (MPGx-INDALL)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05512169
-
-SUMMARY:
-
-
 ## NCT06898307
 Utility of Gene Test Analysis for Diagnosis, Prognosis and Treatment of Patients With Genetic Arrhythmic Heart Disease: the ARRHYTHMIC GENE-HEART
 
@@ -113,39 +30,11 @@ Link: https://clinicaltrials.gov/study/NCT06898307
 SUMMARY:
 
 
-## NCT04867915
-Observational Study on the Diagnosis and Management of Chronic Lymphocytic Leukemia (CLL) in Italy by Gruppo Italiano Malattie EMatologiche Dell'Adulto (GIMEMA)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04867915
-
-SUMMARY:
-
-
-## NCT04755101
-Cardio-Neuromodulation in Humans, 3th Study
-
-Intervention: : EPS, electro-anatomical mapping, ARGP ablation, and pharmacological evaluation. — EPS and electro-anatomical mapping of the right atrium and the surrounding veins. A target line (TL) is traced at the posteroseptal side of the junction, between the right atrium and superior vena cava, facing the mid and caudal parts of the right superior pulmonary vein antrum on the right heart cavities on a CT image imported into the CARTO system. This map will be carefully merged with the CT image and the TL will be visible. Sequential ablations will be delivered along theTL until the procedure endpoint is reached. Pharmacological evaluation.
-: EPS, electro-anatomical mapping, and pharmacological evaluation. — EPS and electro-anatomical mapping of the right atrium and the surrounding veins. A target line (TL) is traced at the posteroseptal side of the junction, between the right atrium and superior vena cava, facing the mid and caudal parts of the right superior pulmonary vein antrum on the right heart cavities on a CT image imported into the CARTO system. This map will be carefully merged with the CT image and the TL will be visible. No ablation is performed (sham). Pharmacological evaluation.
-Link: https://clinicaltrials.gov/study/NCT04755101
-
-SUMMARY:
-
-
 ## NCT06280677
 An Observational Study to Evaluate the Expression Profiles of Oocyte-potency-related Genes in Cumulus Cells of Women Treated With Human Recombinant FSH (Hr-FSH)and Triggered With GnRH Agonist in an Oocyte Donation Program
 
 Intervention: : AURORA-Donor — Explorative study of cumulus cells gene expression in relation to the oocyte competence for good quality blastocyst formation and predictive for clinical pregnancy.
 Link: https://clinicaltrials.gov/study/NCT06280677
-
-SUMMARY:
-
-
-## NCT05218460
-Evaluation of Methodological and Technical DEvelopmeNts to Improve the Quality and Comfort of Magnetic Resonance Imaging Exam on Voluntary Subjects
-
-Intervention: : MRI examination — All subjects (healthy and pathological subjects) will have an MRI examination with a component of the MRI system under development.
-Link: https://clinicaltrials.gov/study/NCT05218460
 
 SUMMARY:
 
@@ -197,108 +86,11 @@ Link: https://clinicaltrials.gov/study/NCT06782451
 SUMMARY:
 
 
-## NCT05916079
-Breastfeeding Failure: Influence of Smartphone Use and Distraction Factors
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05916079
-
-SUMMARY:
-
-
-## NCT05968417
-Investigation of the Activity of Novel Compounds for the Treatment of Myeloma and Mechanisms of Drug Resistance to Current Therapies
-
-Intervention: : Observational study - sample collection only. — No intervention - blood and/or bone marrow sample collection only
-Link: https://clinicaltrials.gov/study/NCT05968417
-
-SUMMARY:
-
-
-## NCT05927974
-Investigating Dynamic Interactions in Distributed Cognitive Control Networks
-
-Intervention: : Passive testing — Passive testing includes baseline recordings or behavioral tasks without stimulation. Examples include language tasks, cognitive, and motor tasks. Passive testing typically takes 30-60 minutes and does not require presence of an epileptologist as the tasks are of minimal or no risk.
-: Active testing — Active testing includes any study activity in which stimulation occurs. The most frequent paradigm consists of delivering small amounts of electrical stimulation through the implanted grid/strip/depth electrodes. This will be either continuous stimulation or patterned stimulation such as intermittent theta-burst . Stimulation will range between 1-8 mAmp. The duration of these pulses will last between 2-5 seconds.
-
-Subjects may be asked to rest quietly or to perform behavioral tasks during stimulation. Since there is a risk of evoking seizure activity with active testing, presence of an epileptologist is required. Active testing will only occur once the PI/staff has communicated with the epileptologist regarding safety, feasibility, and timing of active testing. Active testing will typically take 60-90 minutes and is only performed once patients are back on their anti-seizure medications.
-Link: https://clinicaltrials.gov/study/NCT05927974
-
-SUMMARY:
-
-
-## NCT06243783
-Impact of Acute Stress and Its Habituation on Brain Energy Metabolism
-
-Intervention: : Montreal Imaging Stress Test — In the Montreal Imaging Stress Test, participants are required to solve basic mathematical tasks, but the allowed reaction time is set lower than their average.
-Link: https://clinicaltrials.gov/study/NCT06243783
-
-SUMMARY:
-
-
 ## NCT06777056
 Artificial Intelligence in the Identification of Lung Contusions Through Chest Radiological Examination in Blunt Thoracic Trauma
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06777056
-
-SUMMARY:
-
-
-## NCT05556395
-Global Blood-Brain Barrier Disruption and Post-Stroke Cognitive Decline
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05556395
-
-SUMMARY:
-
-
-## NCT06495190
-Age-related Cognitive Changes: Effects of Combined Flavonoid Intake and Physical Exertion Mediated by the Gut Microbiome
-
-Intervention: : Blueberry — 50 g/d blueberry powder supplement
-: Walking — Five 45-min walking sessions per week
-: Placebo — 50 g/d placebo powder supplement
-: Stretching — Five 45-min stretching sessions per week
-Link: https://clinicaltrials.gov/study/NCT06495190
-
-SUMMARY:
-
-
-## NCT06471075
-Brief (i.e., <10 Minute) Behavioral Intervention for Pain
-
-Intervention: : Mindful Pain Management — The mindfulness intervention will involve a 2-minute introduction to mindfulness as a technique for pain management followed by a 5-minute, audio-guided, mindful breathing practice.
-: Pain Psychoeducation — In the pain psychoeducation intervention, participants will be provided timematched information about different pain management strategies (e.g., ice, rest) and accessible resources to promote overall well-being.
-Link: https://clinicaltrials.gov/study/NCT06471075
-
-SUMMARY:
-
-
-## NCT05441839
-UK Heart Failure With Preserved Ejection Fraction Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05441839
-
-SUMMARY:
-
-
-## NCT06183697
-Clinical Study for Multi-omics Database Construction of a Cohort of Healthy Korean Volunteers for Integrative Microbiome Analysis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06183697
-
-SUMMARY:
-
-
-## NCT05524597
-Writing About Experiences and Health in Older Adults II
-
-Intervention: : Writing Intervention — Participants will be asked to write about different kinds of experiences.
-Link: https://clinicaltrials.gov/study/NCT05524597
 
 SUMMARY:
 
@@ -373,48 +165,11 @@ Link: https://clinicaltrials.gov/study/NCT07394790
 SUMMARY:
 
 
-## NCT07531511
-SLC6A1-NDD Prospective Longitudinal Natural History Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07531511
-
-SUMMARY:
-
-
-## NCT05185492
-Multi-center Collaborative to Enhance Quality and Outcomes in the Management of Cardiogenic Shock
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05185492
-
-SUMMARY:
-
-
 ## NCT06786663
 Feasibility Study for the Generation of Organoids From Male Breast Tumors
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06786663
-
-SUMMARY:
-
-
-## NCT05774847
-Behavioral Evidence on the Modulators of Unconscious Processing in Decision-making
-
-Intervention: : No intervention — No intervention
-Link: https://clinicaltrials.gov/study/NCT05774847
-
-SUMMARY:
-
-
-## NCT06361550
-Effectiveness of a Nutritional Intervention in Improving the Mediterranean Diet in Older Adults
-
-Intervention: : VENREDI group — Practical seminars aimed at improving the Mediterranean diet, guided by researchers.
-: Health education — Health education on Mediterranean diet
-Link: https://clinicaltrials.gov/study/NCT06361550
 
 SUMMARY:
 
@@ -439,42 +194,6 @@ Link: https://clinicaltrials.gov/study/NCT06756542
 SUMMARY:
 
 
-## NCT04794296
-Recommendations for the Treatment of Children With Acute Lymphoblastic Leukemia in the GFAOP
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04794296
-
-SUMMARY:
-
-
-## NCT06489080
-Survival and cArdiovascular eVents in Patients With Acute Myocardial Infarction in Peking UNiversity First Hospital: A lonG-term Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06489080
-
-SUMMARY:
-
-
-## NCT07601022
-Clinical Utility of Quantitative Electrocardiography in Patients With Acute Heart Failure: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07601022
-
-SUMMARY:
-
-
-## NCT05702476
-Marfan Syndrome (MFS) and Facial Dysmorphism: Non-invasive 3D Assessment
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05702476
-
-SUMMARY:
-
-
 ## NCT06627283
 Effects of Respiratory Muscle Training on Tongue Muscle Function in Healthy Subjects, a Randomized Controlled Trial.
 
@@ -482,34 +201,6 @@ Intervention: : IMT — Description: A pressure threshold loading device will be
 : EMT — A pressure threshold loading device will be used: the POWERbreathe Ex1 EMT Medic (load range 10-90 cmH2O) or POWERbreathe Ex1 EMT MR (load range 35-175 cmH2O) depending on their baseline MEP measurement. Participants will be instructed to inhale quietly during normal tidal breathing through the training device and to perform rapid and deep exhalation against the external load. The first week, the resistance will be fixed at 30% of the baseline measured MEP. Participants will be instructed to increase the resistance by 10% of the baseline set resistance each week.
 : Sham — A pressure threshold loading device will be used: the POWERbreathe Ex1 EMT Medic or MR, but with the resistance mechanism inside removed and replaced by a plastic ball. The same instructions will be given as for the EMT group, except that there will be no or minimal resistance (less than 6 cmH2O). There will be no change in resistance over the weeks.
 Link: https://clinicaltrials.gov/study/NCT06627283
-
-SUMMARY:
-
-
-## NCT06508892
-Using Consumer-grade Wearable Devices for Fall Risk Evaluation and Alerts
-
-Intervention: : risk of fall — Gather information that will assist in determining risk of fall. The researchers will ask the subjects to perform several motor tests and study-related questionnaires.
-Link: https://clinicaltrials.gov/study/NCT06508892
-
-SUMMARY:
-
-
-## NCT05587036
-A Randomized, Triple-blind, Placebo-controlled Study on the Effect of Rifaximin on Psychobiological Functions in Healthy Men
-
-Intervention: : Rifaximin — Rifaximin oral tablet, 550 mg, twice daily, two-weeks
-: Placebo — Placebo oral tablet, twice daily, two-weeks
-Link: https://clinicaltrials.gov/study/NCT05587036
-
-SUMMARY:
-
-
-## NCT06377215
-Understanding Aided Speech Perception in Noise: Behavioral and Electrophysiological Measures
-
-Intervention: : Open-source master hearing aid — The investigators will administer the intervention by fitting the device to the participant's audiometric profile. Testing will be counter-balanced across conditions with half the conditions requiring no intervention and the other half with the intervention.
-Link: https://clinicaltrials.gov/study/NCT06377215
 
 SUMMARY:
 
@@ -523,66 +214,11 @@ Link: https://clinicaltrials.gov/study/NCT06823492
 SUMMARY:
 
 
-## NCT06279676
-Improvement of Women's Health After Allogeneic Stem Cell Transplantation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06279676
-
-SUMMARY:
-
-
 ## NCT06644911
 The Effect of Maternal Obesity on Umbilical and Uterine Artery Doppler in Term Pregnancy : a Cross-sectional Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06644911
-
-SUMMARY:
-
-
-## NCT05718128
-Clinical Study of Endocardial Myocardial Biopsy
-
-Intervention: : Endocardiomyocardial biopsy — Endocardiomyocardial biopsy
-Link: https://clinicaltrials.gov/study/NCT05718128
-
-SUMMARY:
-
-
-## NCT05554835
-Global Mitochondrial Registry to Define Natural History and Outcome Measures to Achieve Definite Trial Readiness for Mitochondrial Disorders
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05554835
-
-SUMMARY:
-
-
-## NCT07484698
-Effect of Myofascial Release Combined With the FIFA 11+ Program on Hamstring Flexibility and Injury Risk in Football Players
-
-Intervention: : FIFA 11+ COMBINE WITH MYOFACICAL RELEASE TECHNIQUE — The intervention group will participate in the FIFA 11+ injury prevention program, which includes a structured series of exercises designed to improve strength, balance, and neuromuscular control. The program will be conducted three times per week for Six weeks as part of their regular training schedule. Myofascial Release: Manual therapist will perform standardized MFR techniques on hamstring fascia prior to FIFA 11+ sessions, lasting 10-15 minutes.
-: Routine warm up session — the control group will continue their standard warm-up routines without incorporating the FIFA 11+ exercises
-Link: https://clinicaltrials.gov/study/NCT07484698
-
-SUMMARY:
-
-
-## NCT04982744
-Registry of Li Fraumeni and Li Fraumeni Like Syndromes That Collects Clinical, Functional, Genetic, Genealogical, Imaging, Surgical, Treatment, Quality of Life Data. Data is Linked to Patients' Biological Samples, When Available
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04982744
-
-SUMMARY:
-
-
-## NCT05461664
-Avapritinib in the Treatment of Unresectable or Recurrent Metastatic Gastrointestinal Stromal Tumors Non-exon18 Mutations of PDGFRA:A Real-world Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05461664
 
 SUMMARY:
 
@@ -610,15 +246,6 @@ High-Risk prostatE Cancer radiatiOn Versus surgERy (RECOVER)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05931419
-
-SUMMARY:
-
-
-## NCT07450950
-Evaluating Health Literacy, Expectations and Regrets in Patients Undergoing Major Abdominal Surgery for Malignant Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07450950
 
 SUMMARY:
 
@@ -741,29 +368,11 @@ Link: https://clinicaltrials.gov/study/NCT06221631
 SUMMARY:
 
 
-## NCT06365060
-Screening for AL Amyloidosis in Smoldering Multiple Myeloma
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06365060
-
-SUMMARY:
-
-
 ## NCT06989255
 A Multi-center Cohort Study for Conventional Ultrasound Image Set Collection to Create a Training Data Set for Research Purposes (Image Processing and Analysis, AI Model Training).
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06989255
-
-SUMMARY:
-
-
-## NCT07420114
-Outpatient Visits Versus Telehealth for Postoperative Care After Minimally Invasive Gynecologic Surgery: A Randomized Controlled Trial
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07420114
 
 SUMMARY:
 
@@ -1115,15 +724,6 @@ Link: https://clinicaltrials.gov/study/NCT06694883
 SUMMARY:
 
 
-## NCT04776824
-Swiss Cardiac Amyloidosis REgistry (Swiss-CARE)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04776824
-
-SUMMARY:
-
-
 ## NCT07469033
 Prevalence of Misophonia in Turkish High School Students: A Sample From Kayseri and Samsun
 
@@ -1260,16 +860,6 @@ Non-Invasive Blood Pressure Accuracy Study for Adult Subject Populations
 
 Intervention: : NIBP Measurement — The collection of non-invasive blood pressure measurements using NIBP Standard Parameter Module with SuperSTAT algorithm with simultaneous invasive blood pressure waveform recordings per discretion of the sponsor upon combining the data from other clinical studies to comply with ISO 81060-2:2018 +AMD2:2024.
 Link: https://clinicaltrials.gov/study/NCT07628296
-
-SUMMARY:
-
-
-## NCT07409753
-Examining The Effects Of Intravenous Oxytocin Infusion On Peripheral Sensory Afferents Using Microneurography Technique In Healthy Volunteers: A Triple-Blind, Randomized, Placebo-Controlled Trial
-
-Intervention: : Intravenous Oxytocin — Intravenous oxytocin, 20 IU will be administered via two 30-minute infusions separated by 30 minutes
-: Intravenous Placebo — Intravenous placebo will be infused in the same volume and timing as the intravenous oxytocin intervention
-Link: https://clinicaltrials.gov/study/NCT07409753
 
 SUMMARY:
 
@@ -1447,19 +1037,6 @@ Intervention: : low sodium/low potassium diet — On this intervention, particip
 : high sodium/low potassium diet — On this intervention, participants will be given a diet that provides 4,700 mg Na/day and 2,000 mg K/day
 : high sodium/high potassium diet — On this intervention, participants will be given a diet that provides 4,700 mg Na/day and 4,700 mg K/day
 Link: https://clinicaltrials.gov/study/NCT07649005
-
-SUMMARY:
-
-
-## NCT06349213
-Uncovering the Cognitive and Neural Mechanisms Underlying Cognitive Time
-
-Intervention: : FDOPA injection before PET imaging — Fluorodopa labelled with fluorine 18 (physical half-life of 109.6 min) is used at a dosage of 1 to 2 MBq/kg in neuroimaging, depending on the sensitivity of the PET camera used. For these reasons, a dose of 2 MBq/kg will be administered slowly intravenously (approximately 1 minute for a maximum bolus of 10 mL). PET acquisitions will be performed at 90 minutes post-injection and will last 30 minutes. Participants will be asked to have fasted for at least 4 hours at the time of injection, with no restriction on fluid intake.
-: Time perception tasks — The main tasks involves the comparison of duration to assess aging effects on the precision of temporal representations
-: fMRI imaging — Imaging of brain structure during the completion of the time perception task
-: EEG imaging — Recording of neural dynamics during the completion of the time perception task
-: 3 year follow-up — Behavioral and EEG follow-up (for older adults only)
-Link: https://clinicaltrials.gov/study/NCT06349213
 
 SUMMARY:
 

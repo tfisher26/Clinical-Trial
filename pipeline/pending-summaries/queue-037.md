@@ -271,17 +271,6 @@ Link: https://clinicaltrials.gov/study/NCT06208657
 SUMMARY:
 
 
-## NCT07571473
-CoreSys Monitoring for Intraoperative Stress Management in Abdominal Hysterectomy: A Randomized Controlled Trial
-
-Intervention: : propofol — Intravenous administration of propofol using target-controlled infusion (TCI) based on the Marsh pharmacokinetic model for induction and maintenance of general anesthesia.
-: CoreSys Monitor — A non-invasive monitoring device that integrates electroencephalographic and autonomic signals to assess hypnotic level, nociception, and intraoperative stress indices.
-: Remifentanil (Target-Controlled Infusion) — Intravenous administration of remifentanil using target-controlled infusion (TCI) based on the Minto pharmacokinetic model for intraoperative analgesia.
-Link: https://clinicaltrials.gov/study/NCT07571473
-
-SUMMARY:
-
-
 ## NCT07494019
 Estimating the Impact of Alternative Crisis Response Models on Community Violence
 
@@ -533,16 +522,6 @@ Link: https://clinicaltrials.gov/study/NCT07598422
 SUMMARY:
 
 
-## NCT05617326
-Screening for Abdominal Aortic Aneurysms in the General Practice by Ultraportable Ultrasound: Cluster Randomized Controlled Prospective Multicenter Study in Two Parallel Groups 1:1 in Open-label
-
-Intervention: : AAA screening by a GP — The GPs included in the experimental group will be trained in AAA screening with an ultra-portable ultrasound machine and will keep an ultrasound machine available (Butterfly iQ+ model). Their patients will be able to be screened by the GP in the office or at home. In case of positive screening, the GP will be able to refer the patients to the radiologist for diagnostic confirmation..
-: AAA screening by a radiologist — General practitioners in the control group will refer their patients to the radiologist for AAA screening.
-Link: https://clinicaltrials.gov/study/NCT05617326
-
-SUMMARY:
-
-
 ## NCT07635095
 A Phase 1, Randomized, Open-Label, Parallel-Group Trial Comparing the Pharmacokinetics of Navenibart Administered by Vial/Syringe Versus Autoinjector in Healthy Adult Volunteers
 
@@ -743,15 +722,6 @@ Link: https://clinicaltrials.gov/study/NCT07615673
 SUMMARY:
 
 
-## NCT05269472
-Trigeminal Evoked Responses to Improve Rhizotomy
-
-Intervention: : Trigeminal Electrophysiology — This study will pilot and test the feasibility of introducing electrophysiology into the routine rhizotomy procedure by including trigeminal somatosensory evoked potentials (TSEPs) and recording from electrodes at the level of the ganglion.
-Link: https://clinicaltrials.gov/study/NCT05269472
-
-SUMMARY:
-
-
 ## NCT07413029
 French National Cohort of Patients With PRSS1 Mutations
 
@@ -926,30 +896,12 @@ Link: https://clinicaltrials.gov/study/NCT06883396
 SUMMARY:
 
 
-## NCT06318507
-The Intestinal Microbiome in Triple Negative Breast Cancer Treated with Immunotherapy
-
-Intervention: : Fecal microbial diversity — Fecal microbiome diversity via 16S rRNA and metagenomic sequencing
-Link: https://clinicaltrials.gov/study/NCT06318507
-
-SUMMARY:
-
-
 ## NCT06776159
 The Effect of Standardizing Procedures for Subcutaneous Injections of Low-molecular-weight Heparin on Patients With Cardiovascular Diseases: A Cluster Randomized Controlled Trial
 
 Intervention: : Active Control — Patients in the control group will receive the usual practice of subcutaneous LMWH injection administered by nurses.
 : Standardized injection protocol — Nurses administer LMWH according to the standardized evidence-based protocol.
 Link: https://clinicaltrials.gov/study/NCT06776159
-
-SUMMARY:
-
-
-## NCT06207032
-TEMPUS ARIES: A Biobank Registry Platform Study in Oncology
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06207032
 
 SUMMARY:
 
@@ -968,16 +920,6 @@ Establishment, Evaluation and Treatment Strategy of Drug-induced Kidney Injury M
 
 Intervention: : Observational study, no intervention — Observational study, no intervention
 Link: https://clinicaltrials.gov/study/NCT06939387
-
-SUMMARY:
-
-
-## NCT06364878
-New Non-invasive Cellular and Molecular Diagnostics of Microbial Keratitis
-
-Intervention: : In vivo confocal microscopy — The patients cornea will be examined non-invasively by IVCM
-: Tear film sampling — Patients tear film will be collected and stored at -80 degrees for analysis
-Link: https://clinicaltrials.gov/study/NCT06364878
 
 SUMMARY:
 
@@ -1236,16 +1178,6 @@ Link: https://clinicaltrials.gov/study/NCT07034742
 SUMMARY:
 
 
-## NCT05774561
-Liquid Biopsies - a Possible Tool for Treatment Monitoring and Early Recurrence Detection in HPV-associated Diseases
-
-Intervention: : Arm A - Diagnostic test: HPV detection in liquid biopsies — Patients will be asked to perform self-collection of gargle lavage samples. Oropharyngeal swabs, breath condensate, and blood samples will be taken by trained clinicians.
-: Arm B - Diagnostic test: HPV detection in liquid biopsies — Patients will be asked to perform cervicovaginal self-sampling using Evalyn Brush. Blood samples will be taken by trained clinicians.
-Link: https://clinicaltrials.gov/study/NCT05774561
-
-SUMMARY:
-
-
 ## NCT07538648
 A Phase II Clinical Study Evaluating the Effectiveness of Injectable NC527-X in Intraoperative Imaging for Patients With Solid Tumors
 
@@ -1262,17 +1194,6 @@ Intervention: : Standard Psychotherapy — Participants receive a standard psych
 : Canine-assisted psychotherapy with dog actively integrated. — A dog is present and actively integrated into the therapeutic narrative.
 : Canine-assisted psychotherapy with dog passively integrated. — A dog is present but not actively integrated into the therapeutic narrative.
 Link: https://clinicaltrials.gov/study/NCT05384808
-
-SUMMARY:
-
-
-## NCT07541560
-Enriched Stroke Rehabilitation Through Music and Leisure Activities: Exploring Recovery, Brain Biomarkers, and Aspects for Implementation
-
-Intervention: : Standard Intensive Stroke Rehabilitation Program — The rehabilitation program comprises three hours of daily therapy (physical, occupational and speech therapy) over six days per week. Sessions are individualised, tailored to the patient's needs and graded by difficulty.
-: Music-supported Therapy — Music-supported Therapy consists of daily self-administered individual sessions lasting 1.5-hours, five days per week. The program involves task-specific activities such as learning to play rhythmic patterns and note sequences with different percussion instruments and a MIDI piano. It aims to improve upper limb functioning, stimulate cognitive abilities, and enhance mood.
-: Enriched Intervention — Enriched intervention combines group leisure activities and Music-supported Therapy training in 1.5-hour daily sessions, five days per week. The program includes 45 minutes of recreational activities followed by 45-minute Music-supported Therapy group session aiming to increase activity time, provide a playful and joyful experience, and stimulate social interaction.
-Link: https://clinicaltrials.gov/study/NCT07541560
 
 SUMMARY:
 
@@ -1853,16 +1774,6 @@ Link: https://clinicaltrials.gov/study/NCT06478277
 SUMMARY:
 
 
-## NCT06324396
-IMProving DRug Dosing and Outcomes for Single VEntricle Patients With Fontan Associated Liver Disease
-
-Intervention: : Sildenafil 10mg oral tablet (participants <20kg), or 20mg oral tablet (participants ≥20kg) — A single oral dose of sildenafil will be administered to all study subjects.
-: Pravastatin 20 mg oral tablet (ages <13 years), or 40 mg oral tablet (≥14 years) — A single oral dose of pravastatin will be administered to all study subjects.
-Link: https://clinicaltrials.gov/study/NCT06324396
-
-SUMMARY:
-
-
 ## NCT05770544
 DETERMINE (Determining Extended Therapeutic Indications for Existing Drugs in Rare Molecularly Defined Indications Using a National Evaluation Platform Trial): An Umbrella-Basket Platform Trial to Evaluate the Efficacy of Targeted Therapies in Rare Adult, Paediatric and Teenage/Young Adult (TYA) Cancers With Actionable Genomic Alterations, Including Common Cancers With Rare Actionable Alterations. Treatment Arm 03: Entrectinib in Adult, Paediatric and Teenage/Young Adult Patients With ROS1 Gene Fusion-Positive Cancers.
 
@@ -1872,15 +1783,6 @@ Paediatric patients with BSA \<1.51 m\^2 will receive entrectinib at a dose of 1
 
 Each cycle of treatment will consist of 28 days and patients may continue until disease progression without clinical benefit, unacceptable AEs or withdrawal of consent.
 Link: https://clinicaltrials.gov/study/NCT05770544
-
-SUMMARY:
-
-
-## NCT05656378
-A Repository to Study Host-Microbiome Interactions in Health and Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05656378
 
 SUMMARY:
 
@@ -1940,15 +1842,6 @@ Study on the Mechanism of Cognitive Impairment in Patients with Moyamoya Disease
 
 Intervention: : Revascularization — Revascularization
 Link: https://clinicaltrials.gov/study/NCT06832839
-
-SUMMARY:
-
-
-## NCT05085704
-Brain Metabolism Observed at 3 Tesla or 7 Tesla in Health and Metabolic Disease
-
-Intervention: : Magnetic resonance imaging — Medical imaging technique used in radiology to form pictures of the anatomy.
-Link: https://clinicaltrials.gov/study/NCT05085704
 
 SUMMARY:
 
@@ -2253,24 +2146,6 @@ Link: https://clinicaltrials.gov/study/NCT06813430
 SUMMARY:
 
 
-## NCT05134311
-Examining the Use of Three Dimensional Ultrasound in the Assessment of Vascular Pathologies
-
-Intervention: : PIUR tUS Imaging System — PIUR imaging has developed PIUR Infinity tUS, a 3D freehand tomographic ultrasound system capable of rapid, safe and accurate reconstructive 3D quantifiable vascular imaging.
-Link: https://clinicaltrials.gov/study/NCT05134311
-
-SUMMARY:
-
-
-## NCT06102499
-Comparison of Pulse Oximetry (SpO2) With Different Oximeters and Arterial Saturation (SaO2): Oxygap2 Study
-
-Intervention: : SpO2 and SaO2 comparison — Several pulse oximeter will be place on patient find few minutes before arterial blood gases. During an arterial blood sample, all SpO2 will be recorded
-Link: https://clinicaltrials.gov/study/NCT06102499
-
-SUMMARY:
-
-
 ## NCT05189860
 The C-MIC-II Follow-Up Study
 
@@ -2563,17 +2438,6 @@ Link: https://clinicaltrials.gov/study/NCT06384404
 SUMMARY:
 
 
-## NCT06144554
-Post Market Registry to Collect Real-World Safety and Effectiveness Data for the Omnipod 5 System in Children and Adults With Type 1 Diabetes
-
-Intervention: : Omnipod 5 — The Omnipod 5 System consists of a tubeless insulin Pod and the Omnipod® 5 App, installed on a designated Controller or compatible Android smartphone. The Omnipod 5 System works with the Dexcom G6® Continuous Glucose Monitoring System to continuously adapt and automatically deliver insulin according to personal needs.
-
-Every two weeks while on the Omnipod 5 system, participants will receive a push notification to complete assessments including any severe hypoglycemia or diabetic ketoacidosis events experienced since the prior assessment.
-Link: https://clinicaltrials.gov/study/NCT06144554
-
-SUMMARY:
-
-
 ## NCT05563376
 Prospektive Erfassung Von standardmäßig Erhobenen Daten im Rahmen Der Erlanger Fontan-Sprechstunde Zur Behandlung Und Überwachung Von PatientInnen Mit univentrikulärem Herzfehler im Sinne Einer Fontan-Zirkulation
 
@@ -2682,15 +2546,6 @@ Methacholine Challenge Test (MCT) in Healthy Adults: Oscillometry Measured Alone
 
 Intervention: : Methacholine Challenge Test — MCT with IOS alone versus MCT IOS and FEV1 combined
 Link: https://clinicaltrials.gov/study/NCT06509659
-
-SUMMARY:
-
-
-## NCT05504356
-Volunteers to Investigate Best Results for Ablation and Novel Therapies for Atrial Fibrillation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05504356
 
 SUMMARY:
 
@@ -3045,31 +2900,11 @@ Link: https://clinicaltrials.gov/study/NCT06542224
 SUMMARY:
 
 
-## NCT05728359
-Prospective Observational Study Investigating Genomic Determinants of Outcome From Cardiogenic Shock (GOlDilOCS)
-
-Intervention: : Observational study — Blood sampling and clinical data collection
-Link: https://clinicaltrials.gov/study/NCT05728359
-
-SUMMARY:
-
-
 ## NCT06876467
 Etude de la réponse Cellulaire Induite Post-vaccination Contre le Virus de l'hépatite B
 
 Intervention: : Evaluation of cellular response — detection of HBsAg-specific T lymphocytes by spectral cytometry
 Link: https://clinicaltrials.gov/study/NCT06876467
-
-SUMMARY:
-
-
-## NCT07569224
-Testing the Impact of the My Own Health Report Intervention With 3 Distinct Options for Structured Follow-up as Compared to a Control Condition
-
-Intervention: : Providing reminder and resources via messages — Patients will be provided reminders and resources using messages sent to patients.
-: Reminder and resources sent via navigation — Patients will be provided reminders and resources using health navigators calling the patients.
-: Regular care — Regular (standard) care provided by healthcare provider team
-Link: https://clinicaltrials.gov/study/NCT07569224
 
 SUMMARY:
 
@@ -3681,32 +3516,11 @@ Link: https://clinicaltrials.gov/study/NCT06193577
 SUMMARY:
 
 
-## NCT05786716
-DETERMINE (Determining Extended Therapeutic Indications for Existing Drugs in Rare Molecularly Defined Indications Using a National Evaluation Platform Trial): An Umbrella-Basket Platform Trial to Evaluate the Efficacy of Targeted Therapies in Rare Adult, Paediatric and Teenage/Young Adult (TYA) Cancers With Actionable Genomic Alterations, Including Common Cancers With Rare Actionable Alterations. Treatment Arm 04: Trastuzumab in Combination With Pertuzumab in Adult, Paediatric and Teenage/Young Adult Patients With Cancers With HER2 Amplification or Activating Mutations.
-
-Intervention: : Trastuzumab — An initial loading dose of 8 mg/kg body weight, followed thereafter by a maintenance dose of 6 mg/kg body weight administered intravenously every 21 days. Patients may continue until disease progression without clinical benefit, unacceptable AEs or withdrawal of consent.
-: Pertuzumab — An initial loading dose of 640 mg, followed thereafter by a maintenance dose of 420 mg administered intravenously every 21 days. Paediatric patients will receive an initial loading dose of 14 mg/kg (maximum 840 mg), followed thereafter by a maintenance dose of 7 mg/kg (maximum 420 mg) administered intravenously every 21 days. Patients may continue until disease progression without clinical benefit, unacceptable AEs or withdrawal of consent.
-Link: https://clinicaltrials.gov/study/NCT05786716
-
-SUMMARY:
-
-
 ## NCT04624555
 The Utility and Feasibility of Mt-sDNA as a Surveillance Procedure in Colorectal Cancer Survivors
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT04624555
-
-SUMMARY:
-
-
-## NCT07439120
-A Study Evaluating the Safety, Pharmacokinetics, and Radiation Dosimetry of 68Ga/177Lu-BRP-020063 in Patients With Advanced Metastatic Solid Tumors.
-
-Intervention: : ⁶⁸Ga/¹⁷⁷Lu-BRP-020063 — 68Ga-BRP-020063 Injection (Diagnostic Phase): All subjects will receive a single administration of 68Ga-BRP-020063 injection. The dose of 5 mCi (185 MBq), within an acceptable range of 3-7 mCi (111-259 MBq), will be delivered via rapid consecutive intravenous bolus injection in a volume not exceeding 10 mL, followed by a saline flush.
-
-177Lu-BRP-020063 Injection (Therapeutic Phase): Five subjects who show positive results on the 68Ga-BRP-020063 PET/CT scan will be selected to receive a single administration of 177Lu-BRP-020063 injection. A dose of 40 mCi (1.48 GBq), within an acceptable range of 30-50 mCi (1.11-1.85 GBq), will be administered via intravenous infusion over approximately 20 minutes using an infusion pump, followed by a saline flush.
-Link: https://clinicaltrials.gov/study/NCT07439120
 
 SUMMARY:
 

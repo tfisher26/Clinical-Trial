@@ -2,14 +2,6 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT07762196
-Measuring the Effects of Music-Listening On Distress After Intensive Care (MELODIC): A Single Case Experimental Design Study.
-
-Intervention: : Music intervention — Two week personalised music listening intervention, with daily self-directed listening for a minimum of 30 minutes per day. Participants will meet with researcher after first week to review the listening material.
-Link: https://clinicaltrials.gov/study/NCT07762196
-
-SUMMARY:
-
 ## NCT07763379
 THE ROLE OF C-REACTIVE PROTEIN (CRP) IN THE EARLY DIAGNOSIS OF ANASTOMOTIC LEAKAGE FOLLOWING PRIMARY REPAIR IN GASTROINTESTINAL SURGERY
 
@@ -50,15 +42,6 @@ Pilot Proof of Concept Study of miRNA and Protein Signatures in Exosomes From Bl
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07767227
-
-SUMMARY:
-
-## NCT07767500
-A Phase II Single-Arm Study Evaluating Toxicity, Outcomes, and Dosimetry Using an MR-guided Linear Accelerator for the Treatment of Early Stage Kidney Cancer
-
-Intervention: : MRI-guided linear accelerator — MRI images are obtained before treatment, for adaptive planning, as well as in real-time, to allow for motion monitoring and respiratory gating.
-: Magnetic resonance imaging (MRI)-guided radiation therapy (MRgRT) — The patients will be treated using an MR-guided approach with adaptive online replanning and respiratory gating using an Elekta Unity MR linac system. Stereotactic Body Radiotherapy (SBRT) will be delivered with a prescription dose of 26Gy in 1 fraction to the PTV\_26 volume as defined by MR imaging.
-Link: https://clinicaltrials.gov/study/NCT07767500
 
 SUMMARY:
 
@@ -113,14 +96,6 @@ Link: https://clinicaltrials.gov/study/NCT07790185
 
 SUMMARY:
 
-## NCT07794332
-Evaluation of Post-traumatic and Neurodevelopmental Symptoms in Adolescents Placed in Child Welfare
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07794332
-
-SUMMARY:
-
 ## NCT07798401
 Digital Intelligent Tongue-Pressure Biofeedback Resistance Training for Post-Stroke Dysphagia: A Randomized Controlled Trial
 
@@ -135,15 +110,6 @@ Finerenone for Reducing Atrial Fibrillation Recurrence After Pulmonary Vein Isol
 
 Intervention: : Finerenone — Oral finerenone 10 mg or 20 mg once daily (dose per eGFR, with Week-4 up-titration where applicable based on serum potassium) for 12 months after catheter ablation.
 Link: https://clinicaltrials.gov/study/NCT07799519
-
-SUMMARY:
-
-## NCT07804420
-A Multicenter, Parallel-Group, Community Cluster-Randomized Controlled Trial of a Hypertension Risk Model-Based Precision Intervention for Adults at High Risk of Hypertension in Shunyi District, Beijing, China
-
-Intervention: : Hypertension Risk Model-Based Precision Intervention — A multicomponent precision health management intervention based on individual hypertension risk assessment. The intervention combines a WeChat-based hypertension risk assessment and management program with community physician follow-up. Participants receive personalized health education based on individual risk factors; behavioral goal setting and tracking for modifiable risk factors such as weight control, salt intake, and physical activity; health management tools such as salt-restriction spoons and oil-control containers; guidance on regular blood pressure monitoring; and referral to a hypertension specialist when clinically indicated. Follow-up is conducted at 1, 3, and 6 months.
-: Standard Health Education — Participants receive standard non-personalized hypertension prevention and healthy lifestyle education through written educational materials, general health information, and routine health education sessions conducted once every three months at community health service centers. Participants continue to receive usual community healthcare services and may seek routine medical consultation according to standard community healthcare procedures.
-Link: https://clinicaltrials.gov/study/NCT07804420
 
 SUMMARY:
 
@@ -165,17 +131,6 @@ A Multicenter, Prospective, Randomized Controlled Trial of Preoperative Oral Oli
 
 Intervention: : Extra-Virgin Olive Oil — A single 40 mL dose of extra-virgin olive oil is taken orally 4 hours before curative lung cancer surgery. After ingestion, participants continue fasting from food and water until surgery.
 Link: https://clinicaltrials.gov/study/NCT07807696
-
-SUMMARY:
-
-## NCT07809503
-MulticenterClinical Study of Intelligent and Precise Acupuncture and Lifestyle Interventions for Polycystic Ovary Syndrome Guided by Multimodal With Ocular Diagnosis
-
-Intervention: : Model-Guided Precision Acupuncture — Acupuncture treatment is guided by a multimodal risk-stratification model using clinical and noninvasive indicators. Participants receive one of two standardized alternating acupuncture prescriptions with manual and 2-Hz electroacupuncture for 30 minutes. Treatment frequency is adjusted according to insulin resistance risk: three sessions per week for high risk, two sessions per week for moderate risk, and one session per week for low risk. Risk is reassessed every 4 weeks during the 12-week treatment period.
-: Personalized Lifestyle Intervention — Participants receive personalized dietary and lifestyle guidance generated from multimodal data, including dietary images, continuous glucose monitoring data, traditional Chinese medicine constitution, body mass index, body fat percentage, blood pressure, and heart rate. Foods are dynamically classified as green, orange, or red according to predicted individual glucose responses, and recommendations are adjusted throughout the 12-week intervention.
-: Conventional Acupuncture — Participants receive conventional acupuncture according to a standardized treatment protocol, administered three times per week by qualified acupuncture physicians.
-: Standard Lifestyle Intervention — Participants receive standard exercise and nutritional guidance through the PCOS health management system. Exercise is guided and monitored using step-count data, while dietary prescriptions and remote health guidance are delivered through a mobile application and computer-based platform.
-Link: https://clinicaltrials.gov/study/NCT07809503
 
 SUMMARY:
 
@@ -219,16 +174,6 @@ Prognostic Value of the Fried Frailty Index and Clinical Frailty Scale for Posto
 Intervention: : Fried Frailty Index — Frailty will be assessed preoperatively using the Fried Frailty Index. The assessment evaluates established frailty components, including unintentional weight loss, exhaustion, low physical activity, slow walking speed, and reduced grip strength. The assessment will not determine or modify the participant's treatment.
 : Clinical Frailty Scale — Frailty will be assessed preoperatively using the Clinical Frailty Scale, which classifies the participant's overall level of fitness and frailty based on clinical evaluation. The assessment will not determine or modify the participant's treatment.
 Link: https://clinicaltrials.gov/study/NCT07815392
-
-SUMMARY:
-
-## NCT07816809
-Phage-CLEAR: Phage-based Control and Limitation of Pathobionts for Microbiome Equilibrium and Resilience
-
-Intervention: : Bacteriophages - MuniPhage — 1 x 106 Plaque Forming Units (PFU) of bacteriophage strains PBH34, CAH57, BFX121, and DNK95
-: Bacteriophages - RenuPhage — 1 x 106 PFU of phage strains LG91, BD117, CD007, and PD23
-: Placebo — Rice maltodextrin
-Link: https://clinicaltrials.gov/study/NCT07816809
 
 SUMMARY:
 

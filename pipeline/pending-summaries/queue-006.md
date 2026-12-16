@@ -2,29 +2,11 @@
 
 For each trial below, write a plain-language summary of what the trial is testing under SUMMARY:. See jobs/prompts/summary-style.md for the style to follow. Commit and push when done — completed entries are written to the database and removed from this file automatically. Entries you have not filled in are left alone.
 
-## NCT07495761
-Presca : Prospective Study to Determine the Prevalence of Signs of Central Sensitization in Adults With ASD Without Intellectual Developmental Disorders
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07495761
-
-SUMMARY:
-
-
 ## NCT06579469
 Prospective Evaluation Of Delayed Effects Of Pediatric Car T Cell Therapy (PROSPER)
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06579469
-
-SUMMARY:
-
-
-## NCT05332288
-Triphasic Osteochondral Scaffold for the Treatment of Osteochondritis Dissecans of the Knee: Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05332288
 
 SUMMARY:
 
@@ -74,38 +56,11 @@ Link: https://clinicaltrials.gov/study/NCT06836947
 SUMMARY:
 
 
-## NCT06505603
-Alpha-1 Antitrypsin PiMZ Longitudinal Cohort (PiMZ Logic)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06505603
-
-SUMMARY:
-
-
-## NCT05825131
-A Combination Retrospective and Prospective Natural History Study of Participants With Sanfilippo Syndrome Mucopolysaccharidosis Type IIIC (MPS IIIC)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05825131
-
-SUMMARY:
-
-
 ## NCT06889662
 GEAM: Yield of GEnetic Testing in Arrhythmic Myocarditis
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06889662
-
-SUMMARY:
-
-
-## NCT06459986
-The Duration of Spinal Anaesthesia - a Prospective Observational Cohort Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06459986
 
 SUMMARY:
 
@@ -137,47 +92,11 @@ Link: https://clinicaltrials.gov/study/NCT06857851
 SUMMARY:
 
 
-## NCT05696002
-Advanced Pelvic Surgical Oncology Database - Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05696002
-
-SUMMARY:
-
-
-## NCT05579353
-The Roles and Molecular Mechanism of Exosomal Circ-LRBA That Regulates miR-451/CRTC2 Signaling Axis in Colorectal Cancer Progression
-
-Intervention: : nothing — nothing
-Link: https://clinicaltrials.gov/study/NCT05579353
-
-SUMMARY:
-
-
-## NCT06527443
-Arterial Stiffness as a Predictor of Acute Kidney Injury in Patients With Sepsis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06527443
-
-SUMMARY:
-
-
 ## NCT06787274
 Improving Health Equity by Understanding Preferences in Telehealth Abortion
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06787274
-
-SUMMARY:
-
-
-## NCT05907681
-Prospective Observational Study on Outcome of High-precision Hypo-fractionated Radiotherapy in Metastatic Breast Cancer (PRECISE-M)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05907681
 
 SUMMARY:
 
@@ -214,24 +133,6 @@ Prospective Observational Study on the Detection of Pleuropulmonary Manifestatio
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06965322
-
-SUMMARY:
-
-
-## NCT07582042
-Integration of Lesion-tailored, Fundus-controlled Perimetry Into Routine Clinical Care for Patients With Geographic Atrophy (GA) Receiving Pegcetacoplan Treatment in Accordance With the Approved Label.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07582042
-
-SUMMARY:
-
-
-## NCT07437729
-The Role of Glycocalyx and Oxidative Stress in Endothelial Function (Part 1)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07437729
 
 SUMMARY:
 
@@ -389,15 +290,6 @@ Link: https://clinicaltrials.gov/study/NCT06087120
 SUMMARY:
 
 
-## NCT04685200
-Unraveling the Mechanisms Underlying Primary Sclerosing Cholangitis Through a Multidisciplinary, Integrative Research Approach
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04685200
-
-SUMMARY:
-
-
 ## NCT07131267
 Evaluating Sexual Functioning in Trans Men During the Gender Affirmation Process: A Mixed Methods Study
 
@@ -430,16 +322,6 @@ Exploration of Liver-gut Axis Through Identification of Liver Disease-specific M
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06519162
-
-SUMMARY:
-
-
-## NCT07453784
-Two-Part, Open-Label Study to Evaluate Single Dose Pharmacokinetics of an Obefazimod Minitablet Formulation, Estimate the Relative Bioavailability of the Minitablet Formulation and to Evaluate Minitablet Palatability in Healthy Participants
-
-Intervention: : Obefazimod 50 mg Capsule — Adult formulation
-: Obefazimod Minitablet 50 mg — Pediatric formulation
-Link: https://clinicaltrials.gov/study/NCT07453784
 
 SUMMARY:
 
@@ -600,14 +482,6 @@ Link: https://clinicaltrials.gov/study/NCT07177729
 
 SUMMARY:
 
-
-## NCT04631042
-An Observational Study of the Developing Brain, Impulsivity and Compulsivity
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04631042
-
-SUMMARY:
 
 ## NCT07077603
 Acceptability and Feasibility of an Online Yoga Programme for Adults With a Functional Neurological Disorder.
@@ -7610,14 +7484,6 @@ Evaluation of the Feasibility of Ultrasonography Guided Pulmonary Artery Cathete
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07154927
-
-SUMMARY:
-
-## NCT07155070
-Kera Sol Post-LASIK: A Benefit Study
-
-Intervention: : Kera Sol Eye Drops — Eye drops
-Link: https://clinicaltrials.gov/study/NCT07155070
 
 SUMMARY:
 
@@ -18354,16 +18220,6 @@ Link: https://clinicaltrials.gov/study/NCT07253948
 
 SUMMARY:
 
-## NCT07976891
-Cannabis and Primary Hemostasis in Acute Coronary Syndrome
-
-Intervention: : citrate blood sample — three additional citrated blood tubes obtained from an existing venous line, early primary hemostasis assessment by PFA collagen/ADP, toxicological urine screening during hospitalization,
-: brief cannabis-use questionnaire — brief cannabis-use questionnaire in cannabis-positive patients
-: blood cannabinoid concentrations — In cannabis-positive patients, blood cannabinoid concentrations will be measured using residual material from the first EDTA tube collected as part of routine admission care,
-Link: https://clinicaltrials.gov/study/NCT07976891
-
-SUMMARY:
-
 ## NCT07976904
 Left Bundle Branch Versus lEAdless Pacing in AV Node Ablation: the LEAP Study
 
@@ -18389,17 +18245,6 @@ Link: https://clinicaltrials.gov/study/NCT07976917
 
 SUMMARY:
 
-## NCT07976943
-A Phase 1 First-in-human Study of BMS-986547 as Monotherapy in Advanced Solid Tumors and as Combination Therapy in CDK4/6 Inhibitor Pre-treated Advanced Breast Cancer
-
-Intervention: : BMS-986547 — Specified dose on specified days
-: Abemaciclib — Specified dose on specified days
-: Fulvestrant — Specified dose on specified days
-: Imlunestrant — Specified dose on specified days
-Link: https://clinicaltrials.gov/study/NCT07976943
-
-SUMMARY:
-
 ## NCT07977073
 Prospective Evaluation of Clinical Outcomes Following Endoscopic Bariatric Therapy: A 2-Year Follow-up Study on Weight Loss, Nutritional Status, and Body Composition
 
@@ -18407,14 +18252,6 @@ Intervention: : Endoscopic Sleeve Gastroplasty — Endoscopic full-thickness sut
 : Primary Obesity Surgery Endoluminal 2.0 Double Helix (POSE 2.0 DH) — Endoscopic placement of tissue anchors to create gastric plications that reduce gastric volume, performed as routine clinical care (not assigned by the study)
 : Transoral Outlet Reduction (TORe) — Endoscopic full-thickness suturing to reduce the diameter of a dilated gastrojejunal anastomosis after Roux-en-Y gastric bypass, performed as routine clinical care (not assigned by the study).
 Link: https://clinicaltrials.gov/study/NCT07977073
-
-SUMMARY:
-
-## NCT07977281
-Interim Result From HPV Clearance and Cervical Re-epithelization Observation of a Coriolus Versicolor-Loaded Vaginal Gel-Treated Indonesian Women With High-Grade Squamous Intraepithelial Lesions
-
-Intervention: : Coriolus Versicolor Extract — Papilocare gel was administered intravaginally following the treatment protocol described in the PALOMA-2 study, with modifications according to individual patient conditions. During the first three months, patients received one vaginal applicator (cannula) once daily at bedtime. For those undergoing treatment beyond the initial three-month period, the same daily administration schedule was maintained. Treatment was temporarily discontinued during menstruation and resumed once menstrual bleeding had completely stopped.
-Link: https://clinicaltrials.gov/study/NCT07977281
 
 SUMMARY:
 

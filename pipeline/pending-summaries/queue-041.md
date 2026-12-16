@@ -260,24 +260,6 @@ Link: https://clinicaltrials.gov/study/NCT05349292
 SUMMARY:
 
 
-## NCT07456865
-Post Approval Effectiveness and Durability Evaluation of the Altaviva™ Tibial Device
-
-Intervention: : Altaviva™ system — Programmable neurostimulation system that delivers electrical stimulation to the tibial nerve for tibial neuromodulation therapy.
-Link: https://clinicaltrials.gov/study/NCT07456865
-
-SUMMARY:
-
-
-## NCT07571200
-A Master Protocol for Open-Label Extension Studies to Evaluate the Long-Term Safety and Tolerability of Interventions in Various Stages of Clinical Development in Participants With Amyotrophic Lateral Sclerosis
-
-Intervention: : LY4256984 — Administered IT
-Link: https://clinicaltrials.gov/study/NCT07571200
-
-SUMMARY:
-
-
 ## NCT06779201
 Study on the Effect and Mechanism of Fasting on Human Metabolism and Immunity
 
@@ -436,15 +418,6 @@ Increasing Access to Hearing Healthcare: An Assessment of Pharmacy Technician Ed
 
 Intervention: : Pharmacy Technician Educational Training — Pharmacy Technicians will participate in a stepped-wedge educational training program. The first step will be a control condition where they will receive no training, the second step will include viewing online modules, the third step will include online discussions, and the fourth step will include practical experiences with adults with bilateral hearing loss. Pre-training quizzes and surveys will be completed before and after each step.
 Link: https://clinicaltrials.gov/study/NCT06864273
-
-SUMMARY:
-
-
-## NCT07639333
-GRACE - Genetic Insights Into Early pRegnancy Loss: A Prospective Study Using Cell-free fEtal DNA
-
-Intervention: : Non invasive prenatal test — cell free fetal DNA analysis
-Link: https://clinicaltrials.gov/study/NCT07639333
 
 SUMMARY:
 
@@ -753,21 +726,6 @@ Intervention: : Questionnaires — * " Psychosocial Impact of Dental Aesthetics 
 * " Orofacial Esthetic Scale " PMID 34231057
 * A photograph of the patient's smile will be sent to 2 dentists who will also assess the presence or absence of dental dyschromia.
 Link: https://clinicaltrials.gov/study/NCT06506734
-
-SUMMARY:
-
-
-## NCT06474260
-"One All" to Get it RYT (Resilient Young Tribal Adults): A Multi Centric, Participatory,Feasibility and Effectiveness Study
-
-Intervention: : "One All" Intervention — One-all is a Three-year curriculum targeted at specific outcomes for each yearfacilitated by young people from the community. The facilitators are inducted througha rigorous facilitators programme of three to five months' length. The facilitators areencouraged to adapt the program to their needs and provide the programme incustomized forms appropriate and as required for the communities. The interventionhas thus far been provided to the fishermen communities in Chennai and anecdotalfield evidence suggest, gains in the intended goals. After these experiences theintervention was being tried amongst the tribal adolescents in Gudalur. One-alltargets to provide the undermentioned skills to achieve the mentioned Goals andSkills:
-
-* self-management • understanding feelings
-* social awareness • conflict resolution
-* relationship skills • empathy building
-* self-awareness Skills •nurturing interpersonal relationships
-* identity building • awareness about gender stereotypes
-Link: https://clinicaltrials.gov/study/NCT06474260
 
 SUMMARY:
 
@@ -1259,18 +1217,6 @@ Link: https://clinicaltrials.gov/study/NCT06255210
 SUMMARY:
 
 
-## NCT06537960
-Intérêt Des Images Tardives Pour le Bilan d'Extensions en TEP-TDM au 18FGD Des Cancers de Vessie Infiltrant le Muscle (TARDITEP)
-
-Intervention: : 18FDG PET-CT — 18FDG PET-CT will be performed in 2 phases:
-
-1. st standard phase: Standard acquisition (vertex to mid-thigh) at 1 hour post-injection of radiotracer
-2. nd phase: Complementary abdomino-pelvic acquisition at 2.5 hours post radiotracer injection.
-Link: https://clinicaltrials.gov/study/NCT06537960
-
-SUMMARY:
-
-
 ## NCT06105645
 Contribution of Fast-ripples to the Improvement of the Neurosurgical Management of Drug-refractory Epilepsy
 
@@ -1281,49 +1227,11 @@ Link: https://clinicaltrials.gov/study/NCT06105645
 SUMMARY:
 
 
-## NCT05779462
-Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis
-
-Intervention: : Dynamic MRI Sequence — Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care
-Link: https://clinicaltrials.gov/study/NCT05779462
-
-SUMMARY:
-
-
-## NCT07600671
-Rapid Innovation of Precision Psychiatry Interventions Using Dynamic Systems Modeling and Ecological Quasi-Experiments
-
-Intervention: : Eating Disorder Dynamic Intervention — Participants will use a smartphone-based program designed to support eating disorder recovery in daily life. Participants will complete brief surveys about their mood, thoughts, and behaviors, and the smartphone will also passively collect activity-related data. This information is used to detect times when a person may be at higher risk for eating disorder behaviors. Participants will watch 4 video modules that introduce the core enhanced cognitive-behavioral therapy skills for eating disorders (reducing dietary restraint, urge management, emotion regulation, and improving body image), provide rationale, and prompt participants to complete interactive activities to practice these skills. Participants will then receive micro-randomized JITAIs prompting them to use these skills in their daily lives; micro-randomization will be used to deliver a JITAI from one of the 4 skill categories (reducing dietary restraint, urge management, emotion regulation, improving body image) or no JITAI.
-Link: https://clinicaltrials.gov/study/NCT07600671
-
-SUMMARY:
-
-
-## NCT07447505
-Effect of a High-Protein, High-Fiber Pre-Fast Meal on Satiety and Glycemic Profiles During Fasting: A Randomized Crossover Study
-
-Intervention: : High-Protein, High-Fiber Meal — Participants consume a standardized high-protein, high-fiber pre-fast meal consisting of oats (40 g), Greek yogurt (160 g), peanut butter (16 g), dried cranberries (10 g), and almonds (6 g) for two consecutive days.
-: Low-Protein, Low-Fiber Meal — Participants follow standardized written dietary instructions, including a list of foods to avoid, to consume a low-protein, low-fiber pre-fast meal for two consecutive days. No calorie restriction is applied.
-Link: https://clinicaltrials.gov/study/NCT07447505
-
-SUMMARY:
-
-
 ## NCT06714058
 Cardiometabolic Risk of Obese Subjects: Cross-sectional Study for the Identification of Genetic, Laboratory and Clinical Determinants
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06714058
-
-SUMMARY:
-
-
-## NCT05150197
-Virtual Reality Visual Field Testing as an Alternative to Standard Automated Perimetry in Childhood Eye Disease
-
-Intervention: : VisuALL — Virtual Reality Visual Field Device
-: Humphrey Visual Field — Standard of care Visual Field test
-Link: https://clinicaltrials.gov/study/NCT05150197
 
 SUMMARY:
 
@@ -1345,64 +1253,6 @@ Intervention: : technology driven self coaching — subject will be provided wit
 : Peer coaching — participants will be provided with the peer coach (expert) driven lifestyle coaching based on the real-time data from the wearables
 : Active Control — participants will be provided with the wearable, but not exposed to any of the coaching strategies. Real-time data provided by the wearable will be available to them.
 Link: https://clinicaltrials.gov/study/NCT06983431
-
-SUMMARY:
-
-
-## NCT07393620
-Predictive Value of Amplitude-Integrated Electroencephalography and Cerebral Tissue Oxygenation on Neurological Outcomes in Neonates With Mild Hypoxic-Ischemic Encephalopathy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07393620
-
-SUMMARY:
-
-
-## NCT05655650
-Identifying Biomarkers in Alzheimer's Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05655650
-
-SUMMARY:
-
-
-## NCT05864521
-Effects of Nocturnal Inorganic Nitrate Supplementation on Physiological Function
-
-Intervention: : Active Beetroot Juice Supplement (aBRJ) — aBRJ will consist of 70ml concentrated beetroot juice with 6.45-7.26mmol inorganic nitrate (range for inter-batch variability) taken orally.
-: Placebo Beetroot Juice Supplement (pBRJ) — pBRJ will consist of 70ml concentrated beetroot juice and will be chemically devoid of inorganic nitrate taken orally.
-Link: https://clinicaltrials.gov/study/NCT05864521
-
-SUMMARY:
-
-
-## NCT05894746
-GFREE - A Study for Improved Blood Sugar Levels, Reduced Inflammation and for Increasing Knowledge of the Connection Between Diabetes and COVID-19.
-
-Intervention: : gluten-free — see info in arm description
-: probiotic — see info in arm description
-: gluten — see info in arm description
-Link: https://clinicaltrials.gov/study/NCT05894746
-
-SUMMARY:
-
-
-## NCT05706194
-Early Neurological Prognostication of Outcome After Out-of-hospital Cardiac arrest-a STEPCARE Prospective Substudy
-
-Intervention: : Early neurological prognostication with biomarkers, EEG and CT — Biomarker samples collected at 12, 24, 48 and 72 h after randomisation, CT and EEG performed as early as possible after 24 h post randomisation in patients still unconscious (defined as not awake and able to follow verbal commands)
-Link: https://clinicaltrials.gov/study/NCT05706194
-
-SUMMARY:
-
-
-## NCT05938166
-The Effects of Using Augmented Reality (AR) System to Train Foreign Care on Salivary Biomarker and Oral Function of the Elderly People
-
-Intervention: : oral care augmented reality (AR) — Augmented reality (AR) is an extension of perceptible reality, whereby additional information, such as texts or virtual objects, can be displayed in the user's field of vision.The oral care augmented reality (AR) simulation training can train foreign care workers by switching languages (Indonesian) and therefore reduce language-related learning barriers.
-: video-based oral hygiene education course — 50-minute video-based oral hygiene education course
-Link: https://clinicaltrials.gov/study/NCT05938166
 
 SUMMARY:
 
@@ -1873,15 +1723,6 @@ Link: https://clinicaltrials.gov/study/NCT05137665
 SUMMARY:
 
 
-## NCT06336655
-Physiology of Unloading VA ECMO Trial
-
-Intervention: : IABP — LV unloading via intra-aortic balloon pump (IABP)
-Link: https://clinicaltrials.gov/study/NCT06336655
-
-SUMMARY:
-
-
 ## NCT06801977
 Genetic Susceptibility Study of Primary Pulmonary Lymphoepithelioma-like Carcinoma
 
@@ -2083,15 +1924,6 @@ Link: https://clinicaltrials.gov/study/NCT06061874
 SUMMARY:
 
 
-## NCT05042544
-The National Australian HCV Point-of-Care Testing Program: An Observational Cohort Study to Evaluate the Use of Finger-stick Point-of-care Hepatitis C Testing to Enhance Diagnosis and Treatment of HCV Infection
-
-Intervention: : Point-of-Care Testing — Participants will be offered finger-stick point-of-care testing for HCV
-Link: https://clinicaltrials.gov/study/NCT05042544
-
-SUMMARY:
-
-
 ## NCT05661318
 Aswan Heart Centre - Ballana Heart Study
 
@@ -2205,25 +2037,6 @@ Intervention: : SARC-F questionnaire — Assessment of muscle performance based 
 : Frequency food questionnaire — Assessment of dietary habits based on self-reported information about the monthly- weekly- or daily-frequency consumption of main food groups, including cereals and bread, meat, fish, fruit, vegetable, legumes, dairy products, sweets and snacks, drinks, and dietary supplements.
 : Gut microbiota profiling — Assessment of gut microbiome composition on stool samples.
 Link: https://clinicaltrials.gov/study/NCT04730622
-
-SUMMARY:
-
-
-## NCT07538622
-Prospective Post Market Clinical Registry for the Zenflow Spring System - A Minimally Invasive Treatment for LUTS Associated With BPH Spring System Registry
-
-Intervention: : Zenflow Spring System — Minimally Invasive Treatment for LUTS associated with BPH
-Link: https://clinicaltrials.gov/study/NCT07538622
-
-SUMMARY:
-
-
-## NCT07728526
-Effects of Vestibulo-Ocular Reflex Exercises Added to Postural Stabilization Training on Dynamic Balance, Functional Instability and Neurocognitive Performance in Amateur Athletes With Chronic Ankle Instability
-
-Intervention: : Postural Stabilization Training — Participants in this group will receive ankle joint mobilization followed by a structured postural stabilization training program. The program will include single-leg stance progression, hop stabilization tasks, and number-sequence hop tasks. Exercises will be progressed according to the participant's ability to complete each task without errors. Ankle joint mobilization will include talocrural anteroposterior mobilization and distal fibular mobilization with movement, applied before the exercise session for approximately 5 minutes. The total session will last approximately 45 minutes and will be performed 3 times per week for 6 weeks.
-: Vestibulo-Ocular Reflex Exercise in addition to Postural Stabilization Training — Participants in this group will receive the same ankle joint mobilization and postural stabilization training program as the Postural Stabilization Training Group. In addition, vestibulo-ocular reflex (VOR) exercises involving fixation on a visual target during head movements will be implemented. VOR exercises will be structured to progressively increase postural demands and will include sitting, standing, walking, and single-leg stance positions. The total session will last approximately 45 minutes and will be performed 3 times per week for 6 weeks.
-Link: https://clinicaltrials.gov/study/NCT07728526
 
 SUMMARY:
 
@@ -2406,26 +2219,6 @@ Link: https://clinicaltrials.gov/study/NCT06874127
 SUMMARY:
 
 
-## NCT07568223
-Tolerance to an Artisanal Bread in a Population Intolerant of the Conventional Bread and Study of Associated Markers
-
-Intervention: : Artisanal Bread — During the second part of the study (from Day 1 \[D1\] to Day 14 \[D14\]), participants will consume the "artisanal" bread on a daily basis.
-
-Dose: D1 = 75g; D2 = 100g; from D3 to D14: 125g/day On D0 and D15, volunteers will come to the hospital for 3 hours of postprandial testing.
-Link: https://clinicaltrials.gov/study/NCT07568223
-
-SUMMARY:
-
-
-## NCT05098769
-A Predictive Tool for Predicting Adverse Outcomes in Acute Pulmonary Embolism Patients Using Parameters Obtained by Computed Tomographic Pulmonary Angiography.
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05098769
-
-SUMMARY:
-
-
 ## NCT06666803
 Functional, Personalised and Integrated Profiling of Biopsied Pancreatic Tumours
 
@@ -2445,16 +2238,6 @@ Link: https://clinicaltrials.gov/study/NCT06874816
 SUMMARY:
 
 
-## NCT04896255
-Long-term Outcomes of Anti-viral Therapies in Patients With Chronic Viral Hepatitis B: A Multicenter, Real-world Study
-
-Intervention: : peginterferon alpha based regimen — peginterferon alpha based regimen or nucleos(t)ide alone are decided by patients' doctors according to their conditions, instead of extra interventions brought by the study
-: nucleos(t)ide — peginterferon alpha based regimen or nucleos(t)ide alone are decided by patients' doctors according to their conditions, instead of extra interventions brought by the study
-Link: https://clinicaltrials.gov/study/NCT04896255
-
-SUMMARY:
-
-
 ## NCT06842576
 Transition Readiness Mobile Health Intervention: Co-Design and Pilot Study
 
@@ -2465,50 +2248,11 @@ Link: https://clinicaltrials.gov/study/NCT06842576
 SUMMARY:
 
 
-## NCT06462170
-The Feasibility of an Innovative Protocol to Demonstrate the Impact of Positive Energy Balance on Pancreatic Insulin Production Capacity (PIPC)
-
-Intervention: : Boost Original meal replacement shake — One bottle of Boost Original meal replacement shake.
-Link: https://clinicaltrials.gov/study/NCT06462170
-
-SUMMARY:
-
-
-## NCT05994690
-An Open Label Complex Clinical Trial in Newly Diagnosed Pediatric de Novo AML Patients - a Study by the NOPHO-DB-SHIP Consortium, Master Protocol
-
-Intervention: : Standard Intervention Rc — 3 consolidation courses (HAM + HA3E + FLA)
-: Investigational Intervention Rc — 2 consolidation courses (HAM + FLA)
-: Standard Intervention Ri — No addition of GO to first induction course
-: Investigational Intervention Ri — Addition of GO to first induction course
-Link: https://clinicaltrials.gov/study/NCT05994690
-
-SUMMARY:
-
-
-## NCT05794945
-OPTIMISTOptimizing Mastitis Identification and Treatment
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05794945
-
-SUMMARY:
-
-
 ## NCT05881239
 Digital Accessible Remote Olfactory Mediated Health Assessments for Preclinical AD
 
 Intervention: : AROMHA Brain Health Test — The AROMHA Brain Health Test is a self-administered, at-home smell test developed as a potential primary screen for identifying individuals at risk for developing Alzheimer's and as a means to follow disease progression in individuals without overt cognitive symptoms. The smell test device consists of five physical smell cards and a paired web-based app that directs participants on how to sample odors and asks them questions regarding what they have smelled. The 45-minute smell test battery includes measures of odor intensity, identification, memory, and discrimination.
 Link: https://clinicaltrials.gov/study/NCT05881239
-
-SUMMARY:
-
-
-## NCT04888923
-Natural History of The Human Biological Response to Environmental Exposure and Injury
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04888923
 
 SUMMARY:
 
@@ -2709,15 +2453,6 @@ Link: https://clinicaltrials.gov/study/NCT05977439
 SUMMARY:
 
 
-## NCT06313645
-Cellular and Molecular Mechanisms of Vascular Senescence and atherosclerotIC Plaque Vulnerability: the TelOmere-mitochondRIa Cross-tAlk Study
-
-Intervention: : Several biomarkers — Telomere length Mitochondrial DNA copy number (mtDNAcn) MitomiR long non-coding (lnc) RNA TERRA pro-oxidant cytokines \& chemokines
-Link: https://clinicaltrials.gov/study/NCT06313645
-
-SUMMARY:
-
-
 ## NCT07469007
 Impact of Surgery for Deep Posterior Endometriosis on Ovarian Reserve
 
@@ -2828,17 +2563,6 @@ An Observational, Non-Interventional Study Supporting Validation of eVO2peak Usi
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05678530
-
-SUMMARY:
-
-
-## NCT06224829
-Characterizing Responses to Massage in Individuals With Neck Pain
-
-Intervention: : Pain Inducing Massage — 60 seconds of direct pressure to the neck resulting in 5/10 pain . This will be repeated four times for a total of 240 seconds
-: Pain Free Massage — 60 seconds of direct pressure to the neck resulting in 0/10 pain . This will be repeated four times for a total of 240 seconds
-: Cold Water Bath — Participants will place their hand in a cold water bath maintained at 6 to 8 degrees Celsius for 60 seconds. This will be repeated four times for a total of 240 seconds.
-Link: https://clinicaltrials.gov/study/NCT06224829
 
 SUMMARY:
 
@@ -3098,15 +2822,6 @@ Link: https://clinicaltrials.gov/study/NCT06507579
 SUMMARY:
 
 
-## NCT05641688
-An Open-label, Non-randomized, Multi-center Pivotal Phase 3 Study to Evaluate the Efficacy and Safety of PET Imaging With [18F]PI-2620 for the Detection of Tau Deposition When Compared to Post-mortem Histopathology (ADvance)
-
-Intervention: : [18F]PI-2620 — The radioligand, \[18F\]PI-2620, will be injected intravenously at a dose of 185 MBq ± 20%
-Link: https://clinicaltrials.gov/study/NCT05641688
-
-SUMMARY:
-
-
 ## NCT05577988
 Assessment of an Early De-Escalation to a Low-potency Single Antiplatelet Therapy Guided by Genetics Versus a Systematic High-Potency Single Antiplatelet Therapy to Neutralize Bleeding Complications in Patients With High Bleeding Risk Beyond One Month After an Acute Coronary Syndrome
 
@@ -3203,15 +2918,6 @@ Beyond Cardiotoxicity: Characterizing the Short-term Cardiovascular Side Effects
 
 Intervention: : N/A (Usual Care) — BC survivors will be using aromatase inhibitors as prescribed in their usual care treatment.
 Link: https://clinicaltrials.gov/study/NCT06781762
-
-SUMMARY:
-
-
-## NCT05377307
-Long-term Follow-up Study to Evaluate the Safety and Efficacy in Patients Who Have Ever Received Lentiviral-based Gene-edited Immune Cell Therapy
-
-Intervention: : Pell's lentiviral-based gene-edited immune cell therapy — No study drug or other planned treatment will be administered. Subjects who previously received Pell's lentiviral-based gene-edited immune cell therapy will be evaluated the safety and efficacy.
-Link: https://clinicaltrials.gov/study/NCT05377307
 
 SUMMARY:
 
@@ -3399,15 +3105,6 @@ Link: https://clinicaltrials.gov/study/NCT06370845
 SUMMARY:
 
 
-## NCT06401356
-An Open-Label, Multicenter, Extension Study for Patients Previously Enrolled in Studies With Pelabresib
-
-Intervention: : Pelabresib — Small molecule inhibitor of bromodomain and extraterminal (BET) protein
-Link: https://clinicaltrials.gov/study/NCT06401356
-
-SUMMARY:
-
-
 ## NCT06408961
 Extracellular Vesicle Signaling in Obesity and Cardiometabolic Disease (EVOC)
 
@@ -3541,85 +3238,6 @@ Shared Decision-making and Antimicrobial Stewardship in Secondary Care: Explorin
 
 Intervention: : None - Interview Only — None - Interview Only
 Link: https://clinicaltrials.gov/study/NCT06605820
-
-SUMMARY:
-
-
-## NCT07483294
-Cerebellar-cortical Circuitry and Prediction of Treatment Response in Early Psychosis
-
-Intervention: : risperidone — standard treatment, non-randomized
-: aripiprazole — standard treatment, non-randomized
-Link: https://clinicaltrials.gov/study/NCT07483294
-
-SUMMARY:
-
-
-## NCT06127459
-Virtual Reality in Rehabilitation of Executive Functions in Children (VREALFUN)
-
-Intervention: : Parental Guidance — Parents get guidance for children's positive behaviour support by using parts of Self-Help Program on the MentalHub.fi (in Finnish: Mielenterveystalo.fi) website regarding children's challenging behaviour (in Finnish: Lasten haastavan käytöksen omahoito-ohjelma).
-: Virtual Reality Game — Virtual reality game for rehabilitation of attention, activity control and executive functions by using the virtual environment that corresponds to the typical everyday situations at home.
-Link: https://clinicaltrials.gov/study/NCT06127459
-
-SUMMARY:
-
-
-## NCT06482502
-Investigation of the Validity and Reliability of the 6-Minute Pegboard and Ring Test in Parkinson's Patients for Upper Extremity Endurance Assessments
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06482502
-
-SUMMARY:
-
-
-## NCT06232395
-Early Detection and Post-operative Monitoring of Gastric Cancer Using Circulating DNA in Blood Samples
-
-Intervention: : DNA test — circulating DNA test
-Link: https://clinicaltrials.gov/study/NCT06232395
-
-SUMMARY:
-
-
-## NCT06564402
-Augmentation of Exposure Using Positive Mental Rehearsal in Individuals With Increased Social Anxiety
-
-Intervention: : Positive Mental Rehearsal — After exposure trial, participants are asked about the positive aspects of their exposure experience (e.g., thoughts, feelings), based on which an imagination script is formulated and recounted
-: Mental Rehearsal — After exposure, participants are asked about what happened during the exposure experience and whether their central concerns/expected outcome actually occurred during exposure
-: Exposure — All participants complete exposure exercises (i.e., talking on the phone and talking with a stranger) before positive mental rehearsal is executed
-Link: https://clinicaltrials.gov/study/NCT06564402
-
-SUMMARY:
-
-
-## NCT05929677
-Linking Impulsivity Domains and Subjective Response to Alcohol in Young Adults Using Lab and Daily Assessment Methods
-
-Intervention: : Placebo — Participants receive placebo (saline) intravenously. They will also have the opportunity to self-administer saline during the 60-minute free-access IV self-administration period in session 3.
-: Alcohol — Participants receive alcohol intravenously, clamped at BrACs of 20mg%, 40mg%, and 60mg%. They will also have the opportunity to self-administer alcohol (up to 120mg% BrAC) during the 60-minute free-access IV self-administration period in session 3.
-Link: https://clinicaltrials.gov/study/NCT05929677
-
-SUMMARY:
-
-
-## NCT06327594
-Study on the Value of Musculoskeletal Cross-modal Imaging Assessment System in the Diagnosis and Prognosis of Sarcopenia in Lung Cancer Patients
-
-Intervention: : ultrasound scan — The patients with lung cancer who are scheduled to undergo radical resection of lung cancer are examined by ultrasound at multiple sites of the whole body, including muscle and fat.
-: CT/MRI scan — The patients with lung cancer who are scheduled to undergo radical resection of lung cancer are examined by abdominal CT/MRI.
-Link: https://clinicaltrials.gov/study/NCT06327594
-
-SUMMARY:
-
-
-## NCT07409922
-A Phase 1, Randomized, Double-Blind, Placebo-Controlled, Single and Multiple Dose Escalation Study to Evaluate the Safety, Tolerability and Pharmacokinetics of KR23343, and an Open-Label Assessment of Food's Effect on Its Pharmacokinetics in Healthy Adults
-
-Intervention: : KR23343 — Participants will receive oral administrations of KR23343
-: Matching Placebo — Participants will receive placebo
-Link: https://clinicaltrials.gov/study/NCT07409922
 
 SUMMARY:
 

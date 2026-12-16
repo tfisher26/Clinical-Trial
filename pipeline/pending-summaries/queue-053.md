@@ -17,28 +17,6 @@ Link: https://clinicaltrials.gov/study/NCT05200182
 
 SUMMARY:
 
-## NCT05664009
-A Randomized, Triple-blind, Placebo Controlled, Parallel Clinical Trial to Investigate the Safety and Efficacy of Redsenol-1 Plus on Cancer-related Fatigue in Adults
-
-Intervention: : Redsenol-1 Plus — Two capsules of Redsenol-1 Plus will be taken three times per day for 12 weeks (84 days).
-: Placebo — Two capsules of Placebo will be taken three times per day for 12 weeks (84 days).
-Link: https://clinicaltrials.gov/study/NCT05664009
-
-SUMMARY:
-
-## NCT05900401
-Delayed Tolerance Through Mixed Chimerism
-
-Intervention: : Bone Marrow Transplant — Months-Years after standard transplant, patients will undergo bone marrow transplant (either from prospective collection of stem cells from their living donor, or from bone marrow collected at the time of deceased donation)
-: Peripheral Blood Stem Cell Collection — PBSC will be collected from the LD via leukapheresis 1-4 weeks before the scheduled HSCT. The donor will first undergo standard GCSF mobilization: GCSF (can be TBO-GCSF) dosed at 10 mcg/kg/d (rounded to nearest pre-filled syringe) administered subcutaneously daily for 5 consecutive days. On the 5th day, the donor will undergo standard large volume leukapheresis. The target yield will be 2-3 x 106 CD34+ cells / kg of actual recipient body weight. A maximum of 3 days of pheresis will be allowed. A minimum of 2 x 106 CD34+ cells / kg of actual recipient body weight will be required to proceed.
-: Fludarabine — Fludarabine 15 mg/m2/day on days -5 to -3 (3 doses)
-: Cyclophosphamide — Cyclophosphamide (CP) 30 mg/kg/day on days -5 and -4
-: Rituximab — Rituximab on study day -6
-: Siplizumab — Siplizumab (anti-CD2 mAb) on days, -2, -1, 0 and +1.
-Link: https://clinicaltrials.gov/study/NCT05900401
-
-SUMMARY:
-
 ## NCT05988437
 Contribution of the Indoor Environment Medical Advisor in the Management of Fibrosing Hypersensitivity Pneumonitis
 
@@ -52,15 +30,6 @@ Non-interventional Cohort Study of Patients Previously Untreated or First-genera
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT05999877
-
-SUMMARY:
-
-## NCT06131281
-Comparing Outcomes of Classic Transoral Outlet Reduction (TORe) Versus Endoscopic Submucosal Dissection-TORe: A Randomized Controlled Trial
-
-Intervention: : E-TORe — The E-TORe utilizes ESD in addition to APC prior to endoscopic suturing. In this approach, a standardized solution of normal saline or hetastarch mixed with methylene blue and epinephrine is injected into the gastric rim of the GJA outlet. The mucosa is then carefully incised to expose the underlying muscular layer for a width of approximately 1cm around the GJA circumference. Following ESD, APC is then applied to the inner and outer mucosal margins of the ESD tract. Finally, endoscopic sutures are then placed in purse string fashion and cinched closed around a 6mm TTS balloon.
-: c-TORe — The c-TORe will be completed utilizing APC prior to endoscopic suturing. In this approach, the gastric rim of the anastomosis is circumferentially ablated using APC (forced APC, flow of 0.8 L/min and power of 30-70 watts) extending an average of 1-2 cm from the outlet. Following ablation, endoscopic sutures are placed in a purse string fashion within the ablated area and the outlet cinched closed over a 6mm through-the scope (TTS) balloon.
-Link: https://clinicaltrials.gov/study/NCT06131281
 
 SUMMARY:
 
@@ -175,25 +144,6 @@ Link: https://clinicaltrials.gov/study/NCT07432178
 
 SUMMARY:
 
-## NCT07464587
-Evaluation of Safety Profile in a Cohort Study of Inhaled TQC3721 Suspension in Patients With Moderate to Severe Chronic Obstructive Pulmonary Disease
-
-Intervention: : TQC3721 Suspension for Inhalation — TQC3721 suspension for inhalation is a Phosphodiesterase3/4 (PDE3/4) inhibitor.
-Link: https://clinicaltrials.gov/study/NCT07464587
-
-SUMMARY:
-
-## NCT07498907
-A Randomized, Prospective, Multicenter, Phase III Study of Disitamab Vedotin Plus Radiotherapy as Adjuvant Treatment for HER2-Expressing Cisplatin-Ineligible Upper Tract Urothelial Carcinoma
-
-Intervention: : Disitamab Vedotin (RC48) — Disitamab vedotin 2.0 mg/kg (maximum 120 mg) will be administered intravenously every 2 weeks for 12 cycles as adjuvant treatment after radical surgery.
-: radiotherapy — Adjuvant radiotherapy will be delivered to the regional lymphatic drainage area at 45-50 Gy in 25 fractions over 5 weeks. Suspicious lymph nodes will receive 62.5 Gy in 25 fractions over 5 weeks.
-: Gemcitabine (1000 mg/m2) — Gemcitabine 1000 mg/m² will be administered on Days 1 and 8 of each 21-day cycle for 4 to 6 cycles as adjuvant treatment after radical surgery.
-: carboplatin — Carboplatin will be administered intravenously on Day 1 of each 21-day cycle at a target AUC of 4.5 to 5 for 4 to 6 cycles as adjuvant treatment after radical surgery.
-Link: https://clinicaltrials.gov/study/NCT07498907
-
-SUMMARY:
-
 ## NCT07553234
 Prospective Evaluation of the Gut Microbiome and a Pilot Dietary Intervention in Patients With HR+/HER2- Breast Cancer Receiving Abemaciclib (GEMMA)
 
@@ -235,32 +185,6 @@ Preoperative Virtual Reality Intervention to Improve the Perioperative Experienc
 Intervention: : NixiKit Virtual Reality Preparation — Participants assigned to the intervention group will receive a virtual reality-based preoperative preparation program using the NixiKit system (Nixi for Children). The intervention consists of an immersive 360-degree virtual tour delivered through a pediatric virtual reality headset connected to a smartphone. The experience guides children through the perioperative journey, including the preoperative area, operating room, and recovery room, using age-appropriate narration and storytelling designed to familiarize them with the surgical environment and procedures. The virtual experience lasts approximately 10 to 15 minutes and is delivered during hospital admission before elective surgery. In addition to the virtual reality experience, participants receive the standard components of the NixiKit package, including educational and supportive materials intended to reinforce preparation for surgery.
 : Standard Nursing Preoperative Preparation — Participants assigned to the control group will receive the standard preoperative preparation routinely provided by nursing staff. This preparation includes a verbal explanation of the perioperative process, including transfer to the preoperative area, operating room procedures, anesthesia induction, and postoperative recovery, as well as the opportunity for children and their parents to ask questions and receive clarification about the surgical process.
 Link: https://clinicaltrials.gov/study/NCT07650695
-
-SUMMARY:
-
-## NCT05148156
-Reduction of Urinary Toxicity of Stereotactic Body Radiation Therapy (SBRT) With Prostatic Urethral Lift (Urolift)
-
-Intervention: : Urolift — Study intervention involves a one-time administration of Urolift in out-patient setting prior to Stereotactic body radiation therapy (SBRT).
-Link: https://clinicaltrials.gov/study/NCT05148156
-
-SUMMARY:
-
-## NCT05585476
-Effectiveness of C02 Microfractionated Laser in Conjunction With Topical Regenerative Therapy in the Management of Vulvo-vaginal Atrophy in Patients With a History of Breast Cancer. Randomized Experimental and Comparative Study.
-
-Intervention: : C02 microablative laser — The C02 microablative laser was the first to be used in the treatment of menopausal genitourinary syndrome. Its mechanism of action is based on the emission of light at a wavelength of 10600nm that is absorbed by the water molecules contained in the vaginal mucosa, leading to local remodeling of connective tissue and neoformation of collagen, elastic fibers and other components of the extracellular matrix.
-: Regenerative topical treatment — It is a moisturizing and regenerating gel whose active ingredients are olive oil, trimethylglycine and xylitol.
-Link: https://clinicaltrials.gov/study/NCT05585476
-
-SUMMARY:
-
-## NCT05917977
-A Randomized Controlled Study of Collective Motivational Interviewing (CMI) for Adolescents With Internet Gaming Disorder
-
-Intervention: : Collective Motivational Interviewing plus Education Materials — The participants in the intervention group will receive IGD educational materials as well as four counseling sessions of CMI intervention.
-: Control group (Education Materials) — The participants in the control group will receive IGD educational materials.
-Link: https://clinicaltrials.gov/study/NCT05917977
 
 SUMMARY:
 
@@ -395,31 +319,6 @@ Link: https://clinicaltrials.gov/study/NCT07425990
 
 SUMMARY:
 
-## NCT07431073
-Adaptive Master Trial for Advanced Cancers With Rapid Evaluation of Molecular & Immune Status for Stratified Immunotherapies in Oncology
-
-Intervention: : METAREM is a master protocol that encompasses multiple therapeutic sub-protocols, each involving distinct interventions. Accordingly, the description of the intervention will be specified within each — METAREM is a master protocol that encompasses multiple therapeutic sub-protocols, each involving distinct interventions. Accordingly, the description of the intervention will be specified within each individual METAREM therapeutic sub-protocol.
-Link: https://clinicaltrials.gov/study/NCT07431073
-
-SUMMARY:
-
-## NCT07442357
-The Per-procedural Antibiotic Prophylaxis in Patients Undergoing Transcatheter Aortic Valve Implantation Trial
-
-Intervention: : Beta-lactam antibiotic with spectrum for Enterococcus faecalis — Beta-lactam antibiotic with spectrum for Enterococcus faecalis (e.g. ampicillin 2g) add-on in combination with cephalosporin as per-procedural prophylaxis in TAVI
-: Cephalosporin — Cephalosporin treatment
-Link: https://clinicaltrials.gov/study/NCT07442357
-
-SUMMARY:
-
-## NCT07488780
-fMRI Neurofeedback for Prehabilitation of the Language Network in Patients Undergoing Radical Glioma Surgery
-
-Intervention: : fMRI — Real-time functional magnetic resonance imaging (fMRI) neurofeedback (NF)
-Link: https://clinicaltrials.gov/study/NCT07488780
-
-SUMMARY:
-
 ## NCT07489430
 BLEXI: A Study of BLEpharospasm Management With daXIbotulinumtoxinA
 
@@ -454,38 +353,11 @@ Link: https://clinicaltrials.gov/study/NCT07551986
 
 SUMMARY:
 
-## NCT07557628
-Study of the Hypothalamic Microglial Response as a Function of a Meal's Lipid Content in Humans. A Single-center Prospective Cohort Study in Healthy Male Subjects
-
-Intervention: : Blood sample — Hormone and metabolic tests (insulin, IGF-1, leptin, blood glucose, ghrelin)
-: Brain MRI without contrast, performed on an empty stomach and after a meal — Measurement of the T1 and T2 relaxation times in the hypothalamic region
-: Questionnaires — Eating habits and preferences
-: Bioelectrical impedance analysis — Measurements of lean body mass, fat mass, body water and bone mass
-Link: https://clinicaltrials.gov/study/NCT07557628
-
-SUMMARY:
-
-## NCT07594483
-Regulated Stimulation for Optimized Network Activity and Therapeutic Equilibrium
-
-Intervention: : Motif XCS System — The Motif XCS System is a programmable device that delivers stimulation through surface electrodes implanted in a burr hole in the skull, positioned over the left dorsolateral prefrontal cortex (DLPFC), without penetrating the dura.
-Link: https://clinicaltrials.gov/study/NCT07594483
-
-SUMMARY:
-
 ## NCT07598448
 Clinical Experience With Iptacopan in Adult Patients With Complement 3 Glomerulopathy (C3G): A Multicenter, Observational, Retrospective Study of Patients Treated Through an Early Access Program in Spain
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07598448
-
-SUMMARY:
-
-## NCT07603375
-A Single-arm Study of Upfront Chemotherapy With Radiation Therapy (CRT) Followed by Chemotherapy in Localized Esophageal Adenocarcinoma
-
-Intervention: : FOLFOX (5-fluorouracil, Leucovorin, Oxaliplatin) — Modified-FOLFOX-6 or FLOT (Fluorouracil, Leucovorin, Oxaliplatin, Docetaxel)
-Link: https://clinicaltrials.gov/study/NCT07603375
 
 SUMMARY:
 
@@ -495,16 +367,6 @@ Comparing Intraoperative Indocyanine Green Fluorescence Imaging With Standard Cl
 Intervention: : Indocyanine Green — Indocyanine green (ICG) is administered intravenously during surgery for intraoperative fluorescence angiography assessment of free flap perfusion in head and neck reconstruction. A 25 mg vial of ICG (Verdye®) is reconstituted with sterile water, and approximately 7.5 mg is administered intravenously followed by saline flush. Perfusion is assessed using near-infrared fluorescence imaging systems and SPY-Q quantitative perfusion analysis.
 : Standard clinical perfusion assessment — Standard intraoperative clinical assessment of free flap perfusion including evaluation of flap colour, capillary refill, tissue turgor, bleeding upon needle prick, and Doppler examination as clinically indicated during head and neck free flap reconstruction.
 Link: https://clinicaltrials.gov/study/NCT07635420
-
-SUMMARY:
-
-## NCT07635940
-Effects of Transcranial Magnetic Stimulation on Social Cognition, Cognitive Processing, and Functional Brain Architecture in Psychopathy
-
-Intervention: : continuous theta burst stimulation (cTBS) — Continuous theta burst stimulation (cTBS) will be delivered using transcranial magnetic stimulation (TMS) targeting the right dorsolateral prefrontal cortex (dlPFC). cTBS is a patterned form of repetitive TMS designed to modulate neural activity within targeted brain networks involved in cognitive control and social cognition. Stimulation targets will be individualized using participant-specific neuroimaging data.
-: Intermittent theta burst stimulation (iTBS) — Intermittent theta burst stimulation (iTBS) will be delivered using transcranial magnetic stimulation (TMS) targeting the right temporoparietal junction (TPJ). iTBS is a patterned form of repetitive TMS designed to modulate neural activity within targeted brain networks involved in social cognition and perspective taking. Stimulation targets will be individualized using participant-specific neuroimaging data
-: Sham — Sham transcranial magnetic stimulation will be delivered using procedures designed to mimic the sensory experience of active stimulation without producing the intended neuromodulatory effects. Stimulation targets and study procedures will mirror those used in the active intervention arms.
-Link: https://clinicaltrials.gov/study/NCT07635940
 
 SUMMARY:
 
@@ -523,29 +385,11 @@ Link: https://clinicaltrials.gov/study/NCT05058651
 
 SUMMARY:
 
-## NCT05799664
-A Multicenter, Randomized, Single-blind, Sham-controlled Clinical Trial to Evaluate the Safety and Effectiveness of Targeted Lung Denervation Radiofrequency Ablation Devices in the Treatment of Chronic Obstructive Pulmonary Disease
-
-Intervention: : TLD — Patients allocated to experimental group will receive TLD therapy during which radiofrequency energy will be delivered to vagus nerve surrounding airway under bronchoscopy.
-: Sham TLD procedure — Patients allocated to control group will receive sham TLD procedure during which catheter will be placed in all treatment locations with no radiofrequency energy delivered.
-: Standard of care — Patients will also receive standard of care that meet the recommendations of GOLD guideline.
-Link: https://clinicaltrials.gov/study/NCT05799664
-
-SUMMARY:
-
 ## NCT06190964
 Assessing the Impact of Integrative Medicine on Anxiety and Wellbeing of Hospital Workers Exposed Directly or Indirectly to Terror, Trauma or War
 
 Intervention: : Integrative medicine — Acupuncture; touch/movement techniques (for example, qigong, reflexology, shiatsu) and/or mind-body medicine (for example, relaxation and breathing exercises)
 Link: https://clinicaltrials.gov/study/NCT06190964
-
-SUMMARY:
-
-## NCT06393647
-Relationship Between Albumin/Creatine Ratio, B12, Folate, and Frailty Index in Patients Undergoing Gastrointestinal Malignancy Surgery
-
-Intervention: : Frailty scale forms (Frailty Scale Version 9) — In our study, we aim to investigate the relationship between frailty status assessed using frailty scale form (Frailty Scale Version 9) and preoperative levels of Albumin/Creatinine, B12, Folate, Ferritin, Sedimentation Rate, and CRP in patients undergoing gastrointestinal malignancy surgery.
-Link: https://clinicaltrials.gov/study/NCT06393647
 
 SUMMARY:
 
@@ -586,29 +430,12 @@ Link: https://clinicaltrials.gov/study/NCT07400146
 
 SUMMARY:
 
-## NCT07410169
-Efficacy and Safety of Hyperbaric Oxygen Therapy in Improving Nab-paclitaxel-Induced Peripheral Neuropathy: A Randomized Clinical Trial
-
-Intervention: : Hyperbaric oxygen treatment — Patients who meet the inclusion criteria will be enrolled and given hyperbaric oxygen intervention, one per day for 90-120 minutes, for a total of 20-30 hyperbaric oxygen treatments (100% oxygen at a pressure of 2.0 ATA)
-: Standard Care (in control arm) — Standard care
-Link: https://clinicaltrials.gov/study/NCT07410169
-
-SUMMARY:
-
 ## NCT07413861
 Vaginal Natural Orifice Transluminal Endoscopic (vNOTE) Hysterectomy With Uterosacral Suspension
 
 Intervention: : Uterosacral suspension — Placement of two suspension sutures on the uterosacral ligament on each side
 : Hysterectomy by vNOTES approach — Hysterectomy with or without adnexectomy performed by vaginal natural orifice transluminal endoscopic surgery (vNOTES)
 Link: https://clinicaltrials.gov/study/NCT07413861
-
-SUMMARY:
-
-## NCT07427498
-Exploratory Study on the Role of Prior Expectations in Hallucinatory Perceptions
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07427498
 
 SUMMARY:
 
@@ -627,14 +454,6 @@ Intravenous Tenecteplase for Acute Ischemic Stroke With Unknown Time of Onset Un
 Intervention: : Tenecteplase (TNK) (0.25 mg/kg, to maximum of 25mg) — Tenecteplase is administered as a single intravenous bolus at a dose of 0.25 mg/kg, with a maximum of 25 mg, administered as soon as possible after the randomization.
 : Standard medical treatment — Standard medical treatment should adhere to clinical guidelines and usual care at site, including antiplatelet therapy, anticoagulant therapy, lipid-lowering therapy, antihypertensive drugs, etc., as determined by the local investigators.
 Link: https://clinicaltrials.gov/study/NCT07475949
-
-SUMMARY:
-
-## NCT07509216
-MBT-EVOLVE: Mentalization-Based Treatment: Exploring Variability in Outcomes, Long-term Value and Experiences: A 10+ Year Follow-up of Two Types of MBT for BPD - Quantitative and Qualitative Perspectives on Long-term Functioning
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07509216
 
 SUMMARY:
 
@@ -661,15 +480,6 @@ The Relationship Between Satiety Per Calorie (SPC) and Food Intake
 
 Intervention: : body composition measurements — Body composition measurements will be conducted, including body composition analysis using TANITA, bone density scan using DXA, body composition assessment using BODPOD, and 3D scan.
 Link: https://clinicaltrials.gov/study/NCT07530939
-
-SUMMARY:
-
-## NCT07541404
-Pivotal Study of the Treatment of Symptomatic Subacute and Chronic Subdural Hematoma Via Middle Meningeal Artery Embolization With the NeoCastTM Embolic System (RADIANT)
-
-Intervention: : NeoCast Embolic System — NeoCast will be used to embolize a participant's middle meningeal artery in an endovascular procedure before or after adjunctive surgery to drain the hematoma
-: Onyx LES, an FDA-Approved Commercial Liquid Embolic — Onyx LES, an FDA-approved commercial liquid embolic, will be used to embolize a participant's middle meningeal artery in an endovascular procedure before or after adjunctive surgery to drain the hematoma
-Link: https://clinicaltrials.gov/study/NCT07541404
 
 SUMMARY:
 
@@ -700,47 +510,12 @@ Link: https://clinicaltrials.gov/study/NCT07621471
 
 SUMMARY:
 
-## NCT07633821
-Cost-effectiveness of 3D-printed Hand Orthoses for Activities of Daily Living in Chronic Hand Conditions
-
-Intervention: : 3D-printed hand orthosis (intervention) — 3D-printed hand orthoses (intervention) will be compared with custom-fabricated conventional orthoses (control)
-: Conventional hand orthosis (control) — 3D-printed hand orthoses (intervention) will be compared with custom-fabricated conventional hand orthoses (control)
-Link: https://clinicaltrials.gov/study/NCT07633821
-
-SUMMARY:
-
-## NCT07636447
-Individual Differences in Alcohol Sensitivity
-
-Intervention: : Alcohol (Oral) — Described elsewhere
-: Placebo Control — on each of two visits, participants receive either the placebo drink or the drinking containing alcohol
-Link: https://clinicaltrials.gov/study/NCT07636447
-
-SUMMARY:
-
 ## NCT07641335
 GRANDMASTER: Gauging the Role of Alertness and Neurostimulation With Dietary Caffeine in Master-Level Chess; A Double-Blind Randomized Crossover Trial
 
 Intervention: : Caffeinated Coffee — Black caffeinated coffee prepared from 15 g of ground coffee brewed in 200 g of water, providing approximately 100 mg of caffeine. The beverage will be consumed approximately 30 minutes before cognitive testing and tournament-style chess gameplay.
 : Decaffeinated Coffee Placebo — Black decaffeinated coffee prepared from the same batch of coffee beans and matched for taste and appearance to the caffeinated condition. The beverage will be consumed approximately 30 minutes before cognitive testing and tournament-style chess gameplay.
 Link: https://clinicaltrials.gov/study/NCT07641335
-
-SUMMARY:
-
-## NCT07644273
-Effects of a Multimodal and Multidimensional Intervention on Urinary Incontinence in Young Nulliparous Female Athletes. Single-Center Randomized Controlled Stepped-Wedge Trial
-
-Intervention: : Combined pelvic health education and lumbar-pelvic-abdominal stability strengthening programme. — The intervention will consist of participants:
-
-i) reviewing educational content (8 educational videos online)
-
-ii) participating in two in-person sessions at the athletics club and performing lumbar-pelvic-abdominal stability exercises
-
-iii) learning and implementing recommendations for empowering themselves in pelvic health management.
-
-iv) complete reports in 6 questionnaires during follow-up.
-: Usual activities — Collection of data on routine activities
-Link: https://clinicaltrials.gov/study/NCT07644273
 
 SUMMARY:
 
@@ -938,18 +713,6 @@ A Multicenter, Randomized, Double-blind, Placebo-controlled Phase II Clinical St
 Intervention: : RP902 — The participants will receive RP902
 : Placebo — The participants will receive placebo
 Link: https://clinicaltrials.gov/study/NCT07579884
-
-SUMMARY:
-
-## NCT07582016
-Partnership to Reduce Obesity in Community Health Center Patients (SMARTLife Utah)
-
-Intervention: : Ask-Advise-Connect (AAC) — A Health Information Technology (HIT) intervention that consists of an Electronic Health Record (EHR)-based point of care assessment of height/weight for BMI (ASK). If BMI ≥ 30, clinic staff are prompted to ADVISE via a standardized script and automatically CONNECT interested patients to the Evidence-Based Interventions (EBIs) through electronic referral.
-: Text Messaging (TM) — Bidirectional text messages, which include a simple response that directly connects individuals to the EBI in a variety of ways (phone, website, or callback from EBI).
-: Connect Only (CO) — No patient level implementation strategy.
-: TM-Continued (TM-Cont) — Bidirectional text messages, which include a simple one-touch response that directly connects individuals to the EBI in a variety of ways (phone, website, or callback from EBI). No additional patient-level implementation strategy.
-: Continued TM plus Motivation And Problem Solving (TM+MAPS) — Text messages plus telephone health coach calls. MAPS is an empirically validated behavioral approach that has been demonstrated to facilitate change, including enrollment with EBIs.
-Link: https://clinicaltrials.gov/study/NCT07582016
 
 SUMMARY:
 

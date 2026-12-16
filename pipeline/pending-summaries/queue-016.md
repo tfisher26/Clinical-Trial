@@ -240,68 +240,11 @@ Link: https://clinicaltrials.gov/study/NCT07574645
 SUMMARY:
 
 
-## NCT05842109
-Clinical Value of ETCOc in the Diagnosis and Treatment of ABO Hemolytic Disease of the Newborn
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05842109
-
-SUMMARY:
-
-
 ## NCT06957509
 Salivary Metaproteome as a Prediction Tool in Early Childhood Caries
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06957509
-
-SUMMARY:
-
-
-## NCT06573723
-Institutional Registries of Rare Diseases at Hospital Italiano de Buenos Aires (HIBA)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06573723
-
-SUMMARY:
-
-
-## NCT04791488
-Impact of Hyperoxia and Involvement of the Immune System in Diving Accident
-
-Intervention: : Hyperbaric oxygen therapy — Hyperbaric oxygen therapy protocol
-: Diving simulation — Hyperbaric chamber diving simulation protocol
-Link: https://clinicaltrials.gov/study/NCT04791488
-
-SUMMARY:
-
-
-## NCT05830942
-Cognitively Engaging Walking Exercise and Neuromodulation to Enhance Brain Function in Older Adults
-
-Intervention: : Walking Exercise — aerobic walking exercise using complex (cognitively engaging) walking tasks
-: Prefrontal Active tDCS — 20 minutes of 2 milliamp transcranial direct current stimulation (tDCS) of prefrontal regions, delivered at each session
-: Prefrontal Sham tDCS — 30 seconds of 2 milliamp transcranial direct current stimulation (tDCS) of prefrontal regions, delivered at each session
-Link: https://clinicaltrials.gov/study/NCT05830942
-
-SUMMARY:
-
-
-## NCT07390136
-SPRINT: Sparking Potential, Revealing Infant Neurocognitive Traits
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07390136
-
-SUMMARY:
-
-
-## NCT04842916
-InteGRAtive Analysis of TuMor, Microenvironment, ImmunitY and Patient Expectation for Personalized Response Prediction in Gastric Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04842916
 
 SUMMARY:
 
@@ -334,15 +277,6 @@ Link: https://clinicaltrials.gov/study/NCT06866535
 SUMMARY:
 
 
-## NCT06036693
-Mucopolysaccharidosis Patients in France in the Era of Specific Therapeutics
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06036693
-
-SUMMARY:
-
-
 ## NCT06782100
 MRI Guided Management of Occlusive Peripheral Arterial Disease
 
@@ -361,15 +295,6 @@ Link: https://clinicaltrials.gov/study/NCT06806579
 SUMMARY:
 
 
-## NCT04697095
-Survival of Monocytes Collected From Patients With Atrophic AMD in Retinal Pigmented Epithelium Explants
-
-Intervention: : Blood samples — : The blood sample from all groups will be taken on the day of inclusion, in the ophthalmology department. The patient will be cared for by a nurse and then taken to the collection room. A 100 ml sample will be taken (10 tubes of 10 ml). Blood samples will be labeled with the patient's identification number as part of the protocol. They will be transported to the research laboratory in order to be picked up for monocyte extraction. The purification of blood monocytes will be done. In case of excess, the samples will be destroyed at the end of the study.
-Link: https://clinicaltrials.gov/study/NCT04697095
-
-SUMMARY:
-
-
 ## NCT06999057
 Quadriceps Motor Unit Adaptation to Simulated Knee Injury
 
@@ -377,16 +302,6 @@ Intervention: : Joint Effusion via 60 mL Sterile Saline — Injection of sterile
 : Intra-articular Lidocaine — Injection of 7 mL lidocaine into the knee joint to simulate deafferentation by temporarily blocking sensory input.
 : Sham injection — Simulated knee injection using a stage needle without skin penetration, used to blind participants and serve as control.
 Link: https://clinicaltrials.gov/study/NCT06999057
-
-SUMMARY:
-
-
-## NCT05773586
-A Phase 1, Ascending Dose Study to Evaluate Safety and Tolerability, Pharmacokinetics and Preliminary Efficacy of APG-5918 in Healthy Volunteers and Patients With Anemia.
-
-Intervention: : APG-5918 — oral tablets 10mg, 50mg, 200mg.
-: Placebo — Matching placebo
-Link: https://clinicaltrials.gov/study/NCT05773586
 
 SUMMARY:
 
@@ -409,36 +324,6 @@ Link: https://clinicaltrials.gov/study/NCT06930586
 SUMMARY:
 
 
-## NCT06310187
-Oxidative Stress and Harmful Constituent Levels Associated With Little Cigars
-
-Intervention: : High Oxidant Little Cigar — Subjects will be given a high oxidant little cigar to use for outcome measure data collection in the lab before and after product usage.
-: Low Oxidant Little Cigar — Subjects will be given a low oxidant little cigar to use for outcome measure data collection in the lab before and after product usage.
-: Usual Cigarette — Subjects will use their own cigarette for outcome measure data collection in the lab before and after product usage.
-Link: https://clinicaltrials.gov/study/NCT06310187
-
-SUMMARY:
-
-
-## NCT06148051
-AusCADASIL: An Australian Cohort of CADASIL
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06148051
-
-SUMMARY:
-
-
-## NCT07521189
-Effect of a Vegetarian Diet on the Bioavailability of Amino Acids From Plant Protein in Healthy Young and Elderly Volunteers (VEGAA)
-
-Intervention: : Postprandial test — A meal containing pea protein labelled with 15N will be eaten by volunteers and dietary nitrogen kinetics will be measured in plasma urea, free amino acids and protein as well as in urinary urea.
-: Amino acid bioavailability — A meal containing pea protein labelled with 2H will be given in a small portions every 30 minutes together with a dose of 13C-labelled amino acid and bioavailability of pea amino acid will be determined with the dual isotopic tracer method.
-Link: https://clinicaltrials.gov/study/NCT07521189
-
-SUMMARY:
-
-
 ## NCT06910878
 Urinary Tract Infections Caused by Extended-spectrum Beta-lactamase-producing Enterobacteria: Management by General Practitioners in Bas-Rhin.
 
@@ -457,15 +342,6 @@ Link: https://clinicaltrials.gov/study/NCT06859203
 SUMMARY:
 
 
-## NCT04983251
-Women's Health Awareness Community Resiliency, Environmental Action and Collaborations for Health (REACH) Equity
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04983251
-
-SUMMARY:
-
-
 ## NCT06820866
 Non-invasive Diagnosis of Idiopathic Nephrotic Syndromes : DNI-SNI
 
@@ -480,15 +356,6 @@ De-escalation of Neoadjuvant Chemotherapy Regimens (Taxane Plus Carboplatin Vers
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06692725
-
-SUMMARY:
-
-
-## NCT05691036
-Bile Acids Metabolism and Genetic Mutation Profile in the Etiopathogenesis of Intrahepatic Cholestasis of Pregnancy in Indian Population- A Prospective Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05691036
 
 SUMMARY:
 
@@ -520,26 +387,6 @@ Link: https://clinicaltrials.gov/study/NCT07251335
 SUMMARY:
 
 
-## NCT05454618
-U-DECIDE: The Decision To Enroll In Therapeutic Clinical Trials In A Pediatric Cancer Clinical Network
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05454618
-
-SUMMARY:
-
-
-## NCT06540898
-The Effects of Mindful Eating and Movement on Food Literacy, Physical Literacy and Social Emotional Competencies Among University Students in Macau
-
-Intervention: : Mindfulness-Based Eating and Movement Program — This intervention integrates mindful eating practices and mindful movement into physical education classes for a duration of 8 weeks.
-
-Each session begins with a 10-minute mindful eating practice designed to enhance participants; awareness of hunger and fullness cues, the sensory experience of eating, and their emotional responses to food. The program is to address food literacy, physical literacy, and social-emotional learning. It applied the principles of various established mindfulness and cognitive behavioral therapies and the book "The Joy of Half a Cookie: Using Mindfulness to Lose Weight and End the Struggle with Food" . It is grounded in the components of Mindfulness-Based Eating Awareness Training. The movement practices include basic poses in pairs and groups, and breath awareness techniques to facilitate a mindful connection with physical sensations and mental states.
-Link: https://clinicaltrials.gov/study/NCT06540898
-
-SUMMARY:
-
-
 ## NCT06616246
 Evaluating the Use of Community Members Trained as Health Coaches to Deliver the HealthyLifetimeTM Program
 
@@ -554,15 +401,6 @@ Multi-scale Spatio-Temporal Analysis of Research Data
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07189312
-
-SUMMARY:
-
-
-## NCT05215704
-Ex Vivo Characterization and Targeting of the Latent HIV Infected Reservoir to Cure HIV
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05215704
 
 SUMMARY:
 
@@ -613,23 +451,6 @@ Link: https://clinicaltrials.gov/study/NCT06881043
 SUMMARY:
 
 
-## NCT05529264
-Human Intracranial Electrophysiology
-
-Intervention: : Memory Tasks — Participants will be asked to view pictures and videos presented on a computer screen and will be asked to recall the details of presented pictures or videos sometime later.
-: Attention/arousal tasks — Participants will be asked to perform a continuous performance task, such as continuous addition of numbers. Additionally, participants may be presented with images and may be asked to rate the significance or arousal values for each image.
-: Language tasks — Participants will be asked to view pictures of actions or things and will be asked to name them. Participants may also be asked to read words or passages.
-: Visuospatial tasks — Participants will be asked to copy 3 dimensional designs or make judgements of angle size.
-: Auditory Tasks — Participants will be presented with short, approximately 8-minute clips of music from various genres ( i.e. classical, country, rock, etc.) with an attention task (modified sustained attention to response task) nested within each trial. Participants will receive approximately 8 music stimuli and 1 control stimulus (pink noise) twice over the course of two testing sessions ( 90 mins each). Additionally, participants will be asked to answer questions about their hearing, music preferences/training, and certain demographic information (age, handedness, and language proficiency).
-: Brain Stimulation — A brain stimulator will be used to understand new functions of the brain. Participants will be presented with pictures on a computer screen and may be asked to tell researchers what is seen or remembered by participants. As pictures are viewed by the participants, the brain stimulator may be activated, which would not be something that would be felt by an individual participant.
-: Social Emotional Task — Participants will be asked to view presented pictures and videos of people engaged in social interaction. Additionally, participants will be presented with the standardized tasks that are designed to help the researchers with understanding the nature of emotions. Some of these images may be emotionally disturbing. If participants are not comfortable viewing such images, they will be asked to refrain from participation in this study.
-: Recording of facial expressions — Some participants may be asked permission to record the video of their facial expressions during performance of a research task. Generally, this will include only research tasks investigating brain representation of social/emotional information. Automated analysis of facial expression may be used in certain experiments to provide information on experience of emotional states such as happiness and sadness related to the images being presented.
-: Judgement/Impulsivity Task — Certain study participants may be enrolled into research tasks designed to activate regions important for judgment and impulse control. These tasks will present participants with choices of varying monetary rewards and ask them to make judgements to measure one's tendency to prefer immediate over delayed rewards.
-Link: https://clinicaltrials.gov/study/NCT05529264
-
-SUMMARY:
-
-
 ## NCT06672523
 A Phase 1 Study to Evaluate the Mass Balance, Metabolism, Excretion, and Pharmacokinetics of [14C]-BMS-986504 (MRTX1719) in Patients With Advanced Solid Tumors With Homozygous MTAP Deletion
 
@@ -658,33 +479,6 @@ Link: https://clinicaltrials.gov/study/NCT07005648
 SUMMARY:
 
 
-## NCT04670172
-Real-Life Chronic Rhinosinusitis Outcome Registry
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04670172
-
-SUMMARY:
-
-
-## NCT05434572
-Center for Inherited Muscle Research Neuromuscular Research Biobank
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05434572
-
-SUMMARY:
-
-
-## NCT05610228
-Study of the Metabolic Reprogramming of CLL Cells in Ex-vivo Models of the Lymphatic Niche
-
-Intervention: : NO intervention — No intervention
-Link: https://clinicaltrials.gov/study/NCT05610228
-
-SUMMARY:
-
-
 ## NCT07106294
 Systematic Evaluation of Hyperspectral Analysis as a Predictive Marker of Preeclampsia
 
@@ -703,29 +497,11 @@ Link: https://clinicaltrials.gov/study/NCT07079345
 SUMMARY:
 
 
-## NCT04839796
-A Cohort Study on Disease Prevention and Health Promotion in Northeastern Region of Taiwan
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04839796
-
-SUMMARY:
-
-
 ## NCT07006831
 A Multicenter, Prospective Blood Collection Study in a Kidney Transplant Population
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07006831
-
-SUMMARY:
-
-
-## NCT07413640
-Variability of Microwave Ablation Volume Based on Clinical, Radiological, Biological, and Tissue Factors : a Retrospective Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07413640
 
 SUMMARY:
 
@@ -748,47 +524,11 @@ Link: https://clinicaltrials.gov/study/NCT07031830
 SUMMARY:
 
 
-## NCT05007990
-Caregiving Networks Across Disease Context and the Life Course: A Comparative Longitudinal Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05007990
-
-SUMMARY:
-
-
-## NCT07649161
-The Effects of Nicotinamide Riboside Supplementation on Brain NAD+/NADH Ratio and Bioenergetics
-
-Intervention: : Niagen® — Participants will take 3000 mg of nicotinamide riboside (i.e., Niagen) daily for 2 weeks. This will be in the form of six 250 mg capsules in the morning and six 250 mg capsules at night for a total of 12 capsules daily.
-Link: https://clinicaltrials.gov/study/NCT07649161
-
-SUMMARY:
-
-
-## NCT05778006
-Multi-Center Registry for ME/CFS, Including ME/CFS Following Epstein-Barr Virus-Associated Infectious Mononucleosis (EBV-IM) or Coronavirus Disease 2019 (Covid-19)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05778006
-
-SUMMARY:
-
-
 ## NCT06659835
 Amino Acid Effluent Loss During Continuous Renal Replacement Therapy: an Explorative Non-interventional Pilot Study
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06659835
-
-SUMMARY:
-
-
-## NCT06156813
-Validity and Reliability of Turkish Version of the Lower Extremity Motor Activity Log
-
-Intervention: : Diagnostic test — Measurements for validity and reliability
-Link: https://clinicaltrials.gov/study/NCT06156813
 
 SUMMARY:
 
@@ -799,17 +539,6 @@ A First in Human, Three-part, Double Blind, Randomized, Placebo-controlled, Sing
 Intervention: : TT5 — Direct Intravenous administration of TT5 (5 ascending doses in Single Ascending Dose Part and 3 ascending doses administered during 7 days in Multiple Ascending Dose Part in healthy volunteers) Direct Intravenous administration of TT5 in surgical patients (4 doses administered on the same day) in surgical patients
 : Placebo - TT5 vehicle — Intravenous administration of vehicule, according to the same drug regimen than TT5
 Link: https://clinicaltrials.gov/study/NCT06789861
-
-SUMMARY:
-
-
-## NCT06533137
-Evaluating the Impact of Perceived Control on Placebo Effectiveness: A Comparison Between Classic and Self-Administered Placebo Paradigms
-
-Intervention: : Neutral ginger-flavored drink described as energizing, hypoglycemic, caffeine-based drink — It is a neutral ginger-flavored drink with no energizing properties, although it was presented as "particularly energizing, hypoglycemic, caffeine-based, and designed to reduce fatigue and improve performance.
-: Neutral ginger-flavored drink — A neutral ginger flavoured drink described as an energizing, hypoglycemic, caffeine-based drink, which is designed to reduce fatigue and improve performance.
-: Neutral ginger-flavored drink — A neutral ginger-flavored beverage bescribed as a mineral salt-based drink
-Link: https://clinicaltrials.gov/study/NCT06533137
 
 SUMMARY:
 
@@ -833,15 +562,6 @@ Link: https://clinicaltrials.gov/study/NCT06638528
 SUMMARY:
 
 
-## NCT05539638
-The Role of Circulating Tumour DNA in Head and Neck Cancer
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05539638
-
-SUMMARY:
-
-
 ## NCT07082036
 Study of the Stability of Post-stroke Hemiparetic Patients During a Task Involving Picking up an Object on the Ground. Reflection Questioning the Conventional Rehabilitation of These Patients
 
@@ -856,29 +576,6 @@ Continuous Glucose Monitoring in Kidney Transplant Recipients With Diabetes, Pre
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06675903
-
-SUMMARY:
-
-
-## NCT06054542
-Validity and Reliability of the Turkish Version of Digital Eye Strain Questionnaire (DESQ)
-
-Intervention: : Cultural adaptation, reliability and validity — Cross-cultural Adaptation, Reliability and Validity of the Turkish Version of the DESQ
-Link: https://clinicaltrials.gov/study/NCT06054542
-
-SUMMARY:
-
-
-## NCT06285409
-Comparing the Dose-response Profiles of Uterotonics After Initial Carbetocin Administration - an Ex-vivo Study in Desensitized Human Myometrium
-
-Intervention: : Carbetocin — Carbetocin first bolus 10-8 M (equivalent to 100 mcg) will be added to the muscle bath to create ex-vivo environment similar to Cesarean delivery, and after 20 minutes the baths will be washed three time with physiological salt solution (PSS).
-: Oxytocin — Oxytocin 10-5M will be added to all strips for 2 hours to induce desensitization.
-: Carbetocin — Increasing concentrations of carbetocin in a pattern of 1 log molar increase every 10 min, from 10-5 M to 10-5 M
-: Oxytocin — Increasing concentrations of oxytocin from 10-10 M to 10-5 M
-: Ergonovine — Increasing concentrations of ergometrine from 10-10 M to 10-5 M
-: Carboprost — Increasing concentrations of carboprost from 10-10 M to 10-5 M
-Link: https://clinicaltrials.gov/study/NCT06285409
 
 SUMMARY:
 
@@ -918,15 +615,6 @@ A Multi-center, Prospective, Non-intervention, Observational Study to Evaluate t
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07083206
-
-SUMMARY:
-
-
-## NCT07424924
-The Relationship Between Balance and Gait Impairments, Physical Activity Level, and Sleep Quality in Parkinson's Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07424924
 
 SUMMARY:
 

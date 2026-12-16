@@ -297,16 +297,6 @@ Link: https://clinicaltrials.gov/study/NCT06720870
 SUMMARY:
 
 
-## NCT07400783
-Short Bowel Syndrome: Human Intestinal Organoids to Investigate the Different Efficacy of the GLP-2 Analogue Teduglutide in Pediatric Patients With Short Bowel Syndrome
-
-Intervention: : Teduglutide (ALX-0600) — Teduglutide is a glucagon-like peptide-2 (GLP-2) analogue. In this study, teduglutide is used in vitro on human intestinal organoids derived from pediatric patients with short bowel syndrome. The intervention is applied only to organoid cultures and is not administered directly to study participants. Teduglutide-treated organoids are compared with untreated control organoids to evaluate differences in intestinal structure, gene and protein expression, and nutrient absorption.
-: No Treatment Added — No Treatment Added
-Link: https://clinicaltrials.gov/study/NCT07400783
-
-SUMMARY:
-
-
 ## NCT06796322
 A Prospective, Multicenter, Non-randomized, Open-label, Self-controlled, Paired Clinical Trial to Evaluate the Effectiveness and Safety of a Non-invasive Blood Glucose Meter Compared With Laboratory Detection in Diabetic Patients
 
@@ -615,15 +605,6 @@ Link: https://clinicaltrials.gov/study/NCT06884410
 SUMMARY:
 
 
-## NCT05642819
-Routine Evaluation of People Living With Cancer - Surgery
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05642819
-
-SUMMARY:
-
-
 ## NCT05689255
 A Prospective Cohort Study of Translational Changes in Gut Microbiome and Metabolome in Patients With Gallstone Disease After Surgical and Endoscopic Interventions
 
@@ -861,16 +842,6 @@ Link: https://clinicaltrials.gov/study/NCT06354075
 SUMMARY:
 
 
-## NCT07632378
-The Effect of Non-invasive Transauricular Vagus Nerve Stimulation on Upper Gastrointestinal Motility in Healthy Individuals
-
-Intervention: : Vagal Nerve Stimulation — taVNS will be provided during a 4-hour block of the 8-hour fasted antroduodenal manometry recording period.
-: Sham stimulation — Sham stimulation will be provided during a 4-hour block of the 8-hour fasted antroduodenal manometry recording period.
-Link: https://clinicaltrials.gov/study/NCT07632378
-
-SUMMARY:
-
-
 ## NCT07024966
 Effect of the Combination of Pterostilbene Cocrystal With Silybin and Nicotinamide Riboside on High-Intensity Exercise-Induced Oxidative Stress: A Randomized, Crossover, Placebo-Controlled, Triple-Blind Study
 
@@ -896,71 +867,6 @@ Comparison of the Effects of High Flow Nasal Oxygen and Standard Nasal Oxygen Th
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06756906
-
-SUMMARY:
-
-
-## NCT05090345
-Prospective Multi Center Study of Pediatric Cellular Therapy Patients at Risk for Endothelial Dysfunction, Sinusoidal Obstruction Syndrome and/or Multi-Organ Dysfunction Syndrome (MODS)
-
-Intervention: : Biorepository Trial — participating in this arm, peripheral blood specimen(s) will be obtained at 8 specified time-points.
-Link: https://clinicaltrials.gov/study/NCT05090345
-
-SUMMARY:
-
-
-## NCT07445997
-"The Association Between Preoperative HbA1c Levels and Postoperative Acute Kidney Injury in Isolated Coronary Artery Bypass Surgery: A Prospective Observational Study"
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07445997
-
-SUMMARY:
-
-
-## NCT06277297
-Exploring the eVolution in prognOstic capabiLity of mUlti-sequence Cardiac magneTIc resOnance in patieNts Affected by Takotsubo Cardiomyopathy
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06277297
-
-SUMMARY:
-
-
-## NCT06399926
-A Open-label, Random, Multi-central Prospective Cohort of Observation Study on the Efficacy and Safety of Intraventricule Pemetrexed Disodium Via Ommaya Reservoir
-
-Intervention: : Pemetrexed injection — Group 1（20mg）:induction stage is 20 mg per 24 hours for 72 hours, every 2 weeks; consolidation stage is 20mg per 24 hours for 72 hours, every 3 weeks.
-: Pemetrexed — Group 2（30mg）:induction stage is 30 mg D1，every week.Consolidation stage is 30 mg D1,every 3 weeks.
-Link: https://clinicaltrials.gov/study/NCT06399926
-
-SUMMARY:
-
-
-## NCT05623124
-Neurovascular Coupling and Digital Biomarkers in Alzheimer's Disease
-
-Intervention: : No intervention — No intervention
-Link: https://clinicaltrials.gov/study/NCT05623124
-
-SUMMARY:
-
-
-## NCT06273527
-Enhancing Transdiagnostic Mechanisms of Cognitive Dyscontrol
-
-Intervention: : COGENT — COGENT is based on a working memory capacity task, which requires individuals to memorize stimuli while simultaneously completing a secondary puzzle task.
-: Sham Program — The Sham Program will be a similar task which researchers think will be less effective in training thinking skills.
-Link: https://clinicaltrials.gov/study/NCT06273527
-
-SUMMARY:
-
-
-## NCT07794800
-A Multicenter, Prospective, Non-Interventional Observational Cohort Study on Ocular Chronic Graft-Versus-Host Disease After Hematopoietic Stem Cell Transplantation - The Bright Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07794800
 
 SUMMARY:
 
@@ -1110,18 +1016,6 @@ Study of Emotional Regulation and Underlying Prefrontal Activity in Binge Eating
 
 Intervention: : Emotion regulation task (fNIRS recording during the emotional regulation task) — No drugs were used in this study. All participants perform an emotion regulation task. More precisely, they have to down regulate negative emotions elicited by negative pictures using a cognitive reaprasal strategy. To this end, they have to change the meaning of the picture they are watching in order to decrease motional intensity.
 Link: https://clinicaltrials.gov/study/NCT06864065
-
-SUMMARY:
-
-
-## NCT05818787
-Effect of Vestibular Perceptual Learning on Vestibular Thresholds and Balance
-
-Intervention: : Roll Tilt Training — The participants will be tilted and asked to indicate their perceived direction of self-motion (e.g., left or right). Feedback will be provided to promote learning (i.e., improved perception of motion). Feedback will only be provided after the subject response, and thus vestibular (i.e., self-motion) perception is required to judge the direction of the tilt stimulus. After each trial, a three second period of rest will be given. Each day of training will include four blocks of one-hundred trials each. Testing will take place in the dark (except for aims where a visual cue is provided). Subjects will be seated on a motion platform with a 5-point harness and the head restrained. Insert earbuds (along with a white noise signal) will be used to reduce external noise. Subjects will always be asked to make a decision (e.g. left versus right) by pressing buttons with their left or right hands. If not certain, subjects are instructed to provide their best guess.
-: Translation Training — The participants will be translated and asked to indicate their perceived direction of self-motion (e.g., left or right). Feedback will be provided to promote learning (i.e., improved perception of motion). Feedback will only be provided after the subject responds, and thus vestibular (i.e., self-motion) perception is required to judge the direction of the translation stimulus. After each trial, a three second period of rest will be given. Each day of training will include four blocks of one hundred trials each. Testing will take place in the dark (except for aims where a visual cue is provided). Subjects will be seated on a motion platform with a 5-point harness and the head restrained. Insert earbuds (along with a white noise signal) will be used to reduce external noise. Subjects will always be asked to make a decision (e.g. left versus right) by pressing buttons with their left or right hands. If not certain, subjects are instructed to provide their best guess.
-: Both Tilt and Translation Training — The participants will be equally tilted and translated and asked to indicate their perceived direction of self-motion (e.g., left or right) . Feedback will be provided to promote learning (i.e., improved perception of motion). Feedback will only be provided after the subject responds. After each trial, a three second period of rest will be given. Each day of training will include four blocks; 2 blocks of roll tilt and 2 blocks of translation - one hundred trials each. Testing will take place in the dark (except for aims where a visual cue is provided). Subjects will be seated on a motion platform with a 5-point harness and the head restrained. Insert earbuds (along with a white noise signal) will be used to reduce external noise. Subjects will always be asked to make a decision (e.g. left versus right) by pressing buttons with their left or right hands. If not certain, subjects are instructed to provide their best guess.
-: Placebo Control — Participants will complete home-based exercises that are not associated with improving vestibular perception or balance (e.g. saccades, smooth pursuit). Participants will sit in a comfortable chair facing out into a living space. They will then find a stationary object to the right and to the left of themselves as well as above and below their line of sight. Without moving their heads, they will look back and forth and up and down between the objects. Participants will complete a total of 400 eye motions per day for six days.
-Link: https://clinicaltrials.gov/study/NCT05818787
 
 SUMMARY:
 
@@ -1459,15 +1353,6 @@ Link: https://clinicaltrials.gov/study/NCT06868927
 SUMMARY:
 
 
-## NCT06234761
-On the Origin of Immunoglobulin E's: Elucidating the Immunological Mechanisms Underlying Mucosal IgE Responses in Type2 Disease
-
-Intervention: : Dupilumab — Patient who start to take dupilumab will be followed. This study is only observational
-Link: https://clinicaltrials.gov/study/NCT06234761
-
-SUMMARY:
-
-
 ## NCT04781972
 Multimodal Brain Imaging of the Neural Effects of Methylphenidate in Patients With ADHD
 
@@ -1548,15 +1433,6 @@ Description of Lymphatic Damage in Encephalic Venous Thrombosis and Strictures i
 
 Intervention: : MRI sequences — perform additional sequences added by research
 Link: https://clinicaltrials.gov/study/NCT05041569
-
-SUMMARY:
-
-
-## NCT07523659
-The Influence of Climate and Air Pollution on Physical Activity of Chinese People in Shenyang(41.481175ºN) and Shenzhen(22.324386ºN)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07523659
 
 SUMMARY:
 
