@@ -302,15 +302,6 @@ Link: https://clinicaltrials.gov/study/NCT06101862
 SUMMARY:
 
 
-## NCT06512870
-Can Near Infrared Spectroscopy (NIRS) or Intramuscular Glucose Monitoring (IMGM) Detect Impaired Perfusion in the Anterior Compartment of the Leg in Patients With Tibial Fractures? "Proof of Concept" Pilot Study
-
-Intervention: : Near infrared spectroscopy (NIRS) — A technique that relies on differential absorption of infrared light to provide relative estimation of tissue oxygenation, has been successfully used to monitor perfusion of various tissues, including muscle tissue of the lower extremity.
-Link: https://clinicaltrials.gov/study/NCT06512870
-
-SUMMARY:
-
-
 ## NCT06778174
 Prospective Analysis of the Treatment of Progressive Familial Intrahepatic Cholestasis (TreatFIC)
 

@@ -8561,14 +8561,6 @@ Link: https://clinicaltrials.gov/study/NCT06880653
 
 SUMMARY:
 
-## NCT06880705
-A Gender-Affirming Stigma Intervention to Improve Substance Misuse and HIV Risk Among Transgender Women
-
-Intervention: : The TLC Program — Participants randomized to the TLC Program will receive TAU plus the telehealth, peer-delivered group intervention. The TLC Program was adapted from Acceptance and Commitment Therapy (ACT) - an acceptance and mindfulness-based third wave cognitive behavioral therapy. The intervention will be delivered in a group format with peer facilitators via telehealth using videoconferencing. The protocol covers all six ACT core concepts (i.e., contact with the present, acceptance, defusion, self-as-context, values, and committed action) with tailored examples and exercises focused on gender affirmation, internalized stigma, and substance use. Additional sessions are included defining stigma, how stigma affects physical and sexual health and engagement with healthcare, and values-driven self-care goals of substance use reduction and healthcare engagement. Sessions are approximately 1.5 hours each and are delivered over 12 weeks.
-Link: https://clinicaltrials.gov/study/NCT06880705
-
-SUMMARY:
-
 ## NCT06880731
 Training Verbal Mediation to Support Executive Function in Children With Developmental Language Disorder
 

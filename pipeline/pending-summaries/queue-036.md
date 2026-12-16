@@ -859,15 +859,6 @@ Link: https://clinicaltrials.gov/study/NCT05880199
 SUMMARY:
 
 
-## NCT04571086
-68-Ga-FAPI-PET for Tumor Detection: A Prospective Observational Trial
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04571086
-
-SUMMARY:
-
-
 ## NCT06523270
 Advanced Imaging Holistic Omics Biobank
 

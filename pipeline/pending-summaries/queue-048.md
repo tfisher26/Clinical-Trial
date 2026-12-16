@@ -3568,15 +3568,6 @@ Link: https://clinicaltrials.gov/study/NCT07109856
 
 SUMMARY:
 
-## NCT07110038
-DEPECA-1 - DEfeating PEnile Cancer 1 - A Phase II Study to Evaluate a First-line Systemic Therapy With Enfortumab Vedotin Plus Avelumab for Advanced and Metastatic Penile Carcinoma
-
-Intervention: : Avelumab — Avelumab, 1,200 mg IV
-: enfortumab vedotin — Enfortumab vedotin, 1.25 mg/kg IV
-Link: https://clinicaltrials.gov/study/NCT07110038
-
-SUMMARY:
-
 ## NCT07110090
 A Dose-Escalation Study to Evaluate the Safety, Tolerability and Preliminary Efficacy of Umbilical Cord Blood Megakaryocyte Injection (XJ-MK-002) in Patients With Cancer Therapy-Induced Thrombocytopenia (CTIT)
 

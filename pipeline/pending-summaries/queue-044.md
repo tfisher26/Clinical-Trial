@@ -3654,20 +3654,6 @@ Link: https://clinicaltrials.gov/study/NCT05801861
 
 SUMMARY:
 
-## NCT05802186
-A Single-Arm Phase II Study of Personalized Dose Guidance for Stereotactic Body Radiotherapy (SBRT) in Patients With Lung Tumors
-
-Intervention: : Computed Tomography — Undergo CT
-: Magnetic Resonance Imaging — Undergo MRI
-: Positron Emission Tomography — Undergo PET
-: Quality-of-Life Assessment — Ancillary studies
-: Radiology, Treatment Planning — Undergo radiation planning with AI-directed analysis for dose recommendation
-: Stereotactic Body Radiation Therapy — Undergo SBRT
-: X-Ray Imaging — Undergo x-ray imaging
-Link: https://clinicaltrials.gov/study/NCT05802186
-
-SUMMARY:
-
 ## NCT05804136
 A Prospective Randomized Controlled Trial Comparing Duramesh™ With Polydioxanone Suture for Laparotomy Closure
 

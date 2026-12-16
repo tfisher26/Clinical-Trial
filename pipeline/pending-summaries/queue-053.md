@@ -519,14 +519,6 @@ Link: https://clinicaltrials.gov/study/NCT07641335
 
 SUMMARY:
 
-## NCT07645235
-A Phase 1 Open-Label, Single Dose Study to Evaluate the Pharmacokinetics of Gepotidacin in Healthy Lactating Women
-
-Intervention: : Gepotidacin — A single oral dose of 3000 mg gepotidacin will be administered
-Link: https://clinicaltrials.gov/study/NCT07645235
-
-SUMMARY:
-
 ## NCT04986605
 The Effectiveness of ECP in Diffuse Cutaneous Systemic Sclerosis
 

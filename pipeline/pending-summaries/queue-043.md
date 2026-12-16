@@ -1243,14 +1243,6 @@ Link: https://clinicaltrials.gov/study/NCT06141031
 
 SUMMARY: Pancreatic cancer that is borderline resectable or locally advanced is difficult to remove with surgery. This study tests an experimental drug combined with focused high dose radiation.
 
-## NCT07385144
-A Pilot Study Evaluating the Effects of a Dietary Supplement on Serum Biomarkers in Children
-
-Intervention: : Dietary Supplement (Kids Multi & Omegas) — The intervention consists of a gummy dietary supplement administered orally to healthy children. Participants will be instructed to take two gummies once daily, with or without food, starting on Day 1 and continuing for a total duration of 4 weeks. The supplement contains vitamins, minerals, and omega-3 fatty acids, including vitamin D, vitamin B12, folate, and polyunsaturated fatty acids (DHA and EPA). The intervention is evaluated by measuring serum nutritional biomarkers at baseline and after 4 weeks of supplementation.
-Link: https://clinicaltrials.gov/study/NCT07385144
-
-SUMMARY:
-
 ## NCT07034352
 Health Impact 360: Advancing Physical, Social, and Mental Health Toward Cardiovascular Disease Prevention in Community Settings
 
@@ -1313,40 +1305,6 @@ Intervention: : Sacituzumab Govitecan (SG)+Toripalimab — Sacituzumab govitecan
 
 Toripalimab: 240mg, administered by intravenous infusion on day 1.
 Link: https://clinicaltrials.gov/study/NCT06991790
-
-SUMMARY:
-
-## NCT04571294
-Para-aortic Lymphnodes Removal During Upfront Pancreaticoduodenectomy for Pancreatic Ductal Adenocarcinoa: Should it be Performed? A Multicentre Randomized Controlled Trial.
-
-Intervention: : removal of para-aortic lymphnodes (PALN) — During pancreaticoduodenectomy, para-aortic lymphnodes (PALN) will be removed for the surgeon
-Link: https://clinicaltrials.gov/study/NCT04571294
-
-SUMMARY: Pancreatic cancer is often treated with a major operation called pancreaticoduodenectomy, or Whipple procedure. This study tests whether also removing lymph nodes around the aorta during this surgery helps patients.
-
-## NCT04573140
-A Phase I/II Study of RNA-lipid Particle (RNA-LP) Vaccines for Newly Diagnosed Pediatric High-Grade Gliomas (pHGG) and Adult Glioblastoma (GBM), and Recurrent/Progressive Medulloblastoma (MB)
-
-Intervention: : Autologous total tumor mRNA and pp65 full length (fl) lysosomal associated membrane protein (LAMP) mRNA loaded DOTAP liposome vaccine administered intravenously (RNA loaded lipid particles, RNA-LPs) — RNA-LP vaccines will be administered intravenous. Three RNA-LP vaccines will be administered every 2 weeks followed by 12 cycles of adjuvant monthly RNA-LP vaccines for a total of 15 vaccines.
-Link: https://clinicaltrials.gov/study/NCT04573140
-
-SUMMARY: High grade brain tumors in children and adults, and medulloblastoma that has come back, are very hard to treat. This study tests a personalized vaccine made from the patient's own tumor RNA packaged in lipid particles.
-
-## NCT04573283
-A Prospective Cohort Study of Metabolic Associated Fatty Liver Disease in China
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04573283
-
-SUMMARY:
-
-## NCT04573439
-Children's Protein Requirements With Physical Activity: The ChiPP Study
-
-Intervention: : Dietary Supplement: Dietary supplement: Protein intake — Oral consumption of hourly experimental meals. Includes 4 meals containing a mixture of free amino acids, carbohydrates and fats from a protein-free formula mixture.
-
-The last 4 meals will contain labelled 13C phenylalanine.
-Link: https://clinicaltrials.gov/study/NCT04573439
 
 SUMMARY:
 
@@ -2932,14 +2890,6 @@ Acalabrutinib: Oral, dosage per protocol, start cycle 1 and beyond according to 
 Link: https://clinicaltrials.gov/study/NCT04855695
 
 SUMMARY: Mantle cell lymphoma is a type of blood cancer that often comes back. This study tests a combination of two targeted drugs and an antibody in patients who are newly diagnosed or whose disease has come back.
-
-## NCT04857775
-Attachment and Child Health (ATTACH™)
-
-Intervention: : Attachment and Child Health (ATTACH) Parenting Program — ATTACH™ provides parent training to address Reflective Function (RF) of parents affected by a broad array of toxic stressors. RF, defined as the ability to have insight into one's own and one's child's mental states, feelings, thoughts and intentions, underpins parental sensitivity and responsiveness and is undermined by the experience of current or past stress. Parents require high RF to respond sensitively/appropriately to their children and thus promote secure parent-child attachments, essential for child MEB health. ATTACH™ consists of 10-12 \~45-minute clinic visits with dyadic (mother and infant) and triadic (mother, infant, and co-parent) elements, with a trained facilitator, who may be a nurse, social worker or other allied health professional.
-Link: https://clinicaltrials.gov/study/NCT04857775
-
-SUMMARY:
 
 ## NCT04859088
 Combining Partial Enteral Nutrition With Biologics to Optimise Induction and Maintenance Therapy for Adults With Active Ileocolonic Crohn's Disease

@@ -1307,14 +1307,6 @@ Link: https://clinicaltrials.gov/study/NCT06151119
 
 SUMMARY:
 
-## NCT04573283
-A Prospective Cohort Study of Metabolic Associated Fatty Liver Disease in China
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04573283
-
-SUMMARY:
-
 ## NCT07420829
 Perinatal, Cognitive, Linguistic, and Social-emotional Correlates of Developmental Delay in Polish Preschool Children From a Biopsychosocial Perspective
 

@@ -1303,16 +1303,6 @@ Link: https://clinicaltrials.gov/study/NCT04991922
 SUMMARY:
 
 
-## NCT06760455
-A Single-center, Double-blind, Placebo-controlled, Dose-escalation Phase I Clinical Study to Evaluate the Safety and Tolerability of BPR-30221616 Injection in Healthy Subjects
-
-Intervention: : BPR-30221616 Injection — BPR-30221616 will be administered by subcutaneous (SC) injection
-: Sodium Chloride Injection — Sodium Chloride Injection will be administered by SC injection
-Link: https://clinicaltrials.gov/study/NCT06760455
-
-SUMMARY:
-
-
 ## NCT06615778
 Effectiveness of Motivated Social Motional Learning (MSEL) on Bullying Among Hong Kong Primary School Students: a Three-Arm Cluster Randomized Control Trial
 

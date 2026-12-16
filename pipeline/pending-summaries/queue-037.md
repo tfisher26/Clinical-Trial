@@ -1207,17 +1207,6 @@ Link: https://clinicaltrials.gov/study/NCT07541261
 SUMMARY:
 
 
-## NCT06517043
-Upregulating Spinal Circuits to Enhance Balance and Walking and to Increase Spinal Excitability in Older Adults
-
-Intervention: : Balance Training — Complex balance task involving static and dynamic weight shifting and coordinated stepping
-: Spinal Active tsDCS — Active tsDCS over lumbar regions
-: Spinal Sham tsDCS — Sham tsDCS over lumbar regions
-Link: https://clinicaltrials.gov/study/NCT06517043
-
-SUMMARY:
-
-
 ## NCT05602649
 The Impact of Product Formulation on the Pharmacokinetics and Pharmacodynamics of Cannabis Edibles
 

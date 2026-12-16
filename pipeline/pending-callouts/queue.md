@@ -413147,3 +413147,275 @@ Exclusion criteria:
 CALLOUT_HEADING:
 CALLOUT_TEXT:
 
+## NCT06278896
+Early Neutropenic Fever De-escalation (END) of Antibiotics Study
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+1. Participant or healthcare proxy with the ability to understand and willingness to sign an informed consent.
+2. Adults \>18 years old.
+3. Likely to have neutropenia \> 7 days including such conditions as: acute leukemia; lymphoproliferative disease; multiple myeloma; myelodysplastic syndrome; bone marrow aplasia and autologous or allogeneic hematopoietic stem cell transplantation. Neutropenia defined as absolute neutrophil count \<500.
+4. Received or planned to receive cytotoxic chemotherapy. No restrictions on prior therapy regarding dose or agent.
+5. High-risk neutropenia defined as expected duration of absolute neutrophil count less than 500 cells/µL for seven or more days.
+6. Admitted as an inpatient at Mass General Brigham or Dana Farber Cancer Institute (DFCI).
+7. Initial fever (defined as a single oral temperature of ≥38.3°C or a temperature of ≥38.0°C sustained over a one-hour period) during hospital admission or as reason for admission.
+8. Has been afebrile for 48 hours.
+"""
+Exclusion criteria:
+"""
+1. Microbiologically or clinically suspected bacterial infection after index fever.
+2. Exposure to treatment antibacterial therapy 72 hours before first fever occurrence other than antibiotics deemed as prophylaxis.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07467174
+Prospective Multicenter Randomized Controlled Trial Comparing Reduced-Port Robotic and Conventional Laparoscopic Subtotal Gastrectomy for Early Gastric Cancer (REPROG-RCT)
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Patients aged between 20 and 80 years diagnosed with early gastric cancer (cT1N0)
+2. Patients with an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1
+3. Patients with an American Society of Anesthesiologists (ASA) physical status classification of Class I to III
+4. Patients with a histologically confirmed diagnosis of gastric adenocarcinoma by endoscopic biopsy prior to surgery
+5. Patients with early gastric cancer suspected to have submucosal invasion limited to less than the muscularis propria based on preoperative examinations
+6. Patients deemed eligible for distal subtotal gastrectomy based on preoperative assessment
+7. Patients who have received a full explanation of the study purpose and procedures, and who voluntarily sign the written informed consent approved by the Institutional Review Board (IRB)
+"""
+Exclusion criteria:
+"""
+1. Patients determined to have advanced gastric cancer rather than early gastric cancer based on preoperative endoscopy or computed tomography
+2. Patients with confirmed distant metastasis on preoperative examinations
+3. Patients with a history of previous gastrectomy
+4. Patients with complications from gastric cancer, such as significant obstruction or perforation
+5. Patients who have received chemotherapy or radiotherapy for the current gastric cancer diagnosis prior to surgery
+6. Patients who have undergone surgery or received chemotherapy or radiotherapy for another primary malignancy within the past 5 years (with the exception of adequately treated basal cell carcinoma of the skin or carcinoma in situ of the cervix)
+7. Vulnerable subjects, including individuals lacking decision-making capacity, pregnant women, or those planning pregnancy
+8. Patients who have participated in another clinical trial within the past 6 months or who are currently enrolled in another clinical trial
+9. Patients with active synchronous multiple primary malignancies
+
+Exclusion Criteria:
+
+1. Patients determined to have advanced gastric cancer rather than early gastric cancer based on preoperative endoscopy or computed tomography
+2. Patients with confirmed distant metastasis on preoperative examinations
+3. Patients with a history of previous gastrectomy
+4. Patients with complications from gastric cancer, such as significant obstruction or perforation
+5. Patients who have received chemotherapy or radiotherapy for the current gastric cancer diagnosis prior to surgery
+6. Patients who have undergone surgery or received chemotherapy or radiotherapy for another primary malignancy within the past 5 years (with the exception of adequately treated basal cell carcinoma of the skin or carcinoma in situ of the cervix)
+7. Vulnerable subjects, including individuals lacking decision-making capacity, pregnant women, or those planning pregnancy
+8. Patients who have participated in another clinical trial within the past 6 months or who are currently enrolled in another clinical trial
+9. Patients with active synchronous multiple primary malignancies
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07542678
+Double-T - Improving Outcomes in High-risk 2nd Line Relapsed/Refractory Large B-Cell Lymphoma Patients Eligible for CAR-T-cell Therapy With a Glofitamab-based Induction and Consolidation Concept
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Patient\* has given written informed consent.
+2. Patient is 18-80 years of age at time of signing the written informed consent
+3. Patient has histologically confirmed diagnosis of large B-cell lymphoma by local pathologist at time of relapse.
+4. Patient received only one line of prior treatment consisting of R-CHOP based first-line therapy containing a CD20-antibody and anthracyclines.
+5. Patient has relapsed/refractory disease, defined as follows:
+
+   * Relapsed: disease that had recurred following partial or complete response (PR/CR) within 12 months of adequate first-line therapy
+   * Refractory: disease that did not respond to, or that progressed \<6 months after, completion of first-line therapy
+6. Patient has at least one FDG-PET positive bi-dimensionally measurable (≥1.5 cm) nodal lesion, or one bi dimensionally measurable (\>1 cm extranodal lesion, as measured on computed tomography (CT) scan
+7. Patient has Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 - 2
+8. Patient has an absolute lymphocyte count \> 200/µL
+9. Patient is eligible for CAR-T cell therapy as per investigator´s discretion meeting all of the following criteria of adequate organ function:
+
+   1. Adequate kidney function, defined as: Serum creatinine estimated glomerular filtration rate (MDRD) ≥ 60 mL/min.
+   2. Adequate hepatic function, defined as: ALAT and ASAT ≤ 5 ULN. Bilirubin
+
+      ≤ 2.0 mg/dl (except for Meulengracht disease)
+   3. Adequate bone marrow function, defined as: Absolute neutrophil count (ANC) ≥ 1000/µL, Platelets ≥ 50.000/µL and Hemoglobin \> 8.0 g/dL.
+   4. Adequate cardiac function, defined as: Cardiac ejection fraction ≥ 45%.
+   5. Adequate pulmonary function as per investigators discretion
+10. Patient successfully performed MNC-leucapheresis procedure for a commercially available CAR-T-cell product
+11. Patient is willing and able to provide baseline biopsy material (archival or fresh tumor sample) for central review
+12. Male patients with female partners of childbearing potential are eligible to participate if they agree to contraceptive methods throughout the duration of the trial and at least 18 months after obinutuzumab administration, 12 months after lost dose oxaliplatin, 6 months after lymphodepletion or 2 months after last dose glofitamab, whatever is last
+13. Female participants of childbearing potential must agree to use a highly effective method of contraception (e.g., hormonal contraception, intrauterine device (IUD), or surgical sterilization) throughout the duration of the trial and at least 18 months after obinutuzumab administration, 15 months after lost dose oxaliplatin, 6 months after lymphodepletion or 2 months after last dose glofitamab, whatever is last. \* There are no data that indicate special gender distribution. Therefore, patients will be enrolled in the trial gender-independently
+"""
+Exclusion criteria:
+"""
+1. Patient has HIV infection of any stage as determined by presence of anti-HIV antibodies (confirmatory test) and / or presence of RNA confirmed by PCR during screening
+2. History of acute or chronic active hepatitis B or C infection. If there is a positive history of treated hepatitis B or hepatitis C, the viral load must be undetectable per quantitative polymerase chain reaction (PCR).
+3. Patient has previous or concurrent malignancies with the following exceptions:
+
+   1. Surgically cured carcinoma in-situ
+   2. Other kinds of cancer without evidence of disease for at least 3 years
+4. Patient has known hypersensitivity to any component of the Glofitamab, Obinutuzumab, Yescarta and/or Breyanzi formulation formulation as well as a known history of severe allergic, anaphylactic, or other hypersensitivity reactions to chimeric or humanized antibodies or fusion protein and/or any known contraindication (including hypersensitivity) to one of the other trial drugs
+5. Patient has severe active infection requiring iv treatment within 14 days prior first dose of study drugs
+6. Patient has congenital or acquired immunodeficiency including previous organ or allogeneic stem cell transplantation
+7. Patient received prior treatment with glofitamab or other bispecific antibodies targeting both CD20 and CD3
+8. Patient received prior treatment with gemcitabine and oxaliplatin in prior lymphoma treatment line
+9. Patient had a major surgery within 4 weeks prior to first dose of study drugs
+10. Patient has primary or secondary central nervous system (CNS) lymphoma at the time of enrollment or history of CNS lymphoma
+11. Patient has current or history of CNS disease, such as stroke, epilepsy, CNS vasculitis, or neurodegenerative disease
+12. Patient has significant or extensive cardiovascular disease such as New York Heart Association Class III or IV cardiac disease, myocardial infarction within the last 3 months, unstable arrhythmias, or unstable angina
+13. Patient has an active autoimmune disease requiring systemic treatment
+14. Patient receives ongoing corticosteroid use \>20 mg/day of prednisone or equivalent. Patients on stable low-dose corticosteroids (≤20 mg/day of prednisone or equivalent for at least 7-14 days prior to first IMP administration) or on short courses of higher-dose corticosteroids that are completed before first IMP administration are eligible.
+15. Female patients who are pregnant or breast feeding or planning to become pregnant within up to 18 months after start of treatment. Female patients of childbearing potential must have a negative serum pregnancy test result within 3 days prior to initiation of trial treatment.
+16. Patient has a relationship of dependence or employer-employee relationship to the sponsor or the investigator
+17. Patient lacks accountability and inability to appreciate the nature, meaning and consequences of the trial
+18. Patient is non-compliant, for reasons including, but not limited to the following:
+
+    * Increased alcohol consumption, drug dependency or substance abuse that would interfere with cooperation with requirements of the trial
+    * Refusal of blood products during treatment
+    * Any similar circumstances that appear to make protocol treatment or follow-up impossible
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07682558
+Efficacy of Non-opioid Drugs in Addition to Opioid Therapy for Cancer Pain Management: a Double-blind, Randomized, Three Arm, Placebo Controlled Trial Assessing the Key Non-opioids Dipyrone (Metamizole) and Ibuprofen
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+* Inpatient setting (discharge possible, if patient returns for End of Study Visit)
+* Diagnosis of metastatic or locally advanced cancer
+* Cancer pain as defined by IASP (International Association for the Study of Pain)
+* Cancer pain therapy with opioids indicated for pain management or start thereof at baseline (drug, dose, and route at treating physician's discretion)
+* Average daily pain intensity ≥ 3 on NRS (Numeric Rating Scale)
+* Ability to take oral medication (either by mouth or via enteral tube)
+* Informed Consent as documented by signature
+"""
+Exclusion criteria:
+"""
+* History of allergy or allergy-like symptoms (bronchospasm, urticaria, SCARs) or hypersensitivity to dipyrone (or other pyrazolones or pyrazolidines), ibuprofen (or other NSAID incl. acetylsalicylic acid), mannitol, or any excipient of the IMPs
+* Moderate to severe renal insufficiency (creatinine-eGFR (estimated Glomerular Filtration Rate) \<45 ml/min)
+* Severe heart failure (New York Heart Association class III-IV)
+* Severe hepatic impairment (liver cirrhosis with ascites) or hepatic porphyria
+* History of agranulocytosis induced by dipyrone (or other pyrazolones or pyrazolidines)
+* Active gastric and/or duodenal ulcers or bleeding
+* History of recurrent gastric and/or duodenal ulcers or gastrointestinal bleeding (≥2 distinct episodes of proven ulceration or bleeding) or increased tendency to bleeding
+* Third trimester of pregnancy
+* Breastfeeding
+* G6PD deficiency
+* Inflammatory bowel disease (e.g., Crohn's disease, ulcerative colitis)
+* Concomitant methotrexate
+* Intrathecal or epidural opioids or local or regional anesthetic therapy
+* Additional second opioid for co-analgesic effects or other reasons (e.g., methadone, buprenorphine)
+* Current or planned use of dual-agent patient-controlled analgesia (PCA) combining an opioid and ketamine
+* Initiation of therapy with transdermal therapeutic system (TTS) opioid \<48 hours before start of IMP
+* Use of non-opioids with long half-life (i.e., acemetacin, celecoxib, etodolac, etoricoxib, ketorolac, naproxen, piroxicam, tenoxicam)
+* Pain unrelated to cancer (e.g. chronic non-cancer pain \[CNCP\], postoperative, particularly following coronary artery or cardiopulmonary bypass surgery)
+* Inability to follow study procedures or adhere to protocol (e.g., due to language problems, psychological disorders, dementia)
+* Inability to abstain from other non-opioids (apart from IMP (Investigational Medicinal Product)) during study participation
+* Participation in any interventional study targeted at pain management
+* Participant is a family member or employee of the investigator
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07733713
+Correlation Between Hysteroscopic Signs of Chronic Endometritis and CD138-Positive Endometrial Plasma Cell Density in Women Undergoing Outpatient Hysteroscopy: a Prospective, Single-Centre Observational Study
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Woman aged 18-46 years undergoing office hysteroscopy with endometrial biopsy as part of her clinical work-up (including assisted reproduction/PMA pathways), for any indication (recurrent implantation failure, recurrent pregnancy loss, or other).
+* Examination performed during the early-to-mid proliferative phase (cycle days 6-12) of a spontaneous cycle not exposed to exogenous progestins
+* Written informed consent to participation and to data processing
+"""
+Exclusion criteria:
+"""
+Current or suspected pregnancy Postmenopausal status Clinically active pelvic or lower genital tract infection Systemic antibiotic use within the preceding 4 weeks Use of exogenous progestins or other hormonal therapy within the preceding 4 weeks Submucous myoma, endometrial polyp, or synechiae precluding reliable assessment of the endometrial surface Inability to obtain adequate endometrial tissue for immunohistochemistry
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07994311
+Effect of Quantum Infusion Protocol-Synchronized Pulsed Electromagnetic Field Modulation on Vancomycin Serum Concentration-Time Profiles: A Matched Pulsed-Infusion Pharmacokinetic Pilot Study
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+1. Adult inpatient aged 18 years or older.
+2. Non-ICU and clinically stable.
+3. Receiving a clinician- and pharmacy-prescribed intermittent intravenous vancomycin maintenance regimen of 500-1,500 mg in 250 mg increments, with a pharmacy-approved active infusion duration of 30-90 minutes.
+4. At screening, the clinically selected vancomycin dose, dosing interval, active infusion rate, and infusion duration are expected to remain suitable for matched comparison through maintenance doses 2-5 and the subsequent S4 sample.
+5. Able to provide written informed consent.
+6. Able to complete timed pharmacokinetic blood sampling and dose-scaled study sessions lasting 60-180 minutes, plus the post-session S3 collection period.
+7. Stable renal function during the preceding 24-48 hours, with estimated creatinine clearance ≥60 mL/min, and no expected vancomycin dose adjustment during the indexed study period.
+8. Separate blood-sampling access is feasible, or a prospectively approved alternative is available.
+9. Clinical doses 2-5 are expected to be eligible maintenance doses; clinical dose 1 and all loading doses are excluded from indexed study sessions.
+10. Expected to remain hospitalized long enough to complete maintenance doses 2-5 and final S4 sampling.
+11. All four clinical/sampling sessions and the two required active BEMER/PEMF sessions can be scheduled without influencing randomized sequence assignment.
+"""
+Exclusion criteria:
+"""
+1. Current acute kidney injury (AKI) according to KDIGO criteria.
+2. Dialysis or continuous renal replacement therapy.
+3. Continuous-infusion vancomycin, an indexed loading dose, or a maintenance dose \<500 mg or \>1,500 mg.
+4. Expected change in vancomycin dose, dosing interval, route, active infusion rate, or infusion duration during maintenance doses 2-5.
+5. Prior severe vancomycin infusion reaction or hypersensitivity considered incompatible with the study protocol.
+6. Shock, vasopressor dependence, or major hemodynamic or fluid instability.
+7. Active medication-delivery implant.
+8. Any active implanted stimulatory device, including a pacemaker, implantable cardioverter-defibrillator (ICD), brain stimulator, muscle stimulator, spinal cord stimulator, or similar device.
+9. Pregnancy.
+10. Unable to provide informed consent.
+11. Unable to complete required timed sampling or session observation.
+12. Planned initiation, discontinuation, or dose change of a major nephrotoxic medication during the indexed study period.
+13. Any device, pharmacy, nursing, laboratory, or clinical safety issue judged by the Principal Investigator or institutional pathway to be incompatible with participation.
+14. Insufficient clinical or blood-sampling capacity, or inability to secure the required two active BEMER/PEMF sessions without influencing randomized sequence assignment.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07997197
+Contrast-enhanced Mammography Using a Reduced Volume of Iodinated Contrast: a Non-inferiority Study of Diagnostic Accuracy
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Women aged 18 years or older.
+* Recalled from the national breast cancer screening program due to suspicious findings.
+* Referred for diagnostic contrast-enhanced mammography (CEM).
+* Able to provide written informed consent.
+"""
+Exclusion criteria:
+"""
+* Contraindications to iodinated contrast administration (e.g., impaired renal function or known hypersensitivity).
+* Pregnancy.
+* Requirement for stereotactic or contrast-enhanced stereotactic biopsy.
+* Requirement for surgical marker placement before the second CEM examination.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07998068
+Investigation of the Effectiveness of the Occupational Performance Coaching Program Applied to Parents of Children Diagnosed With Autism Spectrum Disorder
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* \- Having a child diagnosed with Autism Spectrum Disorder by a child and adolescent psychiatrist according to the DSM-5-TR diagnostic criteria,
+* Having a child aged 3-12 years diagnosed with Autism Spectrum Disorder,
+* Having a child receiving education at any Special Education and Rehabilitation Center,
+* Being the primary caregiver of the child,
+* Being willing to participate in the study,
+* Being able to regularly attend Occupational Performance Coaching sessions.
+"""
+Exclusion criteria:
+"""
+* Reporting an inability to participate regularly in the research process, Receiving a neurological or psychiatric diagnosis during the research process or developing a health condition that prevents continued participation in the study.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+

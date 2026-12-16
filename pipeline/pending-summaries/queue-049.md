@@ -2387,14 +2387,6 @@ Link: https://clinicaltrials.gov/study/NCT07385105
 
 SUMMARY:
 
-## NCT07385144
-A Pilot Study Evaluating the Effects of a Dietary Supplement on Serum Biomarkers in Children
-
-Intervention: : Dietary Supplement (Kids Multi & Omegas) — The intervention consists of a gummy dietary supplement administered orally to healthy children. Participants will be instructed to take two gummies once daily, with or without food, starting on Day 1 and continuing for a total duration of 4 weeks. The supplement contains vitamins, minerals, and omega-3 fatty acids, including vitamin D, vitamin B12, folate, and polyunsaturated fatty acids (DHA and EPA). The intervention is evaluated by measuring serum nutritional biomarkers at baseline and after 4 weeks of supplementation.
-Link: https://clinicaltrials.gov/study/NCT07385144
-
-SUMMARY:
-
 ## NCT07385196
 Trying to Define Ileorectal Syndrome: a Prospective Observational Study
 

@@ -988,15 +988,6 @@ Link: https://clinicaltrials.gov/study/NCT06865872
 SUMMARY:
 
 
-## NCT06626360
-SCreening fOr Malnutrition and Obesity in Patients With COVID-19 and Other Diseases
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06626360
-
-SUMMARY:
-
-
 ## NCT07021586
 Tongue Pressure in Middle-Aged and Elderly Individuals With Chronic Cervical Pain
 

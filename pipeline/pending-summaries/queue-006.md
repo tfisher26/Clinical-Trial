@@ -14185,16 +14185,6 @@ Link: https://clinicaltrials.gov/study/NCT07216599
 
 SUMMARY:
 
-## NCT07216716
-Evaluating the Effectiveness of the Health App Recommendation Tool
-
-Intervention: : Health App Recommendation Tool (HART) — In 2023, over 11 million family members provided 19.2 billion hours of unpaid care for people with dementia in the U.S. Caregivers face significant physical and emotional challenges, while many individuals with ADRD prefer to stay in their homes. Mobile health apps offer support but often lack user-friendly guidance and are hard to navigate.
-
-The Health App Recommendation Tool (HART) bridges this gap by assisting ADRD caregivers in finding suitable health apps. It evaluates users' daily needs and preferences, using end-user informed points of measurement to match them with objectively reviewed apps within the HART App Library. This user-centered tool, shaped by ongoing feedback, simplifies app discovery, ensuring personalized recommendations that enhance caregiving and improve quality of life.
-Link: https://clinicaltrials.gov/study/NCT07216716
-
-SUMMARY:
-
 ## NCT07216820
 Interscalene vs Phrenic-sparing Blocks in Obesity: Effect of Pre-operative Maximum Inspiratory Pressure in a Randomized Trial
 
@@ -18336,27 +18326,225 @@ Link: https://clinicaltrials.gov/study/NCT07977723
 
 SUMMARY:
 
-## NCT04471493
-Real Time Surveillance of Pediatric Infectious Diseases in French Ambulatory Care: PARI Study
+## NCT05563220
+A Phase 1b/2, Open-Label Umbrella Study To Evaluate Safety And Efficacy Of Elacestrant In Various Combination In Patients With Metastatic Breast Cancer
 
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04471493
-
-SUMMARY:
-
-## NCT03868293
-Low Intensity Focused Ultrasound Treatment for Epilepsy: A Pilot Trial
-
-Intervention: : Focused ultrasound — Pulsed low intensity focused ultrasound
-Link: https://clinicaltrials.gov/study/NCT03868293
+Intervention: : Elacestrant — Elacestrant once daily in cycles of 28 days
+: Everolimus — Everolimus once daily in cycles of 28 days
+: Ribociclib — Ribociclib once daily for 21 days followed by 7 days off in cycles of 28 days
+: Capivasertib — Capivasertib twice daily for 4 days on, 3 days off in cycles of 28 days
+: Abemaciclib — Abemaciclib twice daily in cycles of 28 consecutive days
+: Alpelisib — Alpelisib once daily in cycles of 28 days
+: Palbociclib — Palbociclib once daily for 21 days followed by 7 days off in cycles of 28 days
+Link: https://clinicaltrials.gov/study/NCT05563220
 
 SUMMARY:
 
-## NCT00077909
-Biomarkers and Protein Mass Expression Profiles in Bronchoalveolar Lavage From Patients With Lung Infiltrates
+## NCT05563337
+Renal Denervation in Hypertensive Women Planning to Become Pregnant
+
+Intervention: : Arteriography and renal denervation — Diagnostic renal Arteriography - Randomization - Renal denervation
+: Arteriography without renal denervation — Diagnostic renal Arteriography - Randomization
+Link: https://clinicaltrials.gov/study/NCT05563337
+
+SUMMARY:
+
+## NCT05563623
+The Beijing Angle Closure Progression Study (BAPS)
 
 Intervention: 
-Link: https://clinicaltrials.gov/study/NCT00077909
+Link: https://clinicaltrials.gov/study/NCT05563623
+
+SUMMARY:
+
+## NCT05564494
+The Arthroscopic Treatment of Anterior Shoulder Instability (ATRASI): A Pilot Multicentre Randomized Controlled Trial
+
+Intervention: : Bankart Repair — Patients Randomized to Bankart Repair Group
+: Anatomic Glenoid Reconstruction — Patients Randomized to Anatomic Glenoid Reconstruction Group
+Link: https://clinicaltrials.gov/study/NCT05564494
+
+SUMMARY:
+
+## NCT05564689
+Absolute Coronary Flow in Patients With Heart Failure With Reduced Ejection Fraction and Left Bundle Branch Block With Cardiac Resynchronization Therapy
+
+Intervention: : Intracoronary flow and pressure — Measurement of absolute coronary flow and resistance
+Link: https://clinicaltrials.gov/study/NCT05564689
+
+SUMMARY:
+
+## NCT05565118
+Prospective Surgical Study on the Pattern of Electrical Activity in High Grade Glioma (WHO Grade III and IV) as a Predictor of Progression
+
+Intervention: : Standard Surgical Treatment — During this surgery, participants will also undergo a tissue biopsy at recording sites for correlation to neural recording data.
+: Intraoperative Electrocorticography — Each participant will undergo intraoperative electrocorticography (ECOG) through subdural grid (SDG) and depth electrode (DE) via FDA-cleared, standardized, brain recording technology.
+Link: https://clinicaltrials.gov/study/NCT05565118
+
+SUMMARY:
+
+## NCT05565781
+Impact of Non-invasive Remote Monitoring Via Wearable Technologies for Detection of Atrial Fibrillation in Patients With Cryptogenic Stroke
+
+Intervention: : ECG smartwatch — Testing ECG smartwatch to detect AF or potential signs of AF
+: Insertable Cardiac Monitor (ICM) — Gold-standard cardiac monitor for comparison of testing device (ECG smartwatch)
+: External ECG Monitoring — Regular cardiac monitor for diagnosis of AF
+Link: https://clinicaltrials.gov/study/NCT05565781
+
+SUMMARY:
+
+## NCT05565885
+Search for BIO Diagnostic and Prognostic Markers in Adult VAScularitis
+
+Intervention: : Sampling — 4 blood sampling per patient and an additional one in case of relapse
+Link: https://clinicaltrials.gov/study/NCT05565885
+
+SUMMARY:
+
+## NCT05566002
+Artificial Intelligence-Assisted Evaluation of Pulmonary Hypertension
+
+Intervention: : Right heart catheterization — RHC is commonly used essential test to make gold-standard diagnosis of PH with mPAP \>20 mmHg. All multimodal data from patients eligible for inclusion would be randomly assigned to development datasets (70% of the study population) to train the artificial intelligence models for the detection of PH, which would be validated and tested by other datasets (30% of the study population).
+Link: https://clinicaltrials.gov/study/NCT05566002
+
+SUMMARY:
+
+## NCT05566106
+Anal Follow-up of Patients With a Gynecological History of High-grade Lesion and More Induced HPV
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT05566106
+
+SUMMARY:
+
+## NCT05566301
+MULTIcentric Study About RESistance to CLOpidogrel in Dual Antiplatelet Therapy for Carotid Stenting
+
+Intervention: : Clopidogrel — All patients will undergo carotid stenting and dual antiplatelet therapy with ASA + clopidogrel
+: Ticagrelor — All patients will undergo carotid stenting and dual antiplatelet therapy with ASA + clopidogrel
+Link: https://clinicaltrials.gov/study/NCT05566301
+
+SUMMARY:
+
+## NCT05568069
+Using Cardiovascular Magnetic Resonance Identified Scar as the Benchmark Risk Indication Tool for Implantable Cardioverter Defibrillators in Patients With Non-Ischemic Cardiomyopathy and Severe Systolic Heart Failure
+
+Intervention: : Implantable Cardioverter-Defibrillator (ICD) or Cardiac Resynchronisation Therapy Defibrillator (CRTD) — An ICD is a device that is implanted under the skin under a local anesthetic. It has a battery/generator component and leads which are fixed into the heart chambers. It has the ability to detect dangerous heart rhythms if they occur, and deliver a shock to treat this to help prevent sudden cardiac death. A CRTD is a pacemaker with a defibrillator function.
+Link: https://clinicaltrials.gov/study/NCT05568069
+
+SUMMARY:
+
+## NCT05569018
+Efficacy of a Group Treatment Based on Transdiagnostic Perspective for Emotional Disorders and Applied in Blended Format: a Randomized Controlled Trial.
+
+Intervention: : Blended group transversal protocol (BLGr-TP) — It will consist in the administration of a transdiagnostic treatment protocol composed by 16 modules focused on regulating both negative and positive affect. The intervention will be administered over a 16-week period. Face-to-face group sessions will be combined with autonomous work of patients through a web platform where they will find the contents of the program. The groups will have 6-10 patients, who will attend a total of 8 face-to-face sessions of 2 hours long each one. The online part of the treatment (self-applied Online Transversal Protocol) will consist in working the contents exposed in the face-to-face sessions during between-sessions period (2 weeks). It is an interactive program with multimedia elements (videos, images,…) that allows people to perform the modules from home and at their own pace. In addition, the program is characterized by its ease of use, presenting an agile navigation.
+: Face-to-face group transversal protocol (FFGr-TP) — It will consist in the administration of the transdiagnostic treatment protocol through the 16 modules focused on regulating both negative and positive affect. The intervention will be carried out in face-to-face group format and it will be administered during a 16-week period. The groups will have between 6 to 10 patients, who will attend a total of 16 face-to-face sessions of 2 hours long each one. During between-sessions period (1 week), patients will work the content of the modules exposed in the face-to-face sessions through tasks for home (traditional paper format).
+Link: https://clinicaltrials.gov/study/NCT05569018
+
+SUMMARY:
+
+## NCT05569122
+The Utility of pGz in Primary Mitochondrial Disorders
+
+Intervention: : Cardiopulmonary Exercise Testing — Testing with an exercise bicycle that is considered "standard of care" for determination of exercise capacity. Participants will complete about 20 minutes of pedaling in a stationary exercise bike
+: pGz Bed — Participants will lay down on a passive exercise (pGz) bed for 45 minutes during which the bed will administer passive exercise through periodic acceleration
+: Gentle Jogger — Participants will have passive exercise delivered through the gentle jogger device for 45 minutes. This may be sitting down (aim 1 participants) or laying down (aim 2 participants)
+: Exercise Pedal — Participants will exercise while laying down for 20 minutes with an exercise pedal that attaches to the bed
+: Lumason® contrast agent — Contrast agent used during a vascular ultrasound of the upper leg. Will occur at each study visit twice before and after pGz bed, gentle jogger, exercise pedal or CPET. Drug Administration will be through an IV line and take about 5 - 10 minutes.
+Link: https://clinicaltrials.gov/study/NCT05569122
+
+SUMMARY:
+
+## NCT05570344
+Repetitive Transcranial Magnetic Stimulation With and Without Text4Support for the Treatment of Resistant Depression: Patient-centered Multicentral Randomized Controlled Pilot Trial. Protocol.
+
+Intervention: : Repetitive Transcranial Magnetic Stimulation (rTMS) — rTMS uses powerful (1.0-2.5 Tesla), focused magnetic field pulses to induce electrical currents in neural tissue noninvasively, via an inductor coil placed against the scalp.
+: Repetitive Transcranial Magnetic Stimulation (rTMS) Plus Text4Support — rTMS uses powerful (1.0-2.5 Tesla), focused magnetic field pulses to induce electrical currents in neural tissue noninvasively, via an inductor coil placed against the scalp.
+
+Text4Support:
+
+Text4Support is one of the ResilienceNHope suites of supportive text messaging programs delivered by the Global Psychological eHealth Foundation \[80\]. The program allows users to receive daily supportive text messages which have been written by a team of cognitive-behavioral therapists and mental health professionals in collaboration with users of mental health services. The aim of this Text4Support depression program is to enhance positively the mood of patients with clinical depression. The program operates through the use of positive reinforcement to correct distorted or negative thought patterns.
+Link: https://clinicaltrials.gov/study/NCT05570344
+
+SUMMARY:
+
+## NCT05570825
+A Phase 2 Trial of SX-682 and Pembrolizumab in Patients With Treatment Naive Stage IV or Recurrent Non-Small Cell Lung Cancer
+
+Intervention: : Biopsy — Undergo biopsy
+: Biospecimen Collection — Undergo collection of blood samples
+: Computed Tomography — Undergo PET/CT or CT
+: CXCR1/2 Inhibitor SX-682 — Given PO
+: Magnetic Resonance Imaging — Undergo MRI
+: Pembrolizumab — Given IV
+: Positron Emission Tomography — Undergo PET/CT
+Link: https://clinicaltrials.gov/study/NCT05570825
+
+SUMMARY:
+
+## NCT05571488
+Swiss Cohort of Health Professionals and Informal Caregivers - SCOHPICA
+
+Intervention: : Electronic surveys — Online questionnaires is used to collect data, at recruitment and follow-up once a year. For the ICs, paper questionnaire will be provided upon request.
+: Qualitative Interviews — Remote focus groups or semi-structured interviews will be proposed to a subsample of the participants, first in 2025 and then every two years
+Link: https://clinicaltrials.gov/study/NCT05571488
+
+SUMMARY:
+
+## NCT05571774
+Construction of a Database for Thrombotic Thrombocytopenic Purpura
+
+Intervention: : collection data — collection data
+Link: https://clinicaltrials.gov/study/NCT05571774
+
+SUMMARY:
+
+## NCT05572073
+A Natural History Study in Individuals With Otoferlin Gene-mediated Hearing Loss
+
+Intervention: : Natural History Study — Natural History Study
+Link: https://clinicaltrials.gov/study/NCT05572073
+
+SUMMARY:
+
+## NCT05572671
+Linking Brain Network Dynamics to Imminent Smoking Lapse Risk and Behavior
+
+Intervention: : Laboratory task modeling smoking lapse behavior — Participants will complete a task (the behavioral intervention) designed to model smoking lapse behavior in the laboratory; during the task, they will be given the option of delaying smoking in exchange for monetary reinforcement.
+Link: https://clinicaltrials.gov/study/NCT05572671
+
+SUMMARY:
+
+## NCT05572944
+Validation and Optimization of Multidimensional Modelling for Never Smoking Lung Cancer Risk Prediction by Multicenter Prospective Study
+
+Intervention: : LDCT lung cancer screen, immediately — Participants will receive the following things in sequence
+
+1. Non-smoker lung cancer prediction model among Taiwanese population by questionnaire
+2. Check autoantibodies against p53, NY-ESO-1, CAGE, GBU4-5, HuD, MAGE A4 and SOX2 in the blood of recruited patients and detect 133 SNPs and 11 mitochondrial mutations which are highly correlated with never-smoking lung cancer in our preliminary data
+3. Check total bilirubin, urinary heavy metals, serum tumor marker, including CEA, alpha-fetal protein, etc.
+4. Check pulmonary function test and chest X ray
+5. Arrenge chest CT right away, and detection, classification, prediction of lung cancer risk in CT using deep learning and radiomics
+6. Optimization and validation of lung cancer risk and probability prediction model: prospective multicenter clinical study.
+: LDCT lung cancer screen, later — Participants will receive the following things in sequence
+
+1. Non-smoker lung cancer prediction model among Taiwanese population by questionnaire
+2. Check autoantibodies against p53, NY-ESO-1, CAGE, GBU4-5, HuD, MAGE A4 and SOX2 in the blood of recruited patients and detect 133 SNPs and 11 mitochondrial mutations which are highly correlated with never-smoking lung cancer in our preliminary data
+3. Check total bilirubin, urinary heavy metals, serum tumor marker, including CEA, alpha-fetal protein, etc.
+4. Check pulmonary function test.
+5. Arrange AI-asisted chest X-ray right away.
+6. Arrange chest CT three years later, and detection, classification, prediction of lung cancer risk in CT using deep learning and radiomics
+7. Optimization and validation of lung cancer risk and probability prediction model: prospective multicenter clinical study.
+Link: https://clinicaltrials.gov/study/NCT05572944
+
+SUMMARY:
+
+## NCT05573633
+Diagnosis of Postoperative Atrial Fibrillation After Cardiac Surgery by a Smartwatch: an Open-label Randomized Controlled Trial
+
+Intervention: : ECG — the POAF will be diagnosed using a 12-lead ECG and according to the usual monitoring protocols for patients in the cardiac surgery department of Amiens University Hospital.
+: scanwatch — POAF will be diagnosed with a Withings SM (ScanWatch) by a 1-lead ECG and/or 12-lead ECG.
+Link: https://clinicaltrials.gov/study/NCT05573633
 
 SUMMARY:
 
