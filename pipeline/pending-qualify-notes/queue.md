@@ -1389142,3 +1389142,2333 @@ Exclusion criteria:
 
 QUALIFY_NOTE:
 
+## NCT04585334
+A Double Blind, Double Dummy, Multicenter, Randomized, Placebo- and Active-controlled Clinical Trial to Evaluate Effectiveness of Tricortin 1000 in Patients Affected by Chronic Low Back Pain
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+at the Baseline visit, with the exception of screening inclusion criterion 2 which is replaced by baseline inclusion criterion 2
+
+Exclusion Criteria:
+
+Related to patients
+
+1. Patients suffering of chronic non-specific LBP
+2. Females who are pregnant or breast-feeding
+3. Patients who are not able to give informed consent
+4. Patients who cannot commit to the entire duration of the study
+5. Patients with back pain referred from a mechanical cause (except for mild, moderate degenerative process of disc and facet) non spinal source or back pain associated with another specific spinal cause
+6. Patients who have a primary bone disease, cancer, infection (except for osteoporosis patients without fracture history)
+7. Other conditions which may confound the interpretation of the study, such as carpal, rheumatoid arthritis, severe venous diseases, peripheral arterial diseases, transient ischemic attack, stroke, current symptoms of coronary artery disease
+8. History of narcotic abuse at any time in the past and/or drug or alcohol abuse in the past year
+9. Patients who have had a previous treatment with physical therapy for LBP in the last 4 weeks before the screening visit or are going through a course of physical therapy or chiropractic treatment at the time of planned enrolment
+10. Participation in another research study
+11. History of epilepsy
+12. Patients who have an unstable psychiatric condition
+
+    Red flags as possible indicators of serious spinal pathology:
+13. Unexplained serious thoracic pain
+14. Any recent trauma, which may raise the possibility of a fracture
+15. Fever and unexplained weight loss
+16. Bladder or bowel dysfunction
+17. History of carcinoma
+18. Progressive neurological deficit
+19. Disturbed gait, saddle anaesthesia Musculoskeletal related
+20. Radicular syndromes of idiopathic,metabolic, toxic, infective, demyelinating or neoplastic aetiology
+21. Patients with spondylolisthesis, spondylolysis or ankylosing spondylitis.
+22. Patients with scoliosis of 15° or more
+23. Patients with inflammatory arthritis or severe degenerative process of disc and facet
+24. Patients who have had prior spine surgery, including rhizotomy as like as, patients who are planning or have been advised to have spine surgery.
+
+    Concomitant conditions, diseases, medications and/or clinical history
+25. Patients with any concomitant chronic disease(s) or condition(s) that may predispose them to a high probability of interfering with the completion of the follow-up of the study such as peptic ulcer, liver disease, severe coronary disease, renal disease, cancer, pregnancy, alcoholism, mental state, or other clinically significant condition
+26. Patients with history of active or suspected oesophageal, gastric, pyloric channel, or duodenal ulceration or bleeding in the last 12 weeks before the screening visit
+27. Patients requiring chronic use of analgesia for pain
+28. Patients with known allergies or hypersensitivity or intolerance to Tricortin 1000, NSAIDs and/or paracetamol, and/or to active or inactive excipients of formulation
+29. Patients in treatment with neuroleptics (antipsychotics)
+30. Patients affected by diabetic neuropathy, multiple sclerosis or Amyotrophic Lateral Sclerosis
+31. Any contraindications to either prone distraction or side posture manipulation
+32. Any contraindications as reported in the Patient Information Leaflet of Tricortin 1000 or Diclofenac sodium medicated plaster.
+"""
+
+QUALIFY_NOTE:
+
+## NCT05109494
+Phase II Trial of Neoadjuvant Hypofractionated Radiotherapy Versus Conventionally Fractionated Radiotherapy for Soft Tissue Sarcomas
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Pregnant
+* Unable to undergo imaging or positioning necessary for radiotherapy planning
+"""
+
+QUALIFY_NOTE:
+
+## NCT05578716
+GRANDIOSA - Growth, Allergy and Neurodevelopment in Infants on Hydrolysed Formula
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Suspected or verified food allergy
+* Suspected or verified infant colic
+"""
+
+QUALIFY_NOTE:
+
+## NCT05664477
+PhytoSERM Efficacy to Prevent Menopause Associated Decline in Brain Metabolism and Cognition: A Double-Blind, Randomized, Placebo-Controlled Phase 2 Clinical Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Known allergies to isoflavones or soy-based products.
+2. Montreal Cognitive Assessment total score \< 18.
+3. Pregnancy
+4. Use of estrogen or progestin compounds within 8 weeks of baseline.
+5. Use of investigational agent within 12 weeks of baseline.
+6. Concurrent neurologic, systemic, or psychiatric disease that would influence cognition or ability to provide informed consent and to participate.
+7. Known or suspected estrogen-dependent neoplasia (breast, ovarian and uterine cancers), active neoplastic disease, history of breast cancer, and endometrial hyperplasia.
+8. Current DSM-V criteria (i.e., presence and severity of specific symptoms) for any major psychiatric disorder including psychosis, major depression, bipolar disorder, alcohol or substance abuse that in the opinion of the investigator, could interfere with study participation or study procedures.
+9. Current evidence or history within the last 2 years of deep vein thrombosis, thromboembolic disorders, myocardial infarction, ischemic heart disease, cerebrovascular accident, stroke, transient ischemic attack (TIA).
+10. Current smoker or user of nicotine-containing products, such as chewing tobacco, nicotine patch or gum for the past 2 months.
+11. Use of drugs, herbs, or dietary supplements to treat menopausal or cognitive symptoms less than 4 weeks prior to baseline.
+12. Evidence of any significant clinical disorder or laboratory finding, including clinically significant or unstable hematologic, hepatic, cardiovascular, pulmonary, gastrointestinal, endocrine, metabolic, renal, or other systemic disease or laboratory abnormality.
+13. Known allergy to soy-derived products/ proteins or branded over the counter products; hypersensitivity to estrogens or progestins.
+14. Visual and auditory acuity inadequate for neuropsychological testing
+15. Inability to undergo MRI scans or PET scans
+"""
+
+QUALIFY_NOTE:
+
+## NCT05669352
+MC250710 A Phase 1/2 Study of Oral IRAK-4 Inhibitor CA-4948 in Combination With Pembrolizumab and Stereotactic Radiosurgery in Patients With Melanoma Brain Metastases
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Any of the following because this study involves an investigational agent, the genotoxic, mutagenic and teratogenic effects of which on the developing fetus and newborn are unknown:
+
+  * Pregnant persons
+  * Nursing persons
+  * Persons of childbearing potential and persons able to father a child who are unwilling to employ adequate contraception while on study and at least 120 days following their last dose of study treatment
+* Any of the following prior therapies:
+
+  * Radiation therapy =\< 2 weeks prior to registration, with the exception of the described SRS that patients are mandated to receive for inclusion \[Participants must have recovered from all radiation-related toxicities, not require corticosteroids over =\< 10 mg of oral prednisone daily or equivalent, and not have had radiation pneumonitis. A 1-week washout is permitted for palliative radiation (=\< 2 weeks of radiotherapy) to non-central nervous system (CNS) disease\]
+* Co-morbid systemic illnesses or other severe concurrent disease which, in the judgment of the investigator, would make the patient inappropriate for entry into this study or interfere significantly with the proper assessment of safety and toxicity of the prescribed regimens
+* Uncontrolled intercurrent illness including, but not limited to:
+
+  * Ongoing or active infection (is patient is receiving oral antibiotics for localized infection with planned end date they may enroll on study as soon as duration is complete)
+  * Symptomatic congestive heart failure
+  * Unstable angina pectoris
+  * Cardiac arrhythmia
+  * Dyspnea at rest due to complications of advanced malignancy or other disease that requires continuous oxygen therapy
+  * Or psychiatric illness/social situations that would limit compliance with study requirements
+* Receiving any other investigational agent which would be considered as a treatment for the primary neoplasm
+* Other active malignancy that is progressing or has required active treatment =\< 3 years prior to registration. NOTE: Participants with basal cell carcinoma of the skin, squamous cell carcinoma of the skin, or carcinoma in situ, excluding carcinoma in situ of the bladder, that have undergone potentially curative therapy are not excluded
+* Intolerance to gadolinium contrast (for MRI)
+* Has received a live vaccine or live-attenuated vaccine =\< 30 days before the first dose of study intervention. Administration of killed vaccines is allowed. Messenger (m)RNA Coronavirus Disease (COVID)-1 vaccines are allowed
+* Has a diagnosis of immunodeficiency or is receiving chronic systemic steroid therapy (in dosing exceeding 10 mg daily of prednisone equivalent) or any other form of immunosuppressive therapy =\< 7 days prior to the first dose of study drug
+* Has severe hypersensitivity (\>= grade 3) to pembrolizumab, CA-4948, or any of their excipients
+* Has active autoimmune disease that has required systemic treatment in the past 2 years (i.e. with use of disease modifying agents, corticosteroids or immunosuppressive drugs). Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment and is allowed
+* History of (non-infectious) pneumonitis/interstitial lung disease that required steroids or has current pneumonitis/interstitial lung disease
+* History or current evidence of any condition, therapy, laboratory abnormality or other circumstance that might confound the results of the study, interfere with the participant's participation for the full duration of the study, such that it is not in the best interest of the participant to participate, in the opinion of the treating investigator
+* Has had an allogenic tissue/solid organ transplant
+* Unable to discontinue medications contraindicated to CA-4948 or pembrolizumab
+"""
+
+QUALIFY_NOTE:
+
+## NCT06008509
+Determination of Gastric Content Using Ultrasonography in Patients Undergoing Emergency Surgery
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Younger than 18 years old
+* No posibility of adopt lateral decubitus.
+"""
+
+QUALIFY_NOTE:
+
+## NCT06226311
+Environmental Pollutants in Pregnancy - Exposure Assessment and Association With Early Childhood Development - IoMumNEXT
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Pregnancy complications
+
+* Congenital malformations
+* Gestational diabetes
+"""
+
+QUALIFY_NOTE:
+
+## NCT06278610
+Accuracy of Ultrasound Scan in Patients Undergoing Pelvic Exenteration and Laterally Extended Pelvic Resection
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Radical hysterectomy without lateral resection
+* Rectal resection only (posterior exenteration)
+"""
+
+QUALIFY_NOTE:
+
+## NCT06332820
+In Patients With Obstructive Airway Disease, Investigate the Effects of Different Breathing Strategies and Pedaling Rates on the Physiological Response to Bicycle Exercise
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Coronary angiography via femoral artery in recent 3 days
+* Central venous catheter in femoral vein
+* The patient couldn't walk over 20 meters
+* Lower limb arthropathy
+* Unclear consciousness and the patient couldn't cooperate well
+* SPO2 \< 85%
+* Acute coronary syndrome in recent 1 month
+* Respiratory failure or unstable hemodynamics
+* Pneumothorax or bronchial fistula
+* Acute exacerbation in recent 3 months
+"""
+
+QUALIFY_NOTE:
+
+## NCT06338345
+Pharmacokinetics and Modelling of Beta-Lactam in Patients Undergoing Veno-Arterial Extracorporeal Membrane Oxygenation (VA-ECMO)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Subject under administrative or judicial surveillance
+* Non-affiliation to social insurance
+* Pregnant or lactating patient
+* Antibiotic therapy of interest already initiated before VA-ECMO implantation
+* Contraindication to the use of beta-lactam
+* Administration modalities of beta-lactam not compliant with current recommendations
+* Subject in exclusion period from another study
+"""
+
+QUALIFY_NOTE:
+
+## NCT06362889
+An Exploratory Study to Evaluate the Safety and Efficacy of Microneedling With Cannabidiol (CBD) and Hempseed Oil for Treating Acne Vulgaris
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Significant history or current evidence of any uncontrolled chronic or serious disease or medical condition that would, in the judgment of the investigator, would put the subject at undue risk or compromise the study assessments.
+* Employees of the Investigator or research center or their immediate family members.
+* Inability to understand the requirements of the study and the relative information and are unable or not willing to comply with the study protocol.
+* The use of Accutane (Isotretinoin) within 6-months.
+* The use of topical or oral therapies that include benzoyl peroxide, azelaic acid, salicylic acid, and hydroquinone 30 days prior to study entry.
+* Exposure to any other investigational drug/device within 30 days prior to study entry.
+* Sunburned at time of anticipated treatment. Subject must also be willing to avoid significant sun exposure throughout participation
+* Recent facial plastic surgery, aesthetic treatment, or dermatological treatment at treatment sites that would interfere with ability to receive microneedling.
+* Facial hair that would interfere with the visualization of treatment sites.
+* Subject with abnormal vision assessments.
+* Subject is known to be noncompliant or is unlikely to comply with the requirements of the study protocol (e.g. due to alcoholism, drug dependency, mental incapacity) in the opinion of the investigator.
+"""
+
+QUALIFY_NOTE:
+
+## NCT06438393
+Screening Coronary Artery Disease Using artiFicial intelligencE in Non-contrast Computed Tomography
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Missing or non-diagnostic non-contrast cardiac CT
+* Known coronary artery disease
+* Prior myocardial infarction
+* Prior percutaneous coronary intervention or coronary artery bypass grafting
+"""
+
+QUALIFY_NOTE:
+
+## NCT06567158
+The Impact of Carbohydrate Restriction on Glycemic Control in Children and Adolescents With Type 1 Diabetes Using a Hybrid Closed-loop Insulin Delivery System: a Randomized Cross-over Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* \<7 or \>17 years old at moment of ICF signature
+* \<6 months type 1 diabetes diagnosis at moment of ICF signature
+* \<3 months use of the advanced hybrid closed-loop system Medtronic MiniMedTM 780G, Tandem t:slim X2 Control-IQTM, Mylife Ypsopump with CamAPS algorithm, or Omnipod 5 at moment of ICF signature
+* Any other insulin therapy than advanced hybrid closed-loop system Medtronic MiniMedTM 780G, Tandem t:slim X2 Control-IQTM, Mylife Ypsopump with CamAPS algorithm, or Omnipod 5 at moment of ICF signature
+* Failure to understand, read, write or speak Dutch, French or English at moment of ICF signature
+"""
+
+QUALIFY_NOTE:
+
+## NCT06724640
+A Phase 1 Double-Blind (Sponsor-unblinded), Placebo-Controlled, Randomized, Single Dose Escalation Study to Investigate the Safety, Tolerability, and Pharmacokinetics of Parenterally Administered Long-acting Formulations of VH4011499 in Adults Without HIV
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* History or presence of cardiovascular, respiratory, hepatic, renal, gastrointestinal, endocrine, hematological, neurological or psychiatric disorders capable of significantly altering the absorption, metabolism, or elimination of drugs; constituting a risk when taking the study intervention or interfering with the interpretation of data.
+* Abnormal blood pressure.
+* Lymphoma, leukemia, or any malignancy within the past 5 years except for basal cell or squamous epithelial carcinomas of the skin that have been resected with no evidence of metastatic disease for 3 years.
+* Breast cancer within the past 10 years.
+* Unstable liver disease or known biliary abnormalities.
+* History of clinically relevant hepatitis within last 6 months.
+* Patients with chronic hepatitis B infection.
+* History of sensitivity to any of the study interventions, a history of drug allergy or other allergy that contraindicates their participation.
+* The participant has an underlying skin disease or disorder that would interfere with assessment of injection sites.
+* Participants considered to have insufficient musculature to allow safe VH4011499 intramuscular administration will be excluded.
+* History of or on-going high-risk behaviors that may put the participant at increased risk for HIV acquisition.
+* Any preexisting physical or mental condition which may interfere with the participant's ability to comply with the dosing schedule and/or protocol evaluations or which may compromise the safety of the participant.
+* Past or intended use over-the-counter or prescription medication (including herbal medications) within 7 days prior to dosing
+* Exposure to more than 4 new investigational products within 12 months prior to the first dosing day.
+* ALT \>1.0x ULN. A single repeat test is allowed within a single screening period to determine eligibility.
+* Total bilirubin \>1.5x ULN
+* Estimated glomerular filtration rate (eGFR) of less than (\<)60 milliliter per minute (mL/min)/1.73 square meter (m\^2).
+* Positive HIV antibody/antigen test.
+* QT interval corrected for heart rate according to Fridericia's formula (QTcF) \>450 msec.
+* Evidence of previous myocardial infarction, any conduction abnormality, any significant arrhythmia, non-sustained or sustained ventricular tachycardia, and/or sinus pauses (\>3 seconds). The participant has a tattoo or other dermatological condition overlying the location of injection or a prior history of silicone implants or fillers which may interfere with interpretation of ISRs or administration of study product.
+"""
+
+QUALIFY_NOTE:
+
+## NCT06797895
+Designing a Virtual Reality Intervention to Improve Physical and Psychological Health in Intensive Care Units
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Pregnancy
+* Blind/severe visual impairment
+* History of seizures
+* Intubation/sedation
+* Special enteric contact isolation
+"""
+
+QUALIFY_NOTE:
+
+## NCT06827210
+Treatment of Bulbar Urethral Strictures With Optilume Drug-Coated Balloons in an Untreated Population
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Female (chromosomal) sex.
+* History of prior urethral stricture or prior treatment thereof.
+* History of hypospadias repair.
+* History of genital lichen sclerosis.
+* Active or unresolved confounding etiology, including bladder neck contracture, neurogenic bladder, known or being evaluated for symptomatic benign prostatic hyperplasia (BPH) or surgical treatment for BPH within the last 5 years.
+* Known allergy or hypersensitivity to paclitaxel or any component of the Optilume DCB.
+* Known peripheral artery disease.
+* Severe comorbidities with an American Society of Anesthesiologists (ASA) score of 4 or higher.
+* Patients unable to comply with follow-up protocols or provide informed consent.
+"""
+
+QUALIFY_NOTE:
+
+## NCT06898086
+Treatment of Severe Aortic Stenosis With Transfemoral TAVI With or Without Coronary Angiogram During Diagnostic Work-up (PURE TAVI)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Patient had a coronary angiogram with or without PCI and/or coronary CT and/or CABG within last 5 years.
+* Left main PCI in the medical history
+* Patient has CCS of 3 or more.
+* Patient has left ventricular ejection fraction \<30%.
+* Patients in whom TAVI through femoral access is ad priori not possible based on clinical assessment or medical history
+* Patient has been treated for acute myocardial infarction within 30 days before randomization.
+* Patient has a planned open-heart surgery.
+* Patient has a life expectancy less than 1 year due to other severe non-cardiac disease.
+* Patient is participating in another clinical study with an investigational product that has not yet completed the follow up period.
+* Patient has received previous treatment for aortic valve implantation or replacement.
+* Female patient who is pregnant at the time of inclusion and female patient of childbearing potential
+"""
+
+QUALIFY_NOTE:
+
+## NCT07028242
+Ultrasound and Histological Features of Patients With Atypical Endometrial Hyperplasia and Early Endometrioid Endometrial Carcinoma Submitted to Fertility Sparing Treatment.
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Women under 18 or over 45 years.
+
+Presence of myometrial invasion on MRI or histological analysis.
+
+Histological diagnosis of serous carcinoma, clear cell carcinoma, or undifferentiated carcinoma.
+
+History of previous hysterectomy or non-conservative surgical treatment.
+
+Contraindications to hormonal therapy (e.g., thromboembolic disease, hormone-dependent malignancies).
+
+Pregnancy at the time of enrollment.
+
+Lack of adequate imaging for ultrasound-based assessment.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07103408
+A Phase II Study Evaluating Concurrent Chemoradiotherapy Combined With Dual Immune Checkpoint Blockade (PD-1/CTLA-4) for Limited-stage Small Cell Lung Cancer
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Concurrent enrolment in another clinical study, unless it is an observational(non-interventional) clinical study;
+* Mixed small cell and non-small cell lung cancer histology;
+* Prior use of anti-PD-1, anti-PD-L1, or anti-CTLA4 antibodies;
+* Recent major surgery within 4 weeks prior to entry into the study (excluding the placement of vascular access;
+* Active or prior documented autoimmune disease within the past 2 years;
+* Active or prior documented inflammatory bowel disease (eg. Crohn's disease, ulcerative colitis);
+* History of primary immunodeficiency;
+* History of organ transplant that requires therapeutic immunosuppression;
+* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, active peptic ulcer disease or gastritis, active bleeding diatheses including any patient known to have hepatitis B, hepatitis C or human immunodeficiency virus (HIV), or psychiatric illness/social situations that would limit compliance with study requirements or compromise the ability of the patient to give written informed consent;
+* Known history of tuberculosis;
+* History of another primary malignancy within 5 years prior to starting treatment, except for adequately treated basal or squamous cell carcinoma of the skin or cancer of the cervix in situ and the disease under study;
+* Female patients who are pregnant, breast-feeding or male or female patients of reproductive potential who are not employing an effective method of birth control.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07255027
+Efficacy and Safety of Anesthesia-Induced Sleep Therapy for Chronic Insomnia Disorder: A Randomized Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Bradycardia (heart rate \<50 beats/min), hypotension (systolic blood pressure \<90 mm Hg), uncontrolled hypertension (systolic blood pressure \>180 mm Hg), sick sinus syndrome, second-degree or higher atrioventricular block without a pacemaker, or unstable cardiovascular disease.
+2. Liver dysfunction (alanine aminotransferase or aspartate aminotransferase \>3 times the upper limit of normal) or renal failure requiring dialysis.
+3. Severe obstructive sleep apnea (apnea-hypopnea index ≥30 events/hour) or uncontrolled central sleep apnea.
+4. Acute or unstable psychiatric disorders, psychotic or manic symptoms, or suicidal ideation with intent or plan.
+5. Pregnancy or breastfeeding.
+6. Current alcohol or substance dependence.
+7. Known allergy to dexmedetomidine or propofol.
+8. Participation in another interventional trial within the previous 3 months or any condition considered by the investigators to make study participation unsafe.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07257224
+Post-market Clinical Follow-up Study of an Isotonic Saline Solution for the Relief of Nasal Congestion in Infants and Toddlers
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+:
+
+* Subjects who are currently participating in another clinical investigation.
+* Subjects using saline nasal drops or nasal sprays or pumps other than the study product within 12 hours prior to the time of enrollment or during the study.
+* Subjects using the study product within 24 hours prior to the time of enrollment in the study.
+
+If any severe symptoms are seen in the subject, the guardian will be advised to seek medical evaluation by the subject's physician.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07343141
+A Prospective, Randomized, Evaluator/Subject-blinded, Single-center, Split-Face Controlled Clinical Study: To Evaluate the Safety and Efficacy of Poly-L-lactic Acid Implants for the Correction of Nasolabial Folds
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* History of hypertrophic scarring or keloid formation.
+* Presence of active infection or dermatologic conditions at or near the intended injection site that may interfere with the evaluation.
+* Underwent major surgery within 3 months prior to study initiation.
+* Diagnosed with autoimmune diseases, malignancies, psychiatric disorders, or poorly controlled chronic medical conditions.
+* Prior treatment with or planned use of permanent dermal fillers at the intended injection site.
+* Prior treatment with or planned use of temporary fillers, collagen stimulators, or thread lifting at the injection site within 12 months prior to screening or during the study period.
+* Underwent or plans to undergo laser treatments to the mid- or lower face within 3 months prior to treatment or during the study period.
+* Underwent or plans to undergo ultrasound or radiofrequency skin tightening procedures to the mid- or lower face within 6 months prior to treatment or during the study period.
+* Known hypersensitivity to poly-L-lactic acid or any components of the investigational device, or any other significant allergy as deemed by the investigator to pose risk to the subject.
+* Planned surgeries or medications during the study period that may cause significant weight changes.
+* Pregnant or breastfeeding women, or women intending to become pregnant during the study period.
+* Participation in another interventional clinical trial that has not concluded within 30 days prior to screening, or plans to participate in another interventional clinical study during the course of this study.
+* Any other condition or situation that, in the opinion of the investigator, renders the subject unsuitable for study participation.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07357220
+A Phase Ib/II Clinical Study Evaluating the Safety and Efficacy of AK112 in Combination With VG2025 in Patients With Advanced Colorectal Cancer With Liver Metastases
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Histologically or cytologically confirmed non-adenocarcinoma or mixed-type tumors with adenocarcinoma component ≤70%
+2. Known dMMR or MSI-H
+3. Known RAS or BRAF mutations
+4. Participation in another clinical trial
+5. Systemic anticancer therapy within 4 weeks, small molecule therapy within 2 weeks, antitumor traditional Chinese medicine within 2 weeks before first dose
+6. Prior immunotherapy other than anti-PD-(L)1 agents
+7. Live attenuated vaccine within 28 days before or during study treatment and 90 days after last dose
+8. Active malignancy within the past 3 years
+9. Known spinal cord compression, active brain or leptomeningeal metastases.
+10. Significant bleeding events requiring transfusion, invasive intervention, or hospitalization within 3 months before first dose
+11. Serious infection within 28 days, or systemic anti-infective therapy within 14 days before first dose (except antiviral therapy for hepatitis B/C)
+12. Active herpesvirus infection with clinical manifestations
+13. Active autoimmune disease
+14. Known immunodeficiency
+15. Known allergy to study drug or excipients, or history of severe allergic reactions to other vaccines
+16. History of allogeneic organ or hematopoietic stem cell transplantation.
+17. Clinically significant liver disease
+18. Any other situations that are not suitable for inclusion in this study judged by investigator
+"""
+
+QUALIFY_NOTE:
+
+## NCT07358897
+Gender Affirming Hormone Therapy and Immune Function in Trans Individuals - The GIFT Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Lack of capacity to consent.
+* Abnormalities in expected pubertal development and pharmacological interventions that could affect levels of gonadal steroids including suspected or confirmed self-treatment with steroid hormone preparations in preceding month (birth control excluded).
+* Serious immunological disease (immune deficiency, autoimmune disease requiring immunomodulatory treatment).
+* Regular immunomodulatory treatment such as prednisolone or biological drugs.
+* In the case of vaccination or symptomatic infection ≤5 days before the visit blood sampling should be postponed by 1 week.
+* Age \<18 years or \>50 years
+* Completed menopause (persons assigned female sex at birth).
+* Positivity for blood borne viruses (HIV, Hepatitis B, Hepatitis C, HTLV-1)
+"""
+
+QUALIFY_NOTE:
+
+## NCT07409467
+Development of a Surgical Risk Prediction Model for Older Adults Undergoing Major Noncardiac Surgery: A Prospective Cohort Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Patients unable to communicate.
+* Patients unable to complete questionnaires or perform physical function tests.
+* Patients with implanted electronic medical devices, such as cardiac pacemakers or implantable patient monitoring devices.
+* Patients whose scheduled surgery is cancelled.
+* Patients with underlying medical or psychiatric conditions that may affect the study outcomes.
+* Any other reason that, in the opinion of the investigator, makes the patient unsuitable for participation.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07418814
+The Effectiveness of Infant Massage in Reducing Immobilization-Related Lymphedema Symptoms and Increasing Comfort in Preterm Newborns
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Infants will be excluded if they present with:
+
+* Major congenital anomalies.
+* Severe respiratory, cardiac, or neurological instability during the study period.
+* Any acute medical contraindication identified by the attending neonatologist.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07431346
+Prophylactic Intervention for Dysgeusia in Head and Neck Cancer Patients Following Radio(Chemo)Therapy: a Randomized Control Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* cognitive impairments
+* dementia
+* altered states of consciousness
+"""
+
+QUALIFY_NOTE:
+
+## NCT07434466
+KETO-AHF: Ketone Ester for Treatment Of Acute Heart Failure: A Vanguard Randomized Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Type 1 diabetes mellitus
+2. Patients on mechanical circulatory support
+3. Patients on more than one inotrope or on inopressors
+4. Patients on dialysis
+5. Patients with non-functioning enteral tracks
+"""
+
+QUALIFY_NOTE:
+
+## NCT07486180
+Performance, Feasibility, and Safety Study For A Novel Endoluminal Robotic System for Colorectal Endoscopic Submucosal Dissection (ESD): First-in-Human Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Presence of endoscopic signs of massive submucosal invasion (including excavated/depressed morphology, Kudo's pit pattern Type V, or Sano's capillary pattern Type IIIB)
+* Evidence of deep invasion on endorectal ultrasonography
+* Unfavorable histopathologic features on biopsy (mucinous cancer, poor differentiation, or gross submucosal invasion)
+* Patients with other synchronous colorectal neoplasms in addition to the index neoplasm that are indicated for surgical resection
+* Patients with recurrence from previous EMR or ESD
+* Patients with non-correctable coagulopathy
+* Patients with contraindications to general anesthesia
+* Vulnerable population (e.g., mentally disabled, pregnancy.)
+"""
+
+QUALIFY_NOTE:
+
+## NCT07503782
+Investigating Oleoylethanolamide (OEA) as a Novel Multi-System Based Therapeutic for Young Adults With Alcohol Use Disorder
+Trigger: exclusion text missing/short
+
+Exclusion criteria:
+"""
+(none)
+"""
+
+QUALIFY_NOTE:
+
+## NCT07540000
+The INTERvening for LUNG Health (INTERLUNG) Trial: A Pragmatic Hybrid Implementation-Effectiveness Trial of Community-Based Interventions to Improve Respiratory Health in Bhaktapur, Nepal
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Planned migration from the study area that makes completion of the 40-month follow-up unlikely.
+* Unstable or uncontrolled cardiovascular disease, clinically significant arrhythmia, or structural heart disease. Other cardiovascular conditions are exclusionary if the cardiovascular conditions make follow-up assessments or physical activity unsafe.
+* Severe or unstable respiratory disease that makes study procedures or physical activity unsafe.
+* Musculoskeletal or neurologic conditions that substantially limit safe mobility, including severe lower extremity osteoarthritis, high fall risk, major gait instability, severe chronic pain, or progressive neuromuscular weakness.
+* Any other condition judged by study clinical staff to make participation unsafe or infeasible.
+
+Household members:
+
+\- Household members aged ≥9 years who provide consent or assent with parental permission, as applicable, will be invited to complete longitudinal assessments of potential household effects; all eligible members receive selected household-level intervention components.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07541235
+A Prospective, Multi-Center, Single-Arm Pivotal Study to Evaluate the Safety and Efficacy of the Ladera Medical Suture-Mediated Large Bore Closure System When Used to Achieve Hemostasis of Common Femoral Arteriotomies in Patients Undergoing Percutaneous Catheter-Based Interventional Procedures (FASTEN II)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Prior intra-aortic balloon pump at access site within 30 days of baseline evaluation
+2. Participants with severe inflow disease (iliac artery diameter stenosis \> 50%) and/or severe peripheral arterial disease (Rutherford Classification 5 or 6), as confirmed with prior standard of care Computed Tomography (CT) Imaging, and/or DUS
+3. Common femoral artery and iliac lumen diameter is \< 6 mm as confirmed with prior standard of care CT Imaging, angiography, and/or DUS
+4. Common femoral artery calcium at the arteriotomy site (i.e., target access site), which is visible with prior CT Imaging and/or DUS
+5. Marked tortuosity (at the Investigator's discretion) of the femoral or external iliac artery in the target leg based on prior CT Imaging, angiography, and/or DUS
+6. In opinion of the Investigator, significant scarring of the target access site which would preclude use of the device in accordance with the IFU
+7. Prior target artery closure with any closure device \< 90 days, or closure with manual compression ≤ 30 days prior to index procedure
+8. Prior atherectomy, vascular surgery, vascular graft, or stent in region of access site
+9. Participants receiving glycoprotein IIb/IIIa inhibitors within 24 hours prior to, during, or within 48 hours after the catheterization procedure
+10. Participants with significant anemia (Hgb \< 9 g/dL, Hct \< 30%)
+11. Participant with known bleeding disorder including thrombocytopenia (platelet count \< 100,000), thrombasthenia, hemophilia or Von Willebrand's disease or known Type II heparin-induced thrombocytopenia
+12. Participant with renal insufficiency (serum creatinine level \> 221 μmol/L or 2.5 mg/dL), on dialysis therapy, or with renal transplant
+13. Known severe allergy to contrast reagent that cannot be managed with premedication
+14. Inability to tolerate aspirin and/or other anticoagulation/antiplatelet treatment
+15. Planned anticoagulation therapy post-procedure such that ACT is expected to be elevated above 250 seconds for more than 24 hours after the procedure
+16. Connective tissue disease (e.g., Marfan's Syndrome)
+17. Thrombolytics (e.g., Tissue Plasminogen Activator (t-PA), streptokinase, urokinase), Angiomax (bivalirudin) or other thrombin-specific anticoagulants ≤ 24 hours prior to the index procedure
+18. Recent (within 8 weeks) cerebrovascular accident or Q-wave myocardial infarction or acute coronary syndrome (i.e., unstable angina or myocardial infarction) within 48 hours of the primary procedure
+19. Participants who are morbidly obese (Body Mass Index (BMI) \> 40 kg/m2) or cachectic (BMI \< 20 kg/m2)
+20. Planned major intervention or surgery, including planned interventional catheterization procedure in the target leg, within 30 days following the interventional procedure
+21. Participant unable to ambulate at baseline (i.e., confined to wheelchair or bed)
+22. Currently participating in a clinical study of an investigational device or drug that has not completed its primary study endpoint
+23. Known allergy to any of the materials used in the investigation device (refer to IFU)
+24. Participant is known or suspected to be pregnant or lactating or planning to become pregnant within 30 days following the index procedure
+25. Evidence of active systemic or local groin infection
+26. Participant has other medical, social or psychological problem that in the opinion of the Investigator precludes them from participating
+27. Participant is mentally incompetent or a prisoner
+28. Participant would refuse blood transfusion if it were to be needed
+29. New York Heart Association (NYHA) Class IV heart failure that is uncontrolled and requires treatment in the Intensive Care Unit within 24 hours prior to the index procedure
+30. Left Ventricular Ejection Fraction (LVEF) \< 20%
+31. Unilateral or bilateral lower extremity amputation
+32. Known existing nerve damage in the target leg
+33. Participants who have already participated in this Investigational Device Exemption (IDE) study Intra-Procedure
+34. Participant has a tissue tract (i.e., estimated distance from skin entry point to arterial anterior surface at arteriotomy) expected to be greater than 8 cm
+35. Access site in the external iliac and/or above/through the inguinal ligament
+36. Access site in the profunda femoris or superficial femoral arteries, or the bifurcation of these vessels
+37. Ipsilateral femoral venous sheath during the catheterization procedure
+38. Common femoral artery calcium at the arteriotomy site (i.e., target access site), which is visible with Imaging and/or DUS
+39. Participant in which there is difficulty inserting the introducer sheath
+40. Difficulty in obtaining vascular access resulting in multiple arterial punctures and/or posterior arterial puncture
+41. Evidence of a hematoma (\> 1.5 cm in diameter), arteriovenous fistula, pseudoaneurysm, or intraluminal thrombosis at the access site
+42. Marked tortuosity (at the Investigator's discretion) of the femoral or external iliac artery in the target leg based on angiography, and/or DUS
+43. Angiographic evidence of arterial laceration, dissection, or stenosis in the femoral artery that would preclude use of the investigational device
+44. Index procedural sheath \< 10 Fr or \> 24 Fr
+45. Activated clotting time (ACT) greater than 250 seconds, unless protamine has been administered, immediately prior to index procedure sheath removal and planned vascular closure
+46. Uncontrolled hypertension (systolic blood pressure greater than 180 mmHg or diastolic blood pressure greater than 110 mmHg) or hypotension (systolic blood pressure less than 90 mmHg) without pharmacological intervention at the time of index sheath removal and planned vascular closure
+"""
+
+QUALIFY_NOTE:
+
+## NCT07584798
+Self-Monitoring Optical Coherence Tomography Device for Retinal Telehealth
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* 1\. Unable to provide informed consent or, in the judgment of study staff, unable to understand study procedures.
+* 2\. Unable to cooperate with imaging or maintain stable positioning such that an evaluable OCT scan cannot be obtained (e.g., severe tremor or inability to maintain head position).
+* 3\. Facial skin condition or open wound at the points of device contact that would make use of the headrest unsafe.
+* 4\. Acute medical or ocular condition requiring immediate evaluation that, in the PI's judgment, precludes participation at that time.
+* 5\. Any other condition that, in the opinion of the PI/designee, would place the participant at undue risk or compromise data quality (documented).
+* 6\. Patients with visual acuity \<20/200.
+* 7\. Patients with significant media opacities precluding an OCT scan (posterior subcapsular cataract, vitreous hemorrhage, etc), or severe ptosis.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07610499
+Creating Opportunities For Personal Empowerment (COPE) In Women With Breast Cancer During First-Line Therapy: A Pilot Randomized Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Diagnosed with multiple tumor types
+* Diagnosed with stage IV breast cancer
+* Unable to provide consent, such as cognitively impaired individuals
+* Has a preexisting psychiatric diagnosis (e.g., bipolar depression)
+"""
+
+QUALIFY_NOTE:
+
+## NCT07619898
+PHOENIX- A Phase 2, Randomized, Controlled, Open-label, Multicenter Study to Evaluate the Efficacy and Safety/Tolerability of Extracorporeal Photopheresis (ECP) Versus Best Available Therapy (BAT) for the Treatment of Immune-related Colitis or Hepatitis With Inadequate Response to Corticosteroids in Participants With Unresectable or Metastatic Melanoma Treated With Immune Checkpoint Inhibitors (ICI)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Presence of irAEs in addition to and other than ir-colitis and/or ir-hepatitis, with a higher severity grade than the irAE for inclusion (ir-colitis/ir-hepatitis) based on ASCO guidelines.
+2. Participant has a diagnosis of uveal melanoma as the sole melanoma subtype
+3. Treatment of ir-colitis or ir-hepatitis with any systemic therapy other than corticosteroids
+4. Concurrent conditions which may require treatment with high dose corticosteroid (\> 1 milligram per kilogram per day \[mg/kg/day\]) and interfere with the corticosteroid tapering schedule recommended by the protocol.
+5. Pre-existing liver disease
+6. Active alcohol use disorder
+7. Concomitant treatment with any chemotherapy or targeted therapy for the treatment of unresectable or metastatic melanoma.
+8. Use of any investigational agent within 5 half-lives of the investigational agent prior to randomization.
+9. Contraindications or known allergic reaction to any of study intervention and/or procedures
+10. Participants unable to tolerate the fluid shift associated with the ECP procedure.
+11. Positive result for active or previous viral infections: covid-19, hepatitis B/C, CMV, EBV, adenovirus
+12. History of previous or concurrent malignancies within the last 3 years, other than unresectable or metastatic melanoma.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07642947
+A Digitally Enhanced Model of Peer Doula Support for Substance Use Disorder and Peripartum Care
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Unwilling or unable to provide consent
+2. Currently detained in jail, prison, residential substance use treatment facility, or other overnight facility as required by court of law; or have pending legal action that could prevent participating in study activities
+
+Patient Participant (Cohort 1 \& Cohort 2)
+
+Inclusion Criteria
+
+1. 18 years of age or older
+2. Patient of the participating site who is eligible to receive prenatal, postpartum, or delivery services
+
+   •Either
+   1. Not currently engaged in the digitally enhanced peer doula model and no prior exposure to the model or less than 30 days exposure to the model if newly enrolled, AND currently pregnant or up to 6 weeks postpartum.
+
+      OR
+   2. Currently engaged in the digitally enhanced peer doula model for more than 30 days, AND currently pregnant or up to one year postpartum
+3. Able to speak English sufficiently to understand the study and, having understood, provide written informed consent to participate in the study.
+
+Exclusion Criteria:
+
+1. Unable or unwilling to provide consent to participate in study activities
+2. Currently detained in jail, prison, residential substance use treatment facility, or other overnight facility as required by court of law; or have pending legal action that could prevent participating in study activities
+3. Currently unable to engage in the digitally enhanced peer doula model or attend research visits
+"""
+
+QUALIFY_NOTE:
+
+## NCT07644247
+A Multicenter, Prospective, Randomized, Double-Blind, Placebo-Controlled STudy of Aspirin Removal in Patients Supported by the Fully Magnetically Levitated CH-VAD Pump (STAR Trial)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+\-
+
+Study participants meet any of the following criteria will be excluded:
+
+1. Requirement for additional temporary or permanent mechanical circulatory support after LVAD implantation;
+2. Requirement for physician-mandated antiplatelet therapy after implantation due to medical history, surgical history, concomitant surgical procedures, or other conditions, including mandated presence or absence of antiplatelet agent;
+3. Occurrence of primary endpoint events prior to randomization (within 2-7 days after implantation);
+4. Inability to take oral medications post-implant through 7 days;
+5. Known allergy to aspirin;
+6. Participation in another clinical investigation that may affect study outcome;
+7. Presence of other comorbid conditions, social or psychological conditions, or other conditions, in the investigator's opinion, that may affect participation in the study or compliance with follow-up requirements.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07679516
+Postprandial Regulation of Bone Perfusion in Healthy Individuals
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Bone disease incl. confirmed osteopenia.
+2. Fracture within the last 6 months at the time of inclusion.
+3. Amputation or congenital defect of extremities.
+4. HbA1c\>41.9 mmol/mol and/or diagnosed type 1 or type 2 diabetes.
+5. Any ongoing or prior medication that the investigator evaluates could interfere with the endpoints of the study (e.g. glucocorticoids or other medications that may compromise bone health).
+6. Pregnancy or breastfeeding (or plans thereof within the study duration).
+7. Not using effective hormonal contraceptives or an intra uterine device within study duration (e.g. oral contraceptives, transdermal patch, vaginal ring, Depo-Provera injections, Nexplanon implant).
+8. Ongoing or prior alcohol abuse (defined per ICD-10 classification for alcohol dependence syndrome, F10.21) or daily alcohol intake
+9. Use of any illicit substance or narcotics within three months of inclusion, including within study duration.
+10. Any physical or psychological condition that the investigator evaluates would interfere with trial participation.
+11. Recent (three months prior to inclusion), ongoing or planned weight loss within study duration (weight loss defined as exceeding -5% bodyweight, or intentional hypocaloric dieting)
+"""
+
+QUALIFY_NOTE:
+
+## NCT07682792
+A Pilot Study of Golidocitinib, a JAK1 Inhibitor, in Patients With Mycosis Fungoides/Sézary Syndrome and T-Cell Large Granular Lymphocytic Leukemia (GEMSTONE)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+for MF/SS:
+
+* Active CNS lymphoma.
+* A history of other malignancy, with the exception of prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.
+* Currently receiving any other investigational agents.
+* Concomitant use of another systemic therapy for MF/SS. Patients must have the following minimum washout from previous treatments:
+
+  * At least 8 weeks for low-dose (12 Gy or less) total skin electron beam therapy (TSEBT).
+  * At least 4 weeks for systemic cytotoxic anticancer agents or for tumor-targeting monoclonal antibodies (mAbs), with the exception of alemtuzumab, for which the washout is at least 16 weeks.
+  * At least 2 weeks or 5 half-lives (whichever is shorter) for systemic retinoids, interferons, vorinostat, romidepsin, and denileukin diftitox, or anticancer investigational agents that are not defined as immunotherapy.
+  * At least 1 week for topical retinoids, nitrogen mustard, or imiquimod.
+* Receipt of medications or herbal supplements known to be strong inhibitors of CYP3A4 within the following time frames prior to the first dose of golidocitinib:
+
+  * 7 days for Ketoconazole, itraconazole, indinavir, saquinovir, nelfinavir, atazanavir, amprenavir, fosamprenavir, troleandomycin, telithromycin, fluconazole, nefazodone, cimetidine, aprepitant, miconazole, fluvoxamine
+  * 14 days for Erythromycin, clarithromycin, verapamil, ritonavir, diltiazem
+  * 6 weeks for amiodarone
+* Receipt of medications known to prolong the QT interval within the following time frames:
+
+  * 2 days for clarithromycin, droperidol, erythromycin, procainamide
+  * 14 days for Cisapride, disopyramide, dofetilide, domperidone, ibutilide, quinidine, sotalol, sparfloxacin, thioridazine
+  * 4 weeks for levomethadyl, methadone, pimozide
+  * 6 weeks for arsenic trioxide
+  * 8 weeks for pentamidine
+  * 52 weeks for chloroquine
+* Gastrointestinal disorders, or any other condition that may significantly interfere with absorption of the study medication by the investigator's assessment.
+* Uncontrolled active infection requiring IV antibiotic, antiviral, or antifungal medications within 14 days before the first dose of study drug. Infections (e.g., urinary tract infection) controlled on concurrent antimicrobial agents and antimicrobial prophylaxis per institutional guidelines are acceptable.
+* Current known active or chronic infection with HIV, hepatitis B, or hepatitis C. All patients will require serologic testing to be performed within 6 months prior to C1D1.
+
+  * Patients with chronic HBV are defined as patients with positive hepatitis B serology: Patients with a negative HBsAg and a positive HBcAb require an undetectable/negative hepatitis B DNA test (e.g. polymerase chain reaction \[PCR\] test) to be enrolled and will require prophylactic antiviral treatment initiated prior to the first dose of study drug, and continued until approximately 6 to 12 months after completion of study drug(s).
+  * Patients with chronic HCV infection are defined as patients with a positive hepatitis C antibody (anti-HCV) test:
+  * Patients with a positive anti-HCV antibody test require a quantitative HCV RNA viral load test (e.g., polymerase chain reaction \[PCR\] test) to determine eligibility. Patients with a positive anti-HCV antibody and a detectable/positive HCV RNA (i.e., active chronic HCV infection) are not eligible.
+  * Patients with a positive anti-HCV antibody and an undetectable/negative HCV RNA (i.e., prior resolved infection or previously treated and cured HCV) are eligible for enrollment without antiviral treatment.
+* Unstable or severe uncontrolled medical condition or any important medical or psychiatric illness or abnormal laboratory finding that would, in the investigator's judgment, increase the risk to the patient associated with his/her participation in this study.
+* QTcF ≥ 480 msec.
+* Pregnant and/or breastfeeding.
+* Concurrent immune-suppressive therapy exceeding prednisone 20 mg equivalent.
+
+Exclusion Criteria for LGLL
+
+* Active CNS involvement with T-LGLL.
+* A history of other malignancy with the exception of prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.
+* Currently receiving any other investigational agents, or receipt of another systemic therapy for T-LGLL within 14 days or 5 half-lives of the first dose of golidocitinib, whichever is shorter.
+* Receipt of medications or herbal supplements known to be strong inhibitors or inducers of CYP3A4 within the following time frames prior to the first dose of golidocitinib:
+
+  * 7 days for Ketoconazole, itraconazole, indinavir, saquinovir, nelfinavir, atazanavir, amprenavir, fosamprenavir, troleandomycin, telithromycin, fluconazole, nefazodone, cimetidine, aprepitant, miconazole, fluvoxamine
+  * 14 days for Erythromycin, clarithromycin, verapamil, ritonavir, diltiazem
+  * 6 weeks for amiodarone
+* Receipt of medications known to prolong the QT interval within the following time frames:
+
+  * 2 days for clarithromycin, droperidol, erythromycin, procainamide
+  * 14 days for Cisapride, disopyramide, dofetilide, domperidone, ibutilide, quinidine, sotalol, sparfloxacin, thioridazine
+  * 4 weeks for levomethadyl, methadone, pimozide
+  * 6 weeks for arsenic trioxide
+  * 8 weeks for pentamidine
+  * 52 weeks for chloroquine
+* Gastrointestinal disorders, or any other condition that may significantly interfere with absorption of the study medication by the investigator's assessment.
+* Uncontrolled active infection requiring IV antibiotic, antiviral, or antifungal medications within 14 days before the first dose of study drug. Infections (e.g., urinary tract infection) controlled on concurrent antimicrobial agents and antimicrobial prophylaxis per institutional guidelines are acceptable.
+* Current known active or chronic infection with HIV, hepatitis B, or hepatitis C. All patients will require serologic testing to be performed within 6 months prior to C1D1.
+
+  * Patients with chronic HBV are defined as patients with positive hepatitis B serology: Patients with a negative HBsAg and a positive HBcAb require an undetectable/negative hepatitis B DNA test (e.g. polymerase chain reaction \[PCR\] test) to be enrolled and will require prophylactic antiviral treatment initiated prior to the first dose of study drug, and continued until approximately 6 to 12 months after completion of study drug(s).
+  * Patients with chronic HCV infection are defined as patients with a positive hepatitis C antibody (anti-HCV) test: Patients with a positive anti-HCV antibody test require a quantitative HCV RNA viral load test (e.g., polymerase chain reaction \[PCR\] test) to determine eligibility. Patients with a positive anti-HCV antibody and a detectable/positive HCV RNA (i.e., active chronic HCV infection) are not eligible. AND Patients with a positive anti-HCV antibody and an undetectable/negative HCV RNA (i.e., prior resolved infection or previously treated and cured HCV) are eligible for enrollment without antiviral treatment.
+* Unstable or severe uncontrolled medical condition or any important medical or psychiatric illness or abnormal laboratory finding that would, in the investigator's judgment, increase the risk to the patient associated with his/her participation in this study.
+* QTcF ≥ 480 msec.
+* Pregnant and/or breastfeeding.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07691073
+The Impact of Ovarian Stimulation With hMG on Embryo Quality in Advanced Age Women. A Randomized Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Previous poor ovarian response (≤3 oocytes with a conventional stimulation protocol), according to Bologna criteria
+* Severe male factor requiring TESE (testicular sperm extraction)
+* Administration of any other drug potentially interfering with the treatment
+* Contraindication for hormonal treatment
+* Recent history of severe disease requiring regular treatment (clinically significant concurrent medical condition that could compromise subject safety or interfere with the trial assessment)
+* Monogenic disease to be detected with PGT-M
+* Biochemical and/or ultrasonographic evidence of polycystic ovarian syndrome
+* Endocrinological and/or autoimmune disorders
+"""
+
+QUALIFY_NOTE:
+
+## NCT07693543
+Pilot Randomized Crossover Trial of Nicotinamide Riboside in Chronic Kidney Disease (NR-CKD Trial)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Pregnancy.
+* Expectation to start dialysis within 6 months.
+* Unable to walk unassisted from room to room.
+* Institutionalization or inability to consent.
+* End-stage liver disease with cirrhosis.
+* HIV.
+* Oxygen-dependent COPD.
+* Baseline systolic blood pressure \>170 mmHg or diastolic blood pressure \>100 mmHg.
+* Current participation in another interventional trial.
+* Use of immunosuppressive medications, including steroids or calcineurin inhibitors.
+* Malignancy requiring active treatment or currently under surveillance at the discretion of the investigator.
+* Hospitalization for myocardial infarction, unstable angina, cerebrovascular accident, or unstable cardiac chest pain within the prior 3 months.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07695909
+TREMOFLO: Gestational Changes in Hemodynamics and Respiratory Mechanics in Association With Pre-eclampsia
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Multiple gestation (i.e., twins)
+* Known fetal anomalies or genetic abnormalities
+"""
+
+QUALIFY_NOTE:
+
+## NCT07710066
+AWAKE-ICU: Analysis of Weaning of Analgosedation and Kinetics of Emergence in Critically Ill Patients
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Acute primary structural brain injury in which the level of consciousness is primarily determined by the neurological condition or constitutes a therapeutic target, including but not limited to:
+
+   * Moderate or severe traumatic brain injury.
+   * Subarachnoid hemorrhage.
+   * Ischemic or hemorrhagic stroke.
+   * Central nervous system infections.
+   * Other structural brain injuries requiring therapeutic sedation or goal-directed intensive neurological monitoring.
+2. Ongoing therapeutic sedation for neurological indications at the time of the first valid Structured Awakening Evaluation (SAE), including:
+
+   * Intracranial hypertension management.
+   * Status epilepticus.
+   * Other neuroprotective strategies requiring deep sedation.
+3. ICU admission following cardiac arrest with return of spontaneous circulation and suspected hypoxic-ischemic brain injury or the need for targeted therapeutic sedation.
+4. Insufficient clinical information to accurately identify the baseline time point (t0) and characterize the architecture of the first valid Structured Awakening Evaluation.
+5. Patients receiving extracorporeal life support (ECLS/ECMO), in whom assessment of hemodynamic and respiratory stability before initiation of awakening and liberation from invasive mechanical ventilation is substantially more complex.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07713368
+Effects of Transcranial Alternating Current Stimulation on Postoperative Anxiety in Patients Undergoing Intraspinal Tumor Resection
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Preoperative HADS-A score ≥ 8
+* History of psychiatric disorders (e.g., depression, psychosis) or use of psychotropic medications within the past 3 months
+* History of neurological diseases (e.g., epilepsy, stroke, dementia) or severe head trauma
+* Contraindications to transcranial alternating current stimulation, including metallic implants in the head, skull defects, or a history of seizures
+* Severe visual or auditory impairment that affects communication
+* severe cardiovascular and cerebral vascular diseases
+* Participation in other clinical trials within the past 30 days
+* A Mini-Mental State Examination (MMSE) score \< 15
+"""
+
+QUALIFY_NOTE:
+
+## NCT07714876
+A Prospective, Multicenter Clinical Study to Evaluate the Safety and Effectiveness of the Globe® Pulsed Field System for Treating Patients With Symptomatic Paroxysmal Atrial Fibrillation - Post Approval Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Persistent or long-standing persistent atrial fibrillation (continuous atrial fibrillation that is sustained \>12 months)
+* Atrial fibrillation secondary to a reversible cause or of non-cardiac origin
+* History of thromboembolic events within the past six months
+* Myocardial infarction (MI)/percutaneous coronary intervention (PCI) within the last three months
+* Any cardiac surgery within the previous six months
+* Prior left atrial ablation or surgical procedure
+* Presence of any pulmonary vein stents
+* Body mass index (BMI) \>40 kg/m\^2
+* Left ventricular ejection fraction (LVEF) \<35%
+* Anterior-posterior left atrial (LA) diameter \>55mm
+"""
+
+QUALIFY_NOTE:
+
+## NCT07741136
+Pharmacokinetics of Zoledronic Acid in Patients With Chronic Kidney Disease on Dialysis
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Individuals under 18 years of age, pregnant or breastfeeding women
+* Patients with CKD with hypocalcemia/hypophsphatemia
+* Patients with CKD on dialysis with residual diuresis \> 100 mL/24h\*
+* Patients with CKD on low-flux membrane dialysis\*
+* Patients with neoplasia
+* Hypersensitivity to bisphosphonates, or previous use of the medication
+* Inadequate oral condition or anticipated invasive dental procedure within the next 12 months
+* Alkaline phosphatase \< 98 IU/L or \> 180 IU/L, and/or\*
+* PTH \< 130 pg/mL and \> 585 pg/mL\*
+* CTX \< Lower Limit of Normal (LLN) or
+* CTX \< Upper Reference Limit (URL)\*
+* Severe liver disease
+* Severe heart disease
+* Clinical suspiction of osteomalacia or adynamic bone disease
+* Cytopenias, defined as: platelets \< 120,000/mm³, neutrophils \< 3,000/mm³, lymphocytes \< 1,000/mm³ and hematocrit \< 26% \* Applicable only to the group of patients undergoing dialysis.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07742579
+Online Mindfulness-Based Cognitive Therapy for People With Multiple Sclerosis With Mild-Moderate Depression: A Hybrid Effectiveness-Implementation Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+will include:
+
+* Potentially life-threatening comorbidities (suicidal ideation (i.e., score of 2 or 3 on the BDI-Fast Screen suicidal ideation question), history of psychosis, terminal/life threatening inter-current illness), or those such conditions expected to significantly limit participation and adherence (pregnancy, cognitive impairment i.e. score \<26 on the Montreal Cognitive Assessment - MoCA)
+* Receipt of MBCT in the past 2 years (completed at least 4/8 sessions).
+"""
+
+QUALIFY_NOTE:
+
+## NCT07751692
+Prognostic Value of the Geriatric Nutritional Risk Index and Ultrasonographic Rectus Femoris Muscle Thickness in Older Patients Undergoing Hip Fracture Surgery: A Prospective Observational Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Pathological fracture or fracture related to malignancy
+* Advanced neuromuscular disease
+* Active infection
+* Planned revision surgery
+* Lower limb amputation or severe deformity preventing rectus femoris muscle thickness measurement
+* Inability to obtain informed consent from the participant or a legally authorized representative
+"""
+
+QUALIFY_NOTE:
+
+## NCT07786922
+An Open-label, Single-arm, Multicenter Phase 2/3 Clinical Trial Evaluating Avatrombopag in Adult Patients With Aplastic Anemia (AA) Refractory to or Ineligible for Immunosuppressive Therapy or With Relapsed AA After Immunosuppressive Therapy
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Primary Investigation Phase (Core Phase)
+
+1. Patients with bone marrow fibrosis MF-2 or MF-3 at screening, graded according to the WHO/European Consensus Reticulin Fibrosis Grading System (MF-0 to MF-3; Appendix E) documented on a bone marrow aspirate/biopsy obtained during screening.
+2. Patients with \>2% bone marrow blasts documented on a bone marrow aspirate/biopsy obtained during screening.
+3. Patients with MDS-defining cytogenetic abnormalities per WHO 2022 (5th Edition), including -7/del(7q), -5/del(5q), complex (≥3) or monosomal karyotype, 3q26/EVI1 rearrangements, and other recognized MDS/AML-defining lesions, or with unequivocal dysplasia/blast excess; isolated +8, -Y, del(20q), or small (\<10%) non-dysplastic clones are eligible with enhanced surveillance.
+4. Patients with a history of cirrhosis, portal hypertension, or chronic active hepatitis.
+5. Patients with clinically significant cardiac disease (class III or IV of the New York Heart Association classification); unstable angina pectoris; myocardial infarction within 6 months before enrollment; cardiac disease accompanied by angioplasty or stenting within 6 months before enrollment; or clinically significant cardiac arrhythmias, including history of torsades de pointes; uncontrollable hypertension.
+6. Patients with known diagnosis or clinical suspicion of inherited bone marrow failure syndrome, including but not limited to Fanconi Anaemia.
+7. Patients with thrombocytopenia due to any other causes (e.g., myelodysplastic syndrome \[MDS\], idiopathic thrombocytopenic purpura, human immunodeficiency virus \[HIV\], hepatitis C virus \[HCV\], systemic lupus erythematosus \[SLE\], or cirrhosis).
+8. Patients with concurrent occurrence of hemolytic predominant paroxysmal nocturnal haemoglobinuria (PNH). Hemolytic predominant is defined as lactate dehydrogenase \>1.5 times the upper limit of the laboratory normal range.
+9. Patients with a clinically significant PNH clone size, defined as a granulocyte or monocyte PNH clone ≥50% or any clone size considered by the Investigator to confer increased thrombosis risk (e.g., rapid expansion or laboratory evidence of active hemolysis).
+10. Patients with PNH being treated with a complement-inhibiting therapy, including C5 inhibitors, C3 inhibitors, or proximal complement pathway inhibitors.
+11. Patients with a history of malignant disease within the past 5 years, or with concurrent malignant disease or receiving cytotoxic chemotherapy for a reason other than AA treatment (except for basal cell carcinoma or squamous cell carcinoma of the skin, or in situ carcinoma of the cervix).
+12. Patients with medical history of thromboembolism within 6 months or current use of anticoagulants. Patients with antiphospholipid antibody syndrome.
+13. Pregnant or breastfeeding women, and women of childbearing potential who are unwilling or unable to use effective contraception as defined in Section 6.4.4, or who have a positive pregnancy test at screening or baseline.
+14. Patients with known allergy to avatrombopag or any of its excipients.
+15. Patients with creatinine clearance ≤30 mL/min calculated using the Cockroft and Gault formula.
+16. Patients receiving any medication or treatment for AA, including the following before avatrombopag treatment initiation:
+
+    * Use of ATG (either horse or rabbit) within 90 days of Day 1/Baseline.
+    * Use of CyA or anabolic steroid within 6 weeks of Day 1/Baseline. However, patients who have been receiving CyA or anabolic steroid at least 8 weeks before Day 1/Baseline may be enrolled if the blood cell count is stable at screening and the dosage regimen is maintained stable for 6 weeks prior to the initiation of avatrombopag treatment and during the trial treatment.
+    * Any prior hematopoietic stem cell transplantation
+17. Patients with a history of use of polyethylene glycol-conjugated recombinant human megakaryocyte growth and development factor, recombinant human TPO, or romiplostim.
+18. Patients received eltrombopag within 7 days of Day 1/Baseline.
+19. Patients received treatment with another investigational drug within 30 days or 5 half-lives (whichever is longer) before Day 1/Baseline.
+20. Any clinically relevant abnormality which makes the patient unsuitable for participation in the trial, in the opinion of the Investigator.
+21. Patients who are considered unable or unwilling to comply with the trial protocol requirements, as determined by the Investigator.
+
+Extension Phase
+
+1. Patients for whom participation in the Extension Phase is considered inappropriate, based on the Investigator's judgment.
+2. Patients considered unable or unwilling to comply with the trial protocol requirements, as determined by the Investigator.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07811557
+A Study Using Single-cell RNA Sequencing (scRNA-seq) to Investigate the Mechanisms Underlying the Induction of Regulatory T Cells in Patients With Extramembranous Glomerulonephritis Treated With Rituximab
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Lack of affiliation to the French social security system.
+2. Vulnerable person, including minors, adults under guardianship or curatorship, pregnant women, persons deprived of liberty, or persons who do not master the French language.
+3. Immunosuppressive treatment received within the previous 6 months.
+4. Breastfeeding.
+5. Absence of effective contraception, when applicable.
+6. Premature discontinuation before administration of both rituximab infusions.
+7. Voluntary withdrawal of informed consent or objection to the use of study data or biological samples.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07815704
+Targeting Immune Modulation in High Grade Serous Carcinoma: Combined Effects of Chemotherapy and Atorvastatin
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Inability to comply with study and follow-up procedures.
+* Significant cardiovascular disease, such as New York Heart Association cardiac disease (class II or greater), myocardial infarction within the past 3 months, unstable arrhythmia, or unstable angina.
+* Known clinically significant liver disease defined as AST and ALT \> 3.0 x ULN and/or total bilirubin ≥ 1.5 x ULN, or documented history of active viral, alcoholic, or other hepatitis, cirrhosis, and inherited liver disease.
+* Participation in investigational clinical trial within last 30 days.
+* Medical history of untreated HIV infection. Patients with medical history of HIV infection are eligible provided they meet following criteria
+
+  * Are stable on antiretroviral therapy for ≥4 weeks before randomization
+  * Agree to adhere to antiretroviral therapy per World Health Organization (WHO) guidelines
+  * Have no documented multi-drug resistance that would prevent effective antiretroviral therapy
+  * Have a viral load of \<400 copies per mL at screening
+  * Have CD4+ T cell count at ≥ 350 cells per μL
+  * Have no history of acquired immunodeficiency syndrome (AIDS) -defining opportunistic infection ≤ 12 months before randomization.
+* Inability to provide informed consent.
+* Known central nervous system (CNS) malignancy or CNS metastases.
+* Patients with previous malignancy within the past 2 years from cycle 1, day 1, except those with negligible risk of metastasis or death, such as adequately controlled basal cell carcinoma or squamous cell carcinoma of the skin or carcinoma in situ of the breast.
+* History of stroke or transient ischemic attack (TIA) within 3 months prior to cycle 1 day 1(C1D1).
+* Patients with prognosis for survival less than 6 months.
+* Patients deemed otherwise clinically unfit for clinical trial per Investigator's discretion.
+* Patients with duodenal stent or other gastrointestinal (GI) disorder/defect that would interfere with absorption of oral medication.
+
+  o Includes patients unable to swallow orally administered medication and patients with GI disorders likely to interfere with absorption of the study medication
+* Female patients who maintain fertility potential and refuse to comply to use contraception and be followed for pregnancy by pregnancy testing.
+* Patients who are currently pregnant or lactating.
+* Prior or current statin use that would prohibit randomization into SOC arm.
+* Planned treatment with bevacizumab in the primary treatment setting.
+* Diagnosis based on ascites assessment only and not a tissue biopsy.
+* Patients deemed otherwise clinically unfit for clinical trial per investigators discretion
+"""
+
+QUALIFY_NOTE:
+
+## NCT07815795
+Emergency Medicine-Led Initial Evaluation for Patients With Acute Abdominal Pain: A Pragmatic Individual Randomized Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* • Age \<18 years
+
+  * Does not have capacity to consent
+  * Previously included in the study
+  * Known and clarified surgical diagnosis with an established treatment plan on arrival
+  * Open return access to the gastrointestinal surgery department (for example, known malignancy)
+  * Admission for a clearly defined postoperative complication following recent surgery
+"""
+
+QUALIFY_NOTE:
+
+## NCT07855861
+Health Status, Physical Activity, and Safety Knowledge as Determinants of Adverse Events Among Recreational Divers in Poland: a Cross-sectional Online Survey Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Age under 18 years
+* No dive within the past 24 months
+* No consent to participate
+* Incomplete completion of survey sections A-C (eligibility, demographics, diving exposure)
+"""
+
+QUALIFY_NOTE:
+
+## NCT07870486
+Additional Effects of Short-Foot Exercises Combined With the Otago Exercise Programme on Balance, Ankle Joint Position Sense, and Muscle Strength in Older Adults: A Randomized Comparative Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* History of neurological or neurodegenerative disease that may substantially affect postural control, proprioception, or motor responses, including stroke sequelae, Parkinson's disease, multiple sclerosis, advanced dementia, or marked cerebellar disorders.
+* Cardiopulmonary, vestibular, or systemic disease that may prevent safe completion of the interventions or assessments.
+* Diagnosed peripheral neuropathy, marked lower-extremity sensory loss, or diabetic neuropathy.
+* Use of an assistive device.
+* Lower-extremity amputation, prosthesis use, or severe structural deformity interfering with foot or ankle assessment.
+* Pain, instability, or severe range-of-motion limitation in the ankle, knee, or hip that prevents completion of the tests.
+* History of lower-extremity fracture, surgery, or major trauma within the previous 6 months.
+* Musculoskeletal injury of the foot, ankle, or lower extremity within the previous 3 months that limits participation in functional testing.
+* Open wound, ulcer, active skin lesion, or infection in the foot or ankle region that interferes with sensor or measurement placement.
+* Recent initiation of, or dose change in, medication that may affect balance, alertness, or motor performance.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07877532
+Effect of Ultrasound-Guided Serratus Anterior Plane Block on Postoperative Recovery Quality in Patients Undergoing Minimally Invasive Coronary Artery Bypass Grafting: A Single-Center, Randomized, Double-Blind Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* ASA physical status class IV or higher;
+* Known allergy to local anesthetics (Ropivacaine);
+* Coagulation disorders or infection at the puncture site;
+* Cognitive impairment or inability to cooperate with pain assessment and questionnaire completion;
+* Undergoing emergency surgery;
+* Severe hepatic or renal insufficiency.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07878091
+A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Phase 2a Clinical Study to Evaluate the Efficacy, Safety, and Pharmacokinetic Characteristics of Kylo-0603 Capsule in Study Participants With Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Chronic liver disease of other etiologies, including viral hepatitis (hepatitis B virus \[HBV\], hepatitis C virus \[HCV\]), human immunodeficiency virus (HIV), syphilis, primary sclerosing cholangitis, primary biliary cholangitis, autoimmune hepatitis, drug-induced liver disease, alcoholic liver disease, Wilson disease, or other etiologies judged by the investigator.
+* History of liver transplantation or planned liver transplantation.
+* Confirmed or suspected cirrhosis, or current or previous hepatic decompensation, including portal hypertension (e.g., esophageal varices, ascites) or hepatic encephalopathy.
+* History of thyroid disease, current use of drugs affecting thyroid function, positive thyroid-related antibodies, or abnormal thyroid function tests at screening. Thyroid-related antibodies include anti-thyroid peroxidase antibody (TPOAb), thyroid-stimulating hormone receptor antibody (TRAb), and anti-thyroglobulin antibody (TGAb). Thyroid function tests include thyroid-stimulating hormone (TSH), free triiodothyronine (FT3), free thyroxine (FT4), total triiodothyronine (TT3), and total thyroxine (TT4).
+* Diabetes other than type 2 diabetes mellitus; poor glycemic control (hemoglobin A1c \[HbA1c\] \>= 9% or fasting plasma glucose \>= 13.9 mmol/L); need for additional glucose-lowering therapy during the study; or history of severe hypoglycemia.
+* History of bariatric surgery within 5 years before screening.
+* Use of medications that may cause hepatic steatosis, steatohepatitis, or hepatotoxicity within 12 months before screening, including but not limited to valproic acid, tamoxifen, methotrexate, amiodarone, oral glucocorticoids \> 5 mg/day prednisone or equivalent, or estrogens at doses greater than those used for contraception or hormone replacement.
+* Receipt of insulin, glucagon-like peptide-1 (GLP-1) receptor agonists, glucose-dependent insulinotropic polypeptide (GIP) receptor agonists, or glucagon receptor (GCGR) agonists within 6 months before screening.
+* Use of weight-loss medications within 6 months before screening or planned use during the study.
+* Current or recent use of approved metabolic dysfunction-associated steatohepatitis (MASH) therapies, or participation in another MASH clinical trial within 6 months or 5 half-lives before screening, whichever is longer.
+* Use of hepatoprotective drugs within 4 weeks before screening or planned use during the study.
+* Unstable doses of vitamin E, osteoporosis therapies, sodium-glucose cotransporter-2 (SGLT2) inhibitors, thiazolidinediones, statins, fibrates, or other glucose-lowering, weight-affecting, or lipid-modifying drugs within the specified period before screening.
+* Poorly controlled hypertension, defined as systolic blood pressure (SBP) \>= 160 mmHg or diastolic blood pressure (DBP) \>= 100 mmHg based on the mean of 3 measurements at screening.
+* History of malignancy within 5 years before screening, or active or suspected malignancy under evaluation at screening. Adequately treated basal cell carcinoma, squamous cell skin cancer, and carcinoma in situ of the cervix are excluded.
+* Major surgery within 3 months before signing the informed consent form (ICF), or planned major surgery during the study.
+* History of drug abuse within 1 year before screening.
+* Participation in another clinical trial of an approved or unapproved investigational drug or device within 3 months or 5 half-lives before screening, whichever is longer.
+* Known or suspected intolerance or allergy to the investigational drug, its excipients, or drugs with the same target.
+* Abnormal laboratory values at screening: alanine aminotransferase (ALT) or aspartate aminotransferase (AST) \> 5 x upper limit of normal (ULN); alkaline phosphatase (ALP) \>= 2 x ULN; estimated glomerular filtration rate (eGFR) \< 60 mL/min/1.73 m2; international normalized ratio (INR) \>= 1.3; total bilirubin \> 1.5 x ULN; or platelet count \< lower limit of normal (LLN).
+* Blood transfusion within 2 months before screening, blood donation within 1 month before screening, breastfeeding, or positive pregnancy test in female participants.
+* Significant systemic or major diseases other than liver disease, including recent (within 6 months before screening) congestive heart failure (New York Heart Association \[NYHA\] functional class III-IV), unstable coronary artery disease, arterial revascularization, respiratory disease, renal failure, stroke, transient ischemic attack, organ transplantation, psychiatric disorders, or any clinically significant disease-related event requiring hospitalization.
+* Contraindications to magnetic resonance imaging (MRI); clinically significant electrocardiogram (ECG) abnormalities, including Fridericia's formula-corrected QT interval (QTcF) \>= 450 msec in men or \>= 470 msec in women at screening; or any condition that, in the investigator's opinion, may increase safety risk or interfere with study participation or compliance.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07885891
+A Phase 3, Randomized, Double-Blind, Multicenter, Comparative Study of Cefepime-Zidebactam Compared With Ceftazidime-avibactam With or Without Colistin in the Treatment of Hospital-Acquired Bacterial Pneumonia or Ventilator-Associated Bacterial Pneumonia.
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. History of serious or significant hypersensitivity or allergic reaction (e.g., anaphylaxis, urticaria, other significant reaction) to any β-lactam antibiotic or to the excipient L-arginine; avibactam or avibactam-containing-product; linezolid; or colistin.
+2. Current pneumonia due to Stenotrophomonas or Burkholderia species identified on culture prior to randomization.
+3. Known or suspected community-acquired, viral, fungal (including Pnuemocystis jirovecii), mycobacterial (including tuberculous), or parasitic pneumonia.
+4. Diagnosed or suspected to have atypical pneumonia (including Legionella pneumophilia) or a positive test result on the BPP for an atypical organism.
+5. Current pneumonia known or suspected to be caused by an organism that is resistant to FEP-ZID or to both CAZ-AVI and colistin.
+6. Diagnosed with COVID-19 or positive test for SARS-CoV-2 virus within the past 2 weeks.
+7. Any of the following conditions or diagnoses:
+
+   * Cystic fibrosis or similar conditions (e.g., non-cystic fibrosis bronchiectasis)
+   * Lung abscess
+   * Pleural empyema
+   * Lung cancer or metastases to the lungs or other known causes of pulmonary obstruction
+   * Penetrating chest trauma
+   * Definitive diagnosis of aspiration pneumonia
+   * Any other infection outside of the lung that requires systemic antibacterial therapy
+8. Current treatment with a monoamine oxidase inhibitor (MAOI) or having received a MAOI within the past 2 weeks prior to randomization, or need for such treatment during the study treatment period.
+9. Current receipt of curariform muscle relaxants (e.g., tubocurarine) or other drugs potentiating the neuromuscular blocking effect (e.g., ether, succinylcholine, gallamine, decamethonium and sodium citrate), or need for such treatment during the study treatment period.
+10. Receipt of CAZ-AVI or FEP-ZID within 30 days prior to enrolment for treatment of any infection.
+11. Receipt of potentially effective systemic or inhaled antibacterial therapy for more than 48 hours within 72 hours prior to randomization, with the exception of either of the following:
+
+    * Receipt of \>48 hours of prior antibiotic therapy and in the investigator's opinion, failed that prior antibiotic therapy (i.e., worsening signs and symptoms) or
+    * Documented to have a gram-negative pathogen that is non-susceptible to the prior therapy administered for the pneumonia
+12. Pneumonia caused by sole gram-positive pathogen(s) if known based on culture report or BPP result.
+13. Expected survival \<72 hours or having a "do not resuscitate" order or any life-threatening condition other than index pneumonia, due to which the trial participant is likely not to survive the study period.
+14. APACHE II score of \>30.
+15. History of epilepsy or seizure disorder requiring current treatment with anti-seizure medication.
+16. Women who are pregnant or nursing.
+17. Participants CRRT (e.g., continuous venovenous hemofiltration, continuous venovenous hemodialysis, or continuous venovenous hemodiafiltration) as there is no available data on dosing of FEP-ZID for those on CRRT at this time.
+18. Participants with a CrCl \<15 mL/min will be included with the exception of:
+
+    * Those on intermittent renal replacement therapy for a period shorter than 4 months prior to randomization
+    * Diagnosis of acute kidney injury at study screening or randomization
+19. Screening serum total bilirubin \>2 times the upper limit of normal (unless elevated indirect bilirubin due to known Gilbert's syndrome), or alanine aminotransferase ≥5 × upper limit of normal, or known to meet Child-Pugh class C criteria for liver insufficiency.
+20. On extracorporeal membrane oxygenation (ECMO) or expected to receive ECMO within 72 hours.
+21. Current neutropenia defined as \<500 neutrophils/ mm3, or platelet count \<50,000 per mL.
+22. Have received solid organ, stem cell, bone marrow transplant or had splenectomy.
+23. History of Clostridioides difficile-associated disease within 6 months prior to enrolment.
+24. Prior randomization in this study at any point, or use of any experimental drug or device within 30 days or 5 half-lives prior to enrollment.
+25. Has any condition or clinically significant abnormality or emergent surgery that, in the opinion of the investigator, is likely to interfere with optimal study participation, might confound the results of the study, or pose additional risk to the trial participant.
+26. Employed by the sponsor, investigator, or investigational site or is a first degree relative or spouse of a person employed by the sponsor or investigational site.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07904169
+Application of a Speaking-Valve-Based Decannulation Protocol in Tracheostomized Stroke Patients: A Prospective Multicenter Cohort Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Expected survival time \<2 weeks, or planned transfer to another non-cooperative healthcare facility within 2 weeks;
+2. Presence of severe, uncontrolled neurological disorders or other systemic diseases (e.g., advanced cancer, severe heart failure).
+"""
+
+QUALIFY_NOTE:
+
+## NCT07906392
+Omparison of the Effects of High Thoracic Erector Spinae Plane Block and Serratus Posterior Superior Intercostal Plane Block on Postoperative Analgesia in Shoulder Arthroscopy: A Prospective, Double-Blind, Randomized Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+\- History of bleeding diathesis or current anticoagulant therapy.
+
+Known allergy to local anesthetics or opioid medications.
+
+Infection at the planned block injection site.
+
+Suspected pregnancy, pregnancy, or breastfeeding.
+
+Refusal to participate.
+
+Uncontrolled diabetes mellitus.
+
+Intellectual disability.
+
+Regular opioid use for chronic pain management.
+
+Technical inability to successfully perform the assigned block.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07920380
+Effects of "Family Resilience And Mind-body Enhancement" (FRAME) - a Mind-body Intervention for Parents With Autistic Children: A Randomised Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Individuals will be excluded if they
+
+* have significant medical condition(s) rendering them incapable of participating in the study; or
+* are currently receiving other therapist-led psychological intervention(s).
+"""
+
+QUALIFY_NOTE:
+
+## NCT07939815
+A Phase 1/2a, Open-Label, Multicenter Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Preliminary Efficacy of BMS-986548 as Monotherapy and in Combination With Anti-Cancer Agents in Participants With Advanced Solid Malignancies
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Participants must not have had prior treatment with a (K)RAS directed therapy including approved treatments and investigational agents.
+* Participants must not have untreated central nervous system (CNS) metastases.
+* Participants must not have concurrent malignancy (present during screening) requiring treatment or history of prior malignancy active within 2 years prior to treatment.
+* Participants must not have a history of (non-infectious) Interstitial Lung Disease (ILD)/pneumonitis requiring steroids, current ILD/pneumonitis, or where suspected ILD/pneumonitis cannot be ruled out by imaging at screening.
+* Participants must not have a history of prior Severe Cutaneous Adverse Reactions (SCARs), including Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN).
+* Other protocol-defined Inclusion/Exclusion criteria apply.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07939984
+The Role of Sleep in Protecting Spatial Memories From Age-Related Decline
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+, except for the Montreal Cognitive Assessment, will be based on self-report.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07949578
+DNA Methylation-Based Testing for High Risk Populations
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Individuals less than 40 years old.
+* Individuals with a history of cancer that was treated within 3 years prior to enrollment in the study. Patients on long term Adjuvant therapies, (for example, hormonal therapies for breast cancer) are allowed to participate.
+* Individuals with known active cancer.
+* Individuals currently undergoing diagnostic evaluation for a suspicion of having a cancer diagnosis/recurrence.
+* Individuals who are known to be pregnant.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07951086
+A Phase 2, Randomized, Double-blind, Placebo Controlled Multicenter Study of DDY391 Assessing Efficacy, Safety and Tolerability in Participants With Rheumatoid Arthritis
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Presence of inflammatory conditions other than RA including but not limited to those associated with arthralgia or arthritis (e.g., psoriatic arthritis, systemic lupus erythematosus, scleroderma, sarcoidosis) or presence of active fibromyalgia or osteoarthritis with articular symptoms.
+* Participants with ACR functional class IV.
+* Previous treatment with any direct cell-depleting therapies, including but not limited to anti-CD20, unless ≥ 12 months prior to baseline.
+* History of lymphoproliferative disease or any known malignancy or history of malignancy of any organ system within the past 5 years (except for basal cell carcinoma or actinic keratosis that have been treated with no evidence of recurrence in the past 3 months, carcinoma in situ of the cervix or non-invasive malignant colon polyps that have been removed).
+* Active viral, bacterial or other infections requiring systemic treatment at the time of screening or randomization, or history of recurrent clinically significant infection or of recurrent bacterial infections.
+
+Other protocol-defined inclusion/exclusion criteria may apply.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07956923
+A Phase 2 Dose-Finding Study to Assess the Safety and Efficacy of ABBV-295 in Adults With Obesity or Overweight With Weight-related Comorbidities
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Self-reported change in body weight \>= 5% within 3 months prior to Screening.
+* HbA1c \>= 6.5% (48 mmol/mol) at Screening.
+* Fasting glucose \>= 126 mg/dL (7.0 mmol/L) or random glucose test \>= 200 mg/dL (11.1 mmol/L).
+* History of type 1 or type 2 diabetes mellitus.
+* Treatment with any medication or product used for obesity or weight management within 180 days prior to Screening.
+* Unstable or severe cardiovascular disease within 180 days prior to Screening.
+* Concurrent disease, condition, or is in a situation which, in the investigator's opinion, may put the subject at significant risk, may confound the study results, or may interfere significantly with the participant's participation in the study.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07966153
+Prospective, Real-world Cohort Study to Evaluate the Effectiveness and Safety of Filgotinib for the Treatment of Patients With Axial Spondyloarthritis, With a Focus on Early and Long-term Impact on Pain and Disease Activity in Routine Clinical Practice
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* • Current participation in an interventional clinical trial (e.g., randomized or blinded study, or a trial with protocol-mandated investigational procedures beyond routine care). Participation in other non-interventional studies or disease registries is permitted provided it does not interfere with the objectives, data quality, or conduct of the present study.
+
+  * Prior treatment with filgotinib (at any time prior to the index date/filgotinib initiation for this study).
+  * Concomitant treatment for axSpA with other approved advanced therapies (e.g., bDMARDs or tsDMARDs).
+"""
+
+QUALIFY_NOTE:
+
+## NCT07966868
+Accelerated H7-Coil Intermittent Theta-Burst Stimulation in Patients With Major Depressive Disorder, High Rumination, and Inadequate Antidepressant Response: A Single-Arm Exploratory Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Individuals meeting any of the following criteria will be excluded from the study:
+
+1. Receipt of neuromodulation treatments that may affect the evaluation of study outcomes within the previous 3 months, including electroconvulsive therapy (ECT), modified electroconvulsive therapy (MECT), or transcranial direct current stimulation (tDCS).
+2. A history of or current diagnosis of bipolar disorder, schizophrenia spectrum disorders, or other psychotic disorders, or major depressive disorder with psychotic features.
+3. Severe suicidal ideation, a suicidal plan, or suicidal behavior, or any condition requiring urgent medical intervention as determined by the investigator.
+4. A diagnosed substance use disorder or alcohol use disorder within the previous 6 months.
+5. A history of epilepsy, severe traumatic brain injury, or other established organic brain disorders.
+6. Contraindications to transcranial magnetic stimulation (TMS), such as intracranial or head and neck metallic or electronic implants.
+7. Active, severe, or medically unstable physical illness; pregnancy, plans to become pregnant, or breastfeeding.
+8. Concurrent participation in another interventional clinical trial, or inability to comply with the study visits and assessment procedures. 同
+9. Any condition or circumstance that, in the investigator's overall judgment, makes participation in the study inconsistent with the participant's best interests.
+
+   \-
+"""
+
+QUALIFY_NOTE:
+
+## NCT07977736
+A Randomized, Controlled, Multicenter, Open-label Phase III Clinical Study Comparing IBI354 Versus Trastuzumab Emtansine (T-DM1) as Postoperative Adjuvant Therapy in HER2-positive Breast Cancer Patients With Residual Invasive Disease After Neoadjuvant Therapy
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Exclusion criteria If a participant meets any of the following criteria, he/she should not be included in the study: 1. Stage IV breast cancer determined according to the AJCC staging system (8th edition).
+2. Except for lobular carcinoma in situ and breast cancer removed by this surgery, there is any previous history of breast cancer (unilateral or contralateral).
+3. After neoadjuvant therapy and surgery, clinical evidence has confirmed the presence of residual breast cancer or recurrence and metastasis.
+4. Any primary malignant tumor other than breast cancer within 3 years before the first administration, except for the following: adequately treated cervical carcinoma in situ, basal cell or squamous cell skin cancer, local prostate cancer after radical resection, papillary thyroid cancer after radical resection, and the above tumors have no evidence of recurrence or metastasis.
+5. Prior treatment with ADCs containing topoisomerase I inhibitors or microtubule inhibitors as payloads.
+6. When previous anthracycline treatment was used, the cumulative dose of doxorubicin (or exposure to anthracyclines equivalent to doxorubicin) was \> 240 mg/m2; the cumulative dose of epirubicin or liposomal doxorubicin hydrochloride was \> 480 mg/m2.
+7. Uncontrolled active infections, including the following conditions: a) Presence of infections requiring systemic antibiotics, antiviral drugs, or antifungal drugs.
+
+   b) Human immunodeficiency virus (HIV) infection, or HIV 1/2 Ab positive.
+
+   c) Acute or chronic active hepatitis B, defined as positive for hepatitis B surface antigen (regardless of the results of other antigens and antibodies) or positive only for hepatitis B core antibody (negative for hepatitis B surface antibody and negative for hepatitis B e antibody), and hepatitis B virus (HBV) DNA ≥ 1 × 104 copies/mL or ≥ 2000 IU/mL; or acute or chronic active hepatitis C, defined as positive for hepatitis C virus (HCV) antibody and HCV RNA titer above the lower limit of detection.
+
+   d) Active tuberculosis infection, or still receiving anti-tuberculosis treatment, or received anti-tuberculosis treatment within 1 year before the first dose of study drug.
+
+   e) Active syphilis infection or latent syphilis requiring treatment.
+8. Uncontrolled or significant cardiovascular and cerebrovascular diseases, including any of the following: (a) A history of myocardial infarction or symptomatic congestive heart failure (New York Heart Association \[NYHA\] grade II to IV) or uncontrolled myocarditis within 6 months prior to randomization. Participants with troponin levels above the ULN at screening (as specified by the manufacturer) and without any myocardial infarction-related symptoms should have a cardiology consultation prior to randomization to rule out myocardial infarction.
+
+   (b) Uncontrolled hypertension (systolic blood pressure ≥ 160 mmHg or diastolic blood pressure ≥ 100 mmHg) despite of standard treatment.
+
+   (c) History of any arterial thromboembolic events within 6 months prior to randomization, including myocardial infarction, unstable angina, cerebrovascular accident, or transient ischemic attack.
+
+   (d) History of deep vein thrombosis, pulmonary embolism, or any other serious thromboembolic event within 3 months prior to randomization (thrombus or catheter-derived thrombus caused by an implantable venous port, or superficial vein thrombosis, intermuscular vein thrombosis are not considered serious thromboembolic events).
+
+   (e) History of arrhythmia (polymorphic premature ventricular contractions, bigeminy, trigeminy, ventricular tachycardia, ventricular fibrillation, torsades de pointes), symptomatic or uncontrolled atrial fibrillation despite treatment, or asymptomatic sustained ventricular tachycardia that is symptomatic or requires treatment (CTCAE grade 3). Participants whose atrial fibrillation is controlled by medication or whose arrhythmia is controlled by a pacemaker will be allowed to enroll in the study.
+
+   (f) Fridericia-corrected QT interval (QTcF) \>480 ms. If QTcF is \> 480 ms in 1 ECG examination during the screening period, 3 consecutive ECG examinations are required to calculate the mean QTcF value. If QTcF is still \> 480 ms, the subject will not be enrolled.
+
+   (g) History of QT prolongation associated with other medications that require discontinuation or any current concomitant medication known to prolong QT interval leading to Torsade de Pointes.
+
+   (h) Congenital long QT syndrome, family history of long QT syndrome, or unexplained sudden death in a first-degree relative under 40 years of age.
+9. Participants with non-infectious pneumonitis requiring corticosteroid treatment, or other clinically significant lung diseases such as interstitial lung disease (ILD)/non-infectious pneumonitis, current ILD/non-infectious pneumonitis, or uncontrolled lung diseases (e.g., pulmonary fibrosis, severe radiation pneumonitis, and acute lung injury), or suspected ILD/non-infectious pneumonitis that cannot be ruled out by imaging during the screening period.
+10. Clinically significant lung-specific intercurrent illness including, but not limited to, any underlying pulmonary disorder (e.g., pulmonary embolism within 3 months prior to study randomization, severe asthma, severe chronic obstructive pulmonary disease \[COPD\], restrictive pulmonary disease, significant pleural effusion, post-COVID-19 pulmonary fibrosis, etc.) and any autoimmune, connective tissue, or inflammatory disorder with pulmonary involvement (or suspected at screening) (e.g., rheumatoid arthritis, Sjögren's syndrome/Sjogren's syndrome, sarcoidosis, etc.), and/or prior pneumonectomy.
+11. Unresolved adverse events (AEs) after previous anti-cancer treatment, defined as those that have not been relieved to ≤ grade 1 or baseline before enrollment according to NCI-CTCAE v5.0 criteria (except for hair loss and pigmentation). Note: Participants with chronic, stable Grade 2 toxicities (defined as no worsening to \>Grade 2 for at least 3 months prior to enrollment and manageable with standard of care) that the investigator deems related to prior anticancer therapy, such as fatigue, insomnia, hypomagnesemia, chemotherapy-induced peripheral neuropathy, hypothyroidism stably controlled by alternative therapy, and hypertension stably controlled below 160/100 mmHg on antihypertensive medication, may be eligible.
+12. Participants with known hypersensitivity or delayed hypersensitivity to certain components of IB354 or T-DM1 or similar drugs, or known contraindications to the use of T-DM1.
+13. Received live attenuated vaccine within 30 days before the first dose of study intervention. Note: Once enrolled, participants must not receive live vaccines during the study and for 30 days after the last dose of study treatment.
+14. Treatment with strong inhibitors or inducers of cytochrome P450 3A4 (CYP3A4) within 2 weeks or 5 half-lives (whichever is longer).
+15. Bleeding within 3 months prior to the first start of study treatment, resulting in life-threatening, requiring blood transfusion or invasive treatment.
+16. Participants with esophageal or gastric varices requiring immediate intervention (e.g., ligation or sclerotherapy), or who are considered by the investigator or gastroenterology and hepatology experts to have a high risk of bleeding, have evidence of portal hypertension (including splenomegaly on imaging), or have a history of variceal bleeding, must undergo endoscopic evaluation within 3 months prior to the first initiation of study treatment.
+17. Unhealed gastrointestinal obstruction, perforation or fistula, or participants at risk of gastrointestinal obstruction or perforation (including but not limited to acute diverticulitis, abdominal abscess), or a history of extensive bowel resection (partial colectomy or extensive small bowel resection accompanied with chronic diarrhea), Crohn's disease, ulcerative colitis, or chronic diarrhea. Note: The digestive tract refers to the muscular tube from the oral cavity to the anal canal, including the oral cavity, pharynx, esophagus, stomach, small intestine (duodenum, jejunum, and ileum), large intestine (cecum, appendix, colon, and rectum), and anal canal.
+18. Hepatic encephalopathy, hepatorenal syndrome or cirrhosis with Child-Pugh grade B or above.
+19. Significant malnutrition, such as malnutrition requiring intravenous nutrient solution; patients who did not use intravenous nutrient solution within 4 weeks before the first study treatment were excluded.
+20. Enrolled in another clinical study at the same time, unless the study is an observational (non-interventional) clinical study or in the follow-up period after the end of treatment in an interventional study.
+21. Known hypersensitivity to the study treatment or any study drug excipients or other monoclonal antibodies.
+22. Participants who are judged by the investigator to be unlikely to comply with the study procedures, restrictions, and requirements are not allowed to participate in this study.
+23. Female participants who are pregnant or breastfeeding (may be considered if breastfeeding is discontinued), or participants who plan to become pregnant.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07979244
+Human Biomechanical Enhancement in the Workplace With Exoskeletons: The Influence of Individual Factors on the Effects of Different Back Exoskeletons During Simulated Occupational Tasks
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* People with acute diseases, muscle injury or pain that would restrict from performing the simulated tasks
+* People who are on sick leave
+* People with paralysis
+* People with neurological, cardiac or pulmonary disorders\*
+* People with renal or circulatory diseases of the upper extremities, back, hips or lower extremities\*
+* People with prosthetics
+* Pregnancy
+* Users with pacemakers or comparable active implants such as but not limited to cardioverter defibrillators, coronary stents, insulin pumps, artificial hip, knee or spine screws \*
+* Individuals with breast implants
+* Individuals who have undergone the removal of axillary lymph nodes
+* Current users of blood thinners
+* Latex allergies \*medical clearance should be obtained for the participants reporting the following criteria, to ensure their safety of using the devices.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07984236
+High-precision Irradiation of Vertebral Metastases Using Real-time Spine Tracking and Dynamic Modulated Arc Therapy (SPI-TRACK)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Lymphoma, small-cell lung cancer, multiple myeloma or germ-cell tumour
+* SINS \>12
+* involvement of more than three contiguous vertebrae
+* ESCC grade 3
+* progressive neurological symptoms or deficits related to spinal cord compression
+* MRI contraindication
+* pregnancy or breast feeding
+* directly overlapping prior radiotherapy (type I reirradiation)
+* absence of a clinical SBRT indication or inability to deliver SBRT
+* relevant non-compliance or substance abuse
+* or inability to follow study procedures, including language-related limitations
+"""
+
+QUALIFY_NOTE:
+
+## NCT07984483
+Cardiovascular Comorbidities, Clinical Phenotypes, and Long-term Outcomes in Chronic Kidney Disease: A Multicenter Registry Cohort Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Acute kidney injury or transient kidney function abnormalities without evidence of underlying CKD.
+2. Insufficient evidence to confirm CKD after review of available clinical records.
+3. Severe missing or inconsistent essential data that prevent confirmation of CKD, determination of the study index date, or identification of basic clinical characteristics.
+4. Duplicate patient records that cannot be resolved through data linkage and verification.
+5. Patients who decline participation or data use when consent is required, or whose data cannot be used under applicable ethical or legal requirements.
+6. Other circumstances determined to be incompatible with the approved study protocol or applicable ethical requirements.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07985419
+Effect of Adding Radial Extracorporeal Shockwave Therapy to Neuromuscular Training on Pain, Muscle Strength and Functional Performance in Patellofemoral Pain Syndrome: A Randomized Controlled Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* History of knee surgery, acute knee trauma, lower-limb fracture, patellar dislocation, meniscal injury or injury to the anterior cruciate, posterior cruciate, medial collateral or lateral collateral ligament.
+* Knee osteoarthritis
+* Neurological disorder affecting lower-limb function
+* Physiotherapy for patellofemoral pain within the preceding three months
+* Corticosteroid injection within the preceding three months.
+* Pregnancy
+"""
+
+QUALIFY_NOTE:
+
+## NCT07988734
+A Randomized, Double-blind, Placebo-Controlled Single Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of FTN-198 in Adult Participants With Graves' Disease
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Any clinically significant findings that could adversely impact the study conduct.
+* A known history of hypersensitivity reactions or allergic reactions to any drugs.
+* Previous treatment with radioiodine or (partial or complete) thyroidectomy.
+* Signs of severe orbitopathy including optic nerve compression or optic neuropathy, requiring steroids or immediate intervention.
+* Large and compressive goiters causing localized symptoms such as difficulty swallowing or breathing.
+* Symptoms and signs of thyroid storm such as confusion and/or pyrexia with no other cause than hyperthyroidism.
+* Significant cardiac disease and/or atrial fibrillation or uncontrolled tachycardia that would require urgent treatment of thyrotoxicosis.
+* Prior treatment with immune-modulatory biologic therapeutics, including B cell- or antibody-depleting biologics, peptide-based therapeutics, or T cell vaccines within 30 days or five half-lives (whichever is longer) prior to Screening.
+* The use of any investigational drug within 30 days or five half-lives (whichever is longer) prior to Screening.
+* Inadequate liver function test results.
+* Abnormal laboratory values at Screening
+* Clinically active autoimmune disease (other than GD); severe/uncontrolled asthma, thrombocytopenia, or uncontrolled cytopenia.
+* History of ITP/HIT/TTP or platelet-function disorders.
+* Any significant medical illness, including uncontrolled diabetes mellitus or psychiatric condition.
+* Known history of active or chronic infectious disease.
+* Major surgery within 4 weeks prior to Screening.
+* Immunization with a live vaccine within 8 weeks prior to Screening or plans for immunization during the study period.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07992855
+Odour Familiarity and Identification in Children - Study 1: Questionnaire-Based Assessment of Odour-Object Familiarity in Children Aged 3-11 Years
+Trigger: exclusion text missing/short
+
+Exclusion criteria:
+"""
+(none)
+"""
+
+QUALIFY_NOTE:
+
+## NCT07993700
+Quiet Nights, Healthy Hearts: A Feasibility Pilot of Low-Cost Nighttime Noise Interventions
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Already regularly uses, or cannot safely use, noise-mitigating devices (earplugs, white noise, fans) due to medical, environmental, or care-giving constraints
+* Diagnosed sleep disorder (e.g., obstructive sleep apnea (OSA), insomnia disorder under current treatment, narcolepsy, restless legs syndrome) or a hearing/ear disorder
+* Moderate/high risk for obstructive sleep apnea (STOP-Bang score ≥ 3)
+* A current condition that regularly disrupts sleep (e.g., chronic pain that wakes you at night, nocturia requiring 3 or more bathroom trips per night, or a breathing condition that regularly disturbs sleep, such as COPD or untreated asthma)
+* Regular overnight/night-shift work
+* Currently pregnant
+* More than 3 alcoholic drinks per day
+* Use of prescription sleep (hypnotic) medication (e.g. Ambien) or of over-the-counter sleep aids (e.g. diphenhydramine, Tylenol PM, NyQuil), on 3 or more nights per week
+* Self-reported severe depression or anxiety
+"""
+
+QUALIFY_NOTE:
+
+## NCT07993999
+A Randomized, Placebo-Controlled, Single-Blind, Crossover Study to Evaluate the Safety and Preliminary Efficacy of a Single Intravenous AdiaVita (Umbilical Cord Blood - Stem Cells and Exosomes) Infusion in Adults With Osteoarthritis
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Rheumatoid arthritis, psoriatic arthritis, gout flare, or other inflammatory arthritis
+* Joint injection of the index joint within 3 months
+* Surgery on the index joint within 6 months
+* Planned surgery on the index joint during the study
+* Prior stem cell, exosome, or similar biologic therapy within 12 months
+* Any medical condition that, in the investigator's judgment, makes intravenous infusion unsafe (for example, uncontrolled infection, unstable cardiovascular disease, or active malignancy requiring treatment)
+* Pregnancy or breastfeeding (urine pregnancy test required for participants of childbearing potential at screening and before each infusion; participants of childbearing potential must agree to use effective contraception from screening through Month 3)
+* Participation in another interventional trial within 30 days
+* Inability to complete follow-up questionnaires
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999082
+Impact of Multidisciplinary Rhythmic Health Education on Clinical Outcomes in Patients With Digestive System Tumors: A Prospective, Single-Blind, Multicenter Randomized Controlled Clinical Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* mPG-SGA score \< 2 or NRS-2002 score \< 3
+* Acquired immunodeficiency syndrome (AIDS)
+* History of organ transplantation
+* Pregnant or lactating women
+* Concurrent participation in other clinical intervention studies
+* Lack of self-care ability
+* Inability to exercise during the perioperative period
+* Severe comorbidities, such as uncontrolled heart disease or severe hepatic or renal insufficiency
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999108
+A Multicenter, Randomized, Double-Blind, Four-Arm Dose-Exploration Trial of Intratonsillar Allergen Immunotherapy in Patients With Dust Mite-Induced Allergic Rhinitis
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Positive allergy testing to any allergen other than house dust mite. Allergy to aluminum hydroxide, an excipient in the study product, or to epinephrine used for emergency treatment.
+
+Respiratory disease other than stable asthma. Pulmonary impairment (NYHA class II or higher or FEV1 \<70%), emphysema, bronchiectasis, or other irreversible disease of the target organ.
+
+Severe acute or chronic disease, including malignancy, or current inflammation or fever.
+
+Multiple sclerosis. Immune system disease, including autoimmune disease, immune complex disease, or immunodeficiency.
+
+Active pulmonary tuberculosis. Severe psychiatric disorder. Significant cardiac insufficiency. History of severe recurrent acute sinusitis, defined as two episodes per year during the past 2 years, each requiring antibiotic treatment.
+
+History of chronic sinusitis with at least two of the following symptoms, including nasal congestion or rhinorrhea: nasal congestion, rhinorrhea, facial pressure or pain, reduced or lost sense of smell, or signs of sinusitis on endoscopy or CT.
+
+Severe hepatic or renal impairment, including ALT or AST greater than twice the upper limit of normal, or creatinine clearance \<60 mL/min.
+
+Average smoking of more than five cigarettes per day during the 3 months before screening, or inability to abstain from smoking during hospitalization.
+
+Regular alcohol consumption during the 3 months before screening, defined as an average of more than two alcohol units per day.
+
+Allergen immunotherapy by subcutaneous injection or sublingual administration within the past 3 years.
+
+Use of an investigational drug or participation in another clinical study within 30 days before treatment.
+
+Treatment with an anti-IgE monoclonal antibody within the past 4 months. Current use of beta-blockers. Inability to understand the study information or comply with study procedures. Pregnant or breastfeeding, or planning pregnancy during the study. Chronic tonsillitis, tonsils too small for injection, previous tonsillectomy, or another condition that prevents intratonsillar injection.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999134
+A Single-arm, Multicenter, Phase III Study to Evaluate the Efficacy, Safety, and Pharmacokinetic of Telitacicept Injection in Pediatric Patients of 5 to <18 Years of Age With Primary Immunoglobulin A Nephropathy (IgAN).
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* 1\. Body weight \<15 kg at screening. 2. Secondary IgAN, including but not limited to cases secondary to SLE, liver cirrhosis, celiac disease, etc.
+
+  3\. At screening, a clinical diagnosis of IgAV is made based on typical palpable cutaneous purpura, with or without arthralgia and abdominal pain.
+
+  4\. Presence of other clinically significant renal diseases. 5.Rapidly progressive glomerulonephritis, or acute kidney injury requiring dialysis therapy within the preceding 6 months.
+
+  6.Renal biopsy Oxford Pathology Classification - MEST-C score ≥ T2 or C2; 7. Serum albumin \<30 g/L at screening. 8. IgG \<4.0 g/L at screening. 9. ALT or AST\> 3× ULN or total bilirubin \> 2× ULN at screening. 10. Transplanted patients (including those who have undergone solid organ or bone marrow transplantation) or those scheduled to undergo transplantation during the trial.
+
+  11\. Patients who have undergone splenectomy or have a functional absence of the spleen.
+
+  12\. Patients who expect to perform elective urological surgery that may affect renal function within the trial period; 13. Patients with blood pressure\> the 95th percentile for age, sex, and height; 14. Patients with poorly controlled type 1 or type 2 diabetes mellitus (HbA1c\> 8.5%); 15. Patients who have received biologic therapy for IgAN within 24 weeks prior to baseline, including but not limited to Rituximab.
+
+  16\. Patients who have received traditional Chinese medicine or Chinese patent medicine with systemic immunosuppressive effects for IgAN within 12 weeks prior to baseline, including but not limited to Tripterygium wilfordii or preparations containing Tripterygium wilfordii; 17.Received systemic immunosuppressants (e.g., glucocorticoids, cyclophosphamide, thymosin, cyclosporine, imilastine, or mycophenolate mofetil) or budesonide enteric capsules for IgAN within 12 weeks prior to baseline.
+
+  18.Received a complement inhibitor within 30 days or within 5 half-lives (whichever is longer) prior to baseline.
+
+  19\. Received SGLT2i, DEARA, MRA, or ERA within 4 weeks prior to baseline 20.Congenital immunodeficiency. 21. History of recurrent infections of unknown etiology. 22. Presence of active bacterial, fungal, or viral infection within 14 days prior to baseline.
+
+  23\. Patients with syphilis infection. 24. Patients with active tuberculosis. 25.HBsAg positivity or HBcAb positivity. 26. HCV patients; 27. History of HIV infection; 28. Patients with a history of malignant tumor within 5 years prior to screening, the non-melanoma skin cancer or cervical carcinoma in situ that have been treated and there is no evidence of recurrence may not be excluded.
+
+  29.History of hypersensitivity reactions to human-derived biological products; 30. Current enrollment or past participation in any other clinical study in which an investigational intervention (eg, drug, vaccine, invasive device) was administered within 5 half-lives (if known) days at the time of signing this informed consent form in this study.
+
+  31\. Received a live vaccine within 4 weeks prior to baseline. 32. History of drug or alcohol abuse/dependence within 52 weeks prior to baseline.
+
+  33.The investigator determines that the patient has any serious comorbidities that may preclude participation in this study; 34. Women who are currently pregnant or breastfeeding, or patients who plan to conceive during the study.
+
+  35\. Any other circumstances in which the investigator deems the patient unsuitable for participation in this study.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999238
+Guided Pocket Recolonization Using a Synbiotic Formulation of Lactobacillus Reuteri and Inulin in the Treatment of Stage III Grade B Periodontitis: A Randomized Controlled Clinical Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Patients with systemic conditions that may affect treatment outcomes, such as diabetes, autoimmune diseases, cancer, osteoporosis and patients with cardiovascular diseases predisposing to infective endocarditis (e.g., prosthetic heart valves, previous history of endocarditis, certain congenital heart diseases).
+2. Pregnant or lactating women.
+3. Current smokers.
+4. Participants who cannot understand or sign the informed consent.
+5. Patients who received systemic or local antibiotic, anti-inflammatory drugs or probiotics in the previous 3 months.
+6. Patients who received periodontal therapy in the previous 6 months.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999290
+Beyond Thrombectomy: Contemporary Endovascular Strategies for Acute on Chronic Limb Ischemia
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Primary embolic limb ischemia without underlying peripheral arterial disease
+* Irreversible ischemia (Rutherford class III)
+* Pregnancy
+* Severe contrast allergy
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999316
+Short Versus Long Intramedullary Nails for Treatment of Supracondylar Femur Fractures
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Isolated medial or lateral condyle fractures.
+* Ipsilateral additional femur fracture or segmental injury.
+* Fractures not amenable to immediate postoperative weightbearing due to fracture characteristics or patient-specific factors.
+* Additional lower extremity or pelvic fracture that precludes immediate weightbearing.
+* Pathologic fractures.
+* Severe polytrauma (Injury Severity Score \> 15)
+* Non-ambulatory status at baseline
+* Pregnant
+* Non-English Speakers
+* Pre-existing orthopedic hardware such that placement of either short or long supracondylar nail is precluded.
+* Patients who are not appropriate for inclusion in the study for unforeseen reasons, per surgeon discretion.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999329
+Crafting Optimized Teaching Strategies for Caregivers Online to Maximize Autistic Children's Language Learning (COCOA)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Primary caregiver and child reside outside of the USA
+* Child is below the age of 2.0 years or above the age of 6.0 years
+* For a child without a medical diagnosis of autism, the screening assessment conducted by the research team is not positive or the child does not meet the criteria for autism on the Autism Diagnostic Interview- Revised.
+* Primary caregiver is not comfortable participating in English
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999355
+Efficay and Safety of Verapamil on Glycemic Metrics and Beta Cell Reserve Among Children and Adolescents With Stage 2 Type 1 Diabetes
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Previous diagnosis of diabetes or other endocrine disorders.
+* Current or planned use of medications that might affect glucose metabolism (e.g., corticosteroids, immunomodulators).
+* Known allergy or intolerance to verapamil.
+* Cardiac conduction abnormalities, heart block, or significant cardiac disease.
+* Systolic blood pressure \< 90 mmHg or significant hypotension.
+* Severe hepatic or renal impairment.
+* Current use of medications that may interact with verapamil.
+* Participation in another interventional clinical trial.
+* Inability to follow the protocol for any reason as determined by the investigator.
+* Elevated liver enzymes \>3 × upper limit of normal at screening.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999407
+Assessment of the Impact of Real-World Use of Circulating Tumor DNA in the Management of Patients With Colorectal Adenocarcinoma
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Technical issue rendering the results of the ctDNA assay uninterpretable
+
+* ctDNA assay performed as part of a clinical trial
+* Patient's objection to the collection of their data for the study
+* For the subgroup of patients eligible for the additional analysis as part of reintroduction or rechallenge:
+* tcDNA result indicating an anti-EGFR resistance mutation (RAS, NRAS, BRAF, other)
+* Disease not measurable according to RECIST v1.1 criteria
+* Previous tcDNA testing for the patient as part of reintroduction or rechallenge
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999472
+ClotChek® Coagulation Time: Clinical Validation
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Personal history of a severe hereditary or acquired thrombotic disorder, such as protein C, protein S, or antithrombin deficiency, or antiphospholipid syndrome. Known congenital or acquired bleeding disorder such as von Willebrand disease, hemophilia, excessive bleeding, joint hemorrhages, thrombocytopenia (platelet count \< 100 × 10⁹/L), or any other chronic condition requiring treatment with transfusions, with the exception of the condition for which a DOAC was prescribed.
+* Refusal of consent
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999537
+The Effect of LB-P23 Supplementation on Postprandial Blood Glucose: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial (LB-P23 Glucose Trial, LGT)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Glycated hemoglobin (HbA1c) of 6.5% or higher at screening
+* Laboratory findings at screening of AST or ALT exceeding 3 times the upper limit of normal at the study site, or serum creatinine exceeding 2 times the upper limit of normal at the study site
+* Diagnosed with type 1 or type 2 diabetes mellitus and currently taking antidiabetic medication
+* Uncontrolled hypertension, defined as systolic blood pressure of 160 mmHg or higher or diastolic blood pressure of 100 mmHg or higher
+* Uncontrolled hyperthyroidism or hypothyroidism
+* Weight loss of 10% or more within the past 3 months
+* History of severe cardiovascular or cerebrovascular disease or malignancy within the past 6 months. Participation may be permitted at the investigator's discretion if the condition is clinically stable.
+* History of gastrointestinal surgery or gastrointestinal disease that could affect absorption of the study product. Simple appendectomy and hernia repair are not exclusionary.
+* Severe alcohol use disorder according to DSM-5 criteria
+* Continuous use of psychiatric medication for conditions such as schizophrenia or severe affective disorder. Intermittent use for sleep disturbance is not exclusionary.
+* Continuous use, within 1 month before screening, of anti-obesity drugs, systemic corticosteroids, or health functional foods that may affect blood glucose, such as those containing Lactiplantibacillus plantarum HAC01 or L-arabinose
+* Participation in another clinical trial within 1 month before screening, or plans to participate in another clinical trial within the next 3 months
+* History of hypersensitivity to the main ingredient or any component of the study product
+* Pregnant or breastfeeding women, or women who plan to become pregnant during the study period
+* Any other condition that, in the judgment of the principal investigator, makes the individual unsuitable for participation in this study
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999550
+Assessment of Masticatory Muscle Activity and Self-Reported Symptoms in Patients Undergoing Third Molar Extraction: An Observational Study Within the Protocol DTM-SD "Assessment of Masticatory Muscle Activity and Self-Reported Symptoms: A Study on Temporomandibular Disorders and Sleep Disorders"
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* cognitive, linguistic, or cultural difficulties that prevent reliable completion of the questionnaires;
+* major psychiatric disorders or severe neurological conditions that impair cooperation;
+* use of drugs or substances acting on neuromuscular activity (e.g., muscle relaxants, botulinum toxin) that may interfere with the assessment.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999576
+Osteochondral Autograft Transfer System (OATS) Versus Minced Cartilage Implantation (MCI) for the Treatment of Medium-Sized Osteochondral Lesions of the Talus (OLT)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Kissing lesion (concomitant cartilage damage of the tibial plafond)
+* Intraoperative lesion depth less than 5 mm
+* Surgery of the ipsilateral ankle less than 1 year before inclusion
+* Diffuse osteoarthritis of the ipsilateral ankle or foot
+* Inflammatory systemic disease (e.g., rheumatoid arthritis)
+* Neuropathy or other neurological disorders of the lower extremities
+* Inability to read and understand the Dutch patient information letter and/or to complete questionnaires digitally
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999602
+A Predictive Model of Carbapenem-resistant Acinetobacter Baumannii (CRAB) Bloodstream Infections Onset in Critically Ill Patients With CRAB Colonization: Protocol for a Clinical Risk Score (RISCRAB)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Age \<18 years; CRAB colonization occurring more than 30 days before ICU admission; CRAB bloodstream infection occurring in the absence of documented previous CRAB colonization; Expected survival of less than 48 hours from the time of CRAB colonization.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999680
+Assessment of the Care Complexity of Hospitalized Pediatric Patients: An Italian Multicenter Study.
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Patients aged 18 years or older.
+* Patients not admitted to an ordinary inpatient setting.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999849
+Immediate and Educational Effects of Artificial Intelligence on Colorectal Lesion Detection by Physicians in Training
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Inadequate bowel preparation, defined as a total Boston Bowel Preparation Scale (BBPS) score \<6 or any segment score \<2.
+* Failure of cecal intubation or inability to initiate standardized withdrawal from the cecum.
+* Known inflammatory bowel disease.
+* Known hereditary polyposis syndrome.
+* Previous colectomy or colorectal anatomy precluding standardized assessment.
+* Emergency colonoscopy or planned therapeutic procedure for a previously known lesion.
+* Stricture or obstructing lesion preventing complete examination.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999888
+A Longitudinal Cohort Study of Aplastic Anemia After Hematopoietic Stem Cell Transplantation
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Subjects that the investigator believes have other reasons that make them unsuitable for inclusion in this study.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999901
+Sichuan Academy of Medical Sciences & Sichuan Provincial People's Hospital Stroke Registry Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Asymptomatic stroke.
+2. Evidence of atrial fibrillation, valvular heart disease, or patent foramen ovale based on medical history, Holter monitoring or echocardiography.
+3. Patients receiving ongoing anticoagulant therapy.
+4. Contraindications or intolerance to anti-platelet therapy.
+5. Poor patient compliance, inability to cooperate with study-related requirements.
+6. Refusal of written informed consent by the patient or their legal surrogate.
+"""
+
+QUALIFY_NOTE:
+
+## NCT07999979
+Effects of Short Foot Exercises With and Without Calisthenic Exercises on Navicular Height, Dynamic Balance, Q Angle, and Functional Status of Foot in Individuals With Acquired Flat Foot
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Individuals having undergone any foot or ankle surgery before
+* individuals with a history or lower limb injuries
+* Individuals with structural abnormalities
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000031
+The Effects of Gratitude and Hugging Interventions During Pregnancy on Pregnancy-Specific Anxiety and Childbirth Expectations
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Presence of any physical, cognitive, or communication condition that prevents completion of the study procedures
+* Withdrawal of informed consent during the study
+* Failure to complete the assigned intervention or follow-up assessments
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000096
+Prospective Clinical Investigation of Brava Protective Seal to Evaluate Its Impact on Stoma Management in Real-world Use
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+1. Have you used Brava® Protective Seal for more than 7 days, since you were prescribed this product?
+2. Have you used any ostomy ring/seal within the past 3 months before you were prescribed Brava® Protective Seal?
+3. Do you currently have more than one stoma?\*\*\*
+
+   \*\*\* A loop stoma is considered as one stoma
+4. Do you have a stoma reversal planned (surgery date within the next 5 weeks)?
+5. Are you currently participating in any other clinical investigation related to your stoma or ostomy product use?
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000148
+A COMPARİSON OF THE EFFİCACY OF PROPRİOCEPTİVE NEUROMUSCULAR FACİLİTATİON, MULLİGAN MOBİLİZATİON, AND INSTRUMENT-ASSİSTED MANİPULATİON İN INDİVİDUALS WİTH NONSPECİFİC NECK PAİN
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Presence of cervical radiculopathy or myelopathy.
+* History of cervical spine surgery.
+* Severe osteoporosis or hypermobility syndrome.
+* Presence of red flags, including tumors, infections, fractures, or inflammatory rheumatic diseases.
+* Presence of other musculoskeletal conditions that may affect the cervical region, such as scoliosis, shoulder pathologies, or thoracic outlet syndrome.
+* Receipt of physical therapy or injection therapy within the previous month.
+* Pregnancy.
+* Presence of a diagnosed psychiatric disorder.
+* Any other health condition that may prevent the safe performance of assessments and/or interventions.
+* Communication difficulties severe enough to interfere with the assessments and/or interventions.
+
+Criteria for removal from the program:
+
+* Individuals who have difficulty performing the exercises as specified or demonstrated
+* Individuals who attend 80% of the exercise sessions
+* Individuals who miss two consecutive sessions
+* Individuals who refuse to complete assessments and surveys
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000252
+Integrated Neurovascular and Sensory Investigation of Hyperadrenergic POTS in Long-COVID (INSIGHT-COVID Study)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+If an individual meets any of the following criteria they will be excluded from participation in this study:
+
+1. Active infection or fever
+2. Current use of medications that affect autonomic function (e.g., beta-blockers)
+3. Neurologic or cardiovascular disorders unrelated to POTS
+4. Pregnancy or breastfeeding
+5. Uncontrolled pain conditions or chronic opioid use
+6. Inability to comply with the protocol
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000304
+Long-Term Effects of Smartphone Addiction on Neck Muscle Endurance, Disability, and Range of Motion in Young Adults: A Prospective Follow-Up Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+9. Previous cervical spine surgery.
+10. History of cervical spine fracture or trauma within the previous two months.
+11. Cervical radiculopathy, myelopathy, or other neurological disorders affecting the neck or upper limbs.
+12. Rheumatological or inflammatory diseases.
+13. Congenital cervical deformities.
+14. Neck pain score above 6 on the Numerical Pain Rating Scale.
+15. Vestibular disorders affecting balance or neck movement.
+16. Pregnancy.
+17. Current participation in a neck rehabilitation program.
+18. Any condition preventing safe cervical range-of-motion or endurance testing.
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000343
+An Open-Label Phase 1 Study in Healthy Male Subjects to Investigate the Absorption, Metabolism and Excretion of [14C]-EDG-15400 Following Single-Dose Oral Administration
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Clinically significant abnormal medical history or any abnormal findings on physical examination, vital signs, ECG or laboratory tests at Screening, Admission or pre-dose on Day 1.
+* Any history of serious allergic/hypersensitivity reactions.
+* History or presence of alcohol or drug abuse within 2 years prior to Screening.
+* Recent history of incomplete bladder emptying with voiding or awakening more than once at night to void.
+* Usual habit of \< 1 or \> 3 bowel movements per day.
+* Exposure to radiation for therapeutic or diagnostic reasons (except dental X-rays and plain X-rays of the thorax and bony skeleton) within the past 12 months.
+* Participation in another clinical study in which a \[14C\] labeled drug was administered within 1 year prior to Admission.
+* QTcF interval \> 450 msec at Screening, Admission or pre-dose on Day 1.
+* Family history of long QT syndrome or of unexplained sudden death in a first-degree relative under 50 years of age.
+* GFR \< 80 mL/min/1.73 m2
+* Loss or donation of blood (approximately 500 mL or greater) within 60 days prior to study drug administration on Day 1; donation of bone marrow or peripheral stem cells within 90 days prior to study drug administration on Day 1; or donation of plasma within 30 days prior to study drug administration on Day 1.
+
+Other protocol defined Inclusion/Exclusion criteria may apply.
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000369
+A Prevention-Focused Behavioral Sleep Intervention for Preschoolers Via Their Parents
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Parent had a medical condition that impairs their ability to participate
+* Child had a reported sleep disorder, medical condition, or developmental disorder that significantly impacts their sleep
+* Child took medication that significantly impacts their sleep
+* Child or parent were involved in other research studies or enrolled in other sleep support programs that would interfere with this intervention
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000395
+EFFECT OF A REAL-TIME CONTINUOUS GLUCOSE MONITOR AS PART OF A LOW GLYCEMIC INDEX DIET ON METABOLIC PARAMETERS AND EMBRYOLOGIC OUTCOMES IN OVERWEIGHT AND OBESE FEMALES PRESENTING FOR FERTILITY TREATMENT: A BLOCK-RANDOMIZED CONTROLLED TRIAL
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* \- Contraindication to IVF
+* Clinical indication for preimplantation genetic testing (i.e., screening for single gene disorder, chromosomal translocation, or any other disorders requiring a more detailed embryo genetic analysis)
+* Male factor infertility: Male partner with azoospermia or oligozoospermia (\<100,000 total motile spermatozoa), Y-chromosome microdeletion, any Karyotype other than 46,XY, or requiring surgically obtained sperm either via testicular or epididymal retrieval procedures
+* Donor oocyte cycles
+* Gestational carriers
+* Failure of patient to agree to enrollment in study with written consent
+* Concurrent pregnancy
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000538
+Determinants of First Trimester Maternal Sex-Steroids Hormonal Milieu and Associations With Early Hemodynamic Adaptations, Feto-Placental Development, and Pregnancy Outcome: A Prospective Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Multiple (twin or higher-order) pregnancy
+* Any known maternal comorbidity or chronic maternal therapy (except well-compensated hypothyroidism on replacement therapy)
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000629
+Evaluating AI-Assisted Language Simplification to Improve Understanding of Ophthalmology Clinical Letters: The Clear Letters Study
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+Patient participants:
+
+Aged under 18 years. Lack of capacity to provide informed consent. Unable to read and understand written English sufficiently to complete the study tasks despite appropriate accessibility support.
+
+Too unwell or distressed to participate at the time of approach. Clinical or safeguarding concerns identified by the care team. Participation judged by the clinical team or researcher to be inappropriate because it would interfere with clinical care or place an unreasonable burden on the patient.
+
+Healthcare professional participants:
+
+Unable or unwilling to provide informed consent where required. No relevant clinical, research or professional experience for the evaluation task.
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000642
+Deciphering the CACNA1E Developmental and Epileptic Encephalopathy: a Natural History Trial
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Patients who have a coexistent likely pathogenic or pathogenic mutation in a different gene associated with neurologic and/or developmental symptoms and/or epilepsy
+* Patients who suffered from acquired brain tissue damage (tumour, stroke, meningitis …)
+* Patients in which adequate clinical information / medical records cannot be obtained
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000655
+A Phase 3, Multicenter, Randomized, Parallel Study of XP-8121 and Synthroid for the Treatment of Primary Hyperthyroidism (Cornerstone)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* History of hypersensitivity to levothyroxine or any inactive ingredients of Synthroid or XP-8121.
+* Current average dose of oral levothyroxine:
+
+  1. 275 μg/day or greater OR
+  2. Less than 25 μg/day OR
+  3. Weekly oral levothyroxine dose either less than 175 μg or equal to or greater than 1925 μg.
+* Current use of any thyroid hormone treatment other than levothyroxine OR any combination thyroid treatment (examples: levothyroxine plus liothyronine or levothyroxine plus Armour® Thyroid).
+* History of radioactive iodine treatment within 12 months of Screening.
+* Current use of levothyroxine therapy to suppress the thyroid gland or TSH for any reason.
+* Estimated glomerular filtration rate (eGFR) less than 60 mL/min/1.73 m² (calculated using the 2021 CKD-EPI creatinine equation) or requires dialysis for any reason.
+* Any condition causing clinically significant liver dysfunction OR serum ALT or AST greater than 3-times the central laboratory reference range ULN at Screening for any reason.
+* Total bilirubin greater than 1.5-times the central laboratory reference range ULN at Screening for any reason except for Gilbert's Syndrome.
+* Serum albumin less than 3.0 g/dL or other evidence of serum protein deficiency at Screening.
+* Clinically significant ECG abnormality suggestive of active ischemia or propensity for thyroid-responsive arrhythmia at Screening.
+* Congestive heart failure New York Heart Association (NYHA) Class III or IV.
+* History of myocardial infarction within 12 months of Screening, active angina, or revascularization within 6 months of Screening.
+* History of cerebrovascular accident within 12 months of Screening.
+* Malignancy, other than localized basal or squamous cell skin cancer, but including thyroid cancer, within 5 years of Screening.
+* Active adrenal insufficiency and not currently receiving systemic glucocorticoid replacement therapy at Screening.
+* Surgical procedure requiring inpatient admission within 60 days of Screening or such planned surgical procedure to occur during the study.
+* Use of supplements containing biotin within 2 days of Screening and throughout the study.
+* Participated in a clinical trial that concluded within 30 days of the first Screening laboratory assessment in the current study.
+* History of active substance or alcohol abuse within 12 months of Screening. For adult participants: Alcohol abuse, defined as an average weekly intake of more than 21 units (1 unit is equivalent to a half pint of beer, 1 serving of hard liquor, or 1 glass of wine). OR For pediatric participants: Alcohol abuse, defined as an average weekly intake of any alcohol-containing beverages or a pattern of drinking that, in the opinion of the Investigator, exceeds age-appropriate social norms or poses a risk to study compliance.
+* Positive finding (presence of 1 or more excluded substance) from urine drug screen at Screening.
+* Any active (currently symptomatic, unstable or requires recent therapeutic intervention), clinically significant or uncontrolled disease or condition that could jeopardize the safety of the participant or impact the validity of their study results. Note: Chronic, well-controlled conditions, such as stable gastrointestinal disorders, without recent exacerbations would not be considered 'active' and would therefore not meet the exclusion criteria.
+* Recently started or intends to start an excluded medication and/or is unwilling or unable to comply with specified restrictions to use of concomitant medications that can affect levothyroxine bioavailability or activity.
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000928
+Clinical Performance of 3D Printed Band and Loop Space Maintainers in Children
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Poor patient compliance or poor oral hygiene.
+* Severe dental crowding.
+* Parafunctional oral habits.
+* Existing space loss prior to appliance placement.
+* Multiple premature loss of primary teeth on the same side.
+"""
+
+QUALIFY_NOTE:
+
+## NCT08000954
+Effectiveness of Nano Biofusion Gingival Gel on Socket Healing and Postoperative Pain Following Primary Teeth Extraction
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Intake of non-steroidal anti-inflammatory drugs (NSAIDs) or analgesics within the 24 hours preceding extraction.
+* Extractions requiring sedation or general anesthesia.
+* Presence of bleeding disorders or any systemic health condition affecting hemostasis or healing.
+* Traumatic or complicated dental extraction (e.g., root fracture requiring surgical flap/bone removal).
+* Primary molars indicated for extraction due to an acute or chronic dentoalveolar abscess.
+"""
+
+QUALIFY_NOTE:
+
+## NCT08001149
+Randomized Phase II Trial of Doxorubicin Plus Trabectedin With or Without Low-Dose Radiotherapy as First-Line Treatment for Advanced, Metastatic, or Unresectable Uterine or Soft Tissue Leiomyosarcoma (KGOG 2040/START-1)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Histology other than leiomyosarcoma
+* Contraindication to doxorubicin or trabectedin
+* Prior systemic therapy for sarcoma
+* Prior radiotherapy to the same site where an additional dose cannot be delivered
+* Central nervous system metastasis
+* Other malignancy within 5 years except non-melanoma skin cancer, cervical intraepithelial neoplasia, or superficial gastric or bladder cancer
+* Serious uncontrolled comorbidity
+* Pregnancy or breastfeeding
+"""
+
+QUALIFY_NOTE:
+
+## NCT08001266
+Randomized Phase II Trial of Trabectedin With or Without Low-Dose Radiotherapy in Recurrent, Persistent, or Metastatic Soft Tissue Sarcoma After Doxorubicin-Based Chemotherapy (KGOG 2041/START-2)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Prior trabectedin for the current disease
+* Contraindication to trabectedin (cardiac, renal, hepatic, or hypersensitivity)
+* Prior radiotherapy to the same site unless the field differs or an additional dose can be safely delivered
+* Central nervous system metastasis
+* Other malignancy within 5 years except non-melanoma skin cancer, cervical intraepithelial neoplasia, or superficial gastric or bladder cancer
+* Serious underlying disease or complication
+* Pregnancy or breastfeeding
+"""
+
+QUALIFY_NOTE:
+
+## NCT08001513
+Comparison of CAD/CAM-milled Versus 3D-Printed Nano-Modified Occlusal Material for 2-Implant-Retained Complete Overdenture: A Cross-Over Clinical Study of Occlusal Wear
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* • Patients with heavy smoking habits. Patients with parafunctional habits such as severe bruxism. Previous history of radiation therapy in the head and neck region.
+"""
+
+QUALIFY_NOTE:
+
+## NCT08001617
+Effectiveness of a Technology-Based Educational Intervention on Care Burden, Psychological Status, and Quality of Life Among Parents of Children With Acute Leukemia at the Vietnam National Children's Hospital
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Caregiver is not the biological father or mother of the child
+* Child has another concurrent malignancy
+* Parent/caregiver unable to complete the study questionnaires because of cognitive or communication limitations, or health condition, at the time of data collection
+"""
+
+QUALIFY_NOTE:
+
+## NCT08001721
+A Phase 3, Natural History and Biopsy Collection Study, Followed by a Blinded, Randomized, Sham-controlled, Treatment Phase for the Efficacy and Safety of Sasineprocel in Patients With Parkinson's Disease (INSPIRE-PD: INduced Pluripotent Stem Cell Derived Parkinson's Therapy for DopamInergic REstoration)
+Trigger: no disqualify items extracted
+
+Exclusion criteria:
+"""
+* Have previously had certain brain procedures or treatments for Parkinson's disease, such as deep brain stimulation, focused ultrasound, cell therapy, or gene therapy.
+* Have significant uncontrolled involuntary movements (dyskinesia).
+* Have certain neurological conditions other than Parkinson's disease, such as epilepsy, stroke, or multiple sclerosis, or other significant uncontrolled medical conditions.
+* Have a bleeding or clotting condition or cannot safely stop certain blood-thinning medications before study procedures.
+* Have active cancer requiring treatment, uncontrolled diabetes, or another significant uncontrolled medical condition.
+* Cannot undergo required brain imaging, such as magnetic resonance imaging (MRI) or computed tomography (CT) scans or receive required contrast agents.
+* Are pregnant or breastfeeding.
+* Take long-term medications that suppress the immune system.
+* Have recently received another investigational treatment.
+* Have uncontrolled depression or certain serious mood disorders.
+* Exceed the study's weight or body mass index (BMI) limits.
+* Have certain active infections, including human immunodeficiency virus (HIV), hepatitis B, hepatitis C, syphilis, or West Nile virus, based on study testing.
+* Have an uncontrolled infection requiring ongoing antibiotic, antiviral, or antifungal treatment.
+* Currently use a continuous dopamine medication infusion.
+* Use certain medications that affect dopamine unless you have been on a stable dose for the required period before entering the study.
+"""
+
+QUALIFY_NOTE:
+

@@ -565,19 +565,6 @@ Link: https://clinicaltrials.gov/study/NCT06815198
 SUMMARY:
 
 
-## NCT05285059
-Implicit Learning in Epileptic Children
-
-Intervention: : ASRT task — The ASRT (Alternating Serial Reaction Time) task is a computerized behavioral task measuring implicit learning. This task consists of 20 series of trials lasting 2 minutes each.
-
-In each trial, a stimulus is displayed on the screen in one of the four possible predefined locations. The participant must press a button to indicate the position of the stimulus on the screen. Response content and response time are recorded.
-
-At the end of every trial, the participant can take a break and resume the task whenever ready. The task lasts about 45 to 50 minutes.
-Link: https://clinicaltrials.gov/study/NCT05285059
-
-SUMMARY:
-
-
 ## NCT06917586
 Long Term Patient Outcomes and Product Durability of the Mosaic Mitral Valve Bioprosthesis in Patients Under 65
 

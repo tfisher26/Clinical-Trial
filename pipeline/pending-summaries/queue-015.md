@@ -191,16 +191,6 @@ Link: https://clinicaltrials.gov/study/NCT06802016
 SUMMARY:
 
 
-## NCT06917482
-A Phase 1, Randomized, Double-Blind, Placebo-Controlled, Single Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Subcutaneously Administered BW-40202 in Healthy Subjects
-
-Intervention: : BW-40202 injection — BW-40202 is a conjugate drug, dosage form is solution for injection and route of administration is subcutaneous injection
-: Sodium Chloride — Placebo (sodium chloride injection) will be administered as Subcutaneous injection
-Link: https://clinicaltrials.gov/study/NCT06917482
-
-SUMMARY:
-
-
 ## NCT06674447
 Awareness Among Physical Therapists Of Baluchistan Regarding Effectiveness Of Sensory Integration Therapy On Cerebral Palsy Population
 

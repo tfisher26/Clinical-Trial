@@ -3324,18 +3324,6 @@ Link: https://clinicaltrials.gov/study/NCT07106931
 
 SUMMARY:
 
-## NCT07174843
-An Exploratory Clinical Study to Evaluate the Safety and Efficacy of BZE2204 CD19/CD22/BCMA CAR-T Cells in Subjects With Relapsed or Refractory Active Autoimmune Diseases
-
-Intervention: : CD19/CD22/BCMA CAR-T cells(BZE2204) — Participants undergo leukapheresis for the collection of autologous peripheral blood mononuclear cells. T cells are engineered to express a trispecific chimeric antigen receptor targeting CD19, CD22 and BCMA through a rapid manufacturing process without ex vivo cell expansion.
-
-Participants receive a single intravenous infusion of BZE2204 on Day 0 without prior lymphodepleting chemotherapy. The SLE cohort received a target dose of 5 × 10⁵ CAR-positive T cells/kg. Dose levels for other cohorts are determined according to the approved dose-escalation and expansion protocol.
-
-The approximately 6-hour manufacturing process does not include the complete leukapheresis-to-infusion interval.
-Link: https://clinicaltrials.gov/study/NCT07174843
-
-SUMMARY:
-
 ## NCT07129317
 Pediatric Radiation Therapy Registry
 
@@ -14073,14 +14061,6 @@ Home-based Transcranial Direct Current Stimulation Open Trial for Behavioral and
 
 Intervention: : active tDCS — Participants will receive active tDCS with a constant current intensity of 2mA. Anodal tDCS will be applied to the left dorsolateral prefrontal cortex, while cathodal electrode will be positioned on the right dorsolateral prefrontal cortex. Caregivers will help setting up and administering tDCS for participants with HD at home. tDCS will be applied for 30min at an intensity of 2mA, with 30 s ramping up and down. Sessions will be remotely supervised by trained research staff (RA), and will run from Monday through Friday for four consecutive weeks.
 Link: https://clinicaltrials.gov/study/NCT05326451
-
-SUMMARY:
-
-## NCT05326477
-Predictors of Behavioral Obesity Treatment Outcomes
-
-Intervention: : Behavioral weight loss treatment — The weight loss intervention consists of the first 6 months of the Centers for Disease Control and Prevention's Prevent T2 program.
-Link: https://clinicaltrials.gov/study/NCT05326477
 
 SUMMARY:
 

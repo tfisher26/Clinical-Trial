@@ -4659,15 +4659,6 @@ Link: https://clinicaltrials.gov/study/NCT06613113
 
 SUMMARY: Microsatellite stable colorectal cancer that has failed two or more treatments has few options. This study combines fruquintinib, a pill that blocks tumor blood vessel growth, with the immunotherapy adebrelimab and high and low dose radiation.
 
-## NCT06613126
-Constructing and Evaluating the Effectiveness of an Intelligent Interaction System for Symptom Management on the Care Needs and Related Factors of Children With Tourette Syndrome and Their Parents
-
-Intervention: : Symptom Management APP group — Based on symptom management theory and the relevant literature, the researcher designed a symptom management APP. The APP includes a symptom recording system, symptom management skills, and Tourette Syndrome knowledge information to facilitate parents' and children's joint learning.
-: health education instructions group — To receive outpatient verbal and paper health education guidance from healthcare providers.
-Link: https://clinicaltrials.gov/study/NCT06613126
-
-SUMMARY: Children with Tourette syndrome and their parents often struggle to manage tics and related needs. This study tests a symptom management app to see whether it improves care and family wellbeing.
-
 ## NCT06613178
 Intravenous Acetaminophen After Cardiac Surgery
 

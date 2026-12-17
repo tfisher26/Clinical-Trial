@@ -6939,14 +6939,6 @@ Link: https://clinicaltrials.gov/study/NCT07853482
 
 SUMMARY:
 
-## NCT07853508
-Effect of Virtual Reality on Pain and Anxiety in Women With Dysmenorrhea: A Randomized Controlled Trial
-
-Intervention: : Virtual Reality — A 20-minute relaxation video will be presented using a virtual reality (VR) headset. Participants will receive the intervention once daily for three consecutive days during the first three days of menstruation. The VR environment is designed to provide an immersive visual and auditory experience and to direct participants' attention away from menstrual pain.
-Link: https://clinicaltrials.gov/study/NCT07853508
-
-SUMMARY:
-
 ## NCT07853586
 Ultrasound-guided Quadratus Lumborum Block Versus Erector Spinae Plane Block for Postoperative Analgesia in Children Undergoing Elective Open Lower Abdominal Surgeries: a Randomized Comparative Clinical Trial
 

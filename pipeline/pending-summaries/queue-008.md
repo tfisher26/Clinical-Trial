@@ -329,15 +329,6 @@ Link: https://clinicaltrials.gov/study/NCT07900633
 
 SUMMARY:
 
-## NCT07916857
-The VxWave Ultrasound Imaging System Upper Limb Clinical Performance Trial
-
-Intervention: : VxWave Ultrasound Imaging System — Robotically controlled acquisition of duplex B-mode and Doppler ultrasound data of the upper-limb vasculature, excluding the hand. The participant rests the limb on the scan bed while the probe moves beneath it. Images are measured offline using VxView. VxWave scanning occurs before the comparator scan.
-: Philips Lumify Ultrasound System With L12-4 Linear Probe — Qualified vascular-sonographer acquisition of ultrasound data from the same upper-limb vascular locations after VxWave scanning. Images are measured offline using OsiriX MD. The specified repeatability subset undergoes a separate repeat comparator acquisition after probe lift-off and at least two minutes of rest.
-Link: https://clinicaltrials.gov/study/NCT07916857
-
-SUMMARY:
-
 ## NCT07940803
 Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of NNC0662-3168 in Participants With Overweight or Obesity and Proof of Concept in Participants With Type 2 Diabetes.
 
@@ -16249,21 +16240,6 @@ Link: https://clinicaltrials.gov/study/NCT06251388
 
 SUMMARY:
 
-## NCT06251713
-Feasibility of a Randomised Trial Comparing a Fluid-removal Guided by VeXUS Score With Usual Care in Patients With Acute Kidney Injury After Cardiac Surgery: a Pilot Randomised Trial.
-
-Intervention: : VeXUS score guided fluid management strategy — During the first 3 postoperative days, the VeXUS score is estimated daily by ultrasound. If VeXUS score \>1, diuretic-induced fluid removal will be administred (target diuresis: 2-4mL/kg/h). The diuretic administration protocol is derived from the CARRESS HF study: bolus followed by a continuous administration of Furosemide with thiazide added based on preoperative diuretic administration status.
-
-To prevent hypokalaemia and dysnatremia, a protocol for potassium supplementation and intravenous administration of chloride serum or hypotonic perfusion is planned.
-
-Fluid removal will be suspended if severe metabolic disturbance (pH\>7.55 with HCO3-\>40mmol/L or serum K+ \<3 mmol/L or serum Na\>150 mmol/L) or haemodynamic instability (hypoperfusion) with fluid responsiveness occurs. Regardless of the VeXUS score, diuretics will be introduced in case of pulmonary oedema.
-
-Haemodynamic status will be every 12 hours to detect side effects attributable to diuretic-induced fluid removal.
-: Usual care — Fluid management will be at the discretion of attending physician, who will be blinded to the patient's VeXUS score status.
-Link: https://clinicaltrials.gov/study/NCT06251713
-
-SUMMARY:
-
 ## NCT06251752
 Long Term Evaluation of Clinical and Radiologic Results on Femoro-patellar Joint After High Tibial Osteotomy
 
@@ -16864,14 +16840,6 @@ Assessing the Clinical and Cost-Effectiveness of a Virtual PEth-based Contingenc
 Intervention: : Contingency Management — Contingency Management (CM) is an intervention that uses positive reinforcement (e.g. gift cards) to reinforce a desired behavior (e.g. negative alcohol biomarker tests) on a frequent (e.g. weekly), escalating (e.g. $5/week) schedule (e.g. 26 weeks) in order to increase the occurrence of that behavior (e.g. long term alcohol abstinence or reduction in drinking).
 : Computer Based Training for Cognitive Behavioral Therapy for AUD (CBT4CBT) — CBT4CBT is an evidence-based online intervention that teaches CBT principles and skills to help people with alcohol use disorder reduce their drinking. CBT4CBT teaches CBT principles through video, graphics, audio instruction, and interactive exercises. Modules include video-based examples to emphasize learning of behavioral, cognitive, and affective strategies, with an emphasis on learning from examples of individuals using skills in a range of situations. Skills taught include functional analysis, coping with craving and emotions, problem solving, decision making, challenging thoughts, and assertive alcohol refusal. Interactive exercises and homework are used to encourage skills learning and practice.
 Link: https://clinicaltrials.gov/study/NCT06265506
-
-SUMMARY:
-
-## NCT06265519
-The Association of Urinary BDNF and NGF With Lower Urinary System Parameters in Patients With Bladder Outlet Obstruction Secondary to Benign Prostate Hyperplasia
-
-Intervention: : Holmium laser enucleation of the prostate — Holmium laser enucleation of the prostate is a minimally invasive procedure that uses pulses of laser beam to remove tissue from the inside of the prostate, which surrounds the urethra (the tube leading from the bladder to the urinary opening) in patients with BPH
-Link: https://clinicaltrials.gov/study/NCT06265519
 
 SUMMARY:
 

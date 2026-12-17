@@ -154,15 +154,6 @@ Link: https://clinicaltrials.gov/study/NCT06751836
 
 SUMMARY:
 
-## NCT06751979
-Effect of the Probiotic Strain Streptococcus Salivarius M18 on de Novo Formation and Composition of Dental Biofilm in Orthodontic Patients: A Randomized Double-blind Placebo-controlled Clinical Trial.
-
-Intervention: : Probiotic treatment — Daily intake of a lozenge containing the probiotic strain S. salivarius M18.
-: Placebo — Placebo
-Link: https://clinicaltrials.gov/study/NCT06751979
-
-SUMMARY:
-
 ## NCT06752018
 Inflammation: a Key Contributor to Heart Disease and Diabetes?
 
@@ -9161,15 +9152,6 @@ Link: https://clinicaltrials.gov/study/NCT06890260
 
 SUMMARY:
 
-## NCT06890403
-Can Stories Encourage the Elderly to Vaccinate? Combining Viewer-tailored Personal Narrative Videos With Informational Videos to Improve Vaccine Uptake Among Older Adults
-
-Intervention: : Informational Animation Video — The informational animation video will also take several minutes and will cover human papillomavirus (HPV) disease, address specific concerns when identified, and the importance and safety of HPV vaccines.
-: Personal Narrative Video — Personal narrative videos will consist of someone describing the person's own personal experience with HPV. The investigators have a collection of videos of personal narratives from different people that the investigators have cut to approximate several minutes in length so the investigators can tailor the personal narratives to match each study participant's race/ethnicity and gender as closely as possible.
-Link: https://clinicaltrials.gov/study/NCT06890403
-
-SUMMARY:
-
 ## NCT06890494
 Clinical Study on the Safety and Efficacy of BiTE-EV Therapy in Relapsed/Refractory Acute B-Cell Lymphoblastic Leukemia
 
@@ -14113,15 +14095,6 @@ Comparative Effectiveness of Carvedilol Versus Metoprolol Succinate in Heart Fai
 Intervention: : Metoprolol Succinate — Metoprolol succinate is a beta-blocker used for the management of heart failure with reduced ejection fraction (HFrEF). In this study, participants in the metoprolol succinate group will remain on their current treatment regimen with metoprolol succinate. The dose will be titrated to the recommended target dose as per the study protocol. The intervention aims to evaluate the effectiveness of continued use of metoprolol succinate in patients with heart failure and an implantable cardioverter defibrillator (ICD).
 : Carvedilol — Carvedilol is a non-selective beta-blocker with alpha-blocking activity used in the treatment of heart failure. In this study, participants assigned to the carvedilol group will switch from metoprolol succinate to carvedilol at an equivalent dose. The carvedilol dose will be titrated to recommended target doses according to the study protocol. This intervention aims to compare the effectiveness of carvedilol versus metoprolol succinate in improving clinical outcomes in patients with heart failure and ICDs.
 Link: https://clinicaltrials.gov/study/NCT06964464
-
-SUMMARY:
-
-## NCT06964802
-The Effect of Cold Salt Water Foot Bath on the Development Of Chemotherapy-Induced Peripheral Neuropathy
-
-Intervention: : Cold salt water foot bath — The application of 175 grams of salt to cold water at a constant 22 degrees
-: Cold water foot bath — Constant 22 degree cold water application
-Link: https://clinicaltrials.gov/study/NCT06964802
 
 SUMMARY:
 

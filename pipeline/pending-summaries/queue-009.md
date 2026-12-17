@@ -5719,16 +5719,6 @@ Link: https://clinicaltrials.gov/study/NCT06445517
 
 SUMMARY:
 
-## NCT06446128
-A Dose Escalating Study of CD19/CD22/BCMA Three Targets Autologous Chimeric Antigen Receptor T (CAR-T) Cell Therapy in Subjects With Relapsed or Refractory B Cell Non-Hodgkin Lymphoma(NHL)
-
-Intervention: : CD19/CD20/BCMA CAR T cells — Subjects will undergo leukapheresis to isolate peripheral blood mononuclear cells (PBMCs) for the production of CD19/CD20/BCMA CAR T cells.
-
-Cyclophosphamide and fludarabine will be given from day-5 to day-3 before the infusion for lymphodepletion. On day0 subjects will receive one dose treatment with CD19/CD20/BCMA CAR T cells by intravenous (IV) injection
-Link: https://clinicaltrials.gov/study/NCT06446128
-
-SUMMARY:
-
 ## NCT06446609
 Understanding the Natural History and Impact of Itching (Pruritus) in Patients With Drug-induced Liver Injury (DILI)
 
@@ -5887,17 +5877,6 @@ Intervention: : Endometrial Biopsy — An endometrial biopsy is the removal of a
 
 generally considered safe. In most of the cases this procedure is indicated for evaluation of irregular vaginal bleeding, vaginal bleeding in post-menopausal women and for infertility related problems (recurrent implantation failures for example).
 Link: https://clinicaltrials.gov/study/NCT06450301
-
-SUMMARY:
-
-## NCT06450392
-The Effect of Local and Systemic Tranexamic Acid on Edema and Ecchymosis in Orbital Surgery - a Prospective, Multicenter, Randomized, Double-blinded, Control Trial
-
-Intervention: : Tranexamic acid injection — 100 mg/mL (manufactured concentration) local TXA injection in the orbit
-: Tranexamic Acid in NaCl,Iso-Os 1,000 Mg/100 mL (10 Mg/mL) INTRAVEN INTRAVENOUS SOLUTION, PIGGYBACK (ML) — 1g IV TXA
-: normal saline - injection — 0.9% Normal Saline injection in the orbit
-: normal saline - intravenous — 0.9% IV Normal Saline
-Link: https://clinicaltrials.gov/study/NCT06450392
 
 SUMMARY:
 
@@ -9037,14 +9016,6 @@ Intervention: : Mio Advanced infusions set — Insulin infusionsset fitting Medt
 : Extended wear insulin infusion (EWIS) — Insulin infusionsset fitting Medtronic 780 G insulin pump
 : Humalog — Randomized to either Novorapid or Humalog
 Link: https://clinicaltrials.gov/study/NCT06532461
-
-SUMMARY:
-
-## NCT06532474
-Pilot Study Exploring the Physiologic, Pharmacodynamic, and Clinical Responses of Skeletal Muscle in Patients With Spinal Muscular Atrophy Treated With SMN-Directed Therapies
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06532474
 
 SUMMARY:
 
@@ -12970,14 +12941,6 @@ Link: https://clinicaltrials.gov/study/NCT07416227
 
 SUMMARY:
 
-## NCT07416357
-The Validity, Reliability, and Clinical Correlation Study of the OMERACT Knee Osteoarthritis Ultrasound Scoring System in the Turkish Population
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07416357
-
-SUMMARY:
-
 ## NCT07416591
 Role of Saline Infusion Sonohysterography in Detection of Pelvic Adhesions in Infertile Women
 
@@ -13164,14 +13127,6 @@ A Multicenter, Retrospective, Observational Cohort Study on Intravenous Thrombol
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07419997
-
-SUMMARY:
-
-## NCT07420023
-Characterization of the Impact of Dietary Fibre Interactions in Food Products on Postprandial Glycaemic Response, Satiety, and Microbiome Composition and Function
-
-Intervention: : Cereal-based food, Fiber-enriched scones — Scone supplemented with 4 to 20 grams of fibres, nicknamed (A, B, C, D, E, F, G)
-Link: https://clinicaltrials.gov/study/NCT07420023
 
 SUMMARY:
 

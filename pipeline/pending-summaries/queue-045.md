@@ -3524,18 +3524,6 @@ Link: https://clinicaltrials.gov/study/NCT06260345
 
 SUMMARY:
 
-## NCT06261021
-A Phase 2, Single-Blind, Intraindividual Study to Evaluate the Efficacy of Ruxolitinib 1.5% Cream in Adult Subjects with Discoid Lupus Erythematosus
-
-Intervention: : Ruxolitinib 1.5% cream — Topical application of Ruxolitinib 1.5% cream
-: Application without occlusion in Area 1 — Apply Ruxolitinib 1.5% cream on the discoid lupus erythematosus lesion without occlusion on Area 1.
-: Application under occlusion at night in Area 2 — Apply Ruxolitinib 1.5% cream on the discoid lupus erythematosus lesion under occlusion at night on Area 2.
-: Application under occlusion at night in Area 1 — Apply Ruxolitinib 1.5% cream on the discoid lupus erythematosus lesion under occlusion at night on Area 1.
-: Application without occlusion in Area 2 — Apply Ruxolitinib 1.5% cream on the discoid lupus erythematosus lesion without occlusion on Area 2.
-Link: https://clinicaltrials.gov/study/NCT06261021
-
-SUMMARY: Discoid lupus erythematosus causes scarring patches on the skin. This study tests ruxolitinib 1.5% cream, comparing treated with untreated skin areas in the same person, to see if lesions improve.
-
 ## NCT06261801
 Efficacy of Electroacupuncture Combined With Pregabalin in the Treatment of Trigeminal Herpetic Neuralgia: a Multicenter Randomized Controlled Trial Study Protocol
 

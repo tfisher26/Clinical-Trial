@@ -413419,3 +413419,1056 @@ Exclusion criteria:
 CALLOUT_HEADING:
 CALLOUT_TEXT:
 
+## NCT03537794
+Characterizing Synaptic Density in Treatment Resistant Depression
+Keyword hit(s): washout
+
+Inclusion criteria:
+"""
+for the MDD patients:
+
+* DSM-5 criteria for a Major Depressive Episode (MDE) within an MDD
+* Age between 25 and 65 years
+* Hamilton Depression Rating Scale - 17 item (HRSD-17; Hamilton, 1960) ≥ 14 (moderate to severe symptoms)
+* Permitted Medications: Participants may be taking a stable dose of a first-line antidepressant medication, as defined by the CANMAT guidelines. Use of benzodiazepines (except for diazepam) or sedative hypnotics (e.g. zopiclone) is allowable, but the last dose must be at least 72 hours prior to scanning
+* Antipsychotics used PRN are permitted if participant is able to refrain from their use for 1-2 weeks, depending on the medication's washout period. Antipsychotic medications with a prolonged half-life or active metabolites requiring a longer washout period (e.g. cariprazine) are not permitted, as the required washout period may extend the interval between the screening and baseline visits.
+* Medications taken for other medical conditions are permitted provided that both the medication dose and the underlying medical condition have been stable for at least 4 weeks. Medications may be excluded if there is documented evidence that they affect synaptic density.
+* Ability to undergo MRI/PET scanning (absence of metal, pacemakers, etc.)
+* For non-TRD patients: Previous history of response to an antidepressant, in order to increase signal to noise between resistant and non-resistant patients
+* For TRD patients: Failure of \> 2 different classes of antidepressant treatments of adequate dose and duration for current MDE or has documented history of treatment resistance.
+
+Key inclusion criteria for the Healthy Controls:
+
+* Ages between 25 and 65 years
+* Ability to undergo MRI scanning (absence of metal, pacemakers, etc.)
+
+Key exclusion criteria for the MDD patients:
+
+* Pregnancy/lactation, determined via self-report at screening and urine test prior to PET scan
+* Medical condition requiring immediate investigation or ongoing treatment
+* Untreated or unstable medical illness
+* Recent (\< 6 months)/current history of drug abuse/dependence
+* Lifetime history of psychosis, other Axis I comorbidities are allowable
+* Use of any antidepressant within 5 half-lives before the PET scanning, with the exception of first-line antidepressant treatments.
+* Use of any dopaminergic drug within 5 half-lives before the PET scanning including stimulants, antipsychotics (typical or atypical) if taken QD, and anti-Parkinsonian medications
+* Claustrophobia that would prevent being in a PET or MRI scanner
+* Underwent radiological tests in the year prior to the PET scans or planned radiological scans in the following year that would result in exceeding the recommended yearly radiation exposure (20mSv).
+* For non-TRD patients: Failure of \> 2 antidepressant treatments of adequate dose and duration for current MDE.
+* For TRD patients: Failure of \< 2 antidepressant treatments of adequate dose and duration for current MDE
+
+Key exclusion criteria for the Healthy Controls:
+
+* Pregnancy/lactation
+* Medical condition requiring immediate investigation or ongoing treatment
+* Untreated or unstable medical illness
+* Lifetime history of any psychiatric disorder
+* Lifetime history of receiving an antidepressant
+"""
+Exclusion criteria:
+"""
+for the MDD patients:
+
+* Pregnancy/lactation, determined via self-report at screening and urine test prior to PET scan
+* Medical condition requiring immediate investigation or ongoing treatment
+* Untreated or unstable medical illness
+* Recent (\< 6 months)/current history of drug abuse/dependence
+* Lifetime history of psychosis, other Axis I comorbidities are allowable
+* Use of any antidepressant within 5 half-lives before the PET scanning, with the exception of first-line antidepressant treatments.
+* Use of any dopaminergic drug within 5 half-lives before the PET scanning including stimulants, antipsychotics (typical or atypical) if taken QD, and anti-Parkinsonian medications
+* Claustrophobia that would prevent being in a PET or MRI scanner
+* Underwent radiological tests in the year prior to the PET scans or planned radiological scans in the following year that would result in exceeding the recommended yearly radiation exposure (20mSv).
+* For non-TRD patients: Failure of \> 2 antidepressant treatments of adequate dose and duration for current MDE.
+* For TRD patients: Failure of \< 2 antidepressant treatments of adequate dose and duration for current MDE
+
+Key exclusion criteria for the Healthy Controls:
+
+* Pregnancy/lactation
+* Medical condition requiring immediate investigation or ongoing treatment
+* Untreated or unstable medical illness
+* Lifetime history of any psychiatric disorder
+* Lifetime history of receiving an antidepressant
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT03655015
+Integrative Precision Oncology in Solid Tumors: Patient-Derived Tumor Models, Spatial Multiomics, and Tumor Microenvironment Profiling (CTMS 18-0056)
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Able to read, understand, and voluntarily sign an IRB-approved informed consent form prior to the performance of any study-related procedure.
+2. Diagnosis of a solid tumor, including but not limited to lung cancer, breast cancer, sarcoma or presence of a tumor mass or lymphadenopathy for which the patient is undergoing clinically indicated surgical resection, biopsy, or receiving standard-of-care treatment.
+3. Any clinical stage of disease.
+4. Adult patients ≥18 years of age.
+5. Able and willing to complete a questionnaire regarding environmental and occupational exposures, smoking history, and alcohol use.
+"""
+Exclusion criteria:
+"""
+1\. At the judgement of the treating physician, the patient is unable to comply with study procedures or requirements
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT05109494
+Phase II Trial of Neoadjuvant Hypofractionated Radiotherapy Versus Conventionally Fractionated Radiotherapy for Soft Tissue Sarcomas
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Biopsy proven soft tissue sarcoma of the extremity, trunk, or head and neck
+* No prior sarcoma-directed chemotherapy or radiotherapy
+* Age ≥ 18 years
+* Karnofsky performance status ≥ 60
+* Able to understand and sign an informed consent
+* Life expectancy of greater than 12 weeks
+* Hypofractionated or conventionally fractionated radiotherapy using Intensity Modulated Radiation Therapy (IMRT) are both deemed feasible and safe neoadjuvant treatments, at the treating physician's discretion
+* Operable disease and medically fit for surgery, based on the opinion of the consulting surgeon; surgery within 5-14 days of completion of radiation therapy (RT)
+* Adequate bone marrow function as defined by absolute neutrophil count \> 500/mcL, hemoglobin \> 8 g/dL, platelets \> 50,000/mcL; adequate renal function as defined by creatinine clearance \> 30 mL/min
+"""
+Exclusion criteria:
+"""
+* Pregnant
+* Unable to undergo imaging or positioning necessary for radiotherapy planning
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT05669352
+MC250710 A Phase 1/2 Study of Oral IRAK-4 Inhibitor CA-4948 in Combination With Pembrolizumab and Stereotactic Radiosurgery in Patients With Melanoma Brain Metastases
+Keyword hit(s): washout, biopsy
+
+Inclusion criteria:
+"""
+* Age ≥ 18 years
+* Radiographic or histologically confirmed melanoma brain metastasis (MBM) and be planning to undergo or have undergone SRS for treatment, the decision on SRS should be based on institutional standards and location characteristics. A maximal number of lesions allowed at initial SRS should be determined by institutional standard, but the all lesions must measure =\< 3.0 cm in maximal extent, and total volume to be treated must measure \< 30 mL on the contrast-enhanced diagnostic magnetic resonance imaging (MRI) brain scan. Patients must be asymptomatic from their brain metastases at conclusion of SRS therapy prior to starting study drug
+* Treatment-naive or currently on therapy for systemic disease as long as there is exhibited control of systemic disease at time of MBM development. If MBM diagnosis coincides with initial diagnosis, patients may be treatment-naive with systemic disease
+
+  * In patients naive to treatment, the choice of initial therapy will be left up to the treating physician. If in their clinical judgement, single agent anti-PD1 (aPD1) plus SRS is deemed the appropriate therapy then these patients may proceed to enrollment and inclusion of CA-4948 with their regimen. If in the treating physician's judgement, patient would benefit from use of combination immunotherapy with CTLA-4/aPD1 therapy, then patient must complete induction with CTLA-4/aPD1 therapy and proceed to maintenance aPD1 therapy prior to enrollment. The timing of SRS in these patients should coincide with the conclusion of induction dual agent therapy (either during or following last cycle of CTLA-4/aPD1 therapy) to then allow for a 3-week washout from last dose of CTLA-4 inhibitor exposure received prior to starting on study drug with CA-4948 and pembrolizumab
+
+    * Completion of induction is defined as either completing the planned 4 doses of CTLA-4/aPD1 therapy or if the CTLA-4 inhibitor is discontinued after any of the initial 3 doses of therapy due to toxicity. In the event for stopping due to toxicity, then patients may still be eligible for study inclusion as long as this toxicity would not prevent them from continuing on aPD1 therapy as planned systemic treatment and no other rules for exclusion have been met below. In these patients, the timing of SRS should be consistent as above and the washout period from time of last CTLA-4 inhibitor must be at least 3 weeks prior to initiating on study drug. If a longer period of washout is required due to toxicity and safe resumption of immunotherapy, patients may still be enrolled as long as they meet the timing requirements from time of SRS to initiation of therapy as outlined below
+  * In patient who develop MBM while previously having received treatment for metastatic melanoma at other systemic locations, previous treatment with dual checkpoint inhibitor therapy (CTLA-4/aPD1 or LAG-3/aPD-1) or single agent immunotherapy therapy will be allowed, as long as at the time of SRS to these MBM lesions the patient is planned to receive aPD1 therapy as long as the above criteria are met and the patients systemic disease is displaying at least stable disease (SD) on last surveillance imaging performed
+  * SD is determined by clinician judgement at time of study enrollment. In patients on systemic single agent aPD1 there is no washout necessary in this case and patients can start pembrolizumab and study drug at next scheduled cycle of treatment following completion of SRS as long as all other rules have been met for enrollment
+  * Previous oral BRAFi/MEKi treatment will also be allowed, as long as at the time of MBM treatment with SRS the patient is planned to initiate aPD1 therapy and not continue on BRAFi/MEKi. A washout period of 14 days from last dose of BRAFi/MEKi to initiation of study drug is required
+  * Treatment of symptomatic MBM with corticosteroids is allowed while receiving CA-4948, but in order to start aPD1 therapy, patient must be on =\< 10mg of oral prednisone daily or equivalent
+* Able to tolerate an MRI
+* Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) 0, or 1, (Karnofsky \>= 70%), if patients performance status is borderline with =\< 1 to =\< 2, special consideration can be made and discussed with study principal investigator (PI) for possible enrollment. These patients should be deemed to have a decrease in their performance status linked with an acute process that is expected to improve with initiation of therapy. This is to allow for patients who have initial decline from event that caused their brain metastasis presentation that is expected to improve with short course of steroid treatment and stereotactic radiosurgery. For those with borderline performance status that is not related to acutely reversible intracranial changes expected to improve than these patients will not be allowed
+* Hemoglobin ≥ 9.0 g/dL or ≥ 5.6 mmol/L \[Hemoglobin criterion must be met without erythropoietin dependency and without packed red blood cell (pRBC) transfusion within last 2 weeks\] (obtained =\< 30 days prior to registration)
+* Absolute neutrophil count (ANC) ≥ 1500/mm\^3 (obtained =\< 30 days prior to registration)
+* Platelets ≥ 100,000/mm\^3 (obtained =\< 30 days prior to registration)
+* Total bilirubin ≤ 1.5 × upper limit of normal (ULN) OR direct bilirubin no lower than the ULN if total bilirubin \> 1.5 × ULN (obtained =\< 30 days prior to registration)
+* Alanine aminotransferase (ALT) and aspartate transaminase (AST) =\< 2.5 x ULN (=\< 5 x ULN for patients with liver involvement) (obtained =\< 30 days prior to registration)
+* Prothrombin time (PT)/international normalized ratio (INR)/activated partial prothrombin time (aPTT) =\< 1.5 x ULN OR if patient is receiving anticoagulant therapy and INR or aPTT is within target range of therapy (obtained =\< 30 days prior to registration)
+* Calculated creatinine clearance (CrCl) =\< 1.5 x ULN OR glomerular filtration rate (GFR) \>= 50 ml/min using the Cockcroft-Gault formula for participants with creatinine levels \> 1.5 × ULN (obtained =\< 30 days prior to registration)
+* Negative pregnancy test done =\< 7 days prior to registration, for persons of childbearing potential only. A woman is considered fertile following menarche and until becoming post-menopausal unless permanently sterile. Women in the following categories are not considered women of child bearing potential (WOCBP) :
+
+  * Premenarchal
+  * Premenopausal female with 1 of the following:
+
+    * Documented hysterectomy
+    * Documented bilateral salpingectomy
+    * Documented bilateral oophorectomy
+  * Postmenopausal female
+
+    * A postmenopausal state is defined as no menses for 12 months without an alternative medical cause.
+    * A high follicle stimulating hormone (FSH) level in the postmenopausal range may be used to confirm a postmenopausal state in women not using hormonal contraception or hormonal replacement therapy (HRT). However, in the absence of 12 months of amenorrhea, confirmation with two FSH measurements in the postmenopausal range is required
+  * Females on HRT and whose menopausal status is in doubt will be required to use one of the non-hormonal highly effective contraception methods if they wish to continue their HRT during the study. Otherwise, they must discontinue HRT to allow confirmation of postmenopausal status before study enrollment
+* Male and female participants agree to use a highly effective method of contraception while on study and at least 120 days following their last dose of study treatment
+* Male participants agree not to donate sperm from first dose of therapy until 120 days after the last dose of study treatment
+* Provide written informed consent
+* Ability to complete questionnaire(s) by themselves or with assistance
+* Willingness to provide mandatory blood specimens for correlative research
+* Willingness to provide mandatory tissue specimens for correlative research. Archival tumor tissue sample or newly obtained biopsy of a tumor lesion not previously irradiated has been provided. Formalin-fixed, paraffin embedded (FFPE) tissue blocks are preferred to slides. Newly obtained biopsies are preferred to archived tissue
+* Willing to return to enrolling institution for follow-up (during the Active Monitoring Phase of the study)
+* Participants living with HIV must have well-controlled HIV on antiretroviral therapy (ART), defined as:
+
+  * Participants on ART must have a CD4+ T-cell count \>= 350 cells/mm\^3 at the time of screening
+  * Participants on ART must have achieved and maintained virologic suppression defined as confirmed HIV ribonucleic acid (RNA) level below 50 or the lower limit of quantification (LLOQ) (below the limit of detection) using the locally available assay at the time of screening and for at least 12 weeks before screening
+  * It is advised that participants must not have had any AIDS-defining opportunistic infections within the past 12 months
+  * Participants on ART must have been on a stable regimen, without changes in drugs or dose modification, for at least 4 weeks before study entry (day 1) and agree to continue ART throughout the study
+* Hepatitis B screening tests are not required unless known history of hepatitis B virus (HBV) infection as mandated by local health authority
+
+  * Hepatitis B positive patients:
+
+    * Participants who are hepatitis B surface antigen (HBsAg) positive are eligible if they have received HBV antiviral therapy for at least 4 weeks and have undetectable HBV viral load prior to registration
+    * Participants should remain on anti-viral therapy throughout study intervention and follow local guidelines for HBV anti-viral therapy post completion of study intervention
+* History of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load
+* Prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen
+* All adverse events (AEs) due to previous therapies have returned to ≤ grade 1 or baseline, with the exception of Alopecia.
+
+  * ≤ Grade 2 neuropathy
+  * ≤ Grade 2 endocrine-related AEs requiring treatment or hormone replacement
+* Patients who have had a recent surgery or procedure should be healed and cleared by their clinician and/or surgeon per local standards, prior to registration
+* Able to swallow oral medications
+"""
+Exclusion criteria:
+"""
+* Any of the following because this study involves an investigational agent, the genotoxic, mutagenic and teratogenic effects of which on the developing fetus and newborn are unknown:
+
+  * Pregnant persons
+  * Nursing persons
+  * Persons of childbearing potential and persons able to father a child who are unwilling to employ adequate contraception while on study and at least 120 days following their last dose of study treatment
+* Any of the following prior therapies:
+
+  * Radiation therapy =\< 2 weeks prior to registration, with the exception of the described SRS that patients are mandated to receive for inclusion \[Participants must have recovered from all radiation-related toxicities, not require corticosteroids over =\< 10 mg of oral prednisone daily or equivalent, and not have had radiation pneumonitis. A 1-week washout is permitted for palliative radiation (=\< 2 weeks of radiotherapy) to non-central nervous system (CNS) disease\]
+* Co-morbid systemic illnesses or other severe concurrent disease which, in the judgment of the investigator, would make the patient inappropriate for entry into this study or interfere significantly with the proper assessment of safety and toxicity of the prescribed regimens
+* Uncontrolled intercurrent illness including, but not limited to:
+
+  * Ongoing or active infection (is patient is receiving oral antibiotics for localized infection with planned end date they may enroll on study as soon as duration is complete)
+  * Symptomatic congestive heart failure
+  * Unstable angina pectoris
+  * Cardiac arrhythmia
+  * Dyspnea at rest due to complications of advanced malignancy or other disease that requires continuous oxygen therapy
+  * Or psychiatric illness/social situations that would limit compliance with study requirements
+* Receiving any other investigational agent which would be considered as a treatment for the primary neoplasm
+* Other active malignancy that is progressing or has required active treatment =\< 3 years prior to registration. NOTE: Participants with basal cell carcinoma of the skin, squamous cell carcinoma of the skin, or carcinoma in situ, excluding carcinoma in situ of the bladder, that have undergone potentially curative therapy are not excluded
+* Intolerance to gadolinium contrast (for MRI)
+* Has received a live vaccine or live-attenuated vaccine =\< 30 days before the first dose of study intervention. Administration of killed vaccines is allowed. Messenger (m)RNA Coronavirus Disease (COVID)-1 vaccines are allowed
+* Has a diagnosis of immunodeficiency or is receiving chronic systemic steroid therapy (in dosing exceeding 10 mg daily of prednisone equivalent) or any other form of immunosuppressive therapy =\< 7 days prior to the first dose of study drug
+* Has severe hypersensitivity (\>= grade 3) to pembrolizumab, CA-4948, or any of their excipients
+* Has active autoimmune disease that has required systemic treatment in the past 2 years (i.e. with use of disease modifying agents, corticosteroids or immunosuppressive drugs). Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment and is allowed
+* History of (non-infectious) pneumonitis/interstitial lung disease that required steroids or has current pneumonitis/interstitial lung disease
+* History or current evidence of any condition, therapy, laboratory abnormality or other circumstance that might confound the results of the study, interfere with the participant's participation for the full duration of the study, such that it is not in the best interest of the participant to participate, in the opinion of the treating investigator
+* Has had an allogenic tissue/solid organ transplant
+* Unable to discontinue medications contraindicated to CA-4948 or pembrolizumab
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06189157
+An Open-label Phase I/IIa, Multicentre, Interventional Single-arm Trial of MB-CART19.1 in Patients With Refractory SLE
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+1. Patients at least 18 years of age.
+2. Signed and dated informed consent before the conduct of any trial specific procedure.
+3. SLE fulfilling the 2019 ACR/EULAR classification criteria (refer to Appendix 5).
+4. One BILAG A or two BILAG B (in any of the BILAG categories, except neuropsychiatric, see exclusion criteria 1 and 5) despite treatment with at least two of the following treatment options: MMF, cyclophosphamide,rituximab belimumab, anifrolumab, methotrexate, azathioprine.
+5. In case of SLE with at least one major organ involvement (cardiac, pulmonary, or kidney), such organ involvement is defined as either:
+
+   1. Presence of active lupus nephritis according to the following criteria:
+
+      * Histology/proven class III or IV lupus nephritis according to ISN/RPS 2003 classification (either by fresh biopsy during screening period or by a report on a biopsy within the last six months prior to screening).
+      * Urine protein-to-creatinine ratio (UPCR) \> 1 mg/mmol in 24-hour urine collection
+      * Glomerular filtration rate (eGFR) of ≥ 30 mL/min/1.73 m2
+      * No history of kidney transplantation.
+   2. Lupus with heart involvement (e.g., myocarditis, pericarditis, endocarditis) as measured by MRI or echocardiography/ultrasound.
+   3. Lupus with pulmonary involvement (Lupus pleuritis, pulmonary arterial hypertension (PAH)) or lung disease within the limits described in the Exclusion Criterion 4.
+6. Absolute CD3+ T cell count ≥ 100/μL.
+7. No childbearing potential or negative pregnancy test at screening and before chemotherapy in women with childbearing potential. Participants must agree to use a highly effective contraceptive method from screening until 12 months after the administration of the IMP.
+8. Patients must have documented completion of appropriate vaccinations according local standards for immunocompromised individuals or individuals receiving immunomodulating therapy.
+"""
+Exclusion criteria:
+"""
+1 and 5) despite treatment with at least two of the following treatment options: MMF, cyclophosphamide,rituximab belimumab, anifrolumab, methotrexate, azathioprine.
+5. In case of SLE with at least one major organ involvement (cardiac, pulmonary, or kidney), such organ involvement is defined as either:
+
+   1. Presence of active lupus nephritis according to the following criteria:
+
+      * Histology/proven class III or IV lupus nephritis according to ISN/RPS 2003 classification (either by fresh biopsy during screening period or by a report on a biopsy within the last six months prior to screening).
+      * Urine protein-to-creatinine ratio (UPCR) \> 1 mg/mmol in 24-hour urine collection
+      * Glomerular filtration rate (eGFR) of ≥ 30 mL/min/1.73 m2
+      * No history of kidney transplantation.
+   2. Lupus with heart involvement (e.g., myocarditis, pericarditis, endocarditis) as measured by MRI or echocardiography/ultrasound.
+   3. Lupus with pulmonary involvement (Lupus pleuritis, pulmonary arterial hypertension (PAH)) or lung disease within the limits described in the Exclusion Criterion 4.
+6. Absolute CD3+ T cell count ≥ 100/μL.
+7. No childbearing potential or negative pregnancy test at screening and before chemotherapy in women with childbearing potential. Participants must agree to use a highly effective contraceptive method from screening until 12 months after the administration of the IMP.
+8. Patients must have documented completion of appropriate vaccinations according local standards for immunocompromised individuals or individuals receiving immunomodulating therapy.
+
+Exclusion criteria:
+
+1. Active clinically significant central nervous system (CNS) dysfunction (including but not limited to uncontrolled seizure disorders, cerebrovascular ischemia or hemorrhage, dementia, paralysis).
+2. Uncontrolled diabetes mellitus.
+3. Therapy induced lung disease and tuberculosis.
+4. Any of the following abnormal lung results at screening:
+
+   1. Forced Vital Capacity (FVC) \< 60 %,
+   2. FEV1 \< 60 %,c. Total Lung Capacity (TLC) \< 60 % and
+
+   d. DLCO (diffusing capacity) \< 60 %.
+5. BILAG A or BILAG B for neuropsychiatric SLE.
+6. History of a malignancy (except basal or squamous cell skin cancers, which are eligible) unless disease free for ≥ 5 years.
+7. Cardiac function: Unstable coronary heart disease; left ventricular ejection fraction (LVEF) \< 50 %; no active myocarditis.
+8. Renal function: eGFR \< 30 mL/min/1.73 m2.
+9. Liver function: Severe hepatic insufficiency defined as a Child-Pugh score \> 10(C) (Appendix 10).
+10. Known history of infection with human immunodeficiency virus or active infection with hepatitis B (hepatitis B surface antigen positive).
+11. Known history of infection with hepatitis C virus unless treated and confirmed to be polymerase chain reaction (PCR) negative.
+12. Any active, uncontrolled bacterial, viral, or fungal infection including SARSCoV-2.
+13. History of hematopoietic stem cell or solid organ transplantation.
+14. Irreversible organ damage.
+15. Medications:
+
+    * Systemic corticosteroids \> 10 mg within 7 days prior to leukapheresis;
+    * T-cell-targeting drugs (e.g., mycophenolate mofetil, calcineurin inhibitors) within 21 days prior to leukapheresis;
+    * Prior treatment with anti-CD19 therapy;
+    * Previous adoptive T cell therapy or any gene therapy including CAR T cell therapy;
+    * Live vaccines within 30 days prior to leukapheresis;
+    * Current cytotoxic drugs.
+16. Hypersensitivity against any drug or its ingredients/impurities that is scheduled or likely to be given during trial participation, such as those included as part of the mandatory preparative chemotherapy or rescue medication/salvage therapies for treatment related toxicities.
+17. Contraindication of trial related procedures as judged by the investigator.
+18. Women of childbearing potential (WOCBP), in case not compliant to the following:
+
+    1. Using highly effective contraceptive measures (Pearl Index \< 1)
+    2. Practice true sexual abstinence from any heterosexual intercourse
+    3. Having a vasectomized partner as the sole sexual partner
+    4. Refraining from egg donation throughout the study until 12 months after the last dose of study treatment
+    5. Further requirements, instructions, and definitions in the main body text
+19. Men with non-pregnant WOCBP partners who do not agree to adhere to the contraceptive measures or abstinence requirements, or refuse to abstain from sperm donation. Further requirements, instructions, and definitions in the main body text.
+20. Concurrent participation in any other interventional trial.
+21. Inability to understand the procedures and risks associated with the trial.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT06233344
+An Exploratory Study of Feasibility, Efficacy, and Mechanisms of Mindfulness-Assisted Psychedelic Therapy
+Keyword hit(s): washout
+
+Inclusion criteria:
+"""
+, healthy adults (Arms 1 and 2):
+
+* Adults of any race, ethnicity, or gender who are age 25 years or older
+* Have not had formal mindfulness training
+* Have not previously used classic psychedelics
+* Agree to consume approximately the same amount of caffeine-containing beverage (e.g., coffee, tea) that he/she consumes on a usual morning, before arriving at the research unit on the morning of the drug session day. If the participant does not routinely consume caffeinated beverages, he/she must agree not to do so on the session day
+* Agree to refrain from using any psychoactive drugs, including alcoholic beverages and nicotine, within 24 hours of each drug administration. The exception is caffeine
+* Agree not to take any PRN medications on the mornings of drug sessions
+* Agree not to take sildenafil (Viagra®), tadalafil, or similar medications within 72 hours of psilocybin administration
+* Agree that for one week before the drug session, he/she will refrain from taking any nonprescription medication, nutritional supplement, or herbal supplement except when approved by the study investigators. Exceptions will be evaluated by the study investigators and will include acetaminophen, non-steroidal anti-inflammatory drugs, and common doses of vitamins and minerals
+* Own an iOS or Android smartphone, willing to install the Oura and Chloe apps for collection of study data, and consent to allow the study team to access the data
+
+Inclusion Criteria, adults with major depressive disorder (Arms 3 and 4):
+
+* Adults of any race, ethnicity, or gender who are age 25 years or older
+* Have not had formal mindfulness training
+* Have used classic psychedelics no more than 3 times in total, never in a ceremonial or therapeutic context, and not within the past 5 years
+* PHQ-9 at eligibility screening of 15 or greater and meeting diagnostic criteria for MDD
+* Agree to consume approximately the same amount of caffeine-containing beverage (e.g., coffee, tea) that he/she consumes on a usual morning, before arriving at the research unit on the morning of the drug session day. If the participant does not routinely consume caffeinated beverages, he/she must agree not to do so on the session day
+* Agree to refrain from using any psychoactive drugs, including alcoholic beverages and nicotine, within 24 hours of each drug administration. The exception is caffeine
+* Agree not to take any PRN medications on the mornings of drug sessions
+* Agree not to take sildenafil (Viagra®), tadalafil, or similar medications within 72 hours of psilocybin administration
+* Agree that for one week before the drug session, he/she will refrain from taking any nonprescription medication, nutritional supplement, or herbal supplement except when approved by the study investigators. Exceptions will be evaluated by the study investigators and will include acetaminophen, non-steroidal anti-inflammatory drugs, and common doses of vitamins and minerals
+* Own an iOS or Android smartphone, willing to install the Oura and Chloe apps for collection of study data, and consent to allow the study team to access the data
+
+Exclusion Criteria, healthy adults (Arms 1 and 2):
+
+* Prior exposure to formal mindfulness or meditation training
+* Previous use of psilocybin or other psychedelic drugs (LSD, mescaline, DMT/ayahuasca, 5-methoxy-DMT, MDMA, ketamine)
+* Current use of tricyclic antidepressants, serotonin reuptake inhibitors, antipsychotics, atypical antipsychotics, monoamine oxidase inhibitors (MAOIs), mood stabilizers (lithium), buspirone, mirtazapine, trazodone, or other drugs that modulate the serotonin system. For individuals who have intermittent or PRN use of such medications, psilocybin sessions will not be conducted until at least 5 half-lives of the agent have elapsed after the last dose.
+* Current use of St. John's Wort or 5-hydroxytryptophan
+* Currently taking psychoactive prescription medication on a regular (e.g., daily) basis
+* Current use of a GLP-1 agonist, unless the participant agrees to refrain from taking it for the two weeks before each psilocybin session
+* Current or lifetime history of schizophrenia, other psychotic disorders, or bipolar I or II disorder, or a personal history of a major depressive episode with psychotic features; or a first or second degree relative with schizophrenia, another psychotic disorder, or bipolar I or II disorder
+* Current or recent past (within the past 5 years) history of alcohol or drug dependence (other than caffeine or nicotine) or major depressive episode
+* Current or recent suicidal ideation (within the past month) or behavior (within the past 6 months), as assessed by a response of "yes" to any of questions in the "Suicidal Ideation" or "Suicidal Behavior" on the C-SSRS at the eligibility screen or baseline session
+* Current (past two weeks) self-reported risky alcohol use (\>7 drinks/week for women or \>14 drinks/week for men)
+* Current obsessive-compulsive disorder, dysthymic disorder, panic disorder, dissociative disorder, anorexia nervosa, bulimia nervosa, or borderline personality disorder
+* Has a psychiatric condition judged to be incompatible with establishment of rapport or safe exposure to psilocybin
+* Self-reported use of or positive urine drug screen for amphetamines/methamphetamine, opioids, barbiturates, methadone, cocaine, or PCP at the eligibility screen visit or the psilocybin visit
+* Positive breath alcohol test at the eligibility screen visit or the psilocybin visit (BrAC \> 0.01)
+* Current pregnancy, planned pregnancy in the next 6 months (at phone screen or eligibility screen), positive urine pregnancy test (for participants of childbearing potential) at the eligibility screen or the psilocybin session, or current breastfeeding
+* Unwilling to use a medically-accepted highly effective form of birth control (such as hormonal implants, intrauterine devices (IUDs), hormonal birth control pills, surgical sterility, or other methods deemed highly effective (\<1% failure rate) by the study physician) until after the post-treatment assessment (applies to male participants as well as female participants of childbearing potential)
+* Cardiovascular conditions: coronary artery disease, stroke, angina, uncontrolled hypertension, a clinically significant ECG abnormality (e.g., atrial fibrillation, QTc greater than 450 msec), artificial heart valve, or TIA in the past year
+* Epilepsy with history of seizures
+* Current unstable medical condition (including uncontrolled or poorly controlled hypertension - resting blood pressure greater than 140 (systolic) or 90 (diastolic) mmHg at the eligibility screening will be reviewed by the study physician and participants with stable hypertension will be asked to follow-up with their primary care physician to initiate appropriate hypertensive treatment prior to proceeding)
+* Diabetes (type 1 or 2) with insulin dependence; if taking oral hypoglycemic agent, then no history of hypoglycemia
+* Any other medical condition that may be incompatible with safe exposure to psilocybin
+* Inability to speak English
+* Inability to provide informed consent
+
+Exclusion Criteria, adults with major depressive disorder (Arms 3 and 4):
+
+* Prior exposure to formal mindfulness or meditation training
+* Previous use of psilocybin or other psychedelic drugs (LSD, mescaline, DMT/ayahuasca, 5-methoxy-DMT) on more than 3 occasions in total, any use in a ceremonial or therapeutic context, or any use within the past 5 years
+* More than 10 lifetime uses of MDMA and ketamine combined. More than 5 lifetime uses of either will require referral to a study psychiatrist for a final eligibility determination
+* Unwillingness or inability to complete the clinician-supervised taper and washout of antidepressants and other psychiatric medications the protocol requires to be discontinued, before the baseline assessment. Benzodiazepines and non-benzodiazepine sleep agents may be continued at a stable dose
+* Unwillingness to discontinue St. John's Wort or 5-hydroxytryptophan before enrollment
+* Currently taking, on a regular (e.g., daily) basis, a psychoactive prescription medication other than those the protocol requires to be discontinued or permits to continue
+* Current use of a GLP-1 agonist, unless the participant agrees to refrain from taking it for the two weeks before each psilocybin session
+* Current or lifetime history of schizophrenia, other psychotic disorders, or bipolar I or II disorder, or a personal history of a major depressive episode with psychotic features; or a first or second degree relative with schizophrenia, another psychotic disorder, or bipolar I or II disorder
+* Alcohol or drug dependence (other than caffeine or nicotine), current or within the past 5 years, that is severe or disabling or that, in the study psychiatrist's determination, is not clearly secondary in importance and prominence to the major depressive disorder
+* Active suicidal ideation with intent (C-SSRS ideation levels 4-5), or any suicidal behavior (actual, aborted or interrupted attempt, or preparatory acts), within the past 12 months on the C-SSRS Lifetime and Recent version at the eligibility screening session, or clinical assessment of significant suicidal risk at interview. Ideation without intent (C-SSRS levels 1-3) will not be exclusionary and will be managed under the study's suicidality management plan
+* Current (past two weeks) self-reported risky alcohol use (\>7 drinks/week for women or \>14 drinks/week for men)
+* Current dissociative disorder, anorexia nervosa, bulimia nervosa, or borderline personality disorder
+* Current obsessive-compulsive disorder, generalized anxiety disorder or panic disorder that is severe or disabling, or that in the study psychiatrist's determination is not clearly secondary in importance and prominence to the major depressive disorder. Persistent depressive disorder (dysthymia) will not be exclusionary
+* Has a psychiatric condition judged to be incompatible with establishment of rapport or safe exposure to psilocybin
+* Self-reported use of or positive urine drug screen for amphetamines/methamphetamine (other than a prescribed stimulant disclosed at screening), opioids, barbiturates, methadone, cocaine, or PCP at the eligibility screen visit or the psilocybin visit
+* Positive breath alcohol test at the eligibility screen visit or the psilocybin visit (BrAC \> 0.01)
+* Current pregnancy, planned pregnancy in the next 6 months (at phone screen or eligibility screen), positive urine pregnancy test (for participants of childbearing potential) at the eligibility screen or the psilocybin session, or current breastfeeding
+* Unwilling to use a medically-accepted highly effective form of birth control (such as hormonal implants, intrauterine devices (IUDs), hormonal birth control pills, surgical sterility, or other methods deemed highly effective (\<1% failure rate) by the study physician) until after the post-treatment assessment (applies to male participants as well as female participants of childbearing potential)
+* Cardiovascular conditions: coronary artery disease, stroke, angina, uncontrolled hypertension, a clinically significant ECG abnormality (e.g., atrial fibrillation, QTc greater than 450 msec), artificial heart valve, or TIA in the past year
+* Epilepsy with history of seizures
+* Current unstable medical condition, including uncontrolled or poorly controlled hypertension. A resting blood pressure above 140 systolic or 90 diastolic mmHg at the eligibility screening will be reviewed by the study physician, and the participant may be asked to have treatment initiated by their primary care physician before proceeding
+* Diabetes (type 1 or 2) with insulin dependence; if taking oral hypoglycemic agent, then no history of hypoglycemia
+* Any other medical condition that may be incompatible with safe exposure to psilocybin
+* Inability to speak English
+* Inability to provide informed consent
+"""
+Exclusion criteria:
+"""
+, healthy adults (Arms 1 and 2):
+
+* Prior exposure to formal mindfulness or meditation training
+* Previous use of psilocybin or other psychedelic drugs (LSD, mescaline, DMT/ayahuasca, 5-methoxy-DMT, MDMA, ketamine)
+* Current use of tricyclic antidepressants, serotonin reuptake inhibitors, antipsychotics, atypical antipsychotics, monoamine oxidase inhibitors (MAOIs), mood stabilizers (lithium), buspirone, mirtazapine, trazodone, or other drugs that modulate the serotonin system. For individuals who have intermittent or PRN use of such medications, psilocybin sessions will not be conducted until at least 5 half-lives of the agent have elapsed after the last dose.
+* Current use of St. John's Wort or 5-hydroxytryptophan
+* Currently taking psychoactive prescription medication on a regular (e.g., daily) basis
+* Current use of a GLP-1 agonist, unless the participant agrees to refrain from taking it for the two weeks before each psilocybin session
+* Current or lifetime history of schizophrenia, other psychotic disorders, or bipolar I or II disorder, or a personal history of a major depressive episode with psychotic features; or a first or second degree relative with schizophrenia, another psychotic disorder, or bipolar I or II disorder
+* Current or recent past (within the past 5 years) history of alcohol or drug dependence (other than caffeine or nicotine) or major depressive episode
+* Current or recent suicidal ideation (within the past month) or behavior (within the past 6 months), as assessed by a response of "yes" to any of questions in the "Suicidal Ideation" or "Suicidal Behavior" on the C-SSRS at the eligibility screen or baseline session
+* Current (past two weeks) self-reported risky alcohol use (\>7 drinks/week for women or \>14 drinks/week for men)
+* Current obsessive-compulsive disorder, dysthymic disorder, panic disorder, dissociative disorder, anorexia nervosa, bulimia nervosa, or borderline personality disorder
+* Has a psychiatric condition judged to be incompatible with establishment of rapport or safe exposure to psilocybin
+* Self-reported use of or positive urine drug screen for amphetamines/methamphetamine, opioids, barbiturates, methadone, cocaine, or PCP at the eligibility screen visit or the psilocybin visit
+* Positive breath alcohol test at the eligibility screen visit or the psilocybin visit (BrAC \> 0.01)
+* Current pregnancy, planned pregnancy in the next 6 months (at phone screen or eligibility screen), positive urine pregnancy test (for participants of childbearing potential) at the eligibility screen or the psilocybin session, or current breastfeeding
+* Unwilling to use a medically-accepted highly effective form of birth control (such as hormonal implants, intrauterine devices (IUDs), hormonal birth control pills, surgical sterility, or other methods deemed highly effective (\<1% failure rate) by the study physician) until after the post-treatment assessment (applies to male participants as well as female participants of childbearing potential)
+* Cardiovascular conditions: coronary artery disease, stroke, angina, uncontrolled hypertension, a clinically significant ECG abnormality (e.g., atrial fibrillation, QTc greater than 450 msec), artificial heart valve, or TIA in the past year
+* Epilepsy with history of seizures
+* Current unstable medical condition (including uncontrolled or poorly controlled hypertension - resting blood pressure greater than 140 (systolic) or 90 (diastolic) mmHg at the eligibility screening will be reviewed by the study physician and participants with stable hypertension will be asked to follow-up with their primary care physician to initiate appropriate hypertensive treatment prior to proceeding)
+* Diabetes (type 1 or 2) with insulin dependence; if taking oral hypoglycemic agent, then no history of hypoglycemia
+* Any other medical condition that may be incompatible with safe exposure to psilocybin
+* Inability to speak English
+* Inability to provide informed consent
+
+Exclusion Criteria, adults with major depressive disorder (Arms 3 and 4):
+
+* Prior exposure to formal mindfulness or meditation training
+* Previous use of psilocybin or other psychedelic drugs (LSD, mescaline, DMT/ayahuasca, 5-methoxy-DMT) on more than 3 occasions in total, any use in a ceremonial or therapeutic context, or any use within the past 5 years
+* More than 10 lifetime uses of MDMA and ketamine combined. More than 5 lifetime uses of either will require referral to a study psychiatrist for a final eligibility determination
+* Unwillingness or inability to complete the clinician-supervised taper and washout of antidepressants and other psychiatric medications the protocol requires to be discontinued, before the baseline assessment. Benzodiazepines and non-benzodiazepine sleep agents may be continued at a stable dose
+* Unwillingness to discontinue St. John's Wort or 5-hydroxytryptophan before enrollment
+* Currently taking, on a regular (e.g., daily) basis, a psychoactive prescription medication other than those the protocol requires to be discontinued or permits to continue
+* Current use of a GLP-1 agonist, unless the participant agrees to refrain from taking it for the two weeks before each psilocybin session
+* Current or lifetime history of schizophrenia, other psychotic disorders, or bipolar I or II disorder, or a personal history of a major depressive episode with psychotic features; or a first or second degree relative with schizophrenia, another psychotic disorder, or bipolar I or II disorder
+* Alcohol or drug dependence (other than caffeine or nicotine), current or within the past 5 years, that is severe or disabling or that, in the study psychiatrist's determination, is not clearly secondary in importance and prominence to the major depressive disorder
+* Active suicidal ideation with intent (C-SSRS ideation levels 4-5), or any suicidal behavior (actual, aborted or interrupted attempt, or preparatory acts), within the past 12 months on the C-SSRS Lifetime and Recent version at the eligibility screening session, or clinical assessment of significant suicidal risk at interview. Ideation without intent (C-SSRS levels 1-3) will not be exclusionary and will be managed under the study's suicidality management plan
+* Current (past two weeks) self-reported risky alcohol use (\>7 drinks/week for women or \>14 drinks/week for men)
+* Current dissociative disorder, anorexia nervosa, bulimia nervosa, or borderline personality disorder
+* Current obsessive-compulsive disorder, generalized anxiety disorder or panic disorder that is severe or disabling, or that in the study psychiatrist's determination is not clearly secondary in importance and prominence to the major depressive disorder. Persistent depressive disorder (dysthymia) will not be exclusionary
+* Has a psychiatric condition judged to be incompatible with establishment of rapport or safe exposure to psilocybin
+* Self-reported use of or positive urine drug screen for amphetamines/methamphetamine (other than a prescribed stimulant disclosed at screening), opioids, barbiturates, methadone, cocaine, or PCP at the eligibility screen visit or the psilocybin visit
+* Positive breath alcohol test at the eligibility screen visit or the psilocybin visit (BrAC \> 0.01)
+* Current pregnancy, planned pregnancy in the next 6 months (at phone screen or eligibility screen), positive urine pregnancy test (for participants of childbearing potential) at the eligibility screen or the psilocybin session, or current breastfeeding
+* Unwilling to use a medically-accepted highly effective form of birth control (such as hormonal implants, intrauterine devices (IUDs), hormonal birth control pills, surgical sterility, or other methods deemed highly effective (\<1% failure rate) by the study physician) until after the post-treatment assessment (applies to male participants as well as female participants of childbearing potential)
+* Cardiovascular conditions: coronary artery disease, stroke, angina, uncontrolled hypertension, a clinically significant ECG abnormality (e.g., atrial fibrillation, QTc greater than 450 msec), artificial heart valve, or TIA in the past year
+* Epilepsy with history of seizures
+* Current unstable medical condition, including uncontrolled or poorly controlled hypertension. A resting blood pressure above 140 systolic or 90 diastolic mmHg at the eligibility screening will be reviewed by the study physician, and the participant may be asked to have treatment initiated by their primary care physician before proceeding
+* Diabetes (type 1 or 2) with insulin dependence; if taking oral hypoglycemic agent, then no history of hypoglycemia
+* Any other medical condition that may be incompatible with safe exposure to psilocybin
+* Inability to speak English
+* Inability to provide informed consent
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07486180
+Performance, Feasibility, and Safety Study For A Novel Endoluminal Robotic System for Colorectal Endoscopic Submucosal Dissection (ESD): First-in-Human Trial
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Patients diagnosed with nonpedunculated early rectal neoplasms \>/= 2 cm in size in the rectum (\>/= 3 cm and \</= 18 cm from the anal verge) that are deemed not feasible for en bloc resection with conventional polypectomy or endoscopic mucosal resection (EMR) as judged by two experienced endoscopists
+* American Society of Anesthesiologists (ASA) grading I-III
+* Informed consent available
+"""
+Exclusion criteria:
+"""
+* Presence of endoscopic signs of massive submucosal invasion (including excavated/depressed morphology, Kudo's pit pattern Type V, or Sano's capillary pattern Type IIIB)
+* Evidence of deep invasion on endorectal ultrasonography
+* Unfavorable histopathologic features on biopsy (mucinous cancer, poor differentiation, or gross submucosal invasion)
+* Patients with other synchronous colorectal neoplasms in addition to the index neoplasm that are indicated for surgical resection
+* Patients with recurrence from previous EMR or ESD
+* Patients with non-correctable coagulopathy
+* Patients with contraindications to general anesthesia
+* Vulnerable population (e.g., mentally disabled, pregnancy.)
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07682792
+A Pilot Study of Golidocitinib, a JAK1 Inhibitor, in Patients With Mycosis Fungoides/Sézary Syndrome and T-Cell Large Granular Lymphocytic Leukemia (GEMSTONE)
+Keyword hit(s): washout
+
+Inclusion criteria:
+"""
+for MF/SS:
+
+* Histologically or cytologically confirmed mycosis fungoides or Sézary syndrome, stages IB to IVB with measurable disease and/or detectable blood involvement based on the Global Response Criteria for CTCL (Olsen et al., 2022).
+* Received at least one prior line of systemic therapy.
+* Requires systemic therapy for their CTCL, in the opinion of the treating physician.
+* At least 18 years of age.
+* ECOG performance status ≤ 2
+* Adequate counts and organ function as defined below:
+
+  * Platelet count \> 75 K/cumm, unless related to lymphoma, in which case platelet count must be \> 50 K/cumm. Platelet transfusion may be utilized to meet inclusion criteria, as long as the platelet count remains at the above threshold without transfusion for 5 days.
+  * Estimated (as calculated by the Cockcroft-Gault method) or measured creatinine clearance ≥ 30 mL/min.
+  * Serum total bilirubin ≤ 1.5 x IULN if no liver involvement, or ≤ 2 x IULN in the presence of Gilbert's syndrome (unconjugated hyperbilirubinemia) or liver involvement.
+  * Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) ≤ 2.5 x IULN, or ≤ 5 x IULN if documented hepatic involvement with lymphoma.
+* Able to swallow pills.
+* The effects of golidocitinib on the developing human fetus are unknown. For this reason, women of childbearing potential and men must agree to use highly effective methods of contraception for the duration of study participation and for 3 months after the last dose of golidocitinib for female patients and female partners of male patients, or for 6 months after the last dose of golidocitinib for male patients and male partners of female patients. Should a woman become pregnant or suspect she is pregnant or a male patient suspect he has impregnated another while participating in this study, s/he must inform the treating physician immediately.
+* Ability to understand and willingness to sign an IRB approved written informed consent document. Legally authorized representatives may sign and give informed consent on behalf of study participants.
+
+Inclusion Criteria for LGLL
+
+* Diagnosis of T-LGLL defined as: CD3+CD8+ cell population \> 650/mm3 or CD3+CD8+CD57+ population \> 500/mm3 and the presence of a clonal T-cell receptor (within 1 month of diagnosis).
+
+Note: patients with MDS-like T-LGLL may be included with PI approval even if CD3+CD8+ cell population is \< 650/mm3, though +TCR is required. Natural-Killer (NK) LGL is also permitted, provided there is a clonal NK-cell population noted with \> 500 cells/mm3.
+
+* Had at least one line of systemic therapy for T-LGLL.
+* Require treatment for T-LGLL, as defined by meeting one or more of the below criteria:
+
+  * Symptomatic anemia with hemoglobin \< 10 g/dL
+  * Transfusion-dependent anemia
+  * Neutropenia with absolute neutrophil count (ANC) \< 0.5 K/cumm
+  * Neutropenia with ANC \< 1.5 K/cumm with recurrent infections
+* At least 18 years of age.
+* ECOG performance status ≤ 2
+* Adequate counts and organ function as defined below:
+
+  * Platelet count \> 50 K/cumm. Platelet transfusion may be utilized to meet inclusion criteria, as long as the platelet count remains \> 50 K/cumm within 5 days of last transfusion.
+  * Estimated (as calculated by the Cockcroft-Gault method) or measured creatinine clearance ≥ 30 mL/min.
+  * Serum total bilirubin ≤ 1.5 x IULN if no liver involvement, or ≤ 2 x IULN in the presence of Gilbert's syndrome (unconjugated hyperbilirubinemia) or liver involvement.
+  * Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) ≤ 2.5 x IULN, or ≤ 5 x IULN if documented hepatic involvement with T-LGLL.
+* Patients with treated brain metastases are eligible if follow-up brain imaging after CNS-directed therapy shows no evidence of progression.
+* Able to swallow pills.
+* The effects of golidocitinib on the developing human fetus are unknown. For this reason, women of childbearing potential and men must agree to use highly effective methods of contraception for the duration of study participation and for 3 months after the last dose of golidocitinib for female patients and female partners of male patients, or for 6 months after the last dose of golidocitinib for male patients and male partners of female patients. Should a woman become pregnant or suspect she is pregnant or a male patient suspect he has impregnated another while participating in this study, s/he must inform the treating physician immediately.
+* Ability to understand and willingness to sign an IRB approved written informed consent document. Legally authorized representatives may sign and give informed consent on behalf of study participants.
+
+Exclusion Criteria for MF/SS:
+
+* Active CNS lymphoma.
+* A history of other malignancy, with the exception of prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.
+* Currently receiving any other investigational agents.
+* Concomitant use of another systemic therapy for MF/SS. Patients must have the following minimum washout from previous treatments:
+
+  * At least 8 weeks for low-dose (12 Gy or less) total skin electron beam therapy (TSEBT).
+  * At least 4 weeks for systemic cytotoxic anticancer agents or for tumor-targeting monoclonal antibodies (mAbs), with the exception of alemtuzumab, for which the washout is at least 16 weeks.
+  * At least 2 weeks or 5 half-lives (whichever is shorter) for systemic retinoids, interferons, vorinostat, romidepsin, and denileukin diftitox, or anticancer investigational agents that are not defined as immunotherapy.
+  * At least 1 week for topical retinoids, nitrogen mustard, or imiquimod.
+* Receipt of medications or herbal supplements known to be strong inhibitors of CYP3A4 within the following time frames prior to the first dose of golidocitinib:
+
+  * 7 days for Ketoconazole, itraconazole, indinavir, saquinovir, nelfinavir, atazanavir, amprenavir, fosamprenavir, troleandomycin, telithromycin, fluconazole, nefazodone, cimetidine, aprepitant, miconazole, fluvoxamine
+  * 14 days for Erythromycin, clarithromycin, verapamil, ritonavir, diltiazem
+  * 6 weeks for amiodarone
+* Receipt of medications known to prolong the QT interval within the following time frames:
+
+  * 2 days for clarithromycin, droperidol, erythromycin, procainamide
+  * 14 days for Cisapride, disopyramide, dofetilide, domperidone, ibutilide, quinidine, sotalol, sparfloxacin, thioridazine
+  * 4 weeks for levomethadyl, methadone, pimozide
+  * 6 weeks for arsenic trioxide
+  * 8 weeks for pentamidine
+  * 52 weeks for chloroquine
+* Gastrointestinal disorders, or any other condition that may significantly interfere with absorption of the study medication by the investigator's assessment.
+* Uncontrolled active infection requiring IV antibiotic, antiviral, or antifungal medications within 14 days before the first dose of study drug. Infections (e.g., urinary tract infection) controlled on concurrent antimicrobial agents and antimicrobial prophylaxis per institutional guidelines are acceptable.
+* Current known active or chronic infection with HIV, hepatitis B, or hepatitis C. All patients will require serologic testing to be performed within 6 months prior to C1D1.
+
+  * Patients with chronic HBV are defined as patients with positive hepatitis B serology: Patients with a negative HBsAg and a positive HBcAb require an undetectable/negative hepatitis B DNA test (e.g. polymerase chain reaction \[PCR\] test) to be enrolled and will require prophylactic antiviral treatment initiated prior to the first dose of study drug, and continued until approximately 6 to 12 months after completion of study drug(s).
+  * Patients with chronic HCV infection are defined as patients with a positive hepatitis C antibody (anti-HCV) test:
+  * Patients with a positive anti-HCV antibody test require a quantitative HCV RNA viral load test (e.g., polymerase chain reaction \[PCR\] test) to determine eligibility. Patients with a positive anti-HCV antibody and a detectable/positive HCV RNA (i.e., active chronic HCV infection) are not eligible.
+  * Patients with a positive anti-HCV antibody and an undetectable/negative HCV RNA (i.e., prior resolved infection or previously treated and cured HCV) are eligible for enrollment without antiviral treatment.
+* Unstable or severe uncontrolled medical condition or any important medical or psychiatric illness or abnormal laboratory finding that would, in the investigator's judgment, increase the risk to the patient associated with his/her participation in this study.
+* QTcF ≥ 480 msec.
+* Pregnant and/or breastfeeding.
+* Concurrent immune-suppressive therapy exceeding prednisone 20 mg equivalent.
+
+Exclusion Criteria for LGLL
+
+* Active CNS involvement with T-LGLL.
+* A history of other malignancy with the exception of prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.
+* Currently receiving any other investigational agents, or receipt of another systemic therapy for T-LGLL within 14 days or 5 half-lives of the first dose of golidocitinib, whichever is shorter.
+* Receipt of medications or herbal supplements known to be strong inhibitors or inducers of CYP3A4 within the following time frames prior to the first dose of golidocitinib:
+
+  * 7 days for Ketoconazole, itraconazole, indinavir, saquinovir, nelfinavir, atazanavir, amprenavir, fosamprenavir, troleandomycin, telithromycin, fluconazole, nefazodone, cimetidine, aprepitant, miconazole, fluvoxamine
+  * 14 days for Erythromycin, clarithromycin, verapamil, ritonavir, diltiazem
+  * 6 weeks for amiodarone
+* Receipt of medications known to prolong the QT interval within the following time frames:
+
+  * 2 days for clarithromycin, droperidol, erythromycin, procainamide
+  * 14 days for Cisapride, disopyramide, dofetilide, domperidone, ibutilide, quinidine, sotalol, sparfloxacin, thioridazine
+  * 4 weeks for levomethadyl, methadone, pimozide
+  * 6 weeks for arsenic trioxide
+  * 8 weeks for pentamidine
+  * 52 weeks for chloroquine
+* Gastrointestinal disorders, or any other condition that may significantly interfere with absorption of the study medication by the investigator's assessment.
+* Uncontrolled active infection requiring IV antibiotic, antiviral, or antifungal medications within 14 days before the first dose of study drug. Infections (e.g., urinary tract infection) controlled on concurrent antimicrobial agents and antimicrobial prophylaxis per institutional guidelines are acceptable.
+* Current known active or chronic infection with HIV, hepatitis B, or hepatitis C. All patients will require serologic testing to be performed within 6 months prior to C1D1.
+
+  * Patients with chronic HBV are defined as patients with positive hepatitis B serology: Patients with a negative HBsAg and a positive HBcAb require an undetectable/negative hepatitis B DNA test (e.g. polymerase chain reaction \[PCR\] test) to be enrolled and will require prophylactic antiviral treatment initiated prior to the first dose of study drug, and continued until approximately 6 to 12 months after completion of study drug(s).
+  * Patients with chronic HCV infection are defined as patients with a positive hepatitis C antibody (anti-HCV) test: Patients with a positive anti-HCV antibody test require a quantitative HCV RNA viral load test (e.g., polymerase chain reaction \[PCR\] test) to determine eligibility. Patients with a positive anti-HCV antibody and a detectable/positive HCV RNA (i.e., active chronic HCV infection) are not eligible. AND Patients with a positive anti-HCV antibody and an undetectable/negative HCV RNA (i.e., prior resolved infection or previously treated and cured HCV) are eligible for enrollment without antiviral treatment.
+* Unstable or severe uncontrolled medical condition or any important medical or psychiatric illness or abnormal laboratory finding that would, in the investigator's judgment, increase the risk to the patient associated with his/her participation in this study.
+* QTcF ≥ 480 msec.
+* Pregnant and/or breastfeeding.
+"""
+Exclusion criteria:
+"""
+for MF/SS:
+
+* Active CNS lymphoma.
+* A history of other malignancy, with the exception of prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.
+* Currently receiving any other investigational agents.
+* Concomitant use of another systemic therapy for MF/SS. Patients must have the following minimum washout from previous treatments:
+
+  * At least 8 weeks for low-dose (12 Gy or less) total skin electron beam therapy (TSEBT).
+  * At least 4 weeks for systemic cytotoxic anticancer agents or for tumor-targeting monoclonal antibodies (mAbs), with the exception of alemtuzumab, for which the washout is at least 16 weeks.
+  * At least 2 weeks or 5 half-lives (whichever is shorter) for systemic retinoids, interferons, vorinostat, romidepsin, and denileukin diftitox, or anticancer investigational agents that are not defined as immunotherapy.
+  * At least 1 week for topical retinoids, nitrogen mustard, or imiquimod.
+* Receipt of medications or herbal supplements known to be strong inhibitors of CYP3A4 within the following time frames prior to the first dose of golidocitinib:
+
+  * 7 days for Ketoconazole, itraconazole, indinavir, saquinovir, nelfinavir, atazanavir, amprenavir, fosamprenavir, troleandomycin, telithromycin, fluconazole, nefazodone, cimetidine, aprepitant, miconazole, fluvoxamine
+  * 14 days for Erythromycin, clarithromycin, verapamil, ritonavir, diltiazem
+  * 6 weeks for amiodarone
+* Receipt of medications known to prolong the QT interval within the following time frames:
+
+  * 2 days for clarithromycin, droperidol, erythromycin, procainamide
+  * 14 days for Cisapride, disopyramide, dofetilide, domperidone, ibutilide, quinidine, sotalol, sparfloxacin, thioridazine
+  * 4 weeks for levomethadyl, methadone, pimozide
+  * 6 weeks for arsenic trioxide
+  * 8 weeks for pentamidine
+  * 52 weeks for chloroquine
+* Gastrointestinal disorders, or any other condition that may significantly interfere with absorption of the study medication by the investigator's assessment.
+* Uncontrolled active infection requiring IV antibiotic, antiviral, or antifungal medications within 14 days before the first dose of study drug. Infections (e.g., urinary tract infection) controlled on concurrent antimicrobial agents and antimicrobial prophylaxis per institutional guidelines are acceptable.
+* Current known active or chronic infection with HIV, hepatitis B, or hepatitis C. All patients will require serologic testing to be performed within 6 months prior to C1D1.
+
+  * Patients with chronic HBV are defined as patients with positive hepatitis B serology: Patients with a negative HBsAg and a positive HBcAb require an undetectable/negative hepatitis B DNA test (e.g. polymerase chain reaction \[PCR\] test) to be enrolled and will require prophylactic antiviral treatment initiated prior to the first dose of study drug, and continued until approximately 6 to 12 months after completion of study drug(s).
+  * Patients with chronic HCV infection are defined as patients with a positive hepatitis C antibody (anti-HCV) test:
+  * Patients with a positive anti-HCV antibody test require a quantitative HCV RNA viral load test (e.g., polymerase chain reaction \[PCR\] test) to determine eligibility. Patients with a positive anti-HCV antibody and a detectable/positive HCV RNA (i.e., active chronic HCV infection) are not eligible.
+  * Patients with a positive anti-HCV antibody and an undetectable/negative HCV RNA (i.e., prior resolved infection or previously treated and cured HCV) are eligible for enrollment without antiviral treatment.
+* Unstable or severe uncontrolled medical condition or any important medical or psychiatric illness or abnormal laboratory finding that would, in the investigator's judgment, increase the risk to the patient associated with his/her participation in this study.
+* QTcF ≥ 480 msec.
+* Pregnant and/or breastfeeding.
+* Concurrent immune-suppressive therapy exceeding prednisone 20 mg equivalent.
+
+Exclusion Criteria for LGLL
+
+* Active CNS involvement with T-LGLL.
+* A history of other malignancy with the exception of prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.
+* Currently receiving any other investigational agents, or receipt of another systemic therapy for T-LGLL within 14 days or 5 half-lives of the first dose of golidocitinib, whichever is shorter.
+* Receipt of medications or herbal supplements known to be strong inhibitors or inducers of CYP3A4 within the following time frames prior to the first dose of golidocitinib:
+
+  * 7 days for Ketoconazole, itraconazole, indinavir, saquinovir, nelfinavir, atazanavir, amprenavir, fosamprenavir, troleandomycin, telithromycin, fluconazole, nefazodone, cimetidine, aprepitant, miconazole, fluvoxamine
+  * 14 days for Erythromycin, clarithromycin, verapamil, ritonavir, diltiazem
+  * 6 weeks for amiodarone
+* Receipt of medications known to prolong the QT interval within the following time frames:
+
+  * 2 days for clarithromycin, droperidol, erythromycin, procainamide
+  * 14 days for Cisapride, disopyramide, dofetilide, domperidone, ibutilide, quinidine, sotalol, sparfloxacin, thioridazine
+  * 4 weeks for levomethadyl, methadone, pimozide
+  * 6 weeks for arsenic trioxide
+  * 8 weeks for pentamidine
+  * 52 weeks for chloroquine
+* Gastrointestinal disorders, or any other condition that may significantly interfere with absorption of the study medication by the investigator's assessment.
+* Uncontrolled active infection requiring IV antibiotic, antiviral, or antifungal medications within 14 days before the first dose of study drug. Infections (e.g., urinary tract infection) controlled on concurrent antimicrobial agents and antimicrobial prophylaxis per institutional guidelines are acceptable.
+* Current known active or chronic infection with HIV, hepatitis B, or hepatitis C. All patients will require serologic testing to be performed within 6 months prior to C1D1.
+
+  * Patients with chronic HBV are defined as patients with positive hepatitis B serology: Patients with a negative HBsAg and a positive HBcAb require an undetectable/negative hepatitis B DNA test (e.g. polymerase chain reaction \[PCR\] test) to be enrolled and will require prophylactic antiviral treatment initiated prior to the first dose of study drug, and continued until approximately 6 to 12 months after completion of study drug(s).
+  * Patients with chronic HCV infection are defined as patients with a positive hepatitis C antibody (anti-HCV) test: Patients with a positive anti-HCV antibody test require a quantitative HCV RNA viral load test (e.g., polymerase chain reaction \[PCR\] test) to determine eligibility. Patients with a positive anti-HCV antibody and a detectable/positive HCV RNA (i.e., active chronic HCV infection) are not eligible. AND Patients with a positive anti-HCV antibody and an undetectable/negative HCV RNA (i.e., prior resolved infection or previously treated and cured HCV) are eligible for enrollment without antiviral treatment.
+* Unstable or severe uncontrolled medical condition or any important medical or psychiatric illness or abnormal laboratory finding that would, in the investigator's judgment, increase the risk to the patient associated with his/her participation in this study.
+* QTcF ≥ 480 msec.
+* Pregnant and/or breastfeeding.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07786922
+An Open-label, Single-arm, Multicenter Phase 2/3 Clinical Trial Evaluating Avatrombopag in Adult Patients With Aplastic Anemia (AA) Refractory to or Ineligible for Immunosuppressive Therapy or With Relapsed AA After Immunosuppressive Therapy
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+Primary Investigation Phase (Core Phase)
+
+1. Patients must be able to provide informed consent.
+2. Age ≥18.
+3. Diagnosis of aplastic anemia confirmed by peripheral blood and bone-marrow aspirate/biopsy.
+4. Refractory to or relapsed after at least one course of immunosuppressive therapy including horse or rabbit anti-thymocyte globulin (ATG); or ineligible for ATG treatment and refractory to or relapsed after CyA.
+5. Thrombocytopenia defined as a platelet count of ≤ 30 × 109/L.
+6. An Eastern Cooperative Oncology Group (ECOG) performance status (PS) score (refer to Appendix D) of 0 to 2 at screening.
+7. Women of childbearing potential must have a negative pregnancy test at screening and baseline.
+8. Patients who agree to use an effective method of contraception, as defined in Section 6.4.4, from the time of informed consent until 30 days after the final dose of avatrombopag.
+
+Extension Phase
+
+1\. No significant safety or tolerability concerns with the trial participant's participation in the Primary Investigation Phase (Core Phase) as determined by the Investigator.
+"""
+Exclusion criteria:
+"""
+Primary Investigation Phase (Core Phase)
+
+1. Patients with bone marrow fibrosis MF-2 or MF-3 at screening, graded according to the WHO/European Consensus Reticulin Fibrosis Grading System (MF-0 to MF-3; Appendix E) documented on a bone marrow aspirate/biopsy obtained during screening.
+2. Patients with \>2% bone marrow blasts documented on a bone marrow aspirate/biopsy obtained during screening.
+3. Patients with MDS-defining cytogenetic abnormalities per WHO 2022 (5th Edition), including -7/del(7q), -5/del(5q), complex (≥3) or monosomal karyotype, 3q26/EVI1 rearrangements, and other recognized MDS/AML-defining lesions, or with unequivocal dysplasia/blast excess; isolated +8, -Y, del(20q), or small (\<10%) non-dysplastic clones are eligible with enhanced surveillance.
+4. Patients with a history of cirrhosis, portal hypertension, or chronic active hepatitis.
+5. Patients with clinically significant cardiac disease (class III or IV of the New York Heart Association classification); unstable angina pectoris; myocardial infarction within 6 months before enrollment; cardiac disease accompanied by angioplasty or stenting within 6 months before enrollment; or clinically significant cardiac arrhythmias, including history of torsades de pointes; uncontrollable hypertension.
+6. Patients with known diagnosis or clinical suspicion of inherited bone marrow failure syndrome, including but not limited to Fanconi Anaemia.
+7. Patients with thrombocytopenia due to any other causes (e.g., myelodysplastic syndrome \[MDS\], idiopathic thrombocytopenic purpura, human immunodeficiency virus \[HIV\], hepatitis C virus \[HCV\], systemic lupus erythematosus \[SLE\], or cirrhosis).
+8. Patients with concurrent occurrence of hemolytic predominant paroxysmal nocturnal haemoglobinuria (PNH). Hemolytic predominant is defined as lactate dehydrogenase \>1.5 times the upper limit of the laboratory normal range.
+9. Patients with a clinically significant PNH clone size, defined as a granulocyte or monocyte PNH clone ≥50% or any clone size considered by the Investigator to confer increased thrombosis risk (e.g., rapid expansion or laboratory evidence of active hemolysis).
+10. Patients with PNH being treated with a complement-inhibiting therapy, including C5 inhibitors, C3 inhibitors, or proximal complement pathway inhibitors.
+11. Patients with a history of malignant disease within the past 5 years, or with concurrent malignant disease or receiving cytotoxic chemotherapy for a reason other than AA treatment (except for basal cell carcinoma or squamous cell carcinoma of the skin, or in situ carcinoma of the cervix).
+12. Patients with medical history of thromboembolism within 6 months or current use of anticoagulants. Patients with antiphospholipid antibody syndrome.
+13. Pregnant or breastfeeding women, and women of childbearing potential who are unwilling or unable to use effective contraception as defined in Section 6.4.4, or who have a positive pregnancy test at screening or baseline.
+14. Patients with known allergy to avatrombopag or any of its excipients.
+15. Patients with creatinine clearance ≤30 mL/min calculated using the Cockroft and Gault formula.
+16. Patients receiving any medication or treatment for AA, including the following before avatrombopag treatment initiation:
+
+    * Use of ATG (either horse or rabbit) within 90 days of Day 1/Baseline.
+    * Use of CyA or anabolic steroid within 6 weeks of Day 1/Baseline. However, patients who have been receiving CyA or anabolic steroid at least 8 weeks before Day 1/Baseline may be enrolled if the blood cell count is stable at screening and the dosage regimen is maintained stable for 6 weeks prior to the initiation of avatrombopag treatment and during the trial treatment.
+    * Any prior hematopoietic stem cell transplantation
+17. Patients with a history of use of polyethylene glycol-conjugated recombinant human megakaryocyte growth and development factor, recombinant human TPO, or romiplostim.
+18. Patients received eltrombopag within 7 days of Day 1/Baseline.
+19. Patients received treatment with another investigational drug within 30 days or 5 half-lives (whichever is longer) before Day 1/Baseline.
+20. Any clinically relevant abnormality which makes the patient unsuitable for participation in the trial, in the opinion of the Investigator.
+21. Patients who are considered unable or unwilling to comply with the trial protocol requirements, as determined by the Investigator.
+
+Extension Phase
+
+1. Patients for whom participation in the Extension Phase is considered inappropriate, based on the Investigator's judgment.
+2. Patients considered unable or unwilling to comply with the trial protocol requirements, as determined by the Investigator.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07815704
+Targeting Immune Modulation in High Grade Serous Carcinoma: Combined Effects of Chemotherapy and Atorvastatin
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Be a patient with ovarian cancer aged 18-89
+* Diagnosed via tissue biopsy not ascites
+* For persons of reproductive potential, use of highly effective method(s) of contraception.
+* Patients with primary Stage III/IV high-grade serous ovarian/fallopian tube/primary peritoneal cancer not amenable to upfront cytoreductive surgery.
+* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0, 1 or 2.
+* Absolute Neutrophil Count 1500 cells/mL
+* Platelet count \> 100,000 mL.
+* Hemoglobin 9.0 g/dL
+* Serum albumin ³ 2.5 g/dL.
+* Total bilirubin ≤ 1.5 x upper limit of normal (ULN).
+* aspartate aminotransferase (AST )and alanine aminotransferase (ALT) ≤ 3.0 x ULN.
+* Serum creatinine ≤ 1.5x ULN
+"""
+Exclusion criteria:
+"""
+* Inability to comply with study and follow-up procedures.
+* Significant cardiovascular disease, such as New York Heart Association cardiac disease (class II or greater), myocardial infarction within the past 3 months, unstable arrhythmia, or unstable angina.
+* Known clinically significant liver disease defined as AST and ALT \> 3.0 x ULN and/or total bilirubin ≥ 1.5 x ULN, or documented history of active viral, alcoholic, or other hepatitis, cirrhosis, and inherited liver disease.
+* Participation in investigational clinical trial within last 30 days.
+* Medical history of untreated HIV infection. Patients with medical history of HIV infection are eligible provided they meet following criteria
+
+  * Are stable on antiretroviral therapy for ≥4 weeks before randomization
+  * Agree to adhere to antiretroviral therapy per World Health Organization (WHO) guidelines
+  * Have no documented multi-drug resistance that would prevent effective antiretroviral therapy
+  * Have a viral load of \<400 copies per mL at screening
+  * Have CD4+ T cell count at ≥ 350 cells per μL
+  * Have no history of acquired immunodeficiency syndrome (AIDS) -defining opportunistic infection ≤ 12 months before randomization.
+* Inability to provide informed consent.
+* Known central nervous system (CNS) malignancy or CNS metastases.
+* Patients with previous malignancy within the past 2 years from cycle 1, day 1, except those with negligible risk of metastasis or death, such as adequately controlled basal cell carcinoma or squamous cell carcinoma of the skin or carcinoma in situ of the breast.
+* History of stroke or transient ischemic attack (TIA) within 3 months prior to cycle 1 day 1(C1D1).
+* Patients with prognosis for survival less than 6 months.
+* Patients deemed otherwise clinically unfit for clinical trial per Investigator's discretion.
+* Patients with duodenal stent or other gastrointestinal (GI) disorder/defect that would interfere with absorption of oral medication.
+
+  o Includes patients unable to swallow orally administered medication and patients with GI disorders likely to interfere with absorption of the study medication
+* Female patients who maintain fertility potential and refuse to comply to use contraception and be followed for pregnancy by pregnancy testing.
+* Patients who are currently pregnant or lactating.
+* Prior or current statin use that would prohibit randomization into SOC arm.
+* Planned treatment with bevacizumab in the primary treatment setting.
+* Diagnosis based on ascites assessment only and not a tissue biopsy.
+* Patients deemed otherwise clinically unfit for clinical trial per investigators discretion
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07920380
+Effects of "Family Resilience And Mind-body Enhancement" (FRAME) - a Mind-body Intervention for Parents With Autistic Children: A Randomised Controlled Trial
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+Participants are eligible if they:
+
+* identify as the primary caregiver of at least one child aged 6-12 with an ASD diagnosis from a psychologist, pediatrician, or psychiatrist;
+* currently cohabit with the child;
+* provide informed consent to participate; and
+* understand and can communicate in Cantonese Chinese
+"""
+Exclusion criteria:
+"""
+Individuals will be excluded if they
+
+* have significant medical condition(s) rendering them incapable of participating in the study; or
+* are currently receiving other therapist-led psychological intervention(s).
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07966153
+Prospective, Real-world Cohort Study to Evaluate the Effectiveness and Safety of Filgotinib for the Treatment of Patients With Axial Spondyloarthritis, With a Focus on Early and Long-term Impact on Pain and Disease Activity in Routine Clinical Practice
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* • Patients must meet one of the following indication-specific criteria:
+
+  1. Non-radiographic axial spondyloarthritis (nr-axSpA): active non-radiographic axial spondyloarthritis in adult patients with objective signs of inflammation as indicated by elevated C-reactive protein (CRP) and/or magnetic resonance imaging (MRI), who have responded inadequately to nonsteroidal anti-inflammatory drugs (NSAIDs).
+  2. Ankylosing spondylitis (AS, radiographic axial spondyloarthritis \[r-axSpA\]): active ankylosing spondylitis (radiographic axial spondyloarthritis) in adult patients who have responded inadequately to conventional therapy.
+
+For nr-axSpA, the required objective signs of inflammation must be available from routine clinical care; no study-specific CRP measurement or MRI is mandated.
+
+* Independent treatment decision: The treating physician has decided to initiate filgotinib in accordance with the local product label and applicable reimbursement rules, independently of and prior to any consideration of the patient's participation in this study.
+* Ability and willingness to provide patient-reported data: In the opinion of the investigator, the patient is able and willing to complete the required ePRO assessments using an electronic device (smartphone/tablet/computer), with reasonable support if needed (e.g., assistance by site staff or a caregiver), and to comply with planned visits and assessments.
+* Written informed consent prior to any study-specific data collection.
+"""
+Exclusion criteria:
+"""
+* • Current participation in an interventional clinical trial (e.g., randomized or blinded study, or a trial with protocol-mandated investigational procedures beyond routine care). Participation in other non-interventional studies or disease registries is permitted provided it does not interfere with the objectives, data quality, or conduct of the present study.
+
+  * Prior treatment with filgotinib (at any time prior to the index date/filgotinib initiation for this study).
+  * Concomitant treatment for axSpA with other approved advanced therapies (e.g., bDMARDs or tsDMARDs).
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07992855
+Odour Familiarity and Identification in Children - Study 1: Questionnaire-Based Assessment of Odour-Object Familiarity in Children Aged 3-11 Years
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+Child aged 3-11 years. Parent or caregiver able to read and understand Danish. Parent or caregiver completes the parent part of the questionnaire, which constitutes informed consent.
+"""
+Exclusion criteria:
+"""
+
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07999134
+A Single-arm, Multicenter, Phase III Study to Evaluate the Efficacy, Safety, and Pharmacokinetic of Telitacicept Injection in Pediatric Patients of 5 to <18 Years of Age With Primary Immunoglobulin A Nephropathy (IgAN).
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* 1.The informed consent form must be freely given by the patient and/or the patient's legally acceptable representative (oral informed consent for patients aged 5 to \<8 years, written informed consent form for patients aged 8 to \<18 years, all patient's legally acceptable representative must sign the informed consent form).
+
+  2\. The patient must be ≥ 5 and \< 18 years old at the time of signing the informed consent or assent.Male or female.
+
+  3\. Established diagnosis of primary IgAN diagnosis based on kidney biopsy. 4. During the screening period, UPCR ≥ 1.0 g/g in at least two of three morning urine samples .
+
+  5\. During the screening period, the eGFR ≥ 45 mL/min/1.73 m² calculated by Bedside Schwartz Formula.
+
+  6\. The patient must have been receiving stable-dose RAS inhibitor (ACEI or ARB) for ≥ 4 weeks prior to screening.
+"""
+Exclusion criteria:
+"""
+* 1\. Body weight \<15 kg at screening. 2. Secondary IgAN, including but not limited to cases secondary to SLE, liver cirrhosis, celiac disease, etc.
+
+  3\. At screening, a clinical diagnosis of IgAV is made based on typical palpable cutaneous purpura, with or without arthralgia and abdominal pain.
+
+  4\. Presence of other clinically significant renal diseases. 5.Rapidly progressive glomerulonephritis, or acute kidney injury requiring dialysis therapy within the preceding 6 months.
+
+  6.Renal biopsy Oxford Pathology Classification - MEST-C score ≥ T2 or C2; 7. Serum albumin \<30 g/L at screening. 8. IgG \<4.0 g/L at screening. 9. ALT or AST\> 3× ULN or total bilirubin \> 2× ULN at screening. 10. Transplanted patients (including those who have undergone solid organ or bone marrow transplantation) or those scheduled to undergo transplantation during the trial.
+
+  11\. Patients who have undergone splenectomy or have a functional absence of the spleen.
+
+  12\. Patients who expect to perform elective urological surgery that may affect renal function within the trial period; 13. Patients with blood pressure\> the 95th percentile for age, sex, and height; 14. Patients with poorly controlled type 1 or type 2 diabetes mellitus (HbA1c\> 8.5%); 15. Patients who have received biologic therapy for IgAN within 24 weeks prior to baseline, including but not limited to Rituximab.
+
+  16\. Patients who have received traditional Chinese medicine or Chinese patent medicine with systemic immunosuppressive effects for IgAN within 12 weeks prior to baseline, including but not limited to Tripterygium wilfordii or preparations containing Tripterygium wilfordii; 17.Received systemic immunosuppressants (e.g., glucocorticoids, cyclophosphamide, thymosin, cyclosporine, imilastine, or mycophenolate mofetil) or budesonide enteric capsules for IgAN within 12 weeks prior to baseline.
+
+  18.Received a complement inhibitor within 30 days or within 5 half-lives (whichever is longer) prior to baseline.
+
+  19\. Received SGLT2i, DEARA, MRA, or ERA within 4 weeks prior to baseline 20.Congenital immunodeficiency. 21. History of recurrent infections of unknown etiology. 22. Presence of active bacterial, fungal, or viral infection within 14 days prior to baseline.
+
+  23\. Patients with syphilis infection. 24. Patients with active tuberculosis. 25.HBsAg positivity or HBcAb positivity. 26. HCV patients; 27. History of HIV infection; 28. Patients with a history of malignant tumor within 5 years prior to screening, the non-melanoma skin cancer or cervical carcinoma in situ that have been treated and there is no evidence of recurrence may not be excluded.
+
+  29.History of hypersensitivity reactions to human-derived biological products; 30. Current enrollment or past participation in any other clinical study in which an investigational intervention (eg, drug, vaccine, invasive device) was administered within 5 half-lives (if known) days at the time of signing this informed consent form in this study.
+
+  31\. Received a live vaccine within 4 weeks prior to baseline. 32. History of drug or alcohol abuse/dependence within 52 weeks prior to baseline.
+
+  33.The investigator determines that the patient has any serious comorbidities that may preclude participation in this study; 34. Women who are currently pregnant or breastfeeding, or patients who plan to conceive during the study.
+
+  35\. Any other circumstances in which the investigator deems the patient unsuitable for participation in this study.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07999329
+Crafting Optimized Teaching Strategies for Caregivers Online to Maximize Autistic Children's Language Learning (COCOA)
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* Caregiver-child dyad resides in the United States of America (USA)
+* Child is between the age of 2.0 and 6.0 years of age who has a medical diagnosis of autism, a positive screening assessment, or caregiver who is willing to complete a screening assessment
+* Primary caregiver is comfortable participating in the English language
+"""
+Exclusion criteria:
+"""
+* Primary caregiver and child reside outside of the USA
+* Child is below the age of 2.0 years or above the age of 6.0 years
+* For a child without a medical diagnosis of autism, the screening assessment conducted by the research team is not positive or the child does not meet the criteria for autism on the Autism Diagnostic Interview- Revised.
+* Primary caregiver is not comfortable participating in English
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07999407
+Assessment of the Impact of Real-World Use of Circulating Tumor DNA in the Management of Patients With Colorectal Adenocarcinoma
+Keyword hit(s): biopsy
+
+Inclusion criteria:
+"""
+* Histologically confirmed colorectal cancer or suspected colorectal cancer if a biopsy is not possible
+* ctDNA testing performed as part of routine care during the enrollment period or within the 3 years prior
+* Age ≥ 18 years
+* For the subgroup of patients included in the additional analysis regarding reintroduction or rechallenge: Reintroduction (no history of disease progression) or rechallenge (history of disease progression) of anti-EGFR therapy following the ctDNA assay
+"""
+Exclusion criteria:
+"""
+Technical issue rendering the results of the ctDNA assay uninterpretable
+
+* ctDNA assay performed as part of a clinical trial
+* Patient's objection to the collection of their data for the study
+* For the subgroup of patients eligible for the additional analysis as part of reintroduction or rechallenge:
+* tcDNA result indicating an anti-EGFR resistance mutation (RAS, NRAS, BRAF, other)
+* Disease not measurable according to RECIST v1.1 criteria
+* Previous tcDNA testing for the patient as part of reintroduction or rechallenge
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT07999680
+Assessment of the Care Complexity of Hospitalized Pediatric Patients: An Italian Multicenter Study.
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+* Patients aged under 18 years.
+* Hospitalized in an ordinary inpatient setting.
+* Written informed consent provided by the parents or legal guardians and assent from the patient, where applicable.
+"""
+Exclusion criteria:
+"""
+* Patients aged 18 years or older.
+* Patients not admitted to an ordinary inpatient setting.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT08000369
+A Prevention-Focused Behavioral Sleep Intervention for Preschoolers Via Their Parents
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* Parents or primary caregiver 18 years of age or older
+* Had a child 2-4 years of age
+* Child's 24-hour sleep duration did not meet established recommendations based on child age
+* English speaking
+* Computer or phone access for video calls
+"""
+Exclusion criteria:
+"""
+* Parent had a medical condition that impairs their ability to participate
+* Child had a reported sleep disorder, medical condition, or developmental disorder that significantly impacts their sleep
+* Child took medication that significantly impacts their sleep
+* Child or parent were involved in other research studies or enrolled in other sleep support programs that would interfere with this intervention
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT08000655
+A Phase 3, Multicenter, Randomized, Parallel Study of XP-8121 and Synthroid for the Treatment of Primary Hyperthyroidism (Cornerstone)
+Keyword hit(s): inpatient
+
+Inclusion criteria:
+"""
+* Provide written informed consent/assent (as applicable) and willingness to comply with all required study procedures.
+* Male or female at least 18 years of age at Screening or male or female 13 to 17 years of age at Screening for whom puberty is complete (required medical assessment/documentation that participant has reached Tanner Stage 5; Marshall and Tanner, 1969; Marshall and Tanner, 1970).
+* Diagnosis of primary hypothyroidism and have been on a stable dose of oral levothyroxine monotherapy for at least 3 months prior to Screening.
+* TSH within the central laboratory reference range (0.270 - 4.20 μIU/mL) at Screening.
+* Free T4 within the central laboratory reference range (0.90 - 1.70 ng/dL) at Screening.
+* For adult participants: Average duplicate blood pressure (BP) reading for systolic BP between 90 and 150 mmHg and diastolic BP between 40 and 90 mmHg at Screening. OR For pediatric participants: Average duplicate BP reading for systolic BP between 90 and 120 mmHg and diastolic BP between 60 and 80 mmHg at Screening.
+* For adult participants: Average duplicate resting heart rate/pulse between 40 and 100 bpm and no suspicion of pathological bradycardia at Screening. OR For pediatric participants: Average duplicate resting heart rate/pulse between 60 and 100 bpm and no suspicion of pathological bradycardia at Screening.
+* Male at birth OR Woman of Non-Childbearing Potential (WONCBP) OR Women of Childbearing Potential (WOCBP) only: must have a negative urine pregnancy test at Screening and agree to use a highly effective method of contraception throughout the study.
+"""
+Exclusion criteria:
+"""
+* History of hypersensitivity to levothyroxine or any inactive ingredients of Synthroid or XP-8121.
+* Current average dose of oral levothyroxine:
+
+  1. 275 μg/day or greater OR
+  2. Less than 25 μg/day OR
+  3. Weekly oral levothyroxine dose either less than 175 μg or equal to or greater than 1925 μg.
+* Current use of any thyroid hormone treatment other than levothyroxine OR any combination thyroid treatment (examples: levothyroxine plus liothyronine or levothyroxine plus Armour® Thyroid).
+* History of radioactive iodine treatment within 12 months of Screening.
+* Current use of levothyroxine therapy to suppress the thyroid gland or TSH for any reason.
+* Estimated glomerular filtration rate (eGFR) less than 60 mL/min/1.73 m² (calculated using the 2021 CKD-EPI creatinine equation) or requires dialysis for any reason.
+* Any condition causing clinically significant liver dysfunction OR serum ALT or AST greater than 3-times the central laboratory reference range ULN at Screening for any reason.
+* Total bilirubin greater than 1.5-times the central laboratory reference range ULN at Screening for any reason except for Gilbert's Syndrome.
+* Serum albumin less than 3.0 g/dL or other evidence of serum protein deficiency at Screening.
+* Clinically significant ECG abnormality suggestive of active ischemia or propensity for thyroid-responsive arrhythmia at Screening.
+* Congestive heart failure New York Heart Association (NYHA) Class III or IV.
+* History of myocardial infarction within 12 months of Screening, active angina, or revascularization within 6 months of Screening.
+* History of cerebrovascular accident within 12 months of Screening.
+* Malignancy, other than localized basal or squamous cell skin cancer, but including thyroid cancer, within 5 years of Screening.
+* Active adrenal insufficiency and not currently receiving systemic glucocorticoid replacement therapy at Screening.
+* Surgical procedure requiring inpatient admission within 60 days of Screening or such planned surgical procedure to occur during the study.
+* Use of supplements containing biotin within 2 days of Screening and throughout the study.
+* Participated in a clinical trial that concluded within 30 days of the first Screening laboratory assessment in the current study.
+* History of active substance or alcohol abuse within 12 months of Screening. For adult participants: Alcohol abuse, defined as an average weekly intake of more than 21 units (1 unit is equivalent to a half pint of beer, 1 serving of hard liquor, or 1 glass of wine). OR For pediatric participants: Alcohol abuse, defined as an average weekly intake of any alcohol-containing beverages or a pattern of drinking that, in the opinion of the Investigator, exceeds age-appropriate social norms or poses a risk to study compliance.
+* Positive finding (presence of 1 or more excluded substance) from urine drug screen at Screening.
+* Any active (currently symptomatic, unstable or requires recent therapeutic intervention), clinically significant or uncontrolled disease or condition that could jeopardize the safety of the participant or impact the validity of their study results. Note: Chronic, well-controlled conditions, such as stable gastrointestinal disorders, without recent exacerbations would not be considered 'active' and would therefore not meet the exclusion criteria.
+* Recently started or intends to start an excluded medication and/or is unwilling or unable to comply with specified restrictions to use of concomitant medications that can affect levothyroxine bioavailability or activity.
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+
+## NCT08001617
+Effectiveness of a Technology-Based Educational Intervention on Care Burden, Psychological Status, and Quality of Life Among Parents of Children With Acute Leukemia at the Vietnam National Children's Hospital
+Keyword hit(s): caregiver
+
+Inclusion criteria:
+"""
+* Biological father or mother of the child
+* Child has a confirmed diagnosis of acute lymphoblastic leukemia (ALL) and is in one of four treatment phases, including children being re-treated after relapse
+* Child has been in treatment for at least 2 weeks since diagnosis
+* Able to read and understand Vietnamese and to provide the information required by the study
+* Provides written informed consent
+* Owns a smartphone and is able to use the Zalo application
+"""
+Exclusion criteria:
+"""
+* Caregiver is not the biological father or mother of the child
+* Child has another concurrent malignancy
+* Parent/caregiver unable to complete the study questionnaires because of cognitive or communication limitations, or health condition, at the time of data collection
+"""
+
+CALLOUT_HEADING:
+CALLOUT_TEXT:
+

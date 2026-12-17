@@ -2078,15 +2078,6 @@ Link: https://clinicaltrials.gov/study/NCT05689775
 
 SUMMARY: Abdominoperineal resection for low rectal cancer leaves a large wound in the pelvis and perineum. This study tests reconstruction with a rectus abdominis muscle flap harvested with robot assisted surgery.
 
-## NCT05689853
-An Open-label, Multicenter, Phase Ib/II Study to Evaluate the Safety, Tolerability and Antitumor Activity of AK119 in Combination With AK112 in Patients With Advanced Solid Tumors
-
-Intervention: : AK119 — AK119 is an anti-CD73 monoclonal antibody.
-: AK112 — AK112 is a bispecific monoclonal antibody against VEGF and PD-1.
-Link: https://clinicaltrials.gov/study/NCT05689853
-
-SUMMARY: Advanced solid tumors need new treatment options. This study tests AK119, an antibody that blocks CD73, combined with AK112, another experimental antibody.
-
 ## NCT05691465
 A Phase II Study of Lutetium Lu 177 Dotatate in Metastatic Prostate Cancer With Neuroendocrine Differentiation
 
@@ -4866,14 +4857,6 @@ Intervention: : vNOTES : natural vaginal orifice transluminal endoscopic system 
 Link: https://clinicaltrials.gov/study/NCT05884658
 
 SUMMARY: Hysterectomy is often done with laparoscopic surgery. This study compares hysterectomy through the vagina using vNOTES with laparoscopic hysterectomy.
-
-## NCT05885529
-Added Value, Performance and Acceptance of the "GFAP-UCH-L1" Pair in the Evaluation of Subjects with Mild Traumatic Brain Injury (MTBI) At Intermediate Risk of Complications
-
-Intervention: : UCH-L1 GFAP — measurment of UCH-L1 GFAP within 12 hours in adult patients after a mild traumatic brain injury
-Link: https://clinicaltrials.gov/study/NCT05885529
-
-SUMMARY:
 
 ## NCT05885646
 Treatment of Epilepsy Syndromes of Childhood With Sleep Activation Using Sulthiame: an Exploratory Study of the Short Term Effect on EEG

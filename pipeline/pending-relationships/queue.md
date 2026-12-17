@@ -104165,3 +104165,25 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT05664477
+PhytoSERM Efficacy to Prevent Menopause Associated Decline in Brain Metabolism and Cognition: A Double-Blind, Randomized, Placebo-Controlled Phase 2 Clinical Trial
+Conditions: neurological/brain_diseases_metabolic, other/hot_flashes, renal/menopause_premature
+
+Inclusion criteria:
+"""
+1. Peri- or postmenopausal women with the latter defined as last menstrual period (LMP) completed ≥ 60 days and ≤ 4 years, per the Stages of Reproductive Aging Workshop (STRAW) criteria.
+2. Age 40-65 years.
+3. Presence of hot flashes ≥ 5 per day.
+4. In good general health as evidenced by medical history.
+5. Clinical laboratory values must be within normal limits or, if abnormal, must be judged to be not clinically significant by the investigator.
+6. No medical contraindications to study participation.
+7. Stable medications for 2 weeks prior to the baseline visits.
+8. Provision of signed and dated informed consent form.
+9. Stated willingness to comply with all study procedures and availability for the duration of the study.
+10. Ability to take oral medication and be willing to adhere to the PhytoSERM regimen.
+11. For females of reproductive potential: Negative pregnancy test and use of highly effective contraception by male partner for at least 1 month prior to screening and agreement to use such a method during study participation.
+12. Fluent in English or Spanish.
+"""
+
+RELATIONSHIP:
+

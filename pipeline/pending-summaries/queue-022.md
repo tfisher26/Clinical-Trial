@@ -483,16 +483,6 @@ Link: https://clinicaltrials.gov/study/NCT06928298
 SUMMARY:
 
 
-## NCT07597018
-Bioequivalence Study of Cagrilintide B + Placebo Semaglutide I and Cagrilintide D Once Weekly in Participants With Overweight or Obesity
-
-Intervention: : Cagrilintide D — Cagrilintide D will be administered subcutaneously.
-: Cagrilintide B and placebo semaglutide I — Cagrilintide B and placebo semaglutide I will be administered subcutaneously
-Link: https://clinicaltrials.gov/study/NCT07597018
-
-SUMMARY:
-
-
 ## NCT07597876
 SMAtteo COvid19 REgistry (SMACORE)
 

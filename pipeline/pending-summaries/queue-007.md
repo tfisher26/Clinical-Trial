@@ -11658,15 +11658,6 @@ Link: https://clinicaltrials.gov/study/NCT07356583
 
 SUMMARY:
 
-## NCT07356674
-Hemi-tibial Plateau Osteotomy Combined With Arthroscopic Repair for Medial Meniscus Posterior Root Tears in Varus Knees: A Single-center, Randomized, Controlled, Open-label, Non-inferiority Study
-
-Intervention: : Hemi-tibial plateau osteotomy combined with arthroscopic repair — The intervention is hemi-tibial plateau osteotomy combined with arthroscopic repair of the medial meniscus posterior root (HTPO combined with arthroscopic repair). After anesthesia and supine positioning, the medial compartment is opened by releasing the distal attachment of the superficial medial collateral ligament. Under fluoroscopic guidance, an L-shaped osteotomy is performed with the horizontal cut approximately 3.0 cm below the tibial plateau, while preserving the articular surface continuity at the hinge area to protect the cartilage and meniscus. A controlled valgus force is then applied to gradually open the osteotomy gap, and the lower-limb alignment is corrected to the preplanned target and confirmed by fluoroscopy. Arthroscopic repair of the medial meniscus posterior root is subsequently performed. The distal attachment of the superficial medial collateral ligament is advanced proximally and fixed below the horizontal osteotomy line, and the osteotomy is stabilized with a
-: High tibial osteotomy combined with arthroscopic repair — The control intervention is high tibial osteotomy combined with arthroscopic repair of the medial meniscus posterior root (HTO combined with arthroscopic repair). After anesthesia and supine positioning, the high tibial osteotomy is performed under fluoroscopic guidance according to the preoperative plan. A controlled valgus force is gradually applied to open the osteotomy gap, and the lower-limb alignment is corrected to the preplanned target and confirmed by fluoroscopy. Arthroscopic evaluation is then performed, followed by arthroscopic repair of the medial meniscus posterior root. The osteotomy site is stabilized with a proximal medial tibial anatomic locking titanium plate, and final fluoroscopic confirmation of alignment and fixation stability is obtained before wound closure.
-Link: https://clinicaltrials.gov/study/NCT07356674
-
-SUMMARY:
-
 ## NCT07356687
 Effects of Dorsolateral Prefrontal Cortex rTMS Primed Dual-Task Gait Training on Walking and Cognitive Outcomes After Stroke: A Randomized Sham-Controlled Trial
 
@@ -13853,15 +13844,6 @@ Efficacy and Safety of Tirofiban Therapy in Acute Ischemic Stroke Patients Beyon
 Intervention: : Tirofiban — Intravenous tirofiban was administered within 30 minutes of randomization, with an initial bolus infusion at a rate of 0.4 μg/(kg·min) for 30 minutes, followed by a continuous infusion at 0.1 μg/(kg·min) for 47.5 hours.
 : dual antiplatelet therapy — Initiate dual antiplatelet therapy as early as possible (aspirin 100 mg/day plus clopidogrel 75 mg/day) for a total of 21 days, followed by long-term maintenance with aspirin 100 mg/day alone. For patients at high risk of stroke, such as those with severe stenosis of major blood vessels, dual antiplatelet therapy should be administered for 90 days.
 Link: https://clinicaltrials.gov/study/NCT07379190
-
-SUMMARY:
-
-## NCT07379216
-Efficacy Evaluation Study of Vitamin C and Glutathione Liquid Sachet
-
-Intervention: : Placebo sachet — consume 1 sachet of the test samples daily for 12 consecutive weeks
-: Vitamin C and Glutathione Liquid Sachet — consume 1 sachet of the test samples daily for 12 consecutive weeks
-Link: https://clinicaltrials.gov/study/NCT07379216
 
 SUMMARY:
 

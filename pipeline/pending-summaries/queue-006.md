@@ -1825,14 +1825,6 @@ Link: https://clinicaltrials.gov/study/NCT07093619
 
 SUMMARY:
 
-## NCT07093749
-PATSy Perspectives on Antibiotics and Tracking Symptoms in Children - a Mixed Methods Feasibility Study
-
-Intervention: : Garmin Smartwatch — Garmin Venu 3 - Worn for the duration of antibiotic course
-Link: https://clinicaltrials.gov/study/NCT07093749
-
-SUMMARY:
-
 ## NCT07094061
 Neurobehavioral Signatures of Sign- and Goal-Tracking in Emerging Adults: Translation of a Preclinical Model
 
@@ -9261,18 +9253,6 @@ Link: https://clinicaltrials.gov/study/NCT07174557
 
 SUMMARY:
 
-## NCT07174843
-An Exploratory Clinical Study to Evaluate the Safety and Efficacy of BZE2204 CD19/CD22/BCMA CAR-T Cells in Subjects With Relapsed or Refractory Active Autoimmune Diseases
-
-Intervention: : CD19/CD22/BCMA CAR-T cells(BZE2204) — Participants undergo leukapheresis for the collection of autologous peripheral blood mononuclear cells. T cells are engineered to express a trispecific chimeric antigen receptor targeting CD19, CD22 and BCMA through a rapid manufacturing process without ex vivo cell expansion.
-
-Participants receive a single intravenous infusion of BZE2204 on Day 0 without prior lymphodepleting chemotherapy. The SLE cohort received a target dose of 5 × 10⁵ CAR-positive T cells/kg. Dose levels for other cohorts are determined according to the approved dose-escalation and expansion protocol.
-
-The approximately 6-hour manufacturing process does not include the complete leukapheresis-to-infusion interval.
-Link: https://clinicaltrials.gov/study/NCT07174843
-
-SUMMARY:
-
 ## NCT07174921
 Laparoscopic Lateral Suspension Versus Laparoscopic Sacrocolpopexy for Post-Hysterectomy Vaginal Cuff Prolapse: A Randomized Controlled Trial
 
@@ -14088,15 +14068,6 @@ Link: https://clinicaltrials.gov/study/NCT07215611
 
 SUMMARY:
 
-## NCT07215689
-A Prospective, Randomized, Double-Blind, Placebo Controlled Clinical Study to Evaluate the Effects of KSM- 66 Ashwagandha® Capsule (300 mg) on Skin and Hair Health in Healthy Men and Women
-
-Intervention: : KSM-66 Ashwagandha® capsule — Single off-white capsule contains 300mg Ashwagandha root extract powder only
-: Placebo Capsule(s) — Single off-white capsule contains starch powder only
-Link: https://clinicaltrials.gov/study/NCT07215689
-
-SUMMARY:
-
 ## NCT07215702
 A Phase IIa, Randomised, Double-blind, Placebo-controlled, Multicentre Study to Assess the Efficacy, Safety, and Tolerability of AZD4144 in Participants With Sepsis-associated Acute Kidney Injury (SERENIA)
 
@@ -18465,20 +18436,6 @@ Text4Support:
 
 Text4Support is one of the ResilienceNHope suites of supportive text messaging programs delivered by the Global Psychological eHealth Foundation \[80\]. The program allows users to receive daily supportive text messages which have been written by a team of cognitive-behavioral therapists and mental health professionals in collaboration with users of mental health services. The aim of this Text4Support depression program is to enhance positively the mood of patients with clinical depression. The program operates through the use of positive reinforcement to correct distorted or negative thought patterns.
 Link: https://clinicaltrials.gov/study/NCT05570344
-
-SUMMARY:
-
-## NCT05570825
-A Phase 2 Trial of SX-682 and Pembrolizumab in Patients With Treatment Naive Stage IV or Recurrent Non-Small Cell Lung Cancer
-
-Intervention: : Biopsy — Undergo biopsy
-: Biospecimen Collection — Undergo collection of blood samples
-: Computed Tomography — Undergo PET/CT or CT
-: CXCR1/2 Inhibitor SX-682 — Given PO
-: Magnetic Resonance Imaging — Undergo MRI
-: Pembrolizumab — Given IV
-: Positron Emission Tomography — Undergo PET/CT
-Link: https://clinicaltrials.gov/study/NCT05570825
 
 SUMMARY:
 
