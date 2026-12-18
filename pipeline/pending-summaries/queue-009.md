@@ -4103,14 +4103,6 @@ Link: https://clinicaltrials.gov/study/NCT06402968
 
 SUMMARY:
 
-## NCT06403345
-A Feasiblity Study of Green Activity Program for People Living With Memory Challenges
-
-Intervention: : Green Activity Program — See arm description.
-Link: https://clinicaltrials.gov/study/NCT06403345
-
-SUMMARY:
-
 ## NCT06403501
 A Multicenter, Randomized, Double-Blind, Vehicle-Controlled Clinical Study to Evaluate the Efficacy and Safety of Clascoterone Cream 1% in Treatment of Subjects With Facial Acne Vulgaris
 
@@ -10463,14 +10455,6 @@ Monitoring of Antimicrobial Resistance Based on Metagenomics Analyses in Pneumon
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06566898
-
-SUMMARY:
-
-## NCT06567340
-StratCare Trial 2: Evaluating the Clinical and Cost-effectiveness of AI-driven Stratified Care for Depression
-
-Intervention: : StratCare — The StratCare app is a technology that collects data, processes inputs using a machine learning algorithm, and outputs a personalised treatment recommendation using automated decision rules. The inputs for the algorithm include patient-reported measures of depression, anxiety, functional impairment, personality traits, employment status and ethnic background. The algorithm calculates an expected prognosis (i.e., a probability of full remission of depression and anxiety symptoms after treatment), based on which patients are classified as standard (better expected prognosis) or complex cases. Standard cases are matched to low-intensity treatments and later have the option to move to high-intensity, whereas complex cases are matched directly to high-intensity treatments. In addition, the StratCare app is programmed to implement decision rules that ensure compliance with national clinical guidelines for the treatment allocation of patients with specific disorders.
-Link: https://clinicaltrials.gov/study/NCT06567340
 
 SUMMARY:
 

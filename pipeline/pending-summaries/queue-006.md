@@ -14892,15 +14892,6 @@ Link: https://clinicaltrials.gov/study/NCT07223645
 
 SUMMARY:
 
-## NCT07223853
-Intelligent Clinical Decision Support for Preoperative Blood Management: A Cluster-Randomized Clinical Trial
-
-Intervention: : S-PATH clinical decision support system — Access to the S-PATH electronic health record (EHR)-integrated clinical decision support system
-: Usual care — Including use of the conventional Maximum Surgical Blood Ordering Schedule (MSBOS)
-Link: https://clinicaltrials.gov/study/NCT07223853
-
-SUMMARY:
-
 ## NCT07223905
 Motor-Cognitive Training for Motoric Cognitive Risk Syndrome
 

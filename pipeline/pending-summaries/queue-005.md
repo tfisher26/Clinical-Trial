@@ -13493,14 +13493,6 @@ Link: https://clinicaltrials.gov/study/NCT05292235
 
 SUMMARY:
 
-## NCT05292651
-OPtimal stEnt Deployment stRategy oF Contemporary sTents
-
-Intervention: : PCI — percutaneous coronary intervention
-Link: https://clinicaltrials.gov/study/NCT05292651
-
-SUMMARY:
-
 ## NCT05293197
 Phase I Trial Assessing the Safety of the Repeated Ultrasound-induced Opening of the Blood-brain Barrier in Pediatric Patients With Refractory Supra-tentorial Malignant Brain Tumors Before Chemotherapy Administration
 

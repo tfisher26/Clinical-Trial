@@ -5506,14 +5506,6 @@ Link: https://clinicaltrials.gov/study/NCT07561892
 
 SUMMARY:
 
-## NCT07562061
-Development of Group B Streptococcus Quality Assurance Panel for the GASTON Multiplex Anti-CPS IgG Immunoassay.
-
-Intervention: : Collection of 50mls of blood — 50mls of blood will be collected from all participants who give consent.
-Link: https://clinicaltrials.gov/study/NCT07562061
-
-SUMMARY:
-
 ## NCT07562152
 A Phase 3 Randomized, Open-Label Study of Atebimetinib in Combination With the Modified Gemcitabine and Nab-Paclitaxel Regimen Versus the Standard Gemcitabine and Nab-Paclitaxel Regimen for the Treatment of Patients With Metastatic Pancreatic Ductal Pancreatic Adenocarcinoma Cancer (MAPKeeper 301)
 
@@ -12673,14 +12665,6 @@ Link: https://clinicaltrials.gov/study/NCT07661641
 
 SUMMARY:
 
-## NCT07661706
-Data Collection of New Spectral CT Imaging Method
-
-Intervention: : Research CT — Participants will undergo a research CT on an investigational Spectral CT Imaging scanner which will be matched to their prior or scheduled SOC CT. Scans will be matched on anatomy, radiation dose, and contrast administration.
-Link: https://clinicaltrials.gov/study/NCT07661706
-
-SUMMARY:
-
 ## NCT07662057
 A Double-Blind, Randomized, Placebo-Controlled, Combined Single Ascending Dose and Multiple Ascending Dose First-In-Human Study to Investigate the Safety, Tolerability, and Pharmacokinetics of AB102 in Healthy Participants
 
@@ -15200,15 +15184,6 @@ Intervention: : Intervention 1: Alternating Magnetic Field Treatment — Active 
 : Intervention 2 - Sham Treatment — Sham alternating magnetic field treatment is delivered during the randomized stage using the Sola2 AMF Knee System workflow. The sham treatment uses the same treatment timing and device-use steps as active treatment, without delivery of active alternating magnetic field energy
 : Debridement, Antibiotics, Implant Retention — Debridement, antibiotics, and implant retention is the planned surgical treatment for participants with knee prosthetic joint infection participants. In this study, all participants undergo DAIR, including polyethylene spacer exchange, and receive pathogen-appropriate antibiotic therapy as part of standard clinical care.
 Link: https://clinicaltrials.gov/study/NCT07700927
-
-SUMMARY:
-
-## NCT07700953
-A Single-Center, Open-Label, Multiple-Period Study to Evaluate the Effects of Low-Fat Meal, High-Fat Meal and Omeprazole on the Pharmacokinetics of ABSK-011 Capsules in Healthy Participants
-
-Intervention: : ABSK-011 Capsules — ABSK-011 Capsules
-: omeprazole enteric-coated tablets — ABSK-011 Capsules、omeprazole enteric-coated tablets
-Link: https://clinicaltrials.gov/study/NCT07700953
 
 SUMMARY:
 

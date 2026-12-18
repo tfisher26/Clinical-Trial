@@ -4673,14 +4673,6 @@ Link: https://clinicaltrials.gov/study/NCT05870475
 
 SUMMARY: Polycythemia vera that resists hydroxyurea needs other options. This study compares pegylated interferon alpha-2b plus ruxolitinib with pegylated interferon alone.
 
-## NCT05870995
-A Phase II Single Arm Study of Cladribine, Cytarabine, Etoposide and Venetoclax Sequential With Reduced Dose Conditioning of Fludarabine, Busulfan and Melphalan or Total Marrow Radiation for Refractory Acute Myeloid Leukemia
-
-Intervention: : CALGE-VEN- RIC-conditioning — Intensive chemotherapy Cladribine-cytarabine-etoposide -venetoclax sequential with fludarabine, busulfan and melphalan or fludarabine and total marrow irradiation
-Link: https://clinicaltrials.gov/study/NCT05870995
-
-SUMMARY: Refractory acute myeloid leukemia is very hard to treat. This study tests cladribine, cytarabine, etoposide and venetoclax followed by reduced dose conditioning and a stem cell transplant.
-
 ## NCT05871372
 Intracranial Investigation of Neural Circuity Underlying Human Mood
 
@@ -6438,14 +6430,6 @@ Intervention: : Artesuante — Artesunate capsules administered orally twice dai
 Link: https://clinicaltrials.gov/study/NCT05988463
 
 SUMMARY: Idiopathic pulmonary fibrosis causes lung scarring that gets worse over time. This study tests artesunate at increasing doses.
-
-## NCT05988658
-Combining Biomarkers and Electronic Risk Scores to Predict AKI in Hospitalized Patients
-
-Intervention: : ESTOP - AKI 2.0 — Medical software as a Noninvasive medical device, which at the time of the project will not implement directly into subject/clinical care.
-Link: https://clinicaltrials.gov/study/NCT05988658
-
-SUMMARY:
 
 ## NCT05989178
 Prospective Recurrent Pregnancy Loss (ProRPL) Registry

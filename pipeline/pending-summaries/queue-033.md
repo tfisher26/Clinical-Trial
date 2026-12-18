@@ -2278,16 +2278,6 @@ Link: https://clinicaltrials.gov/study/NCT06325722
 SUMMARY:
 
 
-## NCT07469085
-A Randomized, Double-blind, Placebo-controlled, Single-ascending-dose Phase I Clinical Trial to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of SV003 in Healthy Participants.
-
-Intervention: : SV003 — SV003：Single-dose
-: Placebo — Placebo ： Single-dose
-Link: https://clinicaltrials.gov/study/NCT07469085
-
-SUMMARY:
-
-
 ## NCT06043622
 Normative Database of Healthy Subject Vascular Density Using Spectralis Heidelberg® Optical Coherence Tomography Angiography
 

@@ -1959,19 +1959,6 @@ Link: https://clinicaltrials.gov/study/NCT06152731
 SUMMARY:
 
 
-## NCT04720339
-Molecular Monitoring of cfDNA by ddPCR in Non-small Cell Lung Cancer Treated by Immunotherapy.
-
-Intervention: : Molecular monitoring by quantification of cell-free DNA — Molecular monitoring by quantification of cell-free DNA (absolute value and variation from baseline) of two house-keeping genes (RPP30, TMEM11) by droplet digital PCR, during based-immunotherapy treatments of NSCLC patients.
-
-Cell-free DNA will be extracted from 4 ml of plasma before treatments by immunotherapy, obtained from blood Streck® tubes.
-
-Quantification of house-keeping genes (or mutated genes if some are previously routinely identified in tumor tissue) by ddPCR.
-Link: https://clinicaltrials.gov/study/NCT04720339
-
-SUMMARY:
-
-
 ## NCT07316062
 A Multi-centre Chart Review Study on the Treatment Patterns and Outcomes of Stage I-III Non-Small Cell Lung Cancer in China
 

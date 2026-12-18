@@ -3553,16 +3553,6 @@ Link: https://clinicaltrials.gov/study/NCT07803627
 
 SUMMARY:
 
-## NCT07803744
-A Phase 1, Investigator- and Participant- Blinded, Randomized, Placebo-Controlled, Single-Dose Study to Investigate the Impact of Tirzepatide on Gastric Emptying in Adult Participants With Type 1 Diabetes Mellitus and Overweight or Obesity
-
-Intervention: : Tirzepatide — Administered SC.
-: Acetaminophen — Administered orally.
-: Placebo — Administered SC.
-Link: https://clinicaltrials.gov/study/NCT07803744
-
-SUMMARY:
-
 ## NCT07803835
 A Phase 1 Clinical Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single Subcutaneous Administration of MWX401 Injection in Chinese Healthy Participants and Participants With Mild Hypertension
 
@@ -4706,16 +4696,6 @@ A Multicenter, Prospective, Observational Cohort Study of a Dynamic Risk Predict
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07819656
-
-SUMMARY:
-
-## NCT07819734
-The Effects of Pacifier-Activated Lullaby on Oral Feeding Among Preterm Infants
-
-Intervention: : Pacifier-Activated Lullaby (PAL) Therapy — The Pacifier-Activated Lullaby (PAL) intervention is a device-based feeding therapy designed to reinforce non-nutritive sucking in preterm infants through contingent auditory feedback. The PAL system consists of a pressure-sensitive pacifier connected to a digital music player. When the infant generates a suck that meets a predetermined pressure threshold, the device automatically plays a prerecorded maternal or caregiver voice, typically lullabies or children's songs, providing positive reinforcement for effective sucking behavior.
-
-Infants assigned to the intervention arm received PAL therapy in addition to standard neonatal intensive care unit (NICU) feeding care. Maternal voice recordings were obtained before initiation of therapy and uploaded to the PAL device. During intervention sessions, the infant was offered the PAL pacifier approximately 30-45 minutes before scheduled feedings. Auditory stimulation was activated only when the infant achieved the predefined sucking threshold.
-Link: https://clinicaltrials.gov/study/NCT07819734
 
 SUMMARY:
 

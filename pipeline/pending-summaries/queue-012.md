@@ -1269,15 +1269,6 @@ Link: https://clinicaltrials.gov/study/NCT07978919
 
 SUMMARY:
 
-## NCT07978971
-Comparison of Trunk-Focused and Limb-Focused Training in Children With Spastic Cerebral Palsy: A Randomized Controlled Trial
-
-Intervention: : Trunk-Focused Training — Postural activities in intermediate positions (quadruped, bridging, kneeling), sitting exercises on unstable surfaces, trunk elongation and rotation, and trunk and gluteal muscle strengthening. No grasping, fine motor, or gait training is included; the arms are used only for postural tasks. Exercises are progressed according to the child's trunk control level and the amount of support needed.
-: Limb-Focused Training — Reaching, grasping, release, manipulation, and bimanual tasks performed in back-supported sitting; lower limb strengthening; and gait, obstacle negotiation, and stair-climbing training. No trunk balance exercises are included. Exercises are progressed by increasing task difficulty, repetitions, and resistance.
-Link: https://clinicaltrials.gov/study/NCT07978971
-
-SUMMARY:
-
 ## NCT07979205
 The Interplay of Parental Reward-related Neurophysiology and Behavior in the Intergenerational Transmission of Positive Valence Dysfunction in Early Adolescents
 
