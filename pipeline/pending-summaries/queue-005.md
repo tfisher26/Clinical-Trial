@@ -18427,3 +18427,28 @@ Link: https://clinicaltrials.gov/study/NCT05562791
 
 SUMMARY:
 
+## NCT04179981
+Impact of Positive Airway Pressure Therapy on Clinical Outcomes in Older Veterans With Chronic Obstructive Pulmonary Disease and Comorbid Obstructive Sleep Apnea (Overlap Syndrome)
+
+Intervention: : Positive airway pressure — Positive airway pressure therapy. OVS patients randomized to PAP therapy arm will be titrated to optimal PAP therapy per standard protocol and assigned to use PAP therapy.
+: Conservative care (control arm) — Eligible OVS patients will receive conservative care/usual care with education about sleep apnea and sleep hygiene via handouts and video instructions. This is the control arm.
+Link: https://clinicaltrials.gov/study/NCT04179981
+
+SUMMARY:
+
+## NCT00842283
+Role of Angiogenesis in Dermatologic Diseases: A Potential Therapeutic Target
+
+Intervention: : skin tissue sample — skin tissue sample
+Link: https://clinicaltrials.gov/study/NCT00842283
+
+SUMMARY:
+
+## NCT04557293
+Effort-based Decision-making as a Possible Predictor of Poor Adherence to CPAP Treatment in Obstructive Sleep Apnea
+
+Intervention: : Continuous Positive Airway Pressure (CPAP) treatment — Treatment of Obstructive sleep apnoea syndrome with CPAP
+Link: https://clinicaltrials.gov/study/NCT04557293
+
+SUMMARY:
+
