@@ -2683,15 +2683,6 @@ Link: https://clinicaltrials.gov/study/NCT07045142
 
 SUMMARY:
 
-## NCT07045259
-Effect of Exergaming Program Versus Neuromuscular Exercise on Locomotor and Cognitive Functions in Elderly People With Motor Cognitive Risk Syndrome
-
-Intervention: : The Neuromuscular Exercise Training program — The Neuromuscular Exercise Training program will be carried out in groups of 2 people for 45 minutes/2 days/8 weeks. The exercise program will consist of warm-up, loading and cooling phases. The warm-up phase will consist of flexibility exercises, mini squat and roll down etc. exercises to prepare the individual for exercise. The loading phase will consist of a cognitive-based neuromuscular exercise program aiming to provide stabilization, increase in balance, neuroplasticity and motor control and is planned to include strengthening exercises, stabilization exercises, balance-proprioceptive exercises and neuromuscular control exercise training with visual feedback. The exercises will progress gradually from easy to difficult with increasing repetition and set numbers.
-: Exergaming Exercise Training — In our study, Xbox One Kinect game console and Kinect sensor will be used within the scope of Exergaming. Exergaming program will be carried out in groups of 2 people for 45 minutes/ 2 days/ 8 weeks. It will consist of warm-up, loading and cooling phases. The games to be used for the Exergaming program were selected from games that include locomotor and cognitive repetitive tasks. The selected exergames involve repetitive locomotor and cognitive tasks. Piano step will be utilized during the warm-up for its rhythm-based movement patterns. For the conditioning phase, lower extremity exercises will include Reflex Ridge, River Rush, and Rallyball (Kinect Adventures), while upper extremity exercises will consist of Bowling, Table Tennis, Swimming (Kinect Sports), and Fruit Ninja. A progressive training approach will be followed, with game difficulty levels increasing incrementally as the sessions advance.
-Link: https://clinicaltrials.gov/study/NCT07045259
-
-SUMMARY:
-
 ## NCT07047235
 Understanding Substrate Evolution in Persistent Atrial Fibrillation to Develop Tailored Ablation Strategies
 

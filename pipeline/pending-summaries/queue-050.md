@@ -1698,21 +1698,6 @@ Link: https://clinicaltrials.gov/study/NCT07520760
 
 SUMMARY:
 
-## NCT07521878
-Moving Kindergartens Feasibility Study
-
-Intervention: : Moving kindergartens — The intervention elements can be categorized into four main types :
-
-1. Formal establishment of the project
-2. Components of physical activity integrated in existing structures in the kindergarten
-3. Organizational and staff training
-4. Inspirational materials, tools and exemplary plans
-
-Children will be exposed to multiple daily opportunities for physical activity and active play - including child group gatherings integrating movement, play, storytelling and language development, structured active play sessions during outdoor periods, and a weekly session led by the movement agent focusing on fundamental movement skills.
-Link: https://clinicaltrials.gov/study/NCT07521878
-
-SUMMARY:
-
 ## NCT07522580
 Fluid-responsiveness Assessment Simplified by Electric Cardiometry in Children
 
@@ -3138,14 +3123,6 @@ Effects of Breathing Retraining Exercises on Heartrate, Blood Pressure and Ortho
 Intervention: : diaphragmatic breathing exercise — The treatment group will receive diaphragmatic breathing exercise. Pregnant women will be asked to relax for 5 minutes in the supine posture. One hand will be placed on the abdomen, the other on the upper chest wall. When inhaling, the hand on the abdomen will move upward and the other hand remain as still as possible. When exhaling, the hand on the abdomen will move downwards. Inhale through the nose and exhale through the mouth. Pregnant ladies will be instructed to carefully exhale using controlled expiration. While the other hand will stay as still as possible. Following the breathing exercise, pregnant women will be asked to rest for 5 minutes. After learning the method, the exercises can be performed while sitting. Over the period of 30 days, the intervention group will be instructed to perform diaphragmatic breathing exercises for 5 minutes once a day
 : educational retraining — The control group will receive educational retraining. The participants will be asked to rise gradually from supine or sitting positions, particularly in the morning, after meals, and after urination/defecation. Avoid prolonged standing, high ambient temperatures, and excessive humidity. A daily hydration intake of at least 2.5 liters will be advised. Use of compression garments/ stocking to reduce peripheral pooling of lower limb.
 Link: https://clinicaltrials.gov/study/NCT07579026
-
-SUMMARY:
-
-## NCT07579143
-Mental Health Clinician / Chaplain Collaboration (MC3): A Pilot Study
-
-Intervention: : facilitate forgiveness and community connection to address symptoms of moral injury — VA chaplain delivered intervention to facilitate forgiveness and community connection in collaboration with mental health clinicians
-Link: https://clinicaltrials.gov/study/NCT07579143
 
 SUMMARY:
 

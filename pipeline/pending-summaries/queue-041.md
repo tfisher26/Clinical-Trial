@@ -2939,16 +2939,6 @@ Link: https://clinicaltrials.gov/study/NCT05714592
 SUMMARY:
 
 
-## NCT06406803
-The Impact of Physical Activity Versus Dietary Energy Restriction on Prostate Tumour and Muscle Tissue Protein Synthesis in Vivo in Prostate Cancer Patients
-
-Intervention: : Dietary energy restriction — Patients enrolled in the dietary energy restriction group will reach an energy deficit of 40% only through reduced dietary intake.
-: Daily exercise — Patients in the daily exercise group will reach an energy deficit of 40% through reduced dietary intake and increased physical activity (exercise).
-Link: https://clinicaltrials.gov/study/NCT06406803
-
-SUMMARY:
-
-
 ## NCT05046483
 Metabolic Phenotyping and Follow-Up of Patients With and Without Diabetes Mellitus After New Onset of ST-Segment Elevation Myocardial Infarction (STEMI) (DISTEMI Study)
 
@@ -3109,15 +3099,6 @@ AI Detection of Incidental Coronary Artery Calcium to Enhance Cardiovascular Dis
 
 Intervention: : Electronic health record-based notification of Nanox.AI Coronary Artery Calcification Assessment — The intervention involves electronic health record, email, or letter notification about the presence of coronary artery calcification on chest CT and recommendation of preventive therapy. This is based on results of the automatic detection of coronary artery calcification from AI device (software).
 Link: https://clinicaltrials.gov/study/NCT06235112
-
-SUMMARY:
-
-
-## NCT04575337
-Study on Body Fluid, Gene and Neuroimaging Biomarkers for Early Diagnosis of Alzheimer's Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT04575337
 
 SUMMARY:
 

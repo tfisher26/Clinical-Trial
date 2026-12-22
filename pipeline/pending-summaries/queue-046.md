@@ -782,14 +782,6 @@ Link: https://clinicaltrials.gov/study/NCT06495021
 
 SUMMARY: Respiratory illnesses like pneumonia can be slow to resolve. This study tests a hands on osteopathic technique that pumps the lymph system to see whether it helps people recover from respiratory illness faster.
 
-## NCT06495073
-Determining the Minimal Clinically Important Difference (MCID) for the TOPICS-SF and PROMIS-10 in Older Patients That Suffered an Ischemic Stroke or Transient Ischemic Attack (TIA), Using an Anchor-based Approach
-
-Intervention: : PROMIS-10 and TOPICS-SF — There will be no intervention. The participants will be asked to fill in questionnaires at two time points: the first time will be after informed consent when they are at the hospital for diagnostic evaluation of the TIA or ischemic stroke, and the second time will be 4 weeks later, with a window of 2 weeks (allowing a range of 2-6 weeks). The second time point is chosen because the investigators suspect that by then, around 50% will be in the "improved" group. At the first time point, the participants will be asked to fill in the PROMIS-10 and element D and E of the TOPICS-SF - which are the elements used to determine the functional limitations and the psychological wellbeing. At the second time point, the participants will be asked to answer the same questions, as well as three additional anchor questions.
-Link: https://clinicaltrials.gov/study/NCT06495073
-
-SUMMARY:
-
 ## NCT06496035
 Blood Flow Restriction Training Versus Traditional Rehab in Patients With Lower Extremity Fractures: Effect on Fracture Healing, Muscle Strength and Girth, and Return to Function
 
@@ -1003,15 +995,6 @@ Intervention: : Transcranial magnetic stimulation (TMS) - Theta burst stimulatio
 Link: https://clinicaltrials.gov/study/NCT06509789
 
 SUMMARY: Many stroke survivors have weakness in one arm that limits daily tasks. This study tests different intensities of priming magnetic brain stimulation before therapy to find which best improves arm function.
-
-## NCT06509893
-A Single-center, Randomized, 6-month, Non-inferiority Study to Compare the Safety and Efficacy of TICAgreLor mONotherapy Versus Dual Antiplatelet Therapy in Chronic Coronary Syndrome Patients Post Percutaneous Coronary IntErvention (TICALONE)
-
-Intervention: : aspirin 80 mg and clopidogrel 75 mg daily — post PCI patients received these two drugs as dual antiplatelet regimen
-: Ticagrelor 90 MG — Post PCI patients receive Ticagrelor 90 mg two times daily as single potent antiplatelet
-Link: https://clinicaltrials.gov/study/NCT06509893
-
-SUMMARY: After a stent is placed for stable heart disease, people usually take two blood thinners. This study compares taking ticagrelor alone with taking two blood thinners for six months to see whether the single drug is just as safe and effective.
 
 ## NCT06510010
 Perioperative Oxaliplatin With S-1 Combined H. Pylori Eradication in the Management of Locally Advanced Adenocarcinoma of the Gastric and Oesophagogastric Junction: an Open-label, Prospective, Multicenter, Randomised, Phase 2 Trial.
@@ -5665,15 +5648,6 @@ Link: https://clinicaltrials.gov/study/NCT06628128
 
 SUMMARY: Phenylketonuria is an inherited condition where an amino acid builds up and can harm the brain. This extension study tests JNT-517, a pill taken twice daily that helps the body get rid of the amino acid, to check its long term safety.
 
-## NCT06628154
-The Effects of Single-dose Losartan on Cognitive Flexibility and Learning in Healthy Adults: a Randomised Controlled Study
-
-Intervention: : Losartan potassium 50mg — Single dose losartan (50 mg, weight-adjusted), encapsulated identically to placebo
-: Placebo — Single tablet encapsulated identically to losartan
-Link: https://clinicaltrials.gov/study/NCT06628154
-
-SUMMARY:
-
 ## NCT06628336
 Post-Market Observational Study of the HARMONY® Evolution Implants and Instruments
 
@@ -6044,15 +6018,6 @@ An Investigation Into the Oral-motor and Speech Functions of Post-stroke Individ
 
 Intervention: : Speech and swallowing assessment — This is an observational study in which post-stroke patients will undergo a series of assessments tapping oral-motor and speech functions. Both behavioral and instrumental examinations will be used. Their performance will be captured via an artificial intelligence(AI)-powered mobile health application. The relation between the oral/speech-motor movements captured by the app and their performance as measured via instruments/behavioral means will be investigated.
 Link: https://clinicaltrials.gov/study/NCT06635187
-
-SUMMARY:
-
-## NCT06635226
-A Randomized, Double-blinded, Placebo-controlled, Multiple Ascending Dose Phase 1 Clinical Trial to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics After Oral Administrations of ID110521156 in Healthy Subjects
-
-Intervention: : ID110521156 — ID110521156 capsules taken orally once daily
-: Placebo of 110521156 — ID110521156 placebo capsules taken orally once daily
-Link: https://clinicaltrials.gov/study/NCT06635226
 
 SUMMARY:
 

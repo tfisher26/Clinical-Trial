@@ -1185,15 +1185,6 @@ Link: https://clinicaltrials.gov/study/NCT05934994
 SUMMARY:
 
 
-## NCT07447596
-Feasibility Study of Forced Oscillometry in the Prediction of Chronic Respiratory Diseases Using Machine Learning Approaches
-
-Intervention: : 1 — Compare oscillometry results with spirometryClick to apply
-Link: https://clinicaltrials.gov/study/NCT07447596
-
-SUMMARY:
-
-
 ## NCT06137196
 Study on Risk Identification Factors for Lung Function Impairment in AIDS Patients Recovered From Severe Pneumonia
 

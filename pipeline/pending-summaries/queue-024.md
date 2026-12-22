@@ -61,15 +61,6 @@ Link: https://clinicaltrials.gov/study/NCT06979037
 SUMMARY:
 
 
-## NCT06721169
-Minimally Invasive Treatment of Pilonidal Sinus Disease: Which is Better? Phenol or Laser Ablation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06721169
-
-SUMMARY:
-
-
 ## NCT06911970
 Acute Effect of Moderate and High-Intensity Aerobic Exercise on the Anticancer Immune Response in Individuals Undergoing Treatment for Curable Cancer
 

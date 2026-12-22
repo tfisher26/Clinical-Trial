@@ -9610,14 +9610,6 @@ Link: https://clinicaltrials.gov/study/NCT06546007
 
 SUMMARY:
 
-## NCT06546137
-National Network for Cardiovascular Genomics: Advancing Cardiovascular Healthcare for Hereditary Diseases in Brazil's Unified Health System Through a Multicenter Registry
-
-Intervention: : whole genome sequencing — whole genome sequencing of genomic DNA extracted from buccal swab
-Link: https://clinicaltrials.gov/study/NCT06546137
-
-SUMMARY:
-
 ## NCT06546449
 A Phase 1, Randomized, Double-Blind, Placebo-Controlled Study Evaluating the Safety, Tolerability, and Pharmacokinetics of Single and Multiple Escalating Doses of LH-001 in Healthy Participants
 
@@ -14740,14 +14732,6 @@ Link: https://clinicaltrials.gov/study/NCT07443917
 
 SUMMARY:
 
-## NCT07443943
-Phase 2 Study of Aromatase Inhibitor-Associated Musculoskeletal Symptom Prevention With Resistant Potato Starch (AIMSS-RPS)
-
-Intervention: : Starch, Potato — Given PO
-Link: https://clinicaltrials.gov/study/NCT07443943
-
-SUMMARY:
-
 ## NCT07444060
 Efficacy of Guselkumab Versus Ustekinumab in Stricturing Crohn's Disease: A Multicenter, Prospective, Observational Cohort Study
 
@@ -17069,14 +17053,6 @@ Link: https://clinicaltrials.gov/study/NCT07480590
 
 SUMMARY:
 
-## NCT07480720
-Relationship Between Systemic Inflammation, Thyroid Autoimmunity, and Neuroretinal Structures in Graves Disease
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07480720
-
-SUMMARY:
-
 ## NCT07480915
 Risk Stratification of MACE Based on GDF-15 in Heart Failure Patients Who Undergoing Coronary Artery Bypass Grafting: an Observational Multicenter Prospective Study
 
@@ -18400,3 +18376,105 @@ Intervention:
 Link: https://clinicaltrials.gov/study/NCT07498452
 
 SUMMARY:
+
+## NCT02029001
+A Two-period, Multicenter, Randomized, Open-label, Phase II Study Evaluating the Clinical Benefit of a Maintenance Treatment Targeting Tumor Molecular Alterations in Patients With Progressive Locally-advanced or Metastatic Solid Tumors
+
+Intervention: : Nilotinib (400 mg BID) — Patient with advanced pigmented villonodular synovitis and tumors with mutations of ABL1, KIT, PDGFRA, PDGFRB, DDR1, DDR2, CSF1R, or amplification/translocation of the genes and/or of the ligands.
+: Everolimus (10 mg QD) — Patients whose tumor harbors mutations or amplification of the PIK3CA, PIK3R1, AKT1, AKT2, mTOR, RICTOR, RAPTOR genes, or with TSC1, TSC2 or PTEN loss (defined as complete loss of both gene copies OR loss of one copy + mutation on the other copy or loss of one copy + loss of expression using immunohistochemistry).
+: Sorafenib (400 mg BID) — Patients whose tumor harbors mutations of VEGFR1-3, PDGFRB, FLT3, BRAF (other than V600 mutations), CRAF, HRAS, KRAS or RET or amplification/translocation of the genes and/or of the ligands.
+: Lapatinib (1500 mg QD) — Patients whose tumor harbors mutations or amplifications of HER2
+: Pazopanib (800 mg QD) — Patients whose tumor harbors mutations of VEGFR1-3, PDGFRA, PDGFRB or KIT\* or amplification /translocation of the genes and/or of the ligands.
+: Olaparib (300 mg BID) — ATM, BAP1 et BRIP1 Mutation only if double hit documented; BRCA2, BRCA1, RAD51C, PALB2, RAD51D Mutation; BRCA1, BRCA2, ATM and BAP1 Loss; BRCA1, BRCA2, ATM and BAP 1 : mutation and heterozygote deletion. except for patients eligible to olaparib's available labels and reimbursements in France.
+
+NOTE : only prostate cancer with RECIST 1.1 evaluable disease are eligible until the French price and reimbursement
+: Durvalumab + Tremelimumab — Any molecular types of tumor (which are known to be immunogenic or with high mutation load), except lung, urothelial and head and neck or CNS tumors, or patients who fulfill conditions to receive any other MTT of the MOST Plus study.
+Link: https://clinicaltrials.gov/study/NCT02029001
+
+SUMMARY:
+
+## NCT04644744
+End-ischemic Hypothermic Oxygenated (HOPE) vs. Normothermic Machine Perfusion (NMP) Compared to Conventional Cold Storage in Donation After Brain Death Liver Transplantation; a Prospective Multicentre Randomized Controlled Trial (HOPE-NMP)
+
+Intervention: : Hypothermic oxygenated perfusion (HOPE) — HOPE for 1 hour via the portal vein in a recirculating and pressure controlled system (2-3 mm Hg), 0.1 ml/g liver/min, perfusion volume 3-4 L, Belzer (UW) machine perfusion solution, perfusate temperature 10 °C, perfusate oxygenation pO2 of 60-80 kPa
+: Normothermic machine perfusion (NMP) — End-ischemic NMP will be continued throughout the recipient hepatectomy and until the transplanting team is ready to implant the liver. The minimum protocol-stipulated NMP duration is 4 hours, the time needed for ATP repletion in animal studies. Total NMP preservation time will be according to the official recommendations of the manufacturer (4-24 hours) and at the discretion of the local transplant centre. The liver allograft will be disconnected from the OrganOx metra® device immediately prior to transplantation and flushed with three litres of HTK via the hepatic artery and the portal vein.
+Link: https://clinicaltrials.gov/study/NCT04644744
+
+SUMMARY:
+
+## NCT05560971
+The Effect of Palmitoleic Acid (POA) Supplementation on Insulin Sensitivity and Lipogenesis in Overweight and Obese Individuals
+
+Intervention: : Palmitoleic acid — Participants will be randomized to either POA or placebo and will be asked to take 2 capsules of the POA or placebo twice a day for 8 weeks.
+: Placebo — Medium chain fatty acids in triglyceride form in capsules with the same shape, color, size and odor of POA capsules
+Link: https://clinicaltrials.gov/study/NCT05560971
+
+SUMMARY:
+
+## NCT05723055
+A Proof-of-Concept Multicenter Trial Evaluating Response Adapted Combination of Nivolumab and Axatilimab in Patients With Relapsed/Refractory Classical Hodgkin Lymphoma
+
+Intervention: : Axatilimab — Axatilimab (SNDX-6352) is a humanized IgG4 monoclonal antibody (mAb) with high affinity against colony stimulating factor-1 receptor (CSF-1R).
+: Nivolumab — Nivolumab is a programmed death receptor-1 (PD-1)-blocking antibody
+Link: https://clinicaltrials.gov/study/NCT05723055
+
+SUMMARY:
+
+## NCT05752318
+APRIL Study: Analysis of the Persistence, Reservoir and HIV Latency
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT05752318
+
+SUMMARY:
+
+## NCT05781568
+Use of Blood Biomarkers for the Early Diagnosis of Hepatocellular Carcinoma (HCC)
+
+Intervention: : Biomarker dosage — The simultaneous dosage of the 3 serum biomarkers will be performed at the Clinical Pathology Laboratory, using the instrument: µTASWakoTM i30 (Micro Total Analysis System) - Fujifilm.
+Link: https://clinicaltrials.gov/study/NCT05781568
+
+SUMMARY:
+
+## NCT06084884
+A Phase I/II Open-label Study to Evaluate the Safety, Cellular Kinetics and Efficacy of AZD5851 or AZD7003, Chimeric Antigen Receptor T-cell (CAR-T) Therapy Directed Against GPC3, in Adult Participants With Unresectable/Metastatic Hepatocellular Carcinoma (ATHENA).
+
+Intervention: : AZD5851 — Subjects will undergo leukapheresis to isolate peripheral blood mononuclear cells (PBMCs) to produce AZD5851.
+
+During AZD5851 production, subjects may receive bridging therapy for disease control. Upon successful generation of AZD5851 product, subjects will receive treatment with AZD5851 therapy.
+
+Study treatment will include lymphodepleting chemotherapy followed by one dose of AZD5851 administered by intravenous (IV) infusion.
+: AZD7003 — Participants will undergo leukapheresis to isolate peripheral blood mononuclear cells (PBMCs) to produce AZD7003.
+
+During AZD7003 production, participants may receive bridging therapy for disease control.
+
+Study treatment will include lymphodepleting chemotherapy followed by one dose of AZD7003 administered by intravenous (IV) infusion.
+Link: https://clinicaltrials.gov/study/NCT06084884
+
+SUMMARY:
+
+## NCT06096402
+Selective Anterior Gastropexy as a Surgical Treatment Option for Paraesophageal Hernia
+
+Intervention: : no intervention, but surgical practice as usual is continued. Its a pragmatic study — no intervention
+Link: https://clinicaltrials.gov/study/NCT06096402
+
+SUMMARY:
+
+## NCT06160232
+Psilocybin-Assisted Therapy for Severe Alcohol Use Disorder: Feasibility, Clinical Efficacy & (Neuro)Cognitive Mechanisms
+
+Intervention: : Psilocybin (high dose) — Psilocybin-assisted therapy
+: Active placebo (low dose of psilocybin) — Placebo-assisted therapy
+Link: https://clinicaltrials.gov/study/NCT06160232
+
+SUMMARY:
+
+## NCT06165055
+Investigation of Single Gene Polymorphisms Associated With Molar-Incisor Hypomineralization
+
+Intervention: : DNA Sample Collection + DNA genotyping — Volunteers' oral epithelial cell DNA will be collected using DNA swabs, followed by DNA isolation with the PureLink DNA Isolation Kit. The isolated DNA's quality will be assessed using the Invitrogen QUBIT 4 Fluorometer, and the samples will be stored at -20°C until analysis of specific genetic regions.
+Link: https://clinicaltrials.gov/study/NCT06165055
+
+SUMMARY:
+

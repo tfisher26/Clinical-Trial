@@ -1835,17 +1835,6 @@ Link: https://clinicaltrials.gov/study/NCT06832839
 SUMMARY:
 
 
-## NCT06214923
-Neural Mechanisms of Immersive Virtual Reality in Chronic Pain
-
-Intervention: : RelieVRx — Participants will use RelieVRx daily for 20min/day for 3 weeks
-: Sham-VR — Participants will use Sham-VR, consisting of video, images, and sound in a head-mounted display but lack the "sense of presence" and immersive features of Active-VR (for example, scene changes with head movement). Participants will use the Sham-VR daily for 20min/day for 3 weeks
-: No-VR (natural history control) — Participants will continue regular/usual care without any VR devices (goggles or audiovisual input)
-Link: https://clinicaltrials.gov/study/NCT06214923
-
-SUMMARY:
-
-
 ## NCT05845801
 Prospective Registry of Young-Adult Patients Diagnosed With Pancreatic Cancer
 

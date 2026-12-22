@@ -3296,15 +3296,6 @@ Link: https://clinicaltrials.gov/study/NCT07113860
 
 SUMMARY:
 
-## NCT07113873
-Clinical Performance of Ultra-translucent Multi-layer Monolithic Zirconia and Lithium Disilicate Ceramic Laminate Veneers
-
-Intervention: : ultra-translucent monolithic multi layered zirconia — laminate veneer
-: lithium disilcate ceramics — laminate veneer
-Link: https://clinicaltrials.gov/study/NCT07113873
-
-SUMMARY:
-
 ## NCT07113925
 A Phase I Clinical Trial Evaluating the Safety and Efficacy of TQB2101 in Subjects With Advanced Hematologic Malignancies
 
@@ -11934,15 +11925,6 @@ Link: https://clinicaltrials.gov/study/NCT07195305
 
 SUMMARY:
 
-## NCT07195318
-Low-dose Fisetin Supplementation for Healthy Aging - a Triple-blind, Randomized, Placebo-controlled Trial
-
-Intervention: : Fisetin — One capsule (100 mg) daily
-: Placebo — One capsule daily
-Link: https://clinicaltrials.gov/study/NCT07195318
-
-SUMMARY:
-
 ## NCT07195357
 Erosive Tooth Wear, Dentin Hypersensitivity and Associated Risk Factors: An Observational, Cross-Sectional, Multi-Site, Epidemiological Study in the U.S." IU IRB# 28041
 
@@ -18495,3 +18477,60 @@ Intervention: : ECG — the POAF will be diagnosed using a 12-lead ECG and accor
 Link: https://clinicaltrials.gov/study/NCT05573633
 
 SUMMARY:
+
+## NCT03910010
+Brain Imaging Study on Biomarkers for Fibromyalgia
+
+Intervention: : Placebos — Positive treatment expectations will be induced by giving participants capsules containing inert material and telling them that the capsules contain an effective drug that has been approved for treating Chronic Pain. They will be requested to take two capsules four times a day and report their pain on paper forms organized as a calendar or on REDCap.
+Link: https://clinicaltrials.gov/study/NCT03910010
+
+SUMMARY:
+
+## NCT04405115
+Improving Survivorship Care for Older Adults After Chemotherapy
+
+Intervention: : Geriatric Assessment — Geriatric Assessment Visit
+Link: https://clinicaltrials.gov/study/NCT04405115
+
+SUMMARY:
+
+## NCT03516461
+Efficacy and Safety of Fecal Microbiota Transplantation in Radiation Enteritis
+
+Intervention: : Fecal Microbiota Transplantation (FMT) — Fecal microbiota transplantation for patients via nasointestinal tube or gastroscopy or colonic TET tube
+Link: https://clinicaltrials.gov/study/NCT03516461
+
+SUMMARY:
+
+## NCT04494776
+Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-COV-2) Infection (COVID-19) in Kidney Transplant Recipients: a Brazilian Multicenter Study
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04494776
+
+SUMMARY:
+
+## NCT03113435
+Patient Management During Major Abdominal Surgery: the Impact of a Hemodynamic Approach Oriented to Oxygen Consumption Optimization Compared to Standard Approach Targeting Preload-dependency and a Clinically-guided Strategy
+
+Intervention: : Oxygen consumption optimization — hemodynamic stability will be achieved through exploration of oxygen consumption need of the patient based on CO2gap/CaO2-CvO2 ratio
+Link: https://clinicaltrials.gov/study/NCT03113435
+
+SUMMARY:
+
+## NCT00684580
+Protocol For Collecting Data On Patients With Childhood Cancer
+
+Intervention: : Data Collection — Continuing review of outcomes and late toxicities
+Link: https://clinicaltrials.gov/study/NCT00684580
+
+SUMMARY:
+
+## NCT04389281
+Phase 1 Study of X-PACT (X-ray Psoralen Activated Cancer Therapy) for Intra-tumoral Injection of Superficial Tumors in Patients With Advanced Head and Neck Cancer, Breast Cancer, Soft Tissue Sarcoma or Melanoma
+
+Intervention: : X-PACT — X-PACT is comprised of a phosphor device, the drug methoxsalen sterile solution and X-ray energy. The dose of methoxsalen sterile solution per injection will vary per patient and will remained fixed across injections within each patient as it is based on the applicable tumor volume at baseline. Immediately after each injection of the combination product, patients will be exposed to an X-ray beam delivered via a LINAC (and thus targeted at the tumor) at a fixed dose to activate the combination product.
+Link: https://clinicaltrials.gov/study/NCT04389281
+
+SUMMARY:
+

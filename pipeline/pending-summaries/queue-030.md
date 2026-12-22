@@ -243,15 +243,6 @@ Link: https://clinicaltrials.gov/study/NCT07006987
 SUMMARY:
 
 
-## NCT06710119
-Effect of Custom Dynamic Orthoses on Forefoot Loading
-
-Intervention: : Visual Feedback — Visual feedback of foot loading during gait.
-Link: https://clinicaltrials.gov/study/NCT06710119
-
-SUMMARY:
-
-
 ## NCT07008092
 Prostaglandin-E Urinary Metabolite (PGE-M) as a Predictor of Acute Appendicitis in Children
 

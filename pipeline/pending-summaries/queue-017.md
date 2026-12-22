@@ -566,16 +566,6 @@ Link: https://clinicaltrials.gov/study/NCT06320925
 SUMMARY:
 
 
-## NCT06932731
-The Effects of Mind-Body Intervention Versus Befriending Intervention on Loneliness for Older Adults in Long-term Care: A Randomised Controlled Trial
-
-Intervention: : Mind-body Intervention — The Mind-Body Intervention group designed to included several elements with mind and body involvement such as mindful breathing, body scan, stretching, mindful movement as well as adapting mindful practice in their routine. Mind-Body Intervention group will join the activities in a group setting for 5 sessions. Each session 45 to 60 minutes. Intervention is led by a registered nurse. Each session (except for the first session) will start by sharing of practice from the past week. Followed by mind-body practices. Before the end of session, a group discussion on the practice of that day and reflection will be done.
-: Befriending Intervention — In this group, volunteer will spend time with the participants, engaging in conversation and join their routine activities by the time of visit or other scheduled activities in the institution (such as arts and crafts, playing board games or reminiscing activities).
-Link: https://clinicaltrials.gov/study/NCT06932731
-
-SUMMARY:
-
-
 ## NCT07504003
 Influence of Training Session Duration on Improvements in Physiological Resilience to Exercise
 

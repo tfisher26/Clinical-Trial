@@ -1912,53 +1912,6 @@ Link: https://clinicaltrials.gov/study/NCT06180174
 
 SUMMARY: B cell non Hodgkin lymphoma that comes back or stops responding is hard to treat. This early study tests MC-1-50, CAR-T cells that target CD19.
 
-## NCT06180902
-Comparing Fluid Responsiveness Assessment Methods in Patients With Impaired Consciousness: A Comprehensive Crossover Study Examination
-
-Intervention: : Inferior vena cava's diameter ratio — In mechanical ventilation, the Inferior Vena Cava's maximum diameter (IVCmax) is measured at peak inspiration, and minimum diameter (IVCmin) at expiration's end. The Distensibility Index (IVCDI) is calculated as \[(IVCmax - IVCmin) / IVCmin\] × 100%. In spontaneous breathing, IVCmax is the diameter at expiration's end, and IVCmin at inspiration's end. The Collapse Index (IVCCI) is \[(IVCmax - IVCmin) / IVCmax\] × 100%.
-
-Clinically, an IVCDI/IVCCI ≥ 18% indicates a 'responder'. Values \< 18% denote 'non-responders'.
-: Central venous pressure — In our protocol, patients lie flat, connected to a saline-filled system for intravenous infusion via a central venous catheter. The system, starting from the subclavian catheter, extends to the 2nd to 3rd intercostal space at the mid-axillary line. The tube's end is raised perpendicular to the bed until saline flow stops, marking the liquid level. The height from the mid-axillary line to this point is measured in millimeters. If the liquid column falls below the mid-axillary line, indicating continuous flow, the CVP is negative, and the catheter is closed to block air entry. CVP readings are taken at exhalation's end.
-
-CVP interpretation:
-
-* CVP ≤ 12 mmHg (16.3 cm H2O) indicates a responder.
-* CVP \> 12 mmHg (16.3 cm H2O) indicates a non-responder.
-: Passive leg raising test — In our protocol, the patient starts flat for initial CVP measurement. Then, the bed is tilted to 45 degrees for the first measurements: Systolic/Diastolic Blood Pressure, Mean Arterial Pressure, and Pulse Pressure (Systolic - Diastolic). Next, the bed is adjusted to elevate the feet, creating a 135-degree angle between torso and legs. After 90 seconds, the second set of measurements, including CVP, is taken. The patient is then returned to the initial position.
-
-Interpreting results:
-
-A responder is indicated by:
-
-* Over 10% Pulse Pressure (PP) increase in the second measurement;
-* The ratio of PP change to CVP change (∆PP / ∆CVP) \> 1;
-* Second measurement CVP ≤ 12 mmHg (16.3 cm H2O).
-
-A non-responder is indicated by the presence at least one of the following:
-
-* Less than 10% PP increase in the second measurement;
-* The ratio of PP change to CVP change (∆PP / ∆CVP) ≤ 1;
-* Second measurement CVP \> 12 mmHg (16.3 cm H2O).
-: Fluid challenge — In our clinical procedure, patients start horizontally for initial measurements: Systolic, Diastolic, Mean Arterial, Pulse Blood Pressures, and Central Venous Pressure (CVP). Then, they receive a balanced crystalloid solution at 4 ml/kg body weight at maximum permissible infusion rate. After infusion, a second measurement set identical to the first is taken.
-
-Interpretation:
-
-A responder is indicated by:
-
-* Pulse Pressure (PP) increase \> 10% in second measurement;
-* Ratio of PP change to CVP change (∆PP / ∆CVP) \> 1;
-* Second CVP measurement ≤ 12 mmHg (16.3 cm H2O).
-
-A non-responder is indicated by the presence at least one of the following:
-
-* PP increase \< 10% in second measurement;
-* Ratio of PP change to CVP change (∆PP / ∆CVP) ≤ 1;
-* Second CVP measurement \> 12 mmHg (16.3 cm H2O).
-: Fluid infusion — After assessing infusion therapy responsiveness, patients receive balanced crystalloid solutions at 1000 ml, infused at 15 ml/kg/hour, accounting for any prior infusions. Effectiveness evaluation follows, involving cardiac output reassessment (initially measured upon study enrollment). Effectiveness is determined by a ≥10% increase in cardiac output in the second measurement compared to the first. This is quantified as: \[(CO(after) - CO(before)) / CO(before)\] × 100% ≥ 10%, where CO(after) is the post-infusion cardiac output and CO(before) the pre-infusion output.
-Link: https://clinicaltrials.gov/study/NCT06180902
-
-SUMMARY:
-
 ## NCT06181409
 Diagnosing and Monitoring Portal Hypertension Non-invasively Using Spleen Stiffness Measurement in Patients With Advanced Chronic Liver Disease: a Prospective Cohort Study
 
@@ -2676,14 +2629,6 @@ Intervention: : Deprexis — Deprexis is an internet-delivered treatment for dep
 Link: https://clinicaltrials.gov/study/NCT06217198
 
 SUMMARY: Depression can impair functioning in veterans. This study tests Deprexis, a computerized intervention to decrease depression.
-
-## NCT06217809
-EmpowHer is Prevention Curriculum for Youth Ages 10-15 Years.
-
-Intervention: : The intervention curriculum addresses sexual activity, abstinence, and adulthood preparation topics. — The intervention is youth-co-led, and targets youth in Detroit, Out-Wayne County or geographically similar areas through a 16-unit curriculum totaling 20 hours. Each participant and their parent/guardian will also receive one individual session with a case planner. Parents will receive 3 hours of parental support group. EmpowHer contains lessons and activities focusing on topics relating to abstinence, and teen pregnancy prevention, focusing on adulthood preparation subjects (APS), such as parent-child communication, adolescent development, healthy life skills, and healthy relationships.
-Link: https://clinicaltrials.gov/study/NCT06217809
-
-SUMMARY:
 
 ## NCT06218420
 Evaluation of Stereotactic Body Radiotherapy as a Bridge Therapy for Hepatocellular Carcinoma Patients Enlisted for Liver Transplantation
@@ -5124,15 +5069,6 @@ Link: https://clinicaltrials.gov/study/NCT06323239
 
 SUMMARY: Nasopharyngeal cancer that has come back or spread has limited treatment options. This study adds focused high dose radiation to tumor spots and low dose radiation to immunotherapy and chemotherapy to see whether it controls the cancer longer.
 
-## NCT06323954
-Pairing tVNS With Motor Skill Training in Older Adults
-
-Intervention: : tVNS stimulation — Electrical stimulation to the vagus nerve area.
-: Sham stimulation — Electrical stimulation to the non-vagus nerve area.
-Link: https://clinicaltrials.gov/study/NCT06323954
-
-SUMMARY:
-
 ## NCT06324357
 Beamion BCGC-1: A Phase Ib Dose Escalation and Phase II Dose Optimization, Randomized, Open-label, Multicenter Trial of Oral Zongertinib (BI 1810631) Alone or in Combination With Other Agents for the Treatment of Patients With Advanced HER2+ Metastatic Breast Cancer (mBC), Metastatic Gastric, Gastroesophageal Junction, or Esophageal Adenocarcinoma (mGEAC), or Metastatic Colorectal Cancer (mCRC)
 
@@ -6721,14 +6657,6 @@ Experience of Security Having Access to Specialized Palliative Care Clinic
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06393569
-
-SUMMARY:
-
-## NCT06393920
-PulseSelect PFA Global Registry, a Part of the Medtronic Cardiac Ablation Post-Market Study Platform
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT06393920
 
 SUMMARY:
 

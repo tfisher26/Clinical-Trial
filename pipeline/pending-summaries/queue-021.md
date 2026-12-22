@@ -356,19 +356,6 @@ Link: https://clinicaltrials.gov/study/NCT07659301
 SUMMARY:
 
 
-## NCT06123182
-Guided Episodic Future Thinking to Increase Physical Activity Adherence and Promote Healthy Brain Aging Among Mid-Life Adults: Phase II
-
-Intervention: : Episodic Future Thinking — During the audio recorded guided imagery exercise participants will be asked to think in detail of a future (6 months to a year) where they have made healthy choices regarding physical activity and are physically active.
-: Episodic Recent Thinking — During the audio recorded guided imagery exercise participants will be asked to think about a routine weekly activity.
-: Positive Affective Imagery — During the audio recorded guided imagery exercise participants will be asked to think in detail about the positive outcomes and sensations associated with an exercise bout.
-: Neutral Affective Imagery — During the audio recorded guided imagery exercise participants will be asked to think in detail about the physical sensations associated with an exercise bout.
-: HIIT Exercise Intervention — The high intensity interval training (HIIT) will be conducted 2 times per week for 6 weeks. The duration of each individual exercise session will last about 45 minutes. After the 5-minute warm-up at 30% peak workload, HIIT will consist of repeated 1-minute high intensity bursts ("on" interval) alternated with 1-minute interval recovery ("off" interval) for 25 minutes. The "on" interval will begin at 80% of peak watts (range: 75%-85%) followed by the "off" interval at 10% of peak watts. The session will end with up to 10 minute cool-down at 20% peak workload.
-Link: https://clinicaltrials.gov/study/NCT06123182
-
-SUMMARY:
-
-
 ## NCT06069232
 Aortic Valve Diseases RISk facTOr assessmenT and Prognosis modeL Construction (ARISTOTLE)
 

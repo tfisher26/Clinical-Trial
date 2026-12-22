@@ -870,15 +870,6 @@ Link: https://clinicaltrials.gov/study/NCT07632014
 SUMMARY:
 
 
-## NCT07632274
-A Phase I, Single-Center, Open-Label, Single-Dose, Pharmacokinetic Study to Evaluate Ibuprofen (IBU) 62.5 mg and Acetaminophen (APAP) 125 mg/5 ml in an Oral Liquid Suspension Fixed-Dose Combination Product in Children Aged 6 to 11 Years
-
-Intervention: : Test Product — Liquid suspension FDC IBU 62.5 mg / APAP 125 mg
-Link: https://clinicaltrials.gov/study/NCT07632274
-
-SUMMARY:
-
-
 ## NCT06754007
 The Effectiveness of Rapid Optimisation of Performance Enhancement and Skill (ROPES) as an Exercise Training Programme for Sedentary Health Care Staff
 

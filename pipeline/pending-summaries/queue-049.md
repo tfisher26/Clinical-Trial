@@ -36,15 +36,6 @@ Link: https://clinicaltrials.gov/study/NCT07230769
 
 SUMMARY:
 
-## NCT07231419
-A Phase 3, Randomized, Double-blind, Placebo-Controlled Study of the Efficacy and Safety of Suzetrigine in Subjects With Pain Associated With Diabetic Peripheral Neuropathy
-
-Intervention: : Suzetrigine — Tablets for oral administration
-: Placebo (matched to SUZ) — Placebo matched to SUZ for oral administration.
-Link: https://clinicaltrials.gov/study/NCT07231419
-
-SUMMARY:
-
 ## NCT07231835
 RECORD-DCB: Registry of Coronary Disease Outcomes Revascularizing With Drug-Coated Balloons
 

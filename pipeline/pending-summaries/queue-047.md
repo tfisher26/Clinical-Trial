@@ -13697,15 +13697,6 @@ Link: https://clinicaltrials.gov/study/NCT06960161
 
 SUMMARY:
 
-## NCT06960213
-STOP-HAE: A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study of siRNA Targeting of Prekallikrein With ADX-324 in Participants With Hereditary Angioedema
-
-Intervention: : ADX-324 — siRNA duplex oligonucleotide
-: Placebo — saline
-Link: https://clinicaltrials.gov/study/NCT06960213
-
-SUMMARY:
-
 ## NCT06960291
 Sustainable Implementation of the EXCEL Exercise Oncology Program Across Canada
 
@@ -15201,14 +15192,6 @@ Link: https://clinicaltrials.gov/study/NCT06979219
 
 SUMMARY:
 
-## NCT06979323
-The IMAGINE Study: A Phase 3b Open Label, Single Arm Study to Assess the Effect of Depemokimab on Airway Structure and Function in Asthma With Type 2 Inflammation Characterized by an Eosinophilic Phenotype Utilizing Quantitative High-resolution CT and Bronchoscopic Airway Sampling in a Sub Study
-
-Intervention: : Depemokimab — Depemokimab will be administered.
-Link: https://clinicaltrials.gov/study/NCT06979323
-
-SUMMARY:
-
 ## NCT06979375
 Phase 2, Multicentre, Randomised, Double-blind, Placebo-controlled Safety and Efficacy Study of CDR132L on Reverse Cardiac Remodelling in Participants With Heart Failure With Reduced/Mildly Reduced Ejection Fraction and Left Ventricular Hypertrophy
 
@@ -15889,14 +15872,6 @@ Intervention: : Low-dose CT screening — Low-dose CT screening is conducted at 
 : AI full-lung model interpretation system — Using artificial intelligence technology to assist in the interpretation of CT images
 : Digital Health Platform — Community health centers and streets in Guangzhou use a program called "Fei Anxin" to manage residents' information in a unified way
 Link: https://clinicaltrials.gov/study/NCT06988943
-
-SUMMARY:
-
-## NCT06989086
-FearLess in Neuro-Oncology
-
-Intervention: : Fearless in Neuro-Oncology — FearLess is a newly developed, empirically-rooted, manualized psychological intervention consisting of an intake + 8 sessions delivered over a 12-week time period. It consists of weekly individual 60- to 90-minute virtual therapy sessions.
-Link: https://clinicaltrials.gov/study/NCT06989086
 
 SUMMARY:
 

@@ -1642,16 +1642,6 @@ Link: https://clinicaltrials.gov/study/NCT06759961
 SUMMARY:
 
 
-## NCT06800729
-A Single Center, Single Dose, Randomized, Placebo-controlled Study to Evaluate Safety, Tolerability and Pharmacokinetics of Orally Administered TIX100 in Healthy Subjects
-
-Intervention: : TIX100, an orally available inhibitor of thioredoxin-interacting protein — TIX100, an orally available inhibitor of thioredoxin-interacting protein
-: Placebo — placebo
-Link: https://clinicaltrials.gov/study/NCT06800729
-
-SUMMARY:
-
-
 ## NCT07008742
 Feasibility Study of Tissue and Blood Collection in Oncogene-addicted and Neoadjuvantly Treated Non Small Cell Lung Cancer
 
@@ -2032,16 +2022,6 @@ Prevention of Postoperative Hernias in Emergency Surgery
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT06815822
-
-SUMMARY:
-
-
-## NCT06636812
-The Effects of Single-dose Losartan on the Processing of Emotional Information in Healthy Adolescents: a Randomised Controlled Study
-
-Intervention: : Losartan potassium — Single dose losartan (25mg or 50 mg, weight-adjusted), encapsulated identically to placebo
-: Placebo — Single tablet encapsulated identically to placebo
-Link: https://clinicaltrials.gov/study/NCT06636812
 
 SUMMARY:
 

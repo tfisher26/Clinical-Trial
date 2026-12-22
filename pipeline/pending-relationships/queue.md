@@ -104187,3 +104187,37 @@ Inclusion criteria:
 
 RELATIONSHIP:
 
+## NCT05560971
+The Effect of Palmitoleic Acid (POA) Supplementation on Insulin Sensitivity and Lipogenesis in Overweight and Obese Individuals
+Conditions: metabolic/insulin_resistance, metabolic/obesity, metabolic/prediabetic_state, other/overweight
+
+Inclusion criteria:
+"""
+* Overweight and obese individuals with prediabetes and/or impaired glucose tolerance
+* Age 18 to 70 years
+* BMI 25-40 kg/m2
+* HbA1c between 5.6 - 6.5, Impaired fasting plasma glucose levels (\>99, ≤126 mg/dL) or OGTT blood glucose at 2 hours between 140-200 mg/dL or HOMA-IR \>2.5
+* BP \<150/90 with or without medication
+* GFR\>60
+* ALT, AST \<300
+* Normal thyroid function is defined as screening TSH within normal ranges, with or without medication
+"""
+
+RELATIONSHIP:
+
+## NCT05781568
+Use of Blood Biomarkers for the Early Diagnosis of Hepatocellular Carcinoma (HCC)
+Conditions: digestive/liver_cirrhosis, digestive/non_alcoholic_fatty_liver_disease
+
+Inclusion criteria:
+"""
+1. Case Group:
+
+   * Patients with HCC first diagnosed from cirrhosis or other aetiology
+2. Controls group:
+
+   * Candidate patients for HCC surveillance, with liver cirrhosis and chronic hepatitis of any etiology without HCC seen at our institution
+"""
+
+RELATIONSHIP:
+

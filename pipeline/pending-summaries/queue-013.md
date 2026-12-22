@@ -898,15 +898,6 @@ Link: https://clinicaltrials.gov/study/NCT06136767
 SUMMARY:
 
 
-## NCT07496723
-Prospective Evaluation of the Impact of Computed Tomography Reporting and AIR Scoring System on Negative Appendectomy Rates in Patients With Acute Appendicitis
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07496723
-
-SUMMARY:
-
-
 ## NCT07501923
 Randomized Controlled Crossover Trial on the Effects of Daytime, Nighttime, and Combined Heat Exposure on Human Health
 

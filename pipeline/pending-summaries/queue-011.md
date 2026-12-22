@@ -4787,18 +4787,6 @@ Link: https://clinicaltrials.gov/study/NCT07820813
 
 SUMMARY:
 
-## NCT07820891
-A Phase 1, Open-label, Fixed-sequence Trial in Healthy Participants to Assess the Drug Interaction Potential of BGB-43395 With A Drug Cocktail Representative for CYP3A4, CYP2C9, P-gp, and BCRP Substrates
-
-Intervention: : BGB-43395 — Administered orally
-: Midazolam — Administered orally
-: Celecoxib — Administered orally
-: Dabigatran etexilate — Administered orally
-: Rosuvastatin — Administered orally
-Link: https://clinicaltrials.gov/study/NCT07820891
-
-SUMMARY:
-
 ## NCT07820982
 Development of Training Protocol and Application for Speech Language Pathologists on Teletherapy: A Contemporary Approach to Speech Language Therapy
 
@@ -16770,15 +16758,6 @@ Link: https://clinicaltrials.gov/study/NCT07953270
 
 SUMMARY:
 
-## NCT07953335
-Comparative Effects of Mackenzie and Mulligan Mobilization With Suboccipital Inhibition on Pain, Disability, and Range of Motion in Cervicogenic Headache
-
-Intervention: : Active Comparator: McKenzie Method + suboccipital muscle inhibition — A received standard physiotherapy and suboccipital muscle inhibition, followed by repeated cervical movements based on directional preference. The protocol included cervical retraction, retraction with extension, retraction with side flexion, retraction with rotation, cervical flexion, supine cervical retraction and supine cervical extension. Selected movements were performed for 2 sets of 10 repetitions, with each repetition held for 2-5 seconds. Exercises were supervised by the therapist and were guided by symptom response. Upper trapezius, levator scapulae and sternocleidomastoid stretches were performed for 3 repetitions with a 30-second hold
-: Experimental: Mulligan Mobilization (SNAGs) + McKenzie Method (MDT) +Suboccipital Inhibition (SMI). — Group B received the same standard physiotherapy, suboccipital inhibition and McKenzie-based exercises as Group A. C1-C2 rotational SNAGs were additionally applied in a pain-free manner. The therapist applied a unilateral posterior-anterior glide to the transverse process of C1 on the side opposite the restriction identified during the FRT. Participants actively rotated towards the restricted side as far as possible without pain while the glide was sustained. Three sets of 6 repetitions were performed during each session. The McKenzie movements were performed for 2 sets of 10 repetitions with 2-5-second holds, and the same stretching dosage was used in both groups
-Link: https://clinicaltrials.gov/study/NCT07953335
-
-SUMMARY:
-
 ## NCT07953361
 A Phase 1, Three-Part, Trial of TER-4480 in Healthy Subjects and Patients With Hereditary Hemorrhagic Telangiectasia
 
@@ -18448,3 +18427,52 @@ Intervention: : Ultrsound-guided suprainguinal fascia iliaca block — Ultrasoun
 Link: https://clinicaltrials.gov/study/NCT07973953
 
 SUMMARY:
+
+## NCT06848127
+At the Frontier of Post-Traumatic Stress Disorder and Borderline Personality Disorder: Characterization Complex Post-traumatic Stress Disorder Via an Ecological, Physiological and Cognitive Approach to the Emotional Dysregulation
+
+Intervention: : Self-questionnaires — All subjects (healthy volunteers and all patients) will complete a battery of self-questionnaires, assessing emotional dysregulation, traumatic symptoms, alteration of the sense of self, sensitivity to social rejection, dissociative symptoms, child abuse, functional repercussions of the disorders, depressive and anxiety symptoms and Impulsivity.
+: Cognitive assessment — Completion of cognitive assessment, consisting of verbal fluency tasks , emotional Hayling, a dissociative associative memory retrieval task, a negative priming task and a heart rhythm detection task. The tasks of associative-dissociative memory retrieval, negative priming and heart rhythm detection will be coupled with a physiological recording, via a Biopac, to measure the change in skin conductance, body temperature and heart rate. The negative priming task will also be associated with the recording of eye movements allowing an indirect measurement of attentional orientation.
+: Momentary Ecological Assessment (EMA) — A momentary ecological evaluation protocol will be proposed (between visits V1 and V2 for all subjects and between V3 and V4 for the 4 groups of patients) in order to assess emotional and symptomatic dynamics in a daily life context through a connected wath. During 7 days, subjects will be invited, via their smartphone, to carry out daily semi-random readings (indicated by smartphone notifications) of their subjective emotional experiences (10 once/day), but also spontaneous (by reporting emotions deemed intense immediately afterwards that they take place).
+: Semi-structured interviews ITI and DSCID-II — ITI International Trauma Interview is a semi-structured interview consisting of one part allocated to the description of a traumatic event and two parts addressing the symptoms of PTSD (i.e. reliving, avoidance and alteration of wakefulness) and the symptoms of the disturbance of self-organization.
+
+The SCID-II Structured Clinical Interview for DSM-IV Personality Disorder is a 90-item semi-structured interview, covering all 10 categories of personality disorder as described in the DSM-IV.
+Link: https://clinicaltrials.gov/study/NCT06848127
+
+SUMMARY:
+
+## NCT06867042
+A Double-blind, Randomized, Multicenter, Parallel, Placebo-controlled Clinical Study to Evaluate the Efficacy, Safety and Tolerability of Tacrolimus Lipid Suspension for Enema in Adult Subjects With Mild to Moderately Active Left-sided/Distal Ulcerative Colitis Who Had an Inadequate Response to the Treatment
+
+Intervention: : Tacrolimus Lipid Suspension for enema — Tacrolimus Lipid Suspension for enema 4 mg/vial
+: Identical Tacrolimus-free Lipid Suspension for Enema — Identical Tacrolimus-free Lipid Suspension for Enema
+Link: https://clinicaltrials.gov/study/NCT06867042
+
+SUMMARY:
+
+## NCT06906757
+Preterm Rupture of Membranes Optimising Antibiotics Trial (PROMOAT). A Pregnancy Domain Within PLATIPUS.
+
+Intervention: : Erythromycin 250mg + placebo — Antibiotic.
+: Azithromycin 500mg + placebo — Antibiotic.
+: Erythromycin 250mg and Amoxicillin 500mg — Antibiotics.
+Link: https://clinicaltrials.gov/study/NCT06906757
+
+SUMMARY:
+
+## NCT06966765
+Accelerated vs Standard Approach to Continuous Veno-venous Hemodiafiltration Post-hemoperfusion (ASAP) in Severe Acute Diquat Poisoning: a Multi-center, Cluster, Randomized, Controlled Trial
+
+Intervention: : Continuous Veno-Venous Hemodiafiltration — CVVHDF will be delivered following hemoperfusion with a dialysate-to-replacement fluid ratio maintained at 1:1, a blood flow rate of 150-200 mL/min, and a target dialysis dose of 30 mL/kg/h (excluding additional fluid removal). Regional anticoagulation (e.g., heparin or other agent per device requirements) will be used to prevent clotting within the circuit. Once CVVHDF is initiated in either arm, it will not be discontinued until one of the following encountered: (i) death; or (ii) a change in goals of care with withdrawal of life-sustaining interventions; or (3) recovery of kidney function, as determined by treating clinician(s), such that CVVHDF will be no longer required. However, CVVHDF will be reinitiated at the discretion of treating clinician(s), if kidney function comes suboptimal after a period of discontinuation.
+Link: https://clinicaltrials.gov/study/NCT06966765
+
+SUMMARY:
+
+## NCT06972849
+BabyCCINO: Caffeine Citrate to Improve Neonatal Outcomes. A Neonatal Domain Within PLATIPUS.
+
+Intervention: : Caffeine citrate — Clinically indicated for apnea of prematurity.
+Link: https://clinicaltrials.gov/study/NCT06972849
+
+SUMMARY:
+

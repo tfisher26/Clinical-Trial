@@ -4154,14 +4154,6 @@ Link: https://clinicaltrials.gov/study/NCT07289191
 
 SUMMARY:
 
-## NCT07289282
-The Relationship Between microRNAs in Breast Cancer Subtypes and Response to Neoadjuvant Chemotherapy and Pathological Response
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07289282
-
-SUMMARY:
-
 ## NCT07289412
 Evaluation of Survival and Clinical Outcomes of Patients Treated With Isolated All-inside Meniscal Sutures or With Meniscal Sutures Associated With Ligament Reconstruction
 
@@ -5092,15 +5084,6 @@ Link: https://clinicaltrials.gov/study/NCT07296237
 
 SUMMARY:
 
-## NCT07296276
-A Prospective, Single Arm, Open-label, Interventional Study to Evaluate the Accuracy and Precision of the Continuous Glucose Monitoring System 'CareSens Air 3' in Adult Patients With Type 1 Diabetes
-
-Intervention: : CareSens Air 3 primary insertion — Primary CareSens Air 3 device
-: CareSens Air 3 secondary insertion — Secondary CareSens Air 3 device
-Link: https://clinicaltrials.gov/study/NCT07296276
-
-SUMMARY:
-
 ## NCT07296328
 Effects of Psilocybin on Speech Fluency, Struggle, and Brain Activity in People Who Stutter
 
@@ -5164,14 +5147,6 @@ Naples Prognostic Score for Predicting Postoperative Delirium in the Elderly Und
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07297017
-
-SUMMARY:
-
-## NCT07297134
-Serum PTEN Levels and Organ-Specific microRNA Signatures as Predictors of Metastatic Patterns in Breast Cancer: A Prospective Observational Study
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07297134
 
 SUMMARY:
 
@@ -8792,14 +8767,6 @@ Link: https://clinicaltrials.gov/study/NCT07329985
 
 SUMMARY:
 
-## NCT07330011
-Inter- and Intra-observer Reliability of the Iowa Level of Assistance (ILoA) Scale for Measuring Postoperative Functional Recovery in Orthopedic Patients: an Observational Study
-
-Intervention: : staff training — A structured training session will be provided to all participating physiotherapists to review the content of the ILoA scale and standardize administration procedures. The training will be delivered by IOR-employed physiotherapists with documented experience in orthopedic patient assessment and in the use of the ILoA scale. For each scale item, potential sources of uncertainty and specific clinical scenarios will be discussed.
-Link: https://clinicaltrials.gov/study/NCT07330011
-
-SUMMARY:
-
 ## NCT07330037
 A Prospective Phase II Clinical Trial Evaluating Liquid Tumor-infiltrating Lymphocytes (L-TIL) in Combination With Tislelizumab as Adjuvant Therapy in Patients With Resectable Stage II to IIIB (N2) Non-small Cell Lung Cancer (NSCLC) Who Have Undergone Surgery Following Neoadjuvant Treatment With an Immune Checkpoint Inhibitor Plus Platinum-based Doublet Chemotherapy and Did Not Achieve a Pathological Complete Response (pCR)
 
@@ -10133,15 +10100,6 @@ Outcomes of Children in Whom a Prenatal Exome Was Performed Based on Ultrasound 
 
 Intervention: 
 Link: https://clinicaltrials.gov/study/NCT07342933
-
-SUMMARY:
-
-## NCT07342946
-Effects of a Mediterranean Diet and Synbiotic Supplementation on Anthropometric and Biochemical Parameters and Quality of Life in Obese Women With Polycystic Ovary Syndrome
-
-Intervention: : Synbiotic Supplement — Participants in this arm will receive a hypocaloric Mediterranean diet in addition to synbiotic supplementation for a period of 8 weeks.
-: Placebo — Participants in this arm will receive a hypocaloric Mediterranean diet in addition to a placebo for a period of 8 weeks.
-Link: https://clinicaltrials.gov/study/NCT07342946
 
 SUMMARY:
 
@@ -16230,14 +16188,6 @@ Link: https://clinicaltrials.gov/study/NCT05587036
 
 SUMMARY:
 
-## NCT05587049
-Effectiveness and Safety of Venetoclax in Combination With Azacitidine in Patients With Acute Myeloid Leukemia in Real Life Clinical Practice
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05587049
-
-SUMMARY:
-
 ## NCT05587569
 Radiographic and Patient Reported Outcomes Following Combined Adductoplasty™ and Lapiplasty® Procedures for Correction of Metatarsus Adductus and Hallux Valgus (MTA3D)
 
@@ -17928,15 +17878,6 @@ Link: https://clinicaltrials.gov/study/NCT05663281
 
 SUMMARY:
 
-## NCT05663515
-EXCEED - A Pan-European Post-Authorisation Safety Study: Risk of Pancreatic Cancer Among Type 2 Diabetes Patients Who Initiated Exenatide as Compared With Those Who Initiated Other Non-Glucagon-Like Peptide 1 Receptor Agonists Based Glucose Lowering Drugs
-
-Intervention: : Exenatide — All patients initiating exenatide during the study period will be identified by ATC codes and be included in the exenatide group in a hierarchical manner, regardless of previous use of non-GLP-1 RA based glucose lowering drugs.
-: Non-GLP-1 RA based glucose lowering drugs — Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.
-Link: https://clinicaltrials.gov/study/NCT05663515
-
-SUMMARY:
-
 ## NCT05663775
 Prophylactic Oral Mesalamine for the Prevention of Immune-Related Colitis in Patients Treated With Ipilimumab/Nivolumab
 
@@ -18209,3 +18150,79 @@ Intervention:
 Link: https://clinicaltrials.gov/study/NCT05675618
 
 SUMMARY:
+
+## NCT03383081
+A Clinical Research on the Safety/Efficacy of Human Umbilical Cord Mesenchymal Stem Cells（19#iSCLife®-OA） Therapy for Patients With Osteoarthritis
+
+Intervention: : Low dose mesenchymal stem cells — Human umbilical cord mesenchymal stem cells (SCLnow 19#): group A, 1 \* 10\^7 cells (5ml);
+: High dose mesenchymal stem cells — Human umbilical cord mesenchymal stem cells (SCLnow 19#): group B, 2 \* 10\^7 cells (5ml)
+: Intraarticular injection — Intraarticular injection with human umbilical cord mesenchymal stem cells (SCLnow 19#) with different dose group
+Link: https://clinicaltrials.gov/study/NCT03383081
+
+SUMMARY:
+
+## NCT02438631
+Placental Passage and Disposition of Drugs: A Physiology-based Approach
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02438631
+
+SUMMARY:
+
+## NCT01510067
+Prevalence and Clinical Severity of Cutaneous Lupus Erythematosus
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01510067
+
+SUMMARY:
+
+## NCT02269592
+Study of Precursor Hematological Malignancies to Assess the Relationship Between Molecular Events of Progression and Clinical Outcome
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02269592
+
+SUMMARY:
+
+## NCT03951311
+Estimation of Metabolic Abnormalities,Lifestyle Behaviors and Diet Pattern in Adults With Heart Failure
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03951311
+
+SUMMARY:
+
+## NCT04179981
+Impact of Positive Airway Pressure Therapy on Clinical Outcomes in Older Veterans With Chronic Obstructive Pulmonary Disease and Comorbid Obstructive Sleep Apnea (Overlap Syndrome)
+
+Intervention: : Positive airway pressure — Positive airway pressure therapy. OVS patients randomized to PAP therapy arm will be titrated to optimal PAP therapy per standard protocol and assigned to use PAP therapy.
+: Conservative care (control arm) — Eligible OVS patients will receive conservative care/usual care with education about sleep apnea and sleep hygiene via handouts and video instructions. This is the control arm.
+Link: https://clinicaltrials.gov/study/NCT04179981
+
+SUMMARY:
+
+## NCT00842283
+Role of Angiogenesis in Dermatologic Diseases: A Potential Therapeutic Target
+
+Intervention: : skin tissue sample — skin tissue sample
+Link: https://clinicaltrials.gov/study/NCT00842283
+
+SUMMARY:
+
+## NCT04557293
+Effort-based Decision-making as a Possible Predictor of Poor Adherence to CPAP Treatment in Obstructive Sleep Apnea
+
+Intervention: : Continuous Positive Airway Pressure (CPAP) treatment — Treatment of Obstructive sleep apnoea syndrome with CPAP
+Link: https://clinicaltrials.gov/study/NCT04557293
+
+SUMMARY:
+
+## NCT02155621
+Personalized OncoGenomics (POG) Program of British Columbia: Connecting Cancer Genomics to Cancer Care
+
+Intervention: : Genome sequencing — Subjects will have their cancers biopsied and blood samples taken; both will undergo genomic sequencing and analysis
+Link: https://clinicaltrials.gov/study/NCT02155621
+
+SUMMARY:
+

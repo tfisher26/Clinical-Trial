@@ -1941,14 +1941,6 @@ Link: https://clinicaltrials.gov/study/NCT07520578
 
 SUMMARY:
 
-## NCT07520734
-Clinical Outcomes, Pain Scores, and Patient Satisfaction in Patients Undergoing Laser Hemorrhoidoplasty: A Prospective Observational Study
-
-Intervention: : Laser Hemorrhoidoplasty — Laser-based minimally invasive treatment of internal hemorrhoidal disease performed as part of routine clinical care.
-Link: https://clinicaltrials.gov/study/NCT07520734
-
-SUMMARY:
-
 ## NCT07520786
 DAWGS in Time-Restricted Eating and Activity Trends (DAWG-TREAT)
 
@@ -7503,26 +7495,6 @@ Link: https://clinicaltrials.gov/study/NCT07587229
 
 SUMMARY:
 
-## NCT07587346
-The Impact of Whole-Body Vibration and Relaxation Techniques on Adolescent Athlete Girls With Triad Syndrome"
-
-Intervention: : whole body vibration device — Participants in study group will receive a combination of Whole-Body Vibration (WBV) training and relaxation techniques during the same intervention period.
-
-Each session will include approximately 15-20 minutes of WBV exercises performed on a vibration platform under physiotherapist supervision, followed by 20-30 minutes of guided relaxation training involving deep breathing, progressive muscle relaxation, and mindfulness-based relaxation.
-
-The sessions will be conducted three times per week for 8 weeks. In control group participant will receive relaxation techniques the program will include a combination of guided breathing exercises, progressive muscle relaxation, and mindfulness-based relaxation.Each session will last about 20-30 minutes, conducted three times per week for 8 weeks, supervised by a physiotherapist or psychologist trained in relaxation therapy.
-: relaxation training — for both groups (A\&B) will receive relaxation Techniques Training
-
-The program may include:
-
-1. Diaphragmatic (Deep) Breathing Focus on slow, controlled breathing from the diaphragm Typically: 4-6 breaths per minute
-2. Progressive Muscle Relaxation (PMR) Tensing and relaxing different muscle groups Increases body awareness and reduces physical tension
-3. Autogenic Training Uses visualizations and self-suggestions to induce relaxation (e.g., "My arms feel heavy and warm") Enhances self-regulation and calmness
-4. Mindfulness Meditation Focuses on present-moment awareness Helps reduce intrusive thoughts, improve attention and emotional regulation
-Link: https://clinicaltrials.gov/study/NCT07587346
-
-SUMMARY:
-
 ## NCT07587658
 A Randomized, Double-Blind, Placebo-Controlled Study Comparing the Efficacy of Dupilumab Added on to Standard of Care (SOC) Treatment vs SOC Treatment Following Hospitalization for a COPD Exacerbation
 
@@ -8147,14 +8119,6 @@ Clinical Evaluation of Visual Outcomes in LEAP, HIGH, COMP and VISN Extension Co
 
 Intervention: : Non-Interventional Study — This clinical investigation is non-interventional and does not involve the use of any new medical device.
 Link: https://clinicaltrials.gov/study/NCT07595432
-
-SUMMARY:
-
-## NCT07595718
-AI-Based Phenome Data Analysis for Predicting the Onset of Major Diseases
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07595718
 
 SUMMARY:
 
@@ -17873,17 +17837,6 @@ Link: https://clinicaltrials.gov/study/NCT07742722
 
 SUMMARY:
 
-## NCT07742748
-Pilot Randomized Controlled Trial Evaluating Carbohydrate-Optimized Nutritional Solution Versus Electrolyte Hydration in Active Labor With Epidural Analgesia in Low-Risk Pregnant Women
-
-Intervention: : High carbohydrate sports gel — High carbohydrate sports gel (Intervention): The gel provides energy intake with low gastric volume.
-
-Low carbohydrate hydrogel (Control Description): A lower-sugar solution. The product is thickened using a food-grade agent to match the viscosity and palatability of the sports gel, ensuring comparability between interventions.
-: Low carbohydrate hydrogel — Low carbohydrate hydrogel. Matched in appearance, texture, and administration schedule to the experimental intervention to maintain participant and provider blinding.
-Link: https://clinicaltrials.gov/study/NCT07742748
-
-SUMMARY:
-
 ## NCT07742826
 Comparison of Postoperative Effects of PRF and Corticosteroid Treatments in Impacted Third Molar Surgery
 
@@ -18768,3 +18721,69 @@ Intervention: : Collagen Plug (standard of care) — Collagen Plug (standard of 
 Link: https://clinicaltrials.gov/study/NCT07756112
 
 SUMMARY:
+
+## NCT06461429
+Platform for Adaptive Trials in Perinatal Units (Core Protocol)
+
+Intervention: : Erythromycin — Antibiotic. Standard of care. Antibiotics will be administered for 7 days or until delivery (whichever is sooner).
+: Amoxicillin and Erythromycin — Antibiotic. Antibiotics will be administered for 7 days or until delivery (whichever is sooner).
+: Azithromycin — Antibiotic. Antibiotics will be administered for 7 days or until delivery (whichever is sooner).
+: Caffeine citrate 20 mg/kg load and 10 mg/kg daily maintenance. — Lower dose caffeine: 20mg/kg load and 10mg/kg/day maintenance. Standard of care. Caffeine will be administered until at least 34+0 weeks' post-menstrual age, with the aim to cease caffeine by 36+0 weeks' post-menstrual age. Caffeine use beyond 42+0 weeks' post-menstrual age will be open-label.
+: Caffeine citrate 30 mg/kg load and 15 mg/kg daily maintenance. — Medium dose caffeine: 30mg/kg load and 15 mg/kg/day maintenance. Caffeine will be administered until at least 34+0 weeks' post-menstrual age, with the aim to cease caffeine by 36+0 weeks' post-menstrual age. Caffeine use beyond 42+0 weeks' post-menstrual age will be open-label.
+: Caffeine citrate 40 mg/kg load and 20 mg/kg daily maintenance — Higher dose caffeine: 40mg/kg load and 20mg/kg/day maintenance. Caffeine will be administered until at least 34+0 weeks' post-menstrual age, with the aim to cease caffeine by 36+0 weeks' post-menstrual age. Caffeine use beyond 42+0 weeks' post-menstrual age will be open-label.
+Link: https://clinicaltrials.gov/study/NCT06461429
+
+SUMMARY:
+
+## NCT06591364
+Prevalence and Predictive Factors of Difficult Biliary Cannulation: a Multicenter Study
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT06591364
+
+SUMMARY:
+
+## NCT06734650
+Development and Validation of a Peripheral Venous Waveform-based Stroke Volume Variation Calculating Artificial Intelligence Model
+
+Intervention: : peripheral waveform collection — The peripheral venous pressure waveform is collected by connecting a pressure transducer that is currently in use to the placed central venous line. In addition, the pulse pressure variation or stroke volume variation value that can be obtained from the arterial catheter. This extracts the medical records and bio-signal information of the subjects registered through the previously approved 'Establishment of a Bio-signal and Clinical Information Registry for the Development of Patient Monitoring Algorithm' study (B-2202-738-401).
+Link: https://clinicaltrials.gov/study/NCT06734650
+
+SUMMARY:
+
+## NCT06780566
+Routine Application of Point-of-care PCR Test to Identify and Direct Therapy for Acute Respiratory Infection in the Emergency Department (RAPID-ARIED) Trial
+
+Intervention: : Point-of-care PCR testing for respiratory viruses — A nasal swab will be collected by trained research staff in full personal protective equipment (PPE) and placed into 3 mL of viral transport medium. The sample will be immediately processed and analysed in the ED using the Xpert® Xpress SARS-CoV-2/Flu/RSV test according to the manufacturer's instructions. The results of the test will be documented in the patient's paper or electronic case notes, and the clinical team will be directly informed of all results. The participant or legal guardian who signs the consent form will also be informed of the results when appropriate.
+: Laboratory PCR testing for respiratory viruses — The ordering of test for respiratory pathogens will be decided by the treating clinical team. All tests will be performed using the standard methods of the hospital laboratory.
+Link: https://clinicaltrials.gov/study/NCT06780566
+
+SUMMARY:
+
+## NCT06785727
+StAtins in Frail oldEr Patients With Ischemic Stroke or Transient Ischemic Attack - the Randomized Controlled Trial
+
+Intervention: : Statin (atorvastatin, fluvastatin, pravastatin, rosuvastatin or simvastatin) — The intervention group receives statin treatment following the current "Herseninfarct en Hersenbloeding" guideline. The intensity and target value of statin treatment are determined according to this national guideline. Which statin (atorvastatin, fluvastatin, pravastatin, rosuvastatin, simvastatin) will be selected and what dose will be prescribed is left to the discretion of the treating neurologist. The statins are registered in the Netherlands and use will be according to the licenses of the products. They will be collected at the local pharmacy by the patient (following practice as usual).
+Link: https://clinicaltrials.gov/study/NCT06785727
+
+SUMMARY:
+
+## NCT06786585
+Extended Clinical Follow up and Biospecimen Collection for Patients Enrolled in TAILORx and RxPONDER: A Companion Protocol
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT06786585
+
+SUMMARY:
+
+## NCT06790342
+Optimizing Treatment of Co-occurring Smoking and Unhealthy Alcohol Use Among PWH in Nairobi, Kenya
+
+Intervention: : Cystine — Used for smoking cessation and alcohol reduction
+: Positively Smoke Free — An 8 session tailored behavioral treatment for smoking cessation and alcohol reduction
+: Placebo — Matched to cystine
+: Standard of Care — Standardized brief advice to quit smoking (standard of care)
+Link: https://clinicaltrials.gov/study/NCT06790342
+
+SUMMARY:
+

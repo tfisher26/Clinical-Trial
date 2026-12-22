@@ -958,14 +958,6 @@ Link: https://clinicaltrials.gov/study/NCT07667647
 
 SUMMARY:
 
-## NCT07670039
-Reliability and Reproducibility of CT-Based Facet Joint Measurements in Patients With AOSpine Type A2, A3, and A4 Thoracolumbar Fractures
-
-Intervention: : Computed Tomography Image Review — Independent review of anonymized thoracolumbar CT scans by six raters for assessment of degenerative changes in facet joints and intervertebral discs using the Pathria scale, as well as measurement of facet joint space width and angulation.
-Link: https://clinicaltrials.gov/study/NCT07670039
-
-SUMMARY:
-
 ## NCT07670117
 HAIQU (Hospital AIr QUality): Breathing Life Into Patient Care
 
@@ -4797,14 +4789,6 @@ Link: https://clinicaltrials.gov/study/NCT07041502
 
 SUMMARY:
 
-## NCT07041606
-Multicenter, Observational, Prospective Study of Molecular Profiling in Advanced and Aggressive Endometrial Cancer Patients and 1-st Line Treatment Approaches in Russian Federation
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07041606
-
-SUMMARY:
-
 ## NCT07041671
 Evaluation of Number of Particles Containing Viral RNA and Their Virus Infectivity in Exhaled Air From Participants With Upper Respiratory Tract Infection Symptoms, Before and After Use of One Dose With ColdZyme Mouth Spray
 
@@ -5836,15 +5820,6 @@ Link: https://clinicaltrials.gov/study/NCT07052175
 
 SUMMARY:
 
-## NCT07052344
-Gut-Brain Neural Coupling in Spinal Cord Injury
-
-Intervention: : Preload condition — Participants will consume a fixed compulsory preload meal of Campbell's Tomato soup (\~300 grams) 30 minutes after the baseline assessments. Fifteen minutes after consuming the preload meal, participants will receive the ad libitum test meal, consisting of a pre-weighed serving of Stouffer's Macaroni and Cheese (\~700 g).The pre-load condition will be completed at only one of two visits. Participation will be up to 2 weeks with the visits separated by up to 2 weeks. Duration for the pre-load condition visit will be up to 6 hours
-: Ad-libitum control condition — Participants will only consume the ad libitum test meal, which consists of a pre-weighted serving of Stouffer's Macaroni and Cheese (\~700 g). The ad-libitum meal will be consumed at both visits. Participation will be up to 2 weeks with the visits separated by up to 2 weeks. The ad-libitum control condition visit will take up to 2 hours.
-Link: https://clinicaltrials.gov/study/NCT07052344
-
-SUMMARY:
-
 ## NCT07052396
 A Prospective, Non-interventional, Multicenter Observational Study to Evaluate Long-term Effectiveness and Safety, Patient Characteristics and Subjective Patient-reported Outcomes of Dupilumab in Patients With COPD Under Real-world Conditions
 
@@ -6208,14 +6183,6 @@ Effectiveness of Simulation-Based Training for Epidural Analgesia Placement in O
 Intervention: : Epidural Simulation Training — The group will have access to a epidural simulator and would have possibility to freely experiment and improve their skill on the phantom before their residency period in the obstetric unit
 : Standard Clinical Training — Participants will receive a standard clinical training based on frontal lessons regarding indications , controindications to epidural analgesia and the technique will be explained also with the use of video material
 Link: https://clinicaltrials.gov/study/NCT07056140
-
-SUMMARY:
-
-## NCT07056153
-Association Between Early Consultation by the Primary Care Physician After Hospitalization in Geriatric Medicine Department, and the Risk of Re-hospitalization at 1 and 3 Months
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT07056153
 
 SUMMARY:
 
@@ -7932,23 +7899,6 @@ SPAMLO-3.0 : Having Fun Shedding Light on Darkness
 
 Intervention: : Serious game — Participation in the serious game "SPAMLO-3.0."
 Link: https://clinicaltrials.gov/study/NCT07070869
-
-SUMMARY:
-
-## NCT07070986
-Randomized, Single-blind Pilot Study Assessing the Effect of Cutaneous RESonance Stimulation on SYMPAthetic and Parasympathetic Tone and Anxiety in Patients Admitted for Cardiac Surgery
-
-Intervention: : RESC — If randomized in the RESC group, interventional group, patient will receive a 20 minutes session of cutaneous resonance stimulation before his cardiac surgery.
-
-He will be asked to respond to anxiety questionnaire STAI-E and to evaluate his anxiety on a visual analogue scale (VAS) at J-1 (day of inclusion), J0 (day of surgery), and J1 (the day after surgery).
-
-During the RESC session, LF/HF ratio, ANI, heart rate, respiratory rate, perfusion index and skin conductance will be monitored.
-: NSCS — If randomized in the NSCS group, interventional group, patient will receive a 20 minutes session of non-specific cutaneous stimulation before his cardiac surgery.
-
-He will be asked to respond to anxiety questionnaire STAI-E and to evaluate his anxiety on a visual analogue scale at J-1 (day of inclusion), J0 (day of surgery), and J1 (the day after surgery)
-
-During the NSCS session, LF/HF ratio, ANI, heart rate, respiratory rate, perfusion index and skin conductance will be monitored.
-Link: https://clinicaltrials.gov/study/NCT07070986
 
 SUMMARY:
 
@@ -10221,15 +10171,6 @@ SIMulation-free Protocols for Lymphoma RadiotherapY [SIMPLY]
 
 Intervention: : Simulation-Free Single-Fraction Radiation Therapy (4 Gy × 1) — Participants will receive a single 4 gray (Gy) fraction of radiation therapy using a simulation-free workflow. A recent diagnostic computed tomography (CT) scan suitable for contouring and dose calculation will be used for initial treatment planning instead of a separate planning CT simulation. On the treatment day, cone-beam computed tomography (CBCT) imaging will be obtained to confirm positioning and anatomy. The treatment plan may be adapted on the treatment couch and will undergo physician and physics review before radiation is delivered. If a clinically acceptable simulation-free plan cannot be produced, the participant will proceed to the standard CT simulation-based workflow.
 Link: https://clinicaltrials.gov/study/NCT07945470
-
-SUMMARY:
-
-## NCT07945613
-Effect of IoC2-guided Remifentanil Titration on Early Postoperative Pain After Elective Laparoscopic Cholecystectomy: a Single-centre, Patient- and Assessor-blinded, Randomized Superiority Trial
-
-Intervention: : IoC2-guided remifentanil titration — IoC2 displayed on Angel-6000 monitor; target range 35-45; titration step 0.5 ng/mL effect-site concentration
-: Standardized titration with IoC2 concealed — Standardized titration with IoC2 concealed
-Link: https://clinicaltrials.gov/study/NCT07945613
 
 SUMMARY:
 
@@ -12523,14 +12464,6 @@ Exercise Effect on Life Quality in Tinniuts Older Patients With Vitamin-D Defici
 Intervention: : walking exercise and vitamin D inake — Twenty tinniuts older patients with vitamin-D deficiency will recieve vitamin D (200.000 IU of cholecalciferol one time orally per month for 3 months) in addition to they will perform 40-min walking session on treadmill thrice weekly for 3 months.
 : vitamin D intake — twenty tinniuts older patients with vitamin-D deficiency will recieve vitamin D (200.000 IU of cholecalciferol one time orally per month for 3 months)
 Link: https://clinicaltrials.gov/study/NCT07970391
-
-SUMMARY:
-
-## NCT07970495
-Machine Learning-Based Recognition and Segmentation of Anatomical Structures in Supraclavicular Brachial Plexus Ultrasound Images of Healthy Volunteers: A Prospective, Single-Center Methodological Study
-
-Intervention: : Supraclavicular B-mode Ultrasound Imaging — A single standardized static B-mode ultrasound image of the right supraclavicular region obtained in the semi-sitting position with a wireless handheld ultrasound device (Vscan Air CL, GE HealthCare) using its linear transducer (approximately 10 minutes). No needle, drug, or contrast agent is used.
-Link: https://clinicaltrials.gov/study/NCT07970495
 
 SUMMARY:
 
@@ -15926,14 +15859,6 @@ Link: https://clinicaltrials.gov/study/NCT05438537
 
 SUMMARY:
 
-## NCT05438836
-ROAR-A: Re-optimization Based Online Adaptive Radiotherapy of Anal Cancer
-
-Intervention: : online adaptive radiotherapy — Online adaptive radiotherapy compared to standard non-adaptive Image-Guided Radiotherapy
-Link: https://clinicaltrials.gov/study/NCT05438836
-
-SUMMARY:
-
 ## NCT05439278
 Randomized Phase III Study of Conventional Versus Hypofractionated Radiotherapy Combined With Temozolomide in Elderly Glioblastoma Patients
 
@@ -16557,17 +16482,6 @@ China Longitudinal Aging and Cognitive Impairment Study
 
 Intervention: : None of intervention — None of intervention
 Link: https://clinicaltrials.gov/study/NCT05468905
-
-SUMMARY:
-
-## NCT05469854
-A Phase I Trial to Investigate the Pharmacokinetics and ECG Effects of Single Doses of Linaprazan Glurate Administered as Oral Tablets to Healthy Participants
-
-Intervention: : Linaprazan glurate — Linaprazan glurate base formulation, 25 mg oral tablets (300 mg and 600 mg doses).
-
-Linaprazan glurate hydrochloride (HCl), 25 mg and 50 mg (as base) oral tablets (150 mg, 275 mg and up to 2 additional dose levels).
-: Placebo — Single dose, oral tablets
-Link: https://clinicaltrials.gov/study/NCT05469854
 
 SUMMARY:
 
@@ -18426,3 +18340,103 @@ Intervention: : [68Ga]PSMA — 68Gallium PSMA-PET/CT imaging within 10 days afte
 Link: https://clinicaltrials.gov/study/NCT05562791
 
 SUMMARY:
+
+## NCT04267003
+Transcranial Direct Current Stimulation (tDCS) Studies of Cognition, Oscillations and GABA Levels in Schizophrenia
+
+Intervention: : Transcranial Direct Current Stimulation — In tDCS, saline-soaked electrodes are temporary affixed to the scalp and connected to a battery-powered current generator. A weak (2 mA) constant current is then briefly applied (\~20 minutes) to stimulate the targeted brain area (e.g. the DLPFC). To control for placebo effects, the study will utilize a sham stimulation protocol that consists of very brief constant stimulation (\~1 minute). Subjects usually cannot discern the difference between the sham and experimental stimulation protocols due to habituation.
+Link: https://clinicaltrials.gov/study/NCT04267003
+
+SUMMARY:
+
+## NCT03049254
+Identification of Novel Genetic Variants and Biomarkers of Disease Progression in Arrhythmogenic Cardiomyopathy
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03049254
+
+SUMMARY:
+
+## NCT04157049
+Alpha-1 Research Registry Protocol
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT04157049
+
+SUMMARY:
+
+## NCT04347473
+A Single Center Study to Evaluate the Effectiveness and Safety of ILUMYA in Combination With HALOG Ointment 0.1% for the Treatment of Moderate to Severe Plaque Psoriasis.
+
+Intervention: : Ilumya Injectable Product — IL-23 injection
+Link: https://clinicaltrials.gov/study/NCT04347473
+
+SUMMARY:
+
+## NCT04166006
+A Phase II Study on Adjuvant Vaccination with Dendritic Cells Loaded with Autologous Tumor Homogenate in Resected Stage IV Rare Cancers: Head&Neck (H&N), Neuroendocrine Tumors (NET) and Soft Tissue Sarcoma (STS).
+
+Intervention: : Autologous DC vaccine — 7-14×106 autologous dendritic cells loaded with autologous tumour homogenate given by intradermal injection (day 1)
+: Interleukin-2 — Autologous DC vaccine is followed by IL-2, at a dose of 3 MU, given by subcutaneous injection daily for five days (days 3-7).
+Link: https://clinicaltrials.gov/study/NCT04166006
+
+SUMMARY:
+
+## NCT04212494
+Thrombus Aspiration in Primary Percutaneous Coronary Intervention for STEMI Patients With High Thrombus Burden
+
+Intervention: : Thrombus aspiration — Percutaneous Coronary Intervention with manual aspiration thrombectomy
+: PCI Alone — Percutaneous Coronary Intervention without manual aspiration thrombectomy
+Link: https://clinicaltrials.gov/study/NCT04212494
+
+SUMMARY:
+
+## NCT01932411
+Factors That Affect the Outcomes of Cardiothoracic and Vascular Surgery
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT01932411
+
+SUMMARY:
+
+## NCT03264261
+Constraint Induced Movement Therapy for Walking in Individuals Post Stroke
+
+Intervention: : robotic training — robotic training, 3 times/week for 6 weeks
+: treadmill training — treadmill training only, 3 times/week for 6 weeks
+Link: https://clinicaltrials.gov/study/NCT03264261
+
+SUMMARY:
+
+## NCT02693223
+Get With the Guidelines-Stroke Registry
+
+Intervention: : GWTG Stroke program — Evidence based recommended therapies and counseling prior to hospital discharge.
+Link: https://clinicaltrials.gov/study/NCT02693223
+
+SUMMARY:
+
+## NCT02869529
+Institut Paoli Calmettes Chronic Lymphatic Leukemia Database
+
+Intervention: : Data collection
+Link: https://clinicaltrials.gov/study/NCT02869529
+
+SUMMARY:
+
+## NCT02379429
+Care of the Urothelial Cancer Patient and Prospective Collection of Biospecimens From Healthy Volunteers and Urothelial Cancer Patients
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT02379429
+
+SUMMARY:
+
+## NCT03504007
+Standardized, Guidelines Directed But Patients Oriented Clinical Practice Prospectively Registered
+
+Intervention: 
+Link: https://clinicaltrials.gov/study/NCT03504007
+
+SUMMARY:
+

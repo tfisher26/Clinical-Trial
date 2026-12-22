@@ -4976,18 +4976,6 @@ Link: https://clinicaltrials.gov/study/NCT05895006
 
 SUMMARY:
 
-## NCT05895136
-A Novel COMBinATorial Therapy With Albumin and Enoxaparin in Patients With Decompensated Cirrhosis at High-risk of Poor Outcome (COMBAT Trial).
-
-Intervention: : Human albumin — Human albumin solution is made from pooled human plasma. It is widely used as a plasma-expander in several disease conditions, such as liver cirrhosis and critically ill patients.
-
-ATC-Code: B05AA01
-: Enoxaparin — Enoxaparin is a drug that belongs to the group of anticoagulants. It exerts its antithrombotic activity by binding to antithrombin III (AT III). ATC-Code: B01AB05
-: Standard medical treatment — SMT will be considered non-study medication and is not specified in the protocol.
-Link: https://clinicaltrials.gov/study/NCT05895136
-
-SUMMARY: Decompensated cirrhosis has a high risk of poor outcomes. This study tests a combination of albumin and enoxaparin for high risk patients.
-
 ## NCT05895890
 Study of the Evolution of the Intestinal Microbiome (Taxonomic and Functional Composition) During Alcoholic Liver Disease
 
@@ -6386,14 +6374,6 @@ Intervention: : Non-Operative Pain Management — The non-operative treatment ar
 Link: https://clinicaltrials.gov/study/NCT05985772
 
 SUMMARY: Tears at the root of the meniscus in the knee can cause pain. This study compares surgery with non operative management.
-
-## NCT05987449
-A Phase I/II Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of NXT007 in Persons With Severe or Moderate Hemophilia A
-
-Intervention: : NXT007 — Participants will receive NXT007 administered subcutaneously (SC), 2 loading doses once every two weeks (Q2W) followed by once every 4 weeks (Q4W) maintenance doses based on the schedule.
-Link: https://clinicaltrials.gov/study/NCT05987449
-
-SUMMARY:
 
 ## NCT05987592
 BE WELL With Migraine: Brain Education and WELLness With Migraine

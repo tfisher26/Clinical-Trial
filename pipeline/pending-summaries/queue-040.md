@@ -2147,15 +2147,6 @@ Link: https://clinicaltrials.gov/study/NCT04763538
 SUMMARY:
 
 
-## NCT04917705
-Search for Diagnostic and Prognostic Biomarkers (Molecular Signatures) in Systemic Sclerosis and Inflammatory Myopathies by a Multi-OMIC Strategy Integrating a Single Cell Analysis Approach
-
-Intervention: : Collection of biological samples — Skin, muscle fiber and blood sampling
-Link: https://clinicaltrials.gov/study/NCT04917705
-
-SUMMARY:
-
-
 ## NCT06965335
 Early-Onset Colorectal Cancer: An Observational Retrospective and Prospective Multicenter Study - (The HEBE Study)
 

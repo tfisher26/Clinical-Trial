@@ -3579,16 +3579,6 @@ Link: https://clinicaltrials.gov/study/NCT07030205
 SUMMARY:
 
 
-## NCT06883422
-Impact of Pre-surgical Oral Immunonutrition on Plasma Levels of Branched-chain Amino Acids in Elective Colorectal Surgery Patients: a Randomized, Double-blind, Controlled, Clinical Trial
-
-Intervention: : Preoperative oral immunonutrition formula — Intervention arm will daily receive, for 7 days, a preoperative oral formula with immunonutrients: 500 kcal of energy, 41 g of protein, 60 g of carbohydrates, 11 g of lipids, 5.7 g of glutamine, 7 g of arginine, 3.6 g of leucine, 2.7 g of isoleucine, 3.7 g of valine, and 0.35 g of omega 3
-: Preoperative oral Isocaloric and isoproteic polymeric formula — Control arm will daily receive, for 7 days, an isocaloric and isoproteic preoperative oral formula: 500 kcal of energy, 41 g of protein, 60 g of carbohydrates, and 11 g of lipids
-Link: https://clinicaltrials.gov/study/NCT06883422
-
-SUMMARY:
-
-
 ## NCT06036394
 Artificial Intelligence in Radiation Oncology for CNS Tumors
 

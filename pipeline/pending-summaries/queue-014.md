@@ -205,15 +205,6 @@ Link: https://clinicaltrials.gov/study/NCT07544823
 SUMMARY:
 
 
-## NCT05454787
-Ondexxya for Intravenous Injection 200mg Drug Use Result Investigation (All Case Investigation)
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05454787
-
-SUMMARY:
-
-
 ## NCT06691321
 Efficacy of Caspofungin for Pneumocystis Jirovecii Pneumonia in People Living With HIV/AIDS.
 

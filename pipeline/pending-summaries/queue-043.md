@@ -1308,17 +1308,6 @@ Link: https://clinicaltrials.gov/study/NCT06991790
 
 SUMMARY:
 
-## NCT04576169
-TREatment of Triangular FibrOcaRtilage ComplEx Ruptures (REINFORCER): Protocol for Randomized, Controlled, Blinded, Efficacy Trial of Triangular Fibrocartilage Complex Tears
-
-Intervention: : Arthroscopic Debridement — Wrist arthroscopy can be performed with or without irrigation. In the debridement arm, a central or radial TFCC tear found during arthroscopy is debrided with a shaver. Portals are closed either with sutures or with medical tape. Immediate mobilization of the wrist is allowed after the operation. Participants are provided with instructions for home exercises, and they are advised to commence the exercises two weeks post-operation.
-: Placebo surgery — Diagnostic wrist arthroscopy can be performed with or without irrigation. A central or radial TFCC tear found during wrist arthroscopy is left untouched and no other operative interventions are done. Portals are closed either with sutures or with medical tape. The procedure is performed in general or regional anesthesia in operating room. Participants are not able to see to the operation area or monitor. They will listen to music with noise-cancelling headphones throughout the operation. The operative time will be matched, with the surgeon simulating a debridement procedure. Immediate mobilization of the wrist is allowed after the operation. Participants are provided with instructions for home exercises, and they are advised to commence the exercises two weeks post-operation.
-: Arthroscopic or Open Repair — An ulnar TFCC tear found during wrist arthroscopy is sutured to the capsule or fovea with one of the separately defined methods choosed by the treating hand surgeon. The procedure is performed in general or regional anesthesia in operating room. Wounds are closed and standardized post-operative treatment is started after six weeks.
-: Physiotherapy — An ulnar TFCC tear found during wrist arthroscopy is left untouched and no other operative interventions are done. Portals are closed with sutures or medical tape. The procedure is performed in general or regional anesthesia in operating room. Physiotherapy exercises of wrist and DRUJ stabilizers is started after two weeks.
-Link: https://clinicaltrials.gov/study/NCT04576169
-
-SUMMARY: Tears of the triangular fibrocartilage complex, a cushion on the little finger side of the wrist, can cause lasting pain. This study tests whether arthroscopic debridement, which trims and cleans up the tear through small cuts, actually helps.
-
 ## NCT04576793
 Longitudinal Imaging of Microglial Activation in Different Clinical Variants of Alzheimer's Disease
 
@@ -2161,14 +2150,6 @@ Intervention: : Showering — Patients will be instructed to shower after surger
 Link: https://clinicaltrials.gov/study/NCT04725916
 
 SUMMARY: People who go home with surgical drains are often unsure whether showering is safe. This study compares showering after surgery with drains in place versus restricting showers.
-
-## NCT04728893
-A Phase 2 Study to Evaluate the Efficacy and Safety of MK-1026 in Participants With Hematologic Malignancies
-
-Intervention: : Nemtabrutinib — Nemtabrutinib tablets administered orally QD.
-Link: https://clinicaltrials.gov/study/NCT04728893
-
-SUMMARY: Blood cancers such as lymphoma and leukemia often come back after treatment. This study tests nemtabrutinib, a tablet taken once a day, in people with blood cancers.
 
 ## NCT04731857
 Diagnostic Value of Exome and Genome Sequencing as Well as Conventional Methods in Rare Diseases and Familial Tumor Syndromes
@@ -6859,14 +6840,6 @@ Link: https://clinicaltrials.gov/study/NCT05369442
 
 SUMMARY:
 
-## NCT05371353
-Evaluating the Immune Persistence of Recombination Quadrivalent HPV Vaccine (Type 6, 11, 16, 18) in Healthy Chinese Female Subjects Aged 9 to 45 Years: A Phase 3, Open-label, Non-randomized Clinical Trial
-
-Intervention: 
-Link: https://clinicaltrials.gov/study/NCT05371353
-
-SUMMARY:
-
 ## NCT05371548
 Evaluating the Effectiveness of the Smart About Meds (SAM) Medication Management Mobile Application: A Randomized Controlled Trial
 
@@ -7185,15 +7158,6 @@ Link: https://clinicaltrials.gov/study/NCT05407857
 
 SUMMARY: Older adults are at risk of dementia and memory decline. This study tests a multimodal non drug program to lower dementia risk and improve thinking in older adults in Taiwan.
 
-## NCT05412615
-Proximal Row Carpectomy With Meniscal Allograft Arthroplasty for Wrist Osteoarthritis
-
-Intervention: : Meniscus Allograft Transplantation with Proximal Row Carpectomy — Supplementing the wrist reconstruction with a meniscal allograft to improve wrist function and pain scores.
-: Proximal Row Carpectomy — Standard proximal row carpectomy with no tissue or synthetic adjuncts
-Link: https://clinicaltrials.gov/study/NCT05412615
-
-SUMMARY: Wrist osteoarthritis can cause pain and limited movement. This study tests proximal row carpectomy surgery combined with a meniscus allograft placed in the wrist.
-
 ## NCT05412927
 AngelMed Guardian® System PMA Post Approval Study
 
@@ -7446,16 +7410,6 @@ Intervention: : Standard salvage therapy — Subjects will continue to receive c
 Link: https://clinicaltrials.gov/study/NCT05444270
 
 SUMMARY: Ovarian cancer that comes back is usually treated with drugs. This study tests adding stereotactic ablative radiotherapy to standard salvage systemic therapy.
-
-## NCT05447325
-Neuroimaging Approaches to Improve Prediction of Smoking Initiation and Nicotine Use Escalation Among Young Adult Electronic Nicotine Delivery Systems Users
-
-Intervention: : Exposure to Anti-Vaping Messages (generic themes then flavor-specific themes) — Messages are in the format of public service announcement (PSA) images that contain both textual (1-2 brief sentences) and illustrative visual components. The messages are designed to educate the participants about the harms and costs associated with e-cigarette use (e.g., negative health consequences, undesirable social perceptions, etc.). Half of the messages focus specifically on the harms and costs associated with using flavored vape products, while the other half address vaping harms broadly (i.e., not specifically focus on those related to flavored vaping). Participants in this arm will receive anti-vaping messages through emails and text messages every week. Specifically, over the course of a year, during the first six months, they will receive generic/regular PSAs that address vaping harms more broadly; during the second six months, they will receive flavor-specific PSAs that address vaping harms specifically associated with the use of flavored vape products.
-: Exposure to Anti-Vaping Messages (flavor-specific themes then generic themes) — Messages are in the format of public service announcement (PSA) images that contain both textual (1-2 brief sentences) and illustrative visual components. The messages are designed to educate the participants about the harms and costs associated with e-cigarette use (e.g., negative health consequences, undesirable social perceptions, etc.). Half of the messages focus specifically on the harms and costs associated with using flavored vape products, while the other half address vaping harms broadly (i.e., not specifically focus on those related to flavored vaping). Participants in this arm will receive anti-vaping messages through emails and text messages every week. Specifically, over the course of a year, during the first six months, they will receive flavor-specific PSAs that address vaping harms specifically associated with the use of flavored vape products; during the second six months, they will receive generic/regular PSAs that address vaping harms more broadly.
-: Exposure to Anti-Vaping Messages (no message exposure) — Participants will not receive any message intervention in this arm.
-Link: https://clinicaltrials.gov/study/NCT05447325
-
-SUMMARY:
 
 ## NCT05448833
 V-Lap System For Wirelessly Measuring And Monitoring Left Atrial Pressure (Lap) In Patients With Advanced Chronic Heart Failure

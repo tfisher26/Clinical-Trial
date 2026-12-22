@@ -2948,14 +2948,6 @@ Link: https://clinicaltrials.gov/study/NCT06737614
 
 SUMMARY:
 
-## NCT06217809
-EmpowHer is Prevention Curriculum for Youth Ages 10-15 Years.
-
-Intervention: : The intervention curriculum addresses sexual activity, abstinence, and adulthood preparation topics. — The intervention is youth-co-led, and targets youth in Detroit, Out-Wayne County or geographically similar areas through a 16-unit curriculum totaling 20 hours. Each participant and their parent/guardian will also receive one individual session with a case planner. Parents will receive 3 hours of parental support group. EmpowHer contains lessons and activities focusing on topics relating to abstinence, and teen pregnancy prevention, focusing on adulthood preparation subjects (APS), such as parent-child communication, adolescent development, healthy life skills, and healthy relationships.
-Link: https://clinicaltrials.gov/study/NCT06217809
-
-SUMMARY:
-
 ## NCT06805929
 Correlation Study Between Clinical, Neurophysiological, and Neuroradiological Biomarkers and Rehabilitation Outcomes to Predict Functional Recovery After Stroke and Personalize Treatment.
 
